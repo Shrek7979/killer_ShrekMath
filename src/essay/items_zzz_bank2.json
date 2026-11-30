@@ -1,0 +1,368 @@
+[
+ {
+  "id": "JB-2026경희대학교의약학계열모의",
+  "univ": "경희대학교(의약학계열) 모의",
+  "n": 1,
+  "year": 2026,
+  "title": "문제지 전체",
+  "head": "2026학년도 경희대학교 의약학계열 모의논술",
+  "points": null,
+  "minutes": 100,
+  "info": {
+   "time": ""
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2026-1aUt2f5g_Kq-0.webp",
+   "essx/jb-2026-1aUt2f5g_Kq-1.webp"
+  ],
+  "aimg": [
+   "essx/jb-2026-1aUt2f5g_Ka-0.webp",
+   "essx/jb-2026-1aUt2f5g_Ka-1.webp",
+   "essx/jb-2026-1aUt2f5g_Ka-2.webp",
+   "essx/jb-2026-1aUt2f5g_Ka-3.webp",
+   "essx/jb-2026-1aUt2f5g_Ka-4.webp"
+  ]
+ },
+ {
+  "id": "JB-2025연세대학교자연계열추가수시",
+  "univ": "연세대학교(자연계열 추가) 수시",
+  "n": 1,
+  "year": 2025,
+  "title": "문제지 전체",
+  "head": "2025학년도 연세대학교 자연계열 추가 수시논술",
+  "points": null,
+  "minutes": 120,
+  "info": {
+   "time": "120분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2025-1ZxIy6IqQJq-0.webp",
+   "essx/jb-2025-1ZxIy6IqQJq-1.webp",
+   "essx/jb-2025-1ZxIy6IqQJq-2.webp"
+  ],
+  "aimg": [
+   "essx/jb-2025-1ZxIy6IqQJa-0.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-1.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-2.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-3.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-4.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-5.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-6.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-7.webp",
+   "essx/jb-2025-1ZxIy6IqQJa-8.webp"
+  ]
+ },
+ {
+  "id": "JB-2024경북대학교자연계열1수시",
+  "univ": "경북대학교(자연계열1) 수시",
+  "n": 1,
+  "year": 2024,
+  "title": "문제지 전체",
+  "head": "2024학년도 경북대학교 자연계열1 수시논술",
+  "points": null,
+  "minutes": 100,
+  "info": {
+   "time": "100분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2024-1tvkwNjGiTq-0.webp",
+   "essx/jb-2024-1tvkwNjGiTq-1.webp",
+   "essx/jb-2024-1tvkwNjGiTq-2.webp"
+  ],
+  "aimg": [
+   "essx/jb-2024-1tvkwNjGiTa-0.webp",
+   "essx/jb-2024-1tvkwNjGiTa-1.webp",
+   "essx/jb-2024-1tvkwNjGiTa-2.webp",
+   "essx/jb-2024-1tvkwNjGiTa-3.webp",
+   "essx/jb-2024-1tvkwNjGiTa-4.webp",
+   "essx/jb-2024-1tvkwNjGiTa-5.webp",
+   "essx/jb-2024-1tvkwNjGiTa-6.webp",
+   "essx/jb-2024-1tvkwNjGiTa-7.webp",
+   "essx/jb-2024-1tvkwNjGiTa-8.webp",
+   "essx/jb-2024-1tvkwNjGiTa-9.webp",
+   "essx/jb-2024-1tvkwNjGiTa-10.webp"
+  ]
+ },
+ {
+  "id": "JB-2024경북대학교자연계열2의치수수시",
+  "univ": "경북대학교(자연계열2_의치수) 수시",
+  "n": 1,
+  "year": 2024,
+  "title": "문제지 전체",
+  "head": "2024학년도 경북대학교 자연계열2_의치수 수시논술",
+  "points": null,
+  "minutes": 100,
+  "info": {
+   "time": "100분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2024-1b9CTeWU8Wq-0.webp",
+   "essx/jb-2024-1b9CTeWU8Wq-1.webp",
+   "essx/jb-2024-1b9CTeWU8Wq-2.webp"
+  ],
+  "aimg": [
+   "essx/jb-2024-1b9CTeWU8Wa-0.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-1.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-2.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-3.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-4.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-5.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-6.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-7.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-8.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-9.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-10.webp",
+   "essx/jb-2024-1b9CTeWU8Wa-11.webp"
+  ]
+ },
+ {
+  "id": "JB-2024경희대학교의약학계열수시",
+  "univ": "경희대학교(의약학계열) 수시",
+  "n": 1,
+  "year": 2024,
+  "title": "문제지 전체",
+  "head": "2024학년도 경희대학교 의약학계열 수시논술",
+  "points": null,
+  "minutes": 100,
+  "info": {
+   "time": ""
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2024-11RmHTxY3Gq-0.webp",
+   "essx/jb-2024-11RmHTxY3Gq-1.webp"
+  ],
+  "aimg": [
+   "essx/jb-2024-11RmHTxY3Ga-0.webp",
+   "essx/jb-2024-11RmHTxY3Ga-1.webp",
+   "essx/jb-2024-11RmHTxY3Ga-2.webp",
+   "essx/jb-2024-11RmHTxY3Ga-3.webp",
+   "essx/jb-2024-11RmHTxY3Ga-4.webp",
+   "essx/jb-2024-11RmHTxY3Ga-5.webp"
+  ]
+ },
+ {
+  "id": "JB-2023인하대학교자연모의",
+  "univ": "인하대학교(자연) 모의",
+  "n": 1,
+  "year": 2023,
+  "title": "문제지 전체",
+  "head": "2023학년도 인하대학교 자연 모의논술",
+  "points": null,
+  "minutes": 120,
+  "info": {
+   "time": "120분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2023-1-TPEUf9otq-0.webp",
+   "essx/jb-2023-1-TPEUf9otq-1.webp",
+   "essx/jb-2023-1-TPEUf9otq-2.webp",
+   "essx/jb-2023-1-TPEUf9otq-3.webp",
+   "essx/jb-2023-1-TPEUf9otq-4.webp",
+   "essx/jb-2023-1-TPEUf9otq-5.webp",
+   "essx/jb-2023-1-TPEUf9otq-6.webp",
+   "essx/jb-2023-1-TPEUf9otq-7.webp",
+   "essx/jb-2023-1-TPEUf9otq-8.webp",
+   "essx/jb-2023-1-TPEUf9otq-9.webp",
+   "essx/jb-2023-1-TPEUf9otq-10.webp"
+  ],
+  "aimg": [
+   "essx/jb-2023-1-TPEUf9ota-0.webp",
+   "essx/jb-2023-1-TPEUf9ota-1.webp",
+   "essx/jb-2023-1-TPEUf9ota-2.webp",
+   "essx/jb-2023-1-TPEUf9ota-3.webp",
+   "essx/jb-2023-1-TPEUf9ota-4.webp",
+   "essx/jb-2023-1-TPEUf9ota-5.webp",
+   "essx/jb-2023-1-TPEUf9ota-6.webp",
+   "essx/jb-2023-1-TPEUf9ota-7.webp",
+   "essx/jb-2023-1-TPEUf9ota-8.webp",
+   "essx/jb-2023-1-TPEUf9ota-9.webp",
+   "essx/jb-2023-1-TPEUf9ota-10.webp",
+   "essx/jb-2023-1-TPEUf9ota-11.webp"
+  ]
+ },
+ {
+  "id": "JB-2023부산대학교의약학계열수시",
+  "univ": "부산대학교(의약학계열) 수시",
+  "n": 1,
+  "year": 2023,
+  "title": "문제지 전체",
+  "head": "2023학년도 부산대학교 의약학계열 수시논술",
+  "points": null,
+  "minutes": 100,
+  "info": {
+   "time": "100분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2023-1NqwcYB8_kq-0.webp",
+   "essx/jb-2023-1NqwcYB8_kq-1.webp",
+   "essx/jb-2023-1NqwcYB8_kq-2.webp",
+   "essx/jb-2023-1NqwcYB8_kq-3.webp"
+  ],
+  "aimg": [
+   "essx/jb-2023-1NqwcYB8_ka-0.webp",
+   "essx/jb-2023-1NqwcYB8_ka-1.webp",
+   "essx/jb-2023-1NqwcYB8_ka-2.webp",
+   "essx/jb-2023-1NqwcYB8_ka-3.webp",
+   "essx/jb-2023-1NqwcYB8_ka-4.webp",
+   "essx/jb-2023-1NqwcYB8_ka-5.webp",
+   "essx/jb-2023-1NqwcYB8_ka-6.webp",
+   "essx/jb-2023-1NqwcYB8_ka-7.webp",
+   "essx/jb-2023-1NqwcYB8_ka-8.webp",
+   "essx/jb-2023-1NqwcYB8_ka-9.webp",
+   "essx/jb-2023-1NqwcYB8_ka-10.webp",
+   "essx/jb-2023-1NqwcYB8_ka-11.webp",
+   "essx/jb-2023-1NqwcYB8_ka-12.webp",
+   "essx/jb-2023-1NqwcYB8_ka-13.webp",
+   "essx/jb-2023-1NqwcYB8_ka-14.webp",
+   "essx/jb-2023-1NqwcYB8_ka-15.webp",
+   "essx/jb-2023-1NqwcYB8_ka-16.webp",
+   "essx/jb-2023-1NqwcYB8_ka-17.webp",
+   "essx/jb-2023-1NqwcYB8_ka-18.webp",
+   "essx/jb-2023-1NqwcYB8_ka-19.webp",
+   "essx/jb-2023-1NqwcYB8_ka-20.webp"
+  ]
+ },
+ {
+  "id": "JB-2023한양대학교자연계열오후1수시",
+  "univ": "한양대학교(자연계열 오후1) 수시",
+  "n": 1,
+  "year": 2023,
+  "title": "문제지 전체",
+  "head": "2023학년도 한양대학교 자연계열 오후1 수시논술",
+  "points": null,
+  "minutes": 90,
+  "info": {
+   "time": "90분"
+  },
+  "src": "bank",
+  "pre": [],
+  "passage": [],
+  "subs": [
+   {
+    "k": "1",
+    "label": "[답안]",
+    "text": [],
+    "points": null,
+    "answer": [],
+    "rubric": []
+   }
+  ],
+  "answer": [],
+  "rubric": [],
+  "qimg": [
+   "essx/jb-2023-1HEBwwDDgKq-0.webp",
+   "essx/jb-2023-1HEBwwDDgKq-1.webp",
+   "essx/jb-2023-1HEBwwDDgKq-2.webp"
+  ],
+  "aimg": [
+   "essx/jb-2023-1HEBwwDDgKa-0.webp",
+   "essx/jb-2023-1HEBwwDDgKa-1.webp",
+   "essx/jb-2023-1HEBwwDDgKa-2.webp"
+  ]
+ }
+]

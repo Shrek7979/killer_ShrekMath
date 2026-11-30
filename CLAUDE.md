@@ -57,7 +57,7 @@ Claude Code는 이 저장소에서 작업을 시작할 때 이 파일을 먼저 
 6. `killer-math.html`(66MB 단일 파일 빌드 산출물)은 git에 넣지 않는다.
 7. 서비스 워커(`site/sw.js`) 캐시 버전은 문항을 반영할 때 함께 올린다.
 8. 8단계 분석 작성 도구·스펙은 저장소의 `tools/anatomy500/` (mk.py, dump.py, b0NN·c0NN.json). 완전 분석 파일은 `anatomy/<문항id>.json`.
-9. 논술관 '문제은행'(대학별 수리논술 문제지·해설 이미지, `src/essay/items_zz_bank.json`, id `JB-…`)의 이미지는 용량(약 230MB) 때문에 이 저장소의 **`essay-img` 브랜치**에만 있다(PC 사본 `D:\SEOK\개발·앱\킬러ShrekMath-essay`). 사이트는 `raw.githubusercontent.com/…/essay-img/img/` 에서 불러온다(build.py `ESSX_BASE`). 이 이미지를 `main`에 넣지 않는다. 만드는 스크립트: `src/essay/render_bank.py`. 국어·수학을 함께 보는 약술형 논술 문제지는 싣지 않는다.
+9. 논술관 '문제은행'(대학별 수리논술 문제지·해설 이미지, `src/essay/items_zz_bank.json`, id `JB-…`)의 이미지는 용량(약 230MB) 때문에 이 저장소의 **`essay-img` 브랜치**에만 있다(PC 사본 `D:\SEOK\개발·앱\킬러ShrekMath-essay`). 사이트는 `raw.githubusercontent.com/…/essay-img/img/` 에서 불러온다(build.py `ESSX_BASE`). 이 이미지를 `main`에 넣지 않는다. 만드는 스크립트: `src/essay/render_bank.py`. 추가분은 `src/essay/items_zzz_bank2.json`(번호 1002~)처럼 새 파일로 뒤에 붙인다(render_bank.py는 items_zz_bank.json을 통째로 다시 쓴다). 국어·수학을 함께 보는 약술형 논술 문제지는 싣지 않는다.
 
 ## 현재 상태 (2026-11-30 기준)
 
