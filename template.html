@@ -509,6 +509,8 @@ details.orig summary{cursor:pointer;color:#8a8577;font-size:.9rem;margin-bottom:
 /* ── 로그인·회원가입 ── */
 #auth{position:fixed;inset:0;z-index:60;display:grid;justify-items:center;align-items:start;overflow:auto;padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(20px + env(safe-area-inset-bottom,0px));background:rgba(8,8,8,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 #auth[hidden]{display:none}
+/* 로그인 필수 모드: 로그인 창이 닫을 수 없는 상태로 떠 있는 동안은 뒤의 화면을 아예 숨긴다 */
+body:has(#auth:not([hidden]):not([data-closable="1"]))>:not(#auth){visibility:hidden}
 #admin{position:fixed;inset:0;z-index:61;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 14px calc(16px + env(safe-area-inset-bottom,0px));background:rgba(8,8,8,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 #admin[hidden]{display:none}
 #auth details.apw{background:#111;border:1px solid #2a2a2a;border-radius:9px;padding:11px 12px;margin-top:6px}
@@ -1624,14 +1626,16 @@ function showVis(){const e=$('#nVisit');if(!e||!VIS)return;e.innerHTML='<span cl
   fetch('/api/visit'+(hit?'?hit=1':''),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||j.total==null)return;if(hit)try{localStorage.setItem('km_vday',d)}catch(e){}VIS=j;showVis()}).catch(()=>{})})();
 function setTot(){showVis();try{const h='<b>'+(LIST.length+ELIST.length+JP().length+PAST().length).toLocaleString()+'</b><i>'+(EN()?'items':'문항')+'</i>';$('#nTotal').innerHTML=h;$('#nTotal2').innerHTML=h;}catch(e){}}
 /* ───────── 로그인·회원가입 ─────────
-   서버(api/auth)가 응답하지 않으면 사이트가 막히지 않도록 '로그인 없이 이용'으로 넘어간다(이번 접속에 한해). */
+   login:'optional' 일 때만, 서버(api/auth)가 응답하지 않으면 '로그인 없이 이용'으로 넘어간다(이번 접속에 한해).
+   login:'required' 일 때는 서버가 꺼져 있어도 로그인 창을 유지한다(저장된 로그인이 있는 기기는 통과). */
 const AKEY='km_auth';let AUTH=null;try{AUTH=JSON.parse(localStorage.getItem(AKEY)||'null')}catch(e){}
 const authOn=()=>SITE.login&&SITE.login!=='off'&&location.protocol!=='file:';
 async function authCall(body){try{const r=await fetch('/api/auth',{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',body:JSON.stringify(body)});let j={};try{j=await r.json()}catch(e){}
   return {s:r.status,j,down:r.status>=500||r.status===404||r.status===405}}catch(e){return {s:0,j:{},down:true}}}
 function setAuth(a){AUTH=a;try{a?localStorage.setItem(AKEY,JSON.stringify(a)):localStorage.removeItem(AKEY)}catch(e){}showAcct()}
 function guestPass(msg){try{sessionStorage.setItem('km_guest','1')}catch(e){}$('#auth').hidden=true;showAcct();if(msg)toast(msg)}
-const isGuest=()=>{try{return sessionStorage.getItem('km_guest')==='1'}catch(e){return false}};
+const isGuest=()=>{if(SITE.login==='required')return false;try{return sessionStorage.getItem('km_guest')==='1'}catch(e){return false}};
+const DOWN_MSG='지금은 서버에 연결할 수 없어요. 잠시 뒤 다시 해 주세요.';
 function showAcct(){const e=$('#acct');if(!e)return;if(!authOn()){e.hidden=true;return}
   if(AUTH&&AUTH.user){e.innerHTML=`<span>👤 <b>${esc(AUTH.user.nick)}</b> · ${esc(AUTH.user.grade)}</span><button class="link" id="acctBtn">내 정보</button>`+(AUTH.user.admin?`<button class="link" id="admBtn">🛠 관리자</button>`:'');$('#acctBtn').onclick=()=>authView('acct');if(AUTH.user.admin)$('#admBtn').onclick=adminOpen}
   else{e.innerHTML=`<button class="link" id="acctBtn">로그인 / 회원가입</button>`;$('#acctBtn').onclick=()=>authView('login',true)}
@@ -1646,7 +1650,7 @@ function authView(v,closable){const a=$('#auth');$('#authErr').textContent='';$(
 function authDone(j,hello){setAuth({token:j.token,user:j.user});if(!S.name){S.name=j.user.nick;save()}$('#auth').hidden=true;toast(`${j.user.nick}님, ${hello}`);if(!$('#home').hidden)home()}
 async function authSubmit(form,body,hello){const btn=form.querySelector('button[type=submit]');const err=$('#authErr');err.textContent='';btn.disabled=true;
   const r=await authCall(body);btn.disabled=false;
-  if(r.down){if(body.action==='delete'){err.textContent='서버에 연결하지 못했어요. 잠시 뒤 다시 해 주세요.';return null}guestPass('지금은 서버에 연결할 수 없어 로그인 없이 이용합니다');return null}
+  if(r.down){if(body.action==='delete'||SITE.login==='required'){err.textContent=DOWN_MSG;return null}guestPass('지금은 서버에 연결할 수 없어 로그인 없이 이용합니다');return null}
   if(!r.j.ok){err.textContent=r.j.msg||'처리하지 못했어요. 다시 해 주세요.';return null}
   if(hello)authDone(r.j,hello);return r.j}
 $('#authTabs').onclick=e=>{const b=e.target.closest('button');if(b)authView(b.dataset.t,$('#auth').dataset.closable==='1')};
@@ -1703,18 +1707,19 @@ function gsiReady(){if(!GID)return;const draw=()=>{try{const w=Math.max(200,Math
   sc.onerror=()=>{gsiState=0;$('#gWrap').hidden=true};document.head.append(sc)}
 async function onGoogle(resp){GCRED=(resp&&resp.credential)||'';if(!GCRED)return;const err=$('#authErr');err.textContent='';
   const r=await authCall({action:'google',credential:GCRED});
-  if(r.down){guestPass('지금은 서버에 연결할 수 없어 로그인 없이 이용합니다');return}
+  if(r.down){if(SITE.login==='required'){err.textContent=DOWN_MSG;return}guestPass('지금은 서버에 연결할 수 없어 로그인 없이 이용합니다');return}
   if(r.j.need==='profile'){authView('google',$('#auth').dataset.closable==='1');const f=$('#fGoogle');if(!f.nick.value)f.nick.value=r.j.suggest||'';return}
   if(r.j.ok)authDone(r.j,'다시 오셨네요');else err.textContent=r.j.msg||'구글 로그인을 처리하지 못했어요.'}
 $('#fGoogle').onsubmit=e=>{e.preventDefault();const f=e.target;authSubmit(f,{action:'google',credential:GCRED,nick:f.nick.value,grade:f.grade.value,elective:f.elective.value,school:f.school.value,agree14:f.agree14.checked,agreePrivacy:f.agreePrivacy.checked},'환영합니다')};
 $('#gCancel').onclick=()=>authView('login',$('#auth').dataset.closable==='1');
 async function initAuth(){if(!authOn())return;showAcct();
+  if(SITE.login==='required'&&!(AUTH&&AUTH.token))authView('login');   // 서버 확인 전에 먼저 잠근다
   const cfg=await authCall({action:'config'});GID=(cfg.j&&cfg.j.googleClientId)||'';if(GID&&!$('#auth').hidden&&($('#fLogin').hidden===false||$('#fSignup').hidden===false)){$('#gWrap').hidden=false;gsiReady()}
   if(AUTH&&AUTH.token){const r=await authCall({action:'me',token:AUTH.token});   // 저장된 로그인은 바로 통과시키고, 뒤에서 확인만 한다(오프라인에서도 이용 가능)
     if(r.s===401){setAuth(null);if(SITE.login==='required')authView('login')}else if(r.j.ok&&r.j.user)setAuth({token:AUTH.token,user:r.j.user});return}
   if(SITE.login!=='required'||isGuest())return;
-  if(cfg.down){guestPass('');return}   // 서버가 준비되지 않았으면 막지 않는다
-  authView('login')}
+  if($('#auth').hidden)authView('login');
+  if(cfg.down)$('#authErr').textContent=DOWN_MSG}   // 서버가 꺼져 있어도 열어 주지 않는다
 let guard=null,homePos=null;   // guard: 풀이 중인 문항의 주소(실수로 나가기 방지) · homePos: 목록으로 돌아올 때 되돌릴 스크롤 위치
 function fillAuthor(){document.querySelectorAll('.author').forEach(e=>e.textContent=SITE.author)}
 function fitBar(){const tb=$('.topbar'),nv=$('#tabs');if(!tb||!nv)return;let d=0;if(window.innerWidth<=760&&!$('#home').hidden){d=Math.max(0,Math.round(nv.getBoundingClientRect().top-tb.getBoundingClientRect().top-6))}
@@ -1785,7 +1790,7 @@ async function showPay(){if(!PAY)return;let box=$('#payBox');
     msg('');
   }
 }
-(async()=>{await unlockData();LIST=await loadList();ELIST=await loadEList();JLIST=await loadJList();CATS=await loadCats();document.documentElement.style.setProperty('--fs',S.fs);updPro();route();initAuth();if(await refreshPro()&&!$('#home').hidden)home()})();
+(async()=>{if(authOn()&&SITE.login==='required'&&!(AUTH&&AUTH.token))authView('login');await unlockData();LIST=await loadList();ELIST=await loadEList();JLIST=await loadJList();CATS=await loadCats();document.documentElement.style.setProperty('--fs',S.fs);updPro();route();initAuth();if(await refreshPro()&&!$('#home').hidden)home()})();
 /* ───────── 연습장 ───────── */
 const PAD=(()=>{const cv=$('#padCv'),ctx=cv.getContext('2d');let strokes=[],cur=null,color='#1f2937',erase=false,key='',penSeen=false;
   const fit=()=>{const r=cv.getBoundingClientRect();if(!r.width)return;const d=Math.min(2,devicePixelRatio||1);cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);draw()};
