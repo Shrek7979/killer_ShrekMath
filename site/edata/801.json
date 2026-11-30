@@ -1,0 +1,40 @@
+{
+ "num": 801,
+ "id": "JB-2022서강대학교자연계열2차수시",
+ "univ": "서강대학교(자연계열 2차) 수시",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 서강대학교 자연계열 2차 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1XbgF0w0y0q-0.webp",
+  "essx/jb-2022-1XbgF0w0y0q-1.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1XbgF0w0y0a-0.webp",
+  "essx/jb-2022-1XbgF0w0y0a-1.webp",
+  "essx/jb-2022-1XbgF0w0y0a-2.webp",
+  "essx/jb-2022-1XbgF0w0y0a-3.webp"
+ ],
+ "src": "bank"
+}

@@ -1,0 +1,41 @@
+{
+ "num": 480,
+ "id": "JB-2027성신여자대학교자연계열모의",
+ "univ": "성신여자대학교(자연계열) 모의",
+ "n": 1,
+ "year": 2027,
+ "title": "문제지 전체",
+ "head": "2027학년도 성신여자대학교 자연계열 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2027-1-qh7kluluq-0.webp",
+  "essx/jb-2027-1-qh7kluluq-1.webp"
+ ],
+ "aimg": [
+  "essx/jb-2027-1-qh7klulua-0.webp",
+  "essx/jb-2027-1-qh7klulua-1.webp",
+  "essx/jb-2027-1-qh7klulua-2.webp",
+  "essx/jb-2027-1-qh7klulua-3.webp",
+  "essx/jb-2027-1-qh7klulua-4.webp"
+ ],
+ "src": "bank"
+}

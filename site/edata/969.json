@@ -1,0 +1,41 @@
+{
+ "num": 969,
+ "id": "JB-2020성균관대학교자연계열2수시",
+ "univ": "성균관대학교(자연계열2) 수시",
+ "n": 1,
+ "year": 2020,
+ "title": "문제지 전체",
+ "head": "2020학년도 성균관대학교 자연계열2 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2020-1QHVVMHjJeq-0.webp",
+  "essx/jb-2020-1QHVVMHjJeq-1.webp",
+  "essx/jb-2020-1QHVVMHjJeq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2020-1QHVVMHjJea-0.webp",
+  "essx/jb-2020-1QHVVMHjJea-1.webp",
+  "essx/jb-2020-1QHVVMHjJea-2.webp",
+  "essx/jb-2020-1QHVVMHjJea-3.webp"
+ ],
+ "src": "bank"
+}

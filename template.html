@@ -966,7 +966,7 @@ const PAY=window.__PAY__||null;let PRO=!PAY,FREE_C=[];
 async function loadPaid(f){try{const r=await fetch('p/'+f,{credentials:'same-origin'});if(r.status===402){PRO=false;updPro();showPay();return null}if(!r.ok)throw 0;if(!PRO){PRO=true;updPro()}return await r.json()}catch(e){toast('문항을 불러오지 못했어요 · 인터넷 연결을 확인하세요');return null}}
 async function loadCats(){ if(window.__CATS__) return window.__CATS__; try{return await loadJSON('cats.json')}catch(e){return {}} }
 async function loadJList(){ if(window.__JLIST__) return window.__JLIST__; try{return await loadJSON('jlist.json')}catch(e){return []} }
-const jimg=p=>(window.__JIMG__&&window.__JIMG__[p])||((window.__IMGBASE__||'')+p);
+const jimg=p=>p.startsWith('essx/')?(window.__ESSX__||'')+p.slice(5):(window.__JIMG__&&window.__JIMG__[p])||((window.__IMGBASE__||'')+p);
 async function loadEssay(n){ if(window.__EDATA__&&window.__EDATA__[n]) return window.__EDATA__[n]; const f=`edata/${String(n).padStart(3,'0')}.json`;const row=ELIST.find(x=>x.num===n);return row&&row.lock?loadPaid(f):loadJSON(f) }
 
 /* ───────── 접근 코드(암호화 빌드) ───────── */
@@ -1488,11 +1488,13 @@ function renderEssayCard(p){
   if(p.k==='intro'){w.append(head('intro'));const b=el('div','body');b.append(el('h2',null,esc(E.univ)));
     const inf=E.info||{};
     b.append(el('dl','kv',`<dt>문제</dt><dd>${esc(E.title)}${E.points?' · '+E.points+'점':''}</dd><dt>소문항</dt><dd>${E.subs.map(s=>s.label.replace(/[\[\]]/g,'')+(s.points?'('+s.points+'점)':'')).join(' · ')}</dd>${inf.time?`<dt>시험 시간</dt><dd>${esc(inf.time)} → 이 문제 ${E.minutes}분</dd>`:''}${inf.field?`<dt>출제 분야</dt><dd>${esc(inf.field)}</dd>`:''}${inf.concepts?`<dt>핵심 개념</dt><dd>${esc(inf.concepts)}</dd>`:''}${inf.min?`<dt>수능 최저</dt><dd>${esc(inf.min)}</dd>`:''}`));
-    b.append(el('p','note',E.qimg?'문제지와 예시답안은 수리논술 나침반 원본 이미지 그대로입니다. 그림을 누르면 크게 볼 수 있어요.':'그림이 들어간 문제는 [그림]으로 표시됩니다. 원본 자료(수리논술 나침반)에서 그림을 확인하세요.'));w.append(b);return w}
+    b.append(el('p','note',E.src==='bank'?'대학이 공개한 문제지와 해설(선행학습 영향평가 자료 등) 원본 이미지입니다. 그림을 누르면 크게 볼 수 있어요.':E.qimg?'문제지와 예시답안은 수리논술 나침반 원본 이미지 그대로입니다. 그림을 누르면 크게 볼 수 있어요.':'그림이 들어간 문제는 [그림]으로 표시됩니다. 원본 자료(수리논술 나침반)에서 그림을 확인하세요.'));w.append(b);return w}
   if(p.k==='answer'){const s=E.subs[p.i];w.append(head('answer',`${s.label.replace(/[\[\]]/g,'')} · ${p.i+1}/${p.n}`));const b=el('div','body anscard');
     if(s.text.length){const q=el('div','vbody');q.innerHTML=s.text.map(md).join('<br>');b.append(q)}
     b.append(el('h3',null,'대학 발표 예시답안'+(s.points?` (${s.points}점)`:'')));
-    if(E.aimg&&E.aimg.length){E.aimg.forEach(p=>{const im=el('img','pg');im.src=jimg(p);im.alt='예시답안';b.append(im)});w.append(b);return w}
+    if(E.aimg&&E.aimg.length){E.aimg.forEach(p=>{const im=el('img','pg');im.src=jimg(p);im.alt='예시답안';im.loading='lazy';b.append(im)});w.append(b);return w}
+    if(E.alink){const a=el('a','btn','해설 영상 보기 ↗');a.href=E.alink;a.target='_blank';a.rel='noopener';b.append(a);w.append(b);return w}
+    if(E.src==='bank'){b.append(el('p','note','이 시험의 해설은 자료에 없습니다.'));w.append(b);return w}
     (s.answer.length?s.answer:E.answer).forEach(t=>b.append(el('p',null,md(t))));
     if(!s.answer.length&&!E.answer.length)b.append(el('p','note','이 소문항의 예시답안은 자료에 없습니다.'));
     w.append(b);return w}

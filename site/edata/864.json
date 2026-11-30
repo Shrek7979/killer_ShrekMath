@@ -1,0 +1,41 @@
+{
+ "num": 864,
+ "id": "JB-2021세종대학교자연계열모의",
+ "univ": "세종대학교(자연계열) 모의",
+ "n": 1,
+ "year": 2021,
+ "title": "문제지 전체",
+ "head": "2021학년도 세종대학교 자연계열 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2021-1_qalUmpiVq-0.webp",
+  "essx/jb-2021-1_qalUmpiVq-1.webp",
+  "essx/jb-2021-1_qalUmpiVq-2.webp",
+  "essx/jb-2021-1_qalUmpiVq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2021-1_qalUmpiVa-0.webp",
+  "essx/jb-2021-1_qalUmpiVa-1.webp",
+  "essx/jb-2021-1_qalUmpiVa-2.webp"
+ ],
+ "src": "bank"
+}

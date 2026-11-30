@@ -1,0 +1,41 @@
+{
+ "num": 944,
+ "id": "JB-2021한양대학교ERICA자연계열2수시",
+ "univ": "한양대학교 ERICA(자연계열2) 수시",
+ "n": 1,
+ "year": 2021,
+ "title": "문제지 전체",
+ "head": "2021학년도 한양대학교 ERICA 자연계열2 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2021-1YYyZEe5-Bq-0.webp",
+  "essx/jb-2021-1YYyZEe5-Bq-1.webp",
+  "essx/jb-2021-1YYyZEe5-Bq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2021-1YYyZEe5-Ba-0.webp",
+  "essx/jb-2021-1YYyZEe5-Ba-1.webp",
+  "essx/jb-2021-1YYyZEe5-Ba-2.webp",
+  "essx/jb-2021-1YYyZEe5-Ba-3.webp"
+ ],
+ "src": "bank"
+}

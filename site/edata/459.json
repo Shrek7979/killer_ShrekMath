@@ -1,0 +1,48 @@
+{
+ "num": 459,
+ "id": "JB-2027가천대학교의예과모의",
+ "univ": "가천대학교(의예과) 모의",
+ "n": 1,
+ "year": 2027,
+ "title": "문제지 전체",
+ "head": "2027학년도 가천대학교 의예과 모의논술",
+ "points": null,
+ "minutes": 60,
+ "info": {
+  "time": "60분"
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2027-1H4YNLDKgyq-0.webp",
+  "essx/jb-2027-1H4YNLDKgyq-1.webp",
+  "essx/jb-2027-1H4YNLDKgyq-2.webp",
+  "essx/jb-2027-1H4YNLDKgyq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2027-1H4YNLDKgya-0.webp",
+  "essx/jb-2027-1H4YNLDKgya-1.webp",
+  "essx/jb-2027-1H4YNLDKgya-2.webp",
+  "essx/jb-2027-1H4YNLDKgya-3.webp",
+  "essx/jb-2027-1H4YNLDKgya-4.webp",
+  "essx/jb-2027-1H4YNLDKgya-5.webp",
+  "essx/jb-2027-1H4YNLDKgya-6.webp",
+  "essx/jb-2027-1H4YNLDKgya-7.webp",
+  "essx/jb-2027-1H4YNLDKgya-8.webp",
+  "essx/jb-2027-1H4YNLDKgya-9.webp"
+ ],
+ "src": "bank"
+}

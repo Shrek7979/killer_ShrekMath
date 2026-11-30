@@ -1,0 +1,44 @@
+{
+ "num": 804,
+ "id": "JB-2022서울과학기술대학교자연계열3차수시",
+ "univ": "서울과학기술대학교(자연계열 3차) 수시",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 서울과학기술대학교 자연계열 3차 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1ya7skkZwVq-0.webp",
+  "essx/jb-2022-1ya7skkZwVq-1.webp",
+  "essx/jb-2022-1ya7skkZwVq-2.webp",
+  "essx/jb-2022-1ya7skkZwVq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1ya7skkZwVa-0.webp",
+  "essx/jb-2022-1ya7skkZwVa-1.webp",
+  "essx/jb-2022-1ya7skkZwVa-2.webp",
+  "essx/jb-2022-1ya7skkZwVa-3.webp",
+  "essx/jb-2022-1ya7skkZwVa-4.webp",
+  "essx/jb-2022-1ya7skkZwVa-5.webp"
+ ],
+ "src": "bank"
+}

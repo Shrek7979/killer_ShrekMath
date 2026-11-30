@@ -1,0 +1,43 @@
+{
+ "num": 948,
+ "id": "JB-2020가톨릭대학교자연계열수시",
+ "univ": "가톨릭대학교(자연계열) 수시",
+ "n": 1,
+ "year": 2020,
+ "title": "문제지 전체",
+ "head": "2020학년도 가톨릭대학교 자연계열 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2020-1eBmRRAizNq-0.webp",
+  "essx/jb-2020-1eBmRRAizNq-1.webp",
+  "essx/jb-2020-1eBmRRAizNq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2020-1eBmRRAizNa-0.webp",
+  "essx/jb-2020-1eBmRRAizNa-1.webp",
+  "essx/jb-2020-1eBmRRAizNa-2.webp",
+  "essx/jb-2020-1eBmRRAizNa-3.webp",
+  "essx/jb-2020-1eBmRRAizNa-4.webp",
+  "essx/jb-2020-1eBmRRAizNa-5.webp"
+ ],
+ "src": "bank"
+}

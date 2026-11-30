@@ -1,0 +1,47 @@
+{
+ "num": 740,
+ "id": "JB-2023한국항공대학교공학계열수시",
+ "univ": "한국항공대학교(공학계열) 수시",
+ "n": 1,
+ "year": 2023,
+ "title": "문제지 전체",
+ "head": "2023학년도 한국항공대학교 공학계열 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2023-1PYGARc6lpq-0.webp",
+  "essx/jb-2023-1PYGARc6lpq-1.webp",
+  "essx/jb-2023-1PYGARc6lpq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2023-1PYGARc6lpa-0.webp",
+  "essx/jb-2023-1PYGARc6lpa-1.webp",
+  "essx/jb-2023-1PYGARc6lpa-2.webp",
+  "essx/jb-2023-1PYGARc6lpa-3.webp",
+  "essx/jb-2023-1PYGARc6lpa-4.webp",
+  "essx/jb-2023-1PYGARc6lpa-5.webp",
+  "essx/jb-2023-1PYGARc6lpa-6.webp",
+  "essx/jb-2023-1PYGARc6lpa-7.webp",
+  "essx/jb-2023-1PYGARc6lpa-8.webp",
+  "essx/jb-2023-1PYGARc6lpa-9.webp"
+ ],
+ "src": "bank"
+}

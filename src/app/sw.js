@@ -45,7 +45,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const u = new URL(req.url);
   const same = u.origin === self.location.origin;
-  const isCdn = /cdnjs\.cloudflare\.com|fonts\.(googleapis|gstatic)\.com/.test(u.host);
+  const isCdn = /cdnjs\.cloudflare\.com|fonts\.(googleapis|gstatic)\.com|raw\.githubusercontent\.com/.test(u.host);
   if (req.mode === 'navigate' || (same && /\.(json|html)$/.test(u.pathname))) { e.respondWith(networkFirst(req)); return; }
   if (isCdn || (same && /\.(webp|png|jpe?g|svg|gif|woff2?|css|js)$/.test(u.pathname))) { e.respondWith(cacheFirst(req)); return; }
 });

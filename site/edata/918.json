@@ -1,0 +1,52 @@
+{
+ "num": 918,
+ "id": "JB-2021아주대학교자연계열오전수시",
+ "univ": "아주대학교(자연계열 오전) 수시",
+ "n": 1,
+ "year": 2021,
+ "title": "문제지 전체",
+ "head": "2021학년도 아주대학교 자연계열 오전 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2021-1HyR_FQndGq-0.webp",
+  "essx/jb-2021-1HyR_FQndGq-1.webp",
+  "essx/jb-2021-1HyR_FQndGq-2.webp",
+  "essx/jb-2021-1HyR_FQndGq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2021-1HyR_FQndGa-0.webp",
+  "essx/jb-2021-1HyR_FQndGa-1.webp",
+  "essx/jb-2021-1HyR_FQndGa-2.webp",
+  "essx/jb-2021-1HyR_FQndGa-3.webp",
+  "essx/jb-2021-1HyR_FQndGa-4.webp",
+  "essx/jb-2021-1HyR_FQndGa-5.webp",
+  "essx/jb-2021-1HyR_FQndGa-6.webp",
+  "essx/jb-2021-1HyR_FQndGa-7.webp",
+  "essx/jb-2021-1HyR_FQndGa-8.webp",
+  "essx/jb-2021-1HyR_FQndGa-9.webp",
+  "essx/jb-2021-1HyR_FQndGa-10.webp",
+  "essx/jb-2021-1HyR_FQndGa-11.webp",
+  "essx/jb-2021-1HyR_FQndGa-12.webp",
+  "essx/jb-2021-1HyR_FQndGa-13.webp"
+ ],
+ "src": "bank"
+}

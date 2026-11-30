@@ -1,0 +1,46 @@
+{
+ "num": 551,
+ "id": "JB-2026아주대학교자연계열오후수시",
+ "univ": "아주대학교(자연계열 오후) 수시",
+ "n": 1,
+ "year": 2026,
+ "title": "문제지 전체",
+ "head": "2026학년도 아주대학교 자연계열 오후 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2026-1D67E2eS0cq-0.webp",
+  "essx/jb-2026-1D67E2eS0cq-1.webp",
+  "essx/jb-2026-1D67E2eS0cq-2.webp",
+  "essx/jb-2026-1D67E2eS0cq-3.webp",
+  "essx/jb-2026-1D67E2eS0cq-4.webp"
+ ],
+ "aimg": [
+  "essx/jb-2026-1D67E2eS0ca-0.webp",
+  "essx/jb-2026-1D67E2eS0ca-1.webp",
+  "essx/jb-2026-1D67E2eS0ca-2.webp",
+  "essx/jb-2026-1D67E2eS0ca-3.webp",
+  "essx/jb-2026-1D67E2eS0ca-4.webp",
+  "essx/jb-2026-1D67E2eS0ca-5.webp",
+  "essx/jb-2026-1D67E2eS0ca-6.webp"
+ ],
+ "src": "bank"
+}

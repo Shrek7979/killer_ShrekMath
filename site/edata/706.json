@@ -1,0 +1,40 @@
+{
+ "num": 706,
+ "id": "JB-2023홍익대학교세종자연계열모의",
+ "univ": "홍익대학교 세종(자연계열) 모의",
+ "n": 1,
+ "year": 2023,
+ "title": "문제지 전체",
+ "head": "2023학년도 홍익대학교 세종 자연계열 모의논술",
+ "points": null,
+ "minutes": 70,
+ "info": {
+  "time": "70분"
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2023-1gmwpb50jKq-0.webp"
+ ],
+ "aimg": [
+  "essx/jb-2023-1gmwpb50jKa-0.webp",
+  "essx/jb-2023-1gmwpb50jKa-1.webp",
+  "essx/jb-2023-1gmwpb50jKa-2.webp",
+  "essx/jb-2023-1gmwpb50jKa-3.webp",
+  "essx/jb-2023-1gmwpb50jKa-4.webp"
+ ],
+ "src": "bank"
+}

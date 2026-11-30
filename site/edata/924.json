@@ -1,0 +1,45 @@
+{
+ "num": 924,
+ "id": "JB-2021연세대학교미래자연계열수시",
+ "univ": "연세대학교 미래(자연계열) 수시",
+ "n": 1,
+ "year": 2021,
+ "title": "문제지 전체",
+ "head": "2021학년도 연세대학교 미래 자연계열 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2021-1YlucggP4wq-0.webp",
+  "essx/jb-2021-1YlucggP4wq-1.webp",
+  "essx/jb-2021-1YlucggP4wq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2021-1YlucggP4wa-0.webp",
+  "essx/jb-2021-1YlucggP4wa-1.webp",
+  "essx/jb-2021-1YlucggP4wa-2.webp",
+  "essx/jb-2021-1YlucggP4wa-3.webp",
+  "essx/jb-2021-1YlucggP4wa-4.webp",
+  "essx/jb-2021-1YlucggP4wa-5.webp",
+  "essx/jb-2021-1YlucggP4wa-6.webp",
+  "essx/jb-2021-1YlucggP4wa-7.webp"
+ ],
+ "src": "bank"
+}

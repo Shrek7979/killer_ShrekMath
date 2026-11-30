@@ -1,0 +1,44 @@
+{
+ "num": 709,
+ "id": "JB-2023건국대학교자연계열B형수시",
+ "univ": "건국대학교(자연계열 B형) 수시",
+ "n": 1,
+ "year": 2023,
+ "title": "문제지 전체",
+ "head": "2023학년도 건국대학교 자연계열 B형 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2023-1JWhij4bxCq-0.webp",
+  "essx/jb-2023-1JWhij4bxCq-1.webp",
+  "essx/jb-2023-1JWhij4bxCq-2.webp",
+  "essx/jb-2023-1JWhij4bxCq-3.webp",
+  "essx/jb-2023-1JWhij4bxCq-4.webp",
+  "essx/jb-2023-1JWhij4bxCq-5.webp"
+ ],
+ "aimg": [
+  "essx/jb-2023-1JWhij4bxCa-0.webp",
+  "essx/jb-2023-1JWhij4bxCa-1.webp",
+  "essx/jb-2023-1JWhij4bxCa-2.webp",
+  "essx/jb-2023-1JWhij4bxCa-3.webp"
+ ],
+ "src": "bank"
+}

@@ -1,0 +1,56 @@
+{
+ "num": 776,
+ "id": "JB-2022한국기술교육대학교모의",
+ "univ": "한국기술교육대학교(공통) 모의",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 한국기술교육대학교 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1Be7CENzxlq-0.webp",
+  "essx/jb-2022-1Be7CENzxlq-1.webp",
+  "essx/jb-2022-1Be7CENzxlq-2.webp",
+  "essx/jb-2022-1Be7CENzxlq-3.webp",
+  "essx/jb-2022-1Be7CENzxlq-4.webp",
+  "essx/jb-2022-1Be7CENzxlq-5.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1Be7CENzxla-0.webp",
+  "essx/jb-2022-1Be7CENzxla-1.webp",
+  "essx/jb-2022-1Be7CENzxla-2.webp",
+  "essx/jb-2022-1Be7CENzxla-3.webp",
+  "essx/jb-2022-1Be7CENzxla-4.webp",
+  "essx/jb-2022-1Be7CENzxla-5.webp",
+  "essx/jb-2022-1Be7CENzxla-6.webp",
+  "essx/jb-2022-1Be7CENzxla-7.webp",
+  "essx/jb-2022-1Be7CENzxla-8.webp",
+  "essx/jb-2022-1Be7CENzxla-9.webp",
+  "essx/jb-2022-1Be7CENzxla-10.webp",
+  "essx/jb-2022-1Be7CENzxla-11.webp",
+  "essx/jb-2022-1Be7CENzxla-12.webp",
+  "essx/jb-2022-1Be7CENzxla-13.webp",
+  "essx/jb-2022-1Be7CENzxla-14.webp",
+  "essx/jb-2022-1Be7CENzxla-15.webp"
+ ],
+ "src": "bank"
+}

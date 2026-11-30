@@ -1,0 +1,46 @@
+{
+ "num": 514,
+ "id": "JB-2026성신여자대학교자연계열모의",
+ "univ": "성신여자대학교(자연계열) 모의",
+ "n": 1,
+ "year": 2026,
+ "title": "문제지 전체",
+ "head": "2026학년도 성신여자대학교 자연계열 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2026-1MOTwKOewIq-0.webp",
+  "essx/jb-2026-1MOTwKOewIq-1.webp",
+  "essx/jb-2026-1MOTwKOewIq-2.webp",
+  "essx/jb-2026-1MOTwKOewIq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2026-1MOTwKOewIa-0.webp",
+  "essx/jb-2026-1MOTwKOewIa-1.webp",
+  "essx/jb-2026-1MOTwKOewIa-2.webp",
+  "essx/jb-2026-1MOTwKOewIa-3.webp",
+  "essx/jb-2026-1MOTwKOewIa-4.webp",
+  "essx/jb-2026-1MOTwKOewIa-5.webp",
+  "essx/jb-2026-1MOTwKOewIa-6.webp",
+  "essx/jb-2026-1MOTwKOewIa-7.webp"
+ ],
+ "src": "bank"
+}

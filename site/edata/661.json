@@ -1,0 +1,52 @@
+{
+ "num": 661,
+ "id": "JB-2024광운대학교자연계열2교시수시",
+ "univ": "광운대학교(자연계열 2교시) 수시",
+ "n": 1,
+ "year": 2024,
+ "title": "문제지 전체",
+ "head": "2024학년도 광운대학교 자연계열 2교시 수시논술",
+ "points": null,
+ "minutes": 120,
+ "info": {
+  "time": "120분"
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2024-1eUARVHhDeq-0.webp",
+  "essx/jb-2024-1eUARVHhDeq-1.webp",
+  "essx/jb-2024-1eUARVHhDeq-2.webp",
+  "essx/jb-2024-1eUARVHhDeq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2024-1eUARVHhDea-0.webp",
+  "essx/jb-2024-1eUARVHhDea-1.webp",
+  "essx/jb-2024-1eUARVHhDea-2.webp",
+  "essx/jb-2024-1eUARVHhDea-3.webp",
+  "essx/jb-2024-1eUARVHhDea-4.webp",
+  "essx/jb-2024-1eUARVHhDea-5.webp",
+  "essx/jb-2024-1eUARVHhDea-6.webp",
+  "essx/jb-2024-1eUARVHhDea-7.webp",
+  "essx/jb-2024-1eUARVHhDea-8.webp",
+  "essx/jb-2024-1eUARVHhDea-9.webp",
+  "essx/jb-2024-1eUARVHhDea-10.webp",
+  "essx/jb-2024-1eUARVHhDea-11.webp",
+  "essx/jb-2024-1eUARVHhDea-12.webp",
+  "essx/jb-2024-1eUARVHhDea-13.webp"
+ ],
+ "src": "bank"
+}

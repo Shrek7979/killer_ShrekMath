@@ -1,0 +1,45 @@
+{
+ "num": 507,
+ "id": "JB-2026단국대학교자연계열모의",
+ "univ": "단국대학교(자연계열) 모의",
+ "n": 1,
+ "year": 2026,
+ "title": "문제지 전체",
+ "head": "2026학년도 단국대학교 자연계열 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2026-1dVlB9bUP2q-0.webp",
+  "essx/jb-2026-1dVlB9bUP2q-1.webp",
+  "essx/jb-2026-1dVlB9bUP2q-2.webp",
+  "essx/jb-2026-1dVlB9bUP2q-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2026-1dVlB9bUP2a-0.webp",
+  "essx/jb-2026-1dVlB9bUP2a-1.webp",
+  "essx/jb-2026-1dVlB9bUP2a-2.webp",
+  "essx/jb-2026-1dVlB9bUP2a-3.webp",
+  "essx/jb-2026-1dVlB9bUP2a-4.webp",
+  "essx/jb-2026-1dVlB9bUP2a-5.webp",
+  "essx/jb-2026-1dVlB9bUP2a-6.webp"
+ ],
+ "src": "bank"
+}

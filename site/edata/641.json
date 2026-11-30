@@ -1,0 +1,41 @@
+{
+ "num": 641,
+ "id": "JB-2024고려대학교세종자연계열모의",
+ "univ": "고려대학교 세종(자연계열) 모의",
+ "n": 1,
+ "year": 2024,
+ "title": "문제지 전체",
+ "head": "2024학년도 고려대학교 세종 자연계열 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2024-1jbjsagMMlq-0.webp",
+  "essx/jb-2024-1jbjsagMMlq-1.webp",
+  "essx/jb-2024-1jbjsagMMlq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2024-1jbjsagMMla-0.webp",
+  "essx/jb-2024-1jbjsagMMla-1.webp",
+  "essx/jb-2024-1jbjsagMMla-2.webp",
+  "essx/jb-2024-1jbjsagMMla-3.webp"
+ ],
+ "src": "bank"
+}

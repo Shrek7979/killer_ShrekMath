@@ -1,0 +1,63 @@
+{
+ "num": 549,
+ "id": "JB-2026아주대학교의학과수시",
+ "univ": "아주대학교(의학과) 수시",
+ "n": 1,
+ "year": 2026,
+ "title": "문제지 전체",
+ "head": "2026학년도 아주대학교 의학과 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2026-1uNhlPy32Wq-0.webp",
+  "essx/jb-2026-1uNhlPy32Wq-1.webp",
+  "essx/jb-2026-1uNhlPy32Wq-2.webp",
+  "essx/jb-2026-1uNhlPy32Wq-3.webp",
+  "essx/jb-2026-1uNhlPy32Wq-4.webp",
+  "essx/jb-2026-1uNhlPy32Wq-5.webp",
+  "essx/jb-2026-1uNhlPy32Wq-6.webp",
+  "essx/jb-2026-1uNhlPy32Wq-7.webp",
+  "essx/jb-2026-1uNhlPy32Wq-8.webp"
+ ],
+ "aimg": [
+  "essx/jb-2026-1uNhlPy32Wa-0.webp",
+  "essx/jb-2026-1uNhlPy32Wa-1.webp",
+  "essx/jb-2026-1uNhlPy32Wa-2.webp",
+  "essx/jb-2026-1uNhlPy32Wa-3.webp",
+  "essx/jb-2026-1uNhlPy32Wa-4.webp",
+  "essx/jb-2026-1uNhlPy32Wa-5.webp",
+  "essx/jb-2026-1uNhlPy32Wa-6.webp",
+  "essx/jb-2026-1uNhlPy32Wa-7.webp",
+  "essx/jb-2026-1uNhlPy32Wa-8.webp",
+  "essx/jb-2026-1uNhlPy32Wa-9.webp",
+  "essx/jb-2026-1uNhlPy32Wa-10.webp",
+  "essx/jb-2026-1uNhlPy32Wa-11.webp",
+  "essx/jb-2026-1uNhlPy32Wa-12.webp",
+  "essx/jb-2026-1uNhlPy32Wa-13.webp",
+  "essx/jb-2026-1uNhlPy32Wa-14.webp",
+  "essx/jb-2026-1uNhlPy32Wa-15.webp",
+  "essx/jb-2026-1uNhlPy32Wa-16.webp",
+  "essx/jb-2026-1uNhlPy32Wa-17.webp",
+  "essx/jb-2026-1uNhlPy32Wa-18.webp",
+  "essx/jb-2026-1uNhlPy32Wa-19.webp"
+ ],
+ "src": "bank"
+}

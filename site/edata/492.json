@@ -1,0 +1,47 @@
+{
+ "num": 492,
+ "id": "JB-2027중앙대학교의약학계열일반형모의",
+ "univ": "중앙대학교(의약학계열_일반형) 모의",
+ "n": 1,
+ "year": 2027,
+ "title": "문제지 전체",
+ "head": "2027학년도 중앙대학교 의약학계열_일반형 모의논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2027-1tw2ZmBVMXq-0.webp",
+  "essx/jb-2027-1tw2ZmBVMXq-1.webp",
+  "essx/jb-2027-1tw2ZmBVMXq-2.webp",
+  "essx/jb-2027-1tw2ZmBVMXq-3.webp",
+  "essx/jb-2027-1tw2ZmBVMXq-4.webp"
+ ],
+ "aimg": [
+  "essx/jb-2027-1tw2ZmBVMXa-0.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-1.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-2.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-3.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-4.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-5.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-6.webp",
+  "essx/jb-2027-1tw2ZmBVMXa-7.webp"
+ ],
+ "src": "bank"
+}

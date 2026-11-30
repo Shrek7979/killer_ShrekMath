@@ -1,0 +1,64 @@
+{
+ "num": 712,
+ "id": "JB-2023고려대학교세종약학과수시",
+ "univ": "고려대학교 세종(약학과) 수시",
+ "n": 1,
+ "year": 2023,
+ "title": "문제지 전체",
+ "head": "2023학년도 고려대학교 세종 약학과 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2023-1dANed2Dhnq-0.webp",
+  "essx/jb-2023-1dANed2Dhnq-1.webp",
+  "essx/jb-2023-1dANed2Dhnq-2.webp",
+  "essx/jb-2023-1dANed2Dhnq-3.webp",
+  "essx/jb-2023-1dANed2Dhnq-4.webp",
+  "essx/jb-2023-1dANed2Dhnq-5.webp",
+  "essx/jb-2023-1dANed2Dhnq-6.webp",
+  "essx/jb-2023-1dANed2Dhnq-7.webp",
+  "essx/jb-2023-1dANed2Dhnq-8.webp"
+ ],
+ "aimg": [
+  "essx/jb-2023-1dANed2Dhna-0.webp",
+  "essx/jb-2023-1dANed2Dhna-1.webp",
+  "essx/jb-2023-1dANed2Dhna-2.webp",
+  "essx/jb-2023-1dANed2Dhna-3.webp",
+  "essx/jb-2023-1dANed2Dhna-4.webp",
+  "essx/jb-2023-1dANed2Dhna-5.webp",
+  "essx/jb-2023-1dANed2Dhna-6.webp",
+  "essx/jb-2023-1dANed2Dhna-7.webp",
+  "essx/jb-2023-1dANed2Dhna-8.webp",
+  "essx/jb-2023-1dANed2Dhna-9.webp",
+  "essx/jb-2023-1dANed2Dhna-10.webp",
+  "essx/jb-2023-1dANed2Dhna-11.webp",
+  "essx/jb-2023-1dANed2Dhna-12.webp",
+  "essx/jb-2023-1dANed2Dhna-13.webp",
+  "essx/jb-2023-1dANed2Dhna-14.webp",
+  "essx/jb-2023-1dANed2Dhna-15.webp",
+  "essx/jb-2023-1dANed2Dhna-16.webp",
+  "essx/jb-2023-1dANed2Dhna-17.webp",
+  "essx/jb-2023-1dANed2Dhna-18.webp",
+  "essx/jb-2023-1dANed2Dhna-19.webp",
+  "essx/jb-2023-1dANed2Dhna-20.webp"
+ ],
+ "src": "bank"
+}

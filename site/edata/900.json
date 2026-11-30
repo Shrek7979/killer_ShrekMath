@@ -1,0 +1,43 @@
+{
+ "num": 900,
+ "id": "JB-2021서울과학기술대학교자연계열1차수시",
+ "univ": "서울과학기술대학교(자연계열 1차) 수시",
+ "n": 1,
+ "year": 2021,
+ "title": "문제지 전체",
+ "head": "2021학년도 서울과학기술대학교 자연계열 1차 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2021-1kkzsL2d_tq-0.webp",
+  "essx/jb-2021-1kkzsL2d_tq-1.webp",
+  "essx/jb-2021-1kkzsL2d_tq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2021-1kkzsL2d_ta-0.webp",
+  "essx/jb-2021-1kkzsL2d_ta-1.webp",
+  "essx/jb-2021-1kkzsL2d_ta-2.webp",
+  "essx/jb-2021-1kkzsL2d_ta-3.webp",
+  "essx/jb-2021-1kkzsL2d_ta-4.webp",
+  "essx/jb-2021-1kkzsL2d_ta-5.webp"
+ ],
+ "src": "bank"
+}

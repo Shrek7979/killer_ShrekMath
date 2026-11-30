@@ -1,0 +1,54 @@
+{
+ "num": 774,
+ "id": "JB-2022한국공학대학교1차모의",
+ "univ": "한국공학대학교(1차) 모의",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 한국공학대학교 1차 모의논술",
+ "points": null,
+ "minutes": 80,
+ "info": {
+  "time": "80분"
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1V37caNmTdq-0.webp",
+  "essx/jb-2022-1V37caNmTdq-1.webp",
+  "essx/jb-2022-1V37caNmTdq-2.webp",
+  "essx/jb-2022-1V37caNmTdq-3.webp",
+  "essx/jb-2022-1V37caNmTdq-4.webp",
+  "essx/jb-2022-1V37caNmTdq-5.webp",
+  "essx/jb-2022-1V37caNmTdq-6.webp",
+  "essx/jb-2022-1V37caNmTdq-7.webp",
+  "essx/jb-2022-1V37caNmTdq-8.webp",
+  "essx/jb-2022-1V37caNmTdq-9.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1V37caNmTda-0.webp",
+  "essx/jb-2022-1V37caNmTda-1.webp",
+  "essx/jb-2022-1V37caNmTda-2.webp",
+  "essx/jb-2022-1V37caNmTda-3.webp",
+  "essx/jb-2022-1V37caNmTda-4.webp",
+  "essx/jb-2022-1V37caNmTda-5.webp",
+  "essx/jb-2022-1V37caNmTda-6.webp",
+  "essx/jb-2022-1V37caNmTda-7.webp",
+  "essx/jb-2022-1V37caNmTda-8.webp",
+  "essx/jb-2022-1V37caNmTda-9.webp"
+ ],
+ "src": "bank"
+}

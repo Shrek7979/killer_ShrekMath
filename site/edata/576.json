@@ -1,0 +1,56 @@
+{
+ "num": 576,
+ "id": "JB-2025동국대학교자연계열모의",
+ "univ": "동국대학교(자연계열) 모의",
+ "n": 1,
+ "year": 2025,
+ "title": "문제지 전체",
+ "head": "2025학년도 동국대학교 자연계열 모의논술",
+ "points": null,
+ "minutes": 90,
+ "info": {
+  "time": "90분"
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2025-10bRBhZwZIq-0.webp",
+  "essx/jb-2025-10bRBhZwZIq-1.webp",
+  "essx/jb-2025-10bRBhZwZIq-2.webp",
+  "essx/jb-2025-10bRBhZwZIq-3.webp",
+  "essx/jb-2025-10bRBhZwZIq-4.webp"
+ ],
+ "aimg": [
+  "essx/jb-2025-10bRBhZwZIa-0.webp",
+  "essx/jb-2025-10bRBhZwZIa-1.webp",
+  "essx/jb-2025-10bRBhZwZIa-2.webp",
+  "essx/jb-2025-10bRBhZwZIa-3.webp",
+  "essx/jb-2025-10bRBhZwZIa-4.webp",
+  "essx/jb-2025-10bRBhZwZIa-5.webp",
+  "essx/jb-2025-10bRBhZwZIa-6.webp",
+  "essx/jb-2025-10bRBhZwZIa-7.webp",
+  "essx/jb-2025-10bRBhZwZIa-8.webp",
+  "essx/jb-2025-10bRBhZwZIa-9.webp",
+  "essx/jb-2025-10bRBhZwZIa-10.webp",
+  "essx/jb-2025-10bRBhZwZIa-11.webp",
+  "essx/jb-2025-10bRBhZwZIa-12.webp",
+  "essx/jb-2025-10bRBhZwZIa-13.webp",
+  "essx/jb-2025-10bRBhZwZIa-14.webp",
+  "essx/jb-2025-10bRBhZwZIa-15.webp",
+  "essx/jb-2025-10bRBhZwZIa-16.webp"
+ ],
+ "src": "bank"
+}

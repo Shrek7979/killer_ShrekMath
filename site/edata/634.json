@@ -1,0 +1,54 @@
+{
+ "num": 634,
+ "id": "JB-2025한국항공대학교이학계열수시",
+ "univ": "한국항공대학교(이학계열) 수시",
+ "n": 1,
+ "year": 2025,
+ "title": "문제지 전체",
+ "head": "2025학년도 한국항공대학교 이학계열 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2025-1NkxgdNGCAq-0.webp",
+  "essx/jb-2025-1NkxgdNGCAq-1.webp",
+  "essx/jb-2025-1NkxgdNGCAq-2.webp",
+  "essx/jb-2025-1NkxgdNGCAq-3.webp"
+ ],
+ "aimg": [
+  "essx/jb-2025-1NkxgdNGCAa-0.webp",
+  "essx/jb-2025-1NkxgdNGCAa-1.webp",
+  "essx/jb-2025-1NkxgdNGCAa-2.webp",
+  "essx/jb-2025-1NkxgdNGCAa-3.webp",
+  "essx/jb-2025-1NkxgdNGCAa-4.webp",
+  "essx/jb-2025-1NkxgdNGCAa-5.webp",
+  "essx/jb-2025-1NkxgdNGCAa-6.webp",
+  "essx/jb-2025-1NkxgdNGCAa-7.webp",
+  "essx/jb-2025-1NkxgdNGCAa-8.webp",
+  "essx/jb-2025-1NkxgdNGCAa-9.webp",
+  "essx/jb-2025-1NkxgdNGCAa-10.webp",
+  "essx/jb-2025-1NkxgdNGCAa-11.webp",
+  "essx/jb-2025-1NkxgdNGCAa-12.webp",
+  "essx/jb-2025-1NkxgdNGCAa-13.webp",
+  "essx/jb-2025-1NkxgdNGCAa-14.webp",
+  "essx/jb-2025-1NkxgdNGCAa-15.webp"
+ ],
+ "src": "bank"
+}

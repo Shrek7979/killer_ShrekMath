@@ -1,0 +1,53 @@
+{
+ "num": 791,
+ "id": "JB-2022광운대학교자연계열1교시수시",
+ "univ": "광운대학교(자연계열 1교시) 수시",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 광운대학교 자연계열 1교시 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1oJKQRjXssq-0.webp",
+  "essx/jb-2022-1oJKQRjXssq-1.webp",
+  "essx/jb-2022-1oJKQRjXssq-2.webp",
+  "essx/jb-2022-1oJKQRjXssq-3.webp",
+  "essx/jb-2022-1oJKQRjXssq-4.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1oJKQRjXssa-0.webp",
+  "essx/jb-2022-1oJKQRjXssa-1.webp",
+  "essx/jb-2022-1oJKQRjXssa-2.webp",
+  "essx/jb-2022-1oJKQRjXssa-3.webp",
+  "essx/jb-2022-1oJKQRjXssa-4.webp",
+  "essx/jb-2022-1oJKQRjXssa-5.webp",
+  "essx/jb-2022-1oJKQRjXssa-6.webp",
+  "essx/jb-2022-1oJKQRjXssa-7.webp",
+  "essx/jb-2022-1oJKQRjXssa-8.webp",
+  "essx/jb-2022-1oJKQRjXssa-9.webp",
+  "essx/jb-2022-1oJKQRjXssa-10.webp",
+  "essx/jb-2022-1oJKQRjXssa-11.webp",
+  "essx/jb-2022-1oJKQRjXssa-12.webp",
+  "essx/jb-2022-1oJKQRjXssa-13.webp"
+ ],
+ "src": "bank"
+}

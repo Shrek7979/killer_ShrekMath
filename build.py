@@ -33,6 +33,7 @@ BANK = bank_files()
 ANAT = os.path.join(ROOT, 'anatomy')
 SITE = os.path.join(ROOT, 'site')
 
+ESSX_BASE = 'https://raw.githubusercontent.com/Shrek7979/killer_ShrekMath/essay-img/img/'   # 논술 문제은행 이미지(essx/…) — 용량 때문에 이 저장소의 essay-img 브랜치에 따로 둔다 (src/essay/render_bank.py)
 MIN_STARS = 3   # 이 난도 이상만 사이트에 올린다 (완전 분석 파일이 있는 문항은 항상 포함)
 TYPE_OF = {'20': '20번형', '21': '21번형', '29': '29번형', '30': '30번형'}
 TYPE_DESC = {
@@ -166,17 +167,20 @@ def essay_items():
                 head = re.sub(r'^\[[^\]]*\]\s*', '', it['head'] or '')
                 passage = [t for t in it['passage'] if t.strip() != head.strip()]
                 topic = (it['info'] or {}).get('concepts', '')
-                season = it.get('season') or int(re.search(r'items_(\d+)', f).group(1))
+                ms = re.search(r'items_(\d+)', f)
+                season = it.get('season') or (int(ms.group(1)) if ms else None)
                 out.append({
-                    'num': len(out) + 1, 'id': it['id'], 'univ': it['univ'], 'n': it['n'], 'year': 2008 + season,
-                    'title': f"문제 {it['n']}" + (f" · {it['points']}점" if it['points'] else ''),
+                    'num': len(out) + 1, 'id': it['id'], 'univ': it['univ'], 'n': it['n'], 'year': it.get('year') or 2008 + season,
+                    'title': it.get('title') or (f"문제 {it['n']}" + (f" · {it['points']}점" if it['points'] else '')),
                     'head': ct(head), 'points': it['points'], 'minutes': it['minutes'], 'info': it['info'],
                     'pre': [ct(t) for t in it['pre']], 'passage': [ct(t) for t in passage],
                     'subs': subs, 'answer': [ct(t) for t in it['answer']], 'rubric': [ct(t) for t in joinlines(it['rubric'])],
                     'field': (topic.split(',')[0].strip() if topic else ''),
                 })
-                if it.get('qimg'):   # PDF에서 이미지로 실은 문항(시즌 17): 문제지·예시답안 원본 이미지
+                if it.get('qimg'):   # PDF에서 이미지로 실은 문항(시즌 17·문제은행): 문제지·예시답안 원본 이미지
                     out[-1]['qimg'] = it['qimg']; out[-1]['aimg'] = it.get('aimg', [])
+                for k in ('src', 'alink'):   # 문제은행(items_zz_bank): 이미지는 별도 저장소(essx/), 영상 해설 링크
+                    if it.get(k): out[-1][k] = it[k]
     return out
 
 
@@ -491,6 +495,7 @@ def main():
     os.makedirs(os.path.join(SITE, 'ess'), exist_ok=True)
     for e in essays:   # 이미지 논술 문항(src/essay/img → site/ess)
         for f in e.get('qimg', []) + e.get('aimg', []):
+            if f.startswith('essx/'): continue   # 별도 저장소 이미지는 복사·인라인하지 않는다
             src = os.path.join(ROOT, 'src/essay/img', os.path.basename(f))
             shutil.copy(src, os.path.join(SITE, 'ess', os.path.basename(f)))
             jimg_js[f] = 'data:image/webp;base64,' + base64.b64encode(open(src, 'rb').read()).decode()
@@ -510,6 +515,7 @@ def main():
                     mime = 'image/webp' if fn.lower().endswith('.webp') else 'image/png' if fn.lower().endswith('.png') else 'image/jpeg'
                     jimg_js[rel] = f'data:{mime};base64,' + base64.b64encode(open(full, 'rb').read()).decode()
     jimg_script = ('window.__IMGBASE__=' + json.dumps(args.imgbase) + ';') if args.imgbase else ('window.__JIMG__=' + json.dumps(jimg_js) + ';')
+    jimg_script += 'window.__ESSX__=' + json.dumps(ESSX_BASE) + ';'
 
     if args.key:
         payload = {'list': lst, 'data': {x['num']: x for x in items}, 'elist': elst, 'edata': {e['num']: e for e in essays}, 'jlist': japan, 'cats': cats}
@@ -524,7 +530,7 @@ def main():
             lst, items, elst, essays, japan, locked = apply_paywall(pw, lst, items, elst, essays, japan)
             move_locked_images(locked)
             for f in locked: jimg_js.pop(f, None)
-            if not args.imgbase: jimg_script = 'window.__JIMG__=' + json.dumps(jimg_js) + ';'
+            if not args.imgbase: jimg_script = 'window.__JIMG__=' + json.dumps(jimg_js) + ';window.__ESSX__=' + json.dumps(ESSX_BASE) + ';'
             pay_js = 'window.__PAY__=' + json.dumps({'sku': pw['sku'], 'play': pw['play_url']}) + ';'
             jimg_script += pay_js
             print(f'구독 잠금: 무료 킬러 {len(items)} · 논술 {len(essays)} · 일본/기출 {sum(1 for j in japan if j.get("free"))} · 잠긴 이미지 {len(locked)} → paid/')
@@ -558,7 +564,7 @@ def main():
     with open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8') as f:
         # 사이트에서는 수식 라이브러리를 직접 둔다 (학교망 등에서 CDN이 막혀도 수식이 깨지지 않게). 단일 파일은 CDN 그대로.
         site_tpl = tpl.replace('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js', '/lib/katex.min.js').replace('https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/contrib/auto-render.min.js', '/lib/auto-render.min.js')
-        f.write(skeleton.replace('__BODY__', site_tpl.replace('/*__INLINE_DATA__*/', locals().get('pay_js', ''))))
+        f.write(skeleton.replace('__BODY__', site_tpl.replace('/*__INLINE_DATA__*/', locals().get('pay_js', '') + 'window.__ESSX__=' + json.dumps(ESSX_BASE) + ';')))
     shutil.copytree(os.path.join(ROOT, 'src', 'lib'), os.path.join(SITE, 'lib'), dirs_exist_ok=True)
     # 아이콘: src/icon/ (원본 source.png 에서 만든 PNG/ICO) 를 site/ 루트로 복사
     ICON = os.path.join(ROOT, 'src', 'icon')

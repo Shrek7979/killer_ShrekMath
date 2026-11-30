@@ -1,0 +1,52 @@
+{
+ "num": 826,
+ "id": "JB-2022인하대학교의예과수시",
+ "univ": "인하대학교(의예과) 수시",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 인하대학교 의예과 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1uuSR_ccUCq-0.webp",
+  "essx/jb-2022-1uuSR_ccUCq-1.webp",
+  "essx/jb-2022-1uuSR_ccUCq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1uuSR_ccUCa-0.webp",
+  "essx/jb-2022-1uuSR_ccUCa-1.webp",
+  "essx/jb-2022-1uuSR_ccUCa-2.webp",
+  "essx/jb-2022-1uuSR_ccUCa-3.webp",
+  "essx/jb-2022-1uuSR_ccUCa-4.webp",
+  "essx/jb-2022-1uuSR_ccUCa-5.webp",
+  "essx/jb-2022-1uuSR_ccUCa-6.webp",
+  "essx/jb-2022-1uuSR_ccUCa-7.webp",
+  "essx/jb-2022-1uuSR_ccUCa-8.webp",
+  "essx/jb-2022-1uuSR_ccUCa-9.webp",
+  "essx/jb-2022-1uuSR_ccUCa-10.webp",
+  "essx/jb-2022-1uuSR_ccUCa-11.webp",
+  "essx/jb-2022-1uuSR_ccUCa-12.webp",
+  "essx/jb-2022-1uuSR_ccUCa-13.webp",
+  "essx/jb-2022-1uuSR_ccUCa-14.webp"
+ ],
+ "src": "bank"
+}

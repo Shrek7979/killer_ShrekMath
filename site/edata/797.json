@@ -1,0 +1,57 @@
+{
+ "num": 797,
+ "id": "JB-2022동국대학교자연계열수시",
+ "univ": "동국대학교(자연계열) 수시",
+ "n": 1,
+ "year": 2022,
+ "title": "문제지 전체",
+ "head": "2022학년도 동국대학교 자연계열 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2022-1-b5VWgVgvq-0.webp",
+  "essx/jb-2022-1-b5VWgVgvq-1.webp",
+  "essx/jb-2022-1-b5VWgVgvq-2.webp",
+  "essx/jb-2022-1-b5VWgVgvq-3.webp",
+  "essx/jb-2022-1-b5VWgVgvq-4.webp",
+  "essx/jb-2022-1-b5VWgVgvq-5.webp"
+ ],
+ "aimg": [
+  "essx/jb-2022-1-b5VWgVgva-0.webp",
+  "essx/jb-2022-1-b5VWgVgva-1.webp",
+  "essx/jb-2022-1-b5VWgVgva-2.webp",
+  "essx/jb-2022-1-b5VWgVgva-3.webp",
+  "essx/jb-2022-1-b5VWgVgva-4.webp",
+  "essx/jb-2022-1-b5VWgVgva-5.webp",
+  "essx/jb-2022-1-b5VWgVgva-6.webp",
+  "essx/jb-2022-1-b5VWgVgva-7.webp",
+  "essx/jb-2022-1-b5VWgVgva-8.webp",
+  "essx/jb-2022-1-b5VWgVgva-9.webp",
+  "essx/jb-2022-1-b5VWgVgva-10.webp",
+  "essx/jb-2022-1-b5VWgVgva-11.webp",
+  "essx/jb-2022-1-b5VWgVgva-12.webp",
+  "essx/jb-2022-1-b5VWgVgva-13.webp",
+  "essx/jb-2022-1-b5VWgVgva-14.webp",
+  "essx/jb-2022-1-b5VWgVgva-15.webp",
+  "essx/jb-2022-1-b5VWgVgva-16.webp"
+ ],
+ "src": "bank"
+}

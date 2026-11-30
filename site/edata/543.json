@@ -1,0 +1,51 @@
+{
+ "num": 543,
+ "id": "JB-2026세종대학교자연계열B형수시",
+ "univ": "세종대학교(자연계열 B형) 수시",
+ "n": 1,
+ "year": 2026,
+ "title": "문제지 전체",
+ "head": "2026학년도 세종대학교 자연계열 B형 수시논술",
+ "points": null,
+ "minutes": 100,
+ "info": {
+  "time": ""
+ },
+ "pre": [],
+ "passage": [],
+ "subs": [
+  {
+   "k": "1",
+   "label": "[답안]",
+   "points": null,
+   "text": [],
+   "answer": [],
+   "rubric": []
+  }
+ ],
+ "answer": [],
+ "rubric": [],
+ "field": "",
+ "qimg": [
+  "essx/jb-2026-1UxRrHEQ_Zq-0.webp",
+  "essx/jb-2026-1UxRrHEQ_Zq-1.webp",
+  "essx/jb-2026-1UxRrHEQ_Zq-2.webp"
+ ],
+ "aimg": [
+  "essx/jb-2026-1UxRrHEQ_Za-0.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-1.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-2.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-3.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-4.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-5.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-6.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-7.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-8.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-9.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-10.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-11.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-12.webp",
+  "essx/jb-2026-1UxRrHEQ_Za-13.webp"
+ ],
+ "src": "bank"
+}
