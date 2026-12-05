@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — $\\alpha=\\beta_1$로 착각해 $a_1=\\frac12$로 둔 경우",
+ "wrong": "예상 오답 **3** — $\\alpha=\\beta_1$로 착각해 $a_1=\\frac12$, $d=\\frac12$로 계산한 경우",
  "intro": [
-  "$\\theta_n=\\beta_{n+1}-\\beta_n$ → 망원급수, $\\alpha=\\frac\\pi2-\\beta_1$.",
-  "$\\tan\\alpha=\\frac1{a_1}$ → $a_1=2$; 덧셈정리로 $d=5$."
+  "$\\mathrm{OA}_n$의 각을 $\\beta_n$ ($\\tan\\beta_n=a_n$)이라 하면 $\\theta_n=\\beta_{n+1}-\\beta_n$이고 합은 망원되어 $\\alpha=\\frac\\pi2-\\beta_1$이므로 $\\tan\\alpha=\\frac1{a_1}=\\frac12$, $a_1=2$입니다.",
+  "$\\tan\\theta_n=\\frac d{1+a_na_{n+1}}$이고 (가)에서 $d=5$, $a_n=5n-3$이라 $\\lim n^2\\tan\\theta_n=\\frac5{25}=\\frac15$, 답은 $6$입니다."
  ],
  "conds": {
   "C1": {
    "label": "점",
-   "why": "$\\mathrm A_n(1,a_n)$, 등차, 첫째항·공차 양수.",
+   "why": "첫째항과 공차가 양수인 등차수열로 점 $\\mathrm A_n(1,a_n)$을 정합니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "각",
-   "why": "$\\theta_n=\\angle\\mathrm A_n\\mathrm O\\mathrm A_{n+1}$.",
+   "why": "$\\angle\\mathrm A_n\\mathrm{OA}_{n+1}=\\theta_n$입니다.",
    "uses": [
     1,
     4
@@ -22,14 +22,14 @@
   },
   "C3": {
    "label": "(가)",
-   "why": "$\\tan\\theta_1=\\frac13$.",
+   "why": "$\\tan\\theta_1=\\frac13$입니다.",
    "uses": [
     5
    ]
   },
   "C4": {
    "label": "(나)",
-   "why": "$\\tan\\sum\\theta_n=\\frac12$.",
+   "why": "$\\sum\\theta_n=\\alpha$이고 $\\tan\\alpha=\\frac12$입니다.",
    "uses": [
     2,
     3
@@ -37,14 +37,14 @@
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$\\lim n^2\\tan\\theta_n=\\frac qp$.",
+   "why": "$\\lim n^2\\tan\\theta_n$을 기약분수로 나타냅니다.",
    "uses": [
     6
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "서로소.",
+   "why": "O는 원점이고 $p$, $q$는 서로소입니다.",
    "uses": [
     6
    ]
@@ -52,15 +52,24 @@
  },
  "concepts": [
   {
-   "h": "각의 망원",
+   "h": "각의 차",
    "p": [
-    "각의 차를 더하면 양 끝만 남음."
+    "$\\theta_n$은 두 동경의 각의 차입니다.",
+    "$\\tan$ 뺄셈정리로 계산합니다."
    ]
   },
   {
-   "h": "탄젠트 뺄셈",
+   "h": "망원급수",
    "p": [
-    "$\\tan(\\beta-\\gamma)=\\frac{\\tan\\beta-\\tan\\gamma}{1+\\tan\\beta\\tan\\gamma}$."
+    "$\\sum\\theta_k=\\beta_{n+1}-\\beta_1$입니다.",
+    "$a_n\\to\\infty$라 $\\beta_n\\to\\frac\\pi2$입니다."
+   ]
+  },
+  {
+   "h": "극한",
+   "p": [
+    "$\\tan\\theta_n=\\frac d{1+a_na_{n+1}}\\approx\\frac d{d^2n^2}$입니다.",
+    "그래서 $n^2\\tan\\theta_n\\to\\frac1d$입니다."
    ]
   }
  ],
@@ -112,17 +121,27 @@
  ],
  "traps": [
   {
-   "h": "$\\beta_n\\to\\frac\\pi2$",
+   "h": "$\\alpha$",
    "cond": "C4",
    "text": [
-    "$a_n\\to\\infty$."
+    "$\\alpha=\\frac\\pi2-\\beta_1$이라 $\\tan\\alpha=\\cot\\beta_1$입니다.",
+    "$\\alpha=\\beta_1$로 두면 $3$이 됩니다."
    ]
   },
   {
-   "h": "여각",
-   "cond": "C4",
+   "h": "$d$",
+   "cond": "C3",
    "text": [
-    "$\\tan(\\frac\\pi2-\\beta)=\\frac1{\\tan\\beta}$."
+    "$\\frac d{1+2(2+d)}=\\frac13$에서 $3d=5+2d$입니다.",
+    "$d=5$입니다."
+   ]
+  },
+  {
+   "h": "극한값",
+   "cond": "C5",
+   "text": [
+    "$\\frac{5n^2}{25n^2+\\cdots}\\to\\frac15$입니다.",
+    "분모의 최고차 계수는 $d^2=25$입니다."
    ]
   }
  ],
@@ -134,7 +153,16 @@
    ],
    "answer": 7,
    "hint": "$a_1=2$, $\\frac d{5+2d}=\\frac14$ → $d=\\frac52$, 극한 $\\frac1d=\\frac25$."
+  },
+  {
+   "h": "변형 2 · $\\tan\\alpha=\\frac13$, $\\tan\\theta_1=\\frac14$",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "$\\tan\\theta_1=\\frac14$, $\\tan\\alpha=\\frac13$일 때 $p+q$의 값을 구하시오."
+   ],
+   "answer": 11,
+   "hint": "$a_1=3$, $d=10$, 극한 $\\frac1{10}$."
   }
  ],
- "line": "각의 급수 → 망원 → 여각의 탄젠트."
+ "line": "각의 급수 = 망원 + 탄젠트 차."
 }

@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 **26** — 꼭짓점 대신 끝값을 넣어 최댓값을 $25$로 잡은 경우",
+ "wrong": "예상 오답 **3** — 내적을 $-2(t^2+t)$로 계수 $25$를 빠뜨려 최댓값 $\\frac12$을 얻은 경우",
  "intro": [
-  "$\\vec{\\mathrm{PA}}+\\vec{\\mathrm{PB}}=2\\vec{\\mathrm{PO}}$, 원 위의 $X$에 대해 $\\vec{\\mathrm{PO}}\\cdot\\vec{\\mathrm{PX}}=\\frac12|\\vec{\\mathrm{PX}}|^2$ → 조건은 $|\\vec{\\mathrm{PQ}}|=|\\vec{\\mathrm{PA}}|$.",
-  "Q는 A를 직선 OP에 대칭이동한 점. 좌표로 두면 내적이 $\\cos\\theta$의 이차식."
+  "O가 AB의 중점이라 $\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$이고 원 위의 점 Y에 대해 $2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$이므로 조건은 $\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PA}}$, Q는 A를 직선 OP에 대칭이동한 점입니다.",
+  "P$(5\\cos\\theta,5\\sin\\theta)$이면 Q$(-5\\cos2\\theta,-5\\sin2\\theta)$이고 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{QB}}=-50(t^2+t)$ ($t=\\cos\\theta$)라 최댓값 $\\frac{25}2$, 답은 $27$입니다."
  ],
  "conds": {
   "C1": {
    "label": "원",
-   "why": "지름 AB$=10$.",
+   "why": "지름 AB$=10$인 원 위의 두 점 P, Q입니다.",
    "uses": [
     3
    ]
   },
   "C2": {
    "label": "조건식",
-   "why": "$(\\vec{\\mathrm{PA}}+\\vec{\\mathrm{PB}})\\cdot(\\vec{\\mathrm{PQ}}+\\vec{\\mathrm{PA}})=2|\\vec{\\mathrm{PQ}}|^2$.",
+   "why": "벡터 합의 내적이 $2|\\overrightarrow{\\mathrm{PQ}}|^2$입니다.",
    "uses": [
     1,
     2
@@ -22,41 +22,48 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{QB}}$의 최댓값.",
+   "why": "$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{QB}}$의 최댓값을 기약분수로 나타냅니다.",
    "uses": [
     4,
     5,
     7,
-    8,
-    9
+    8
    ]
   },
   "C5": {
    "label": "단서",
-   "why": "P$\\neq$A, B, Q$\\neq$A.",
+   "why": "P는 A, B와 다르고 Q는 A와 다릅니다.",
    "uses": [
     2,
     6
    ]
+  },
+  "C3": {
+   "label": "성립",
+   "why": "위 등식을 만족시키며 움직입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
    "h": "중점 벡터",
    "p": [
-    "$\\vec{\\mathrm{PA}}+\\vec{\\mathrm{PB}}=2\\vec{\\mathrm{PO}}$."
+    "$\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$입니다.",
+    "좌변을 두 내적으로 나눕니다."
    ]
   },
   {
-   "h": "현과 중심",
+   "h": "원 위 내적",
    "p": [
-    "중심에서 현에 내린 수선의 발은 현의 중점 → $\\vec{\\mathrm{PO}}\\cdot\\vec{\\mathrm{PX}}=\\frac12|\\vec{\\mathrm{PX}}|^2$."
+    "$2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$입니다.",
+    "그래서 $|\\overrightarrow{\\mathrm{PQ}}|=|\\overrightarrow{\\mathrm{PA}}|$입니다."
    ]
   },
   {
-   "h": "대칭점의 편각",
+   "h": "대칭점 좌표",
    "p": [
-    "직선 편각 $\\theta$에 대한 대칭: 편각 $\\alpha\\to2\\theta-\\alpha$."
+    "A를 OP에 대칭이동하면 각이 $2\\theta-\\pi$인 점입니다.",
+    "Q$=(-5\\cos2\\theta,-5\\sin2\\theta)$입니다."
    ]
   }
  ],
@@ -106,14 +113,7 @@
   },
   {
    "title": "이차식",
-   "text": "$$\\vec{\\mathrm{PA}}\\cdot \\vec{\\mathrm{QB}}=-50 \\left(t^{2}+t \\right)=-50 \\left(t+\\frac{1}{2}\\right)^{2}+\\frac{25}{2}$$",
-   "uses": [
-    "C4"
-   ]
-  },
-  {
-   "title": "최대",
-   "text": "이므로 $t=-\\frac{1}{2}$ , 즉 $\\theta=\\frac{2}{3}\\pi$ 또는 $\\theta=\\frac{4}{3}\\pi$ 일 때 최댓값 $\\frac{25}{2}$ 를 갖는다. (이때 $\\overline{\\mathrm{PA}}=\\overline{\\mathrm{PQ}}=5$ 로 삼각형 $\\mathrm{OAP}$ 는 정삼각형이다.)",
+   "text": "$$\\vec{\\mathrm{PA}}\\cdot \\vec{\\mathrm{QB}}=-50 \\left(t^{2}+t \\right)=-50 \\left(t+\\frac{1}{2}\\right)^{2}+\\frac{25}{2}$$ 이므로 $t=-\\frac{1}{2}$ , 즉 $\\theta=\\frac{2}{3}\\pi$ 또는 $\\theta=\\frac{4}{3}\\pi$ 일 때 최댓값 $\\frac{25}{2}$ 를 갖는다. (이때 $\\overline{\\mathrm{PA}}=\\overline{\\mathrm{PQ}}=5$ 로 삼각형 $\\mathrm{OAP}$ 는 정삼각형이다.)",
    "uses": [
     "C4"
    ]
@@ -128,17 +128,29 @@
  ],
  "traps": [
   {
-   "h": "Q$\\neq$A",
-   "cond": "C5",
+   "h": "계수",
+   "cond": "C4",
    "text": [
-    "$|PQ|=|PA|$인 원 위의 점은 A와 대칭점 둘 — A 제외."
+    "$-25\\times2(t^2+t)=-50(t^2+t)$입니다.",
+    "빠뜨리면 $3$이 됩니다.",
+    "$t=-\\frac12$이면 $-50\\left(\\frac14-\\frac12\\right)=\\frac{25}2$입니다."
    ]
   },
   {
-   "h": "$t$의 범위",
+   "h": "$t$ 범위",
    "cond": "C5",
    "text": [
-    "P$\\neq$A, B → $-1<t<1$. 꼭짓점 $t=-\\frac12$가 범위 안."
+    "P가 A, B와 달라 $-1<t<1$입니다.",
+    "$t=-\\frac12$는 범위 안입니다.",
+    "$\\theta=\\frac{2\\pi}3$에서 최대입니다."
+   ]
+  },
+  {
+   "h": "Q$\\ne$A",
+   "cond": "C5",
+   "text": [
+    "Q$=$A이면 조건이 자명하게 성립합니다.",
+    "그래서 대칭점만 봅니다."
    ]
   }
  ],
@@ -150,7 +162,16 @@
    ],
    "answer": 11,
    "hint": "반지름 $3$: $-18(t^2+t)$의 최댓값 $\\frac92$."
+  },
+  {
+   "h": "변형 2 · 지름 $20$",
+   "lead": "크기를 바꿉니다.",
+   "body": [
+    "지름이 $20$일 때 최댓값 $\\frac qp$의 $p+q$를 구하시오."
+   ],
+   "answer": 51,
+   "hint": "길이 $2$배, 내적 $4$배: $50$."
   }
  ],
- "line": "벡터 등식은 중점·현의 성질로 길이 조건으로. 좌표로 이차식."
+ "line": "원 위 내적 = 대칭점."
 }
