@@ -535,6 +535,8 @@ def main():
             'snip': snip_blocks(x['body'])}
            for x in items]
     essays = essay_items()
+    essay_lvl(essays[0])   # review.json 읽기
+    essays = [e for e in essays if not _EREVIEW.get(str(e['num']), {}).get('hide')]   # 수학 문항이 없는 세트는 싣지 않음(번호는 유지)
     japan = japan_items()
     past = past_items(len(japan) + 1)
     japan += past
