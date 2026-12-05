@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — 사이클로이드의 접선·법선이 $(t,2)$, $(t,0)$을 지남을 놓쳐 계산이 복잡해진 경우",
+ "wrong": "예상 오답 **10** — 삼각형 넓이에서 $\\frac12$을 빠뜨려 $S=\\frac{2\\cos^2t}{\\sin t}$로 보고 $S'(\\frac\\pi3)=-\\frac73$으로 계산한 경우",
  "intro": [
-  "접선 기울기 $\\frac{1+\\cos t}{\\sin t}$ → $(t,2)$ 지남.",
-  "QR$=\\frac{2\\cos t}{\\sin t}$, 높이 $\\cos t$ → $S=\\frac{\\cos^2t}{\\sin t}$."
+  "사이클로이드에서 $\\frac{dy}{dx}=\\frac{\\sin t}{1-\\cos t}$이고, P에서 직선 $y=1$까지의 높이 차는 $\\cos t$입니다. 접선과 법선이 $y=1$과 만나는 점의 $x$좌표 차를 구하면 $\\overline{\\mathrm{QR}}=\\frac{2\\cos t}{\\sin t}$입니다.",
+  "넓이는 $S(t)=\\frac12\\cdot\\frac{2\\cos t}{\\sin t}\\cdot\\cos t=\\frac{\\cos^2t}{\\sin t}$이고, 몫의 미분으로 $S'(\\frac\\pi3)=-\\frac76$이므로 $p+q=13$입니다."
  ],
  "conds": {
   "C2": {
    "label": "곡선",
-   "why": "$x=t-\\sin t$, $y=1-\\cos t$.",
+   "why": "사이클로이드의 매개변수 식입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "점",
-   "why": "P의 접선·법선이 $y=1$과 Q, R.",
+   "why": "접선과 법선이 $y=1$과 만나는 점 Q, R입니다.",
    "uses": [
     2,
     3
@@ -22,31 +22,48 @@
   },
   "C4": {
    "label": "값",
-   "why": "$S'\\left(\\frac\\pi3\\right)=-\\frac qp$.",
+   "why": "넓이의 미분계수가 $-\\frac qp$입니다.",
    "uses": [
-    4,
-    5
+    3,
+    4
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "서로소.",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
-    6
+    4
    ]
+  },
+  "C1": {
+   "label": "범위",
+   "why": "매개변수의 범위를 정하는 문장입니다.",
+   "uses": []
+  },
+  "C5": {
+   "label": "연결",
+   "why": "구하는 값 $p+q$를 묻는 연결 문장입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "반각",
+   "h": "매개변수 기울기",
    "p": [
-    "$\\frac{\\sin t}{1-\\cos t}=\\frac{1+\\cos t}{\\sin t}$."
+    "$\\frac{dy}{dx}=\\frac{\\sin t}{1-\\cos t}=\\frac{1+\\cos t}{\\sin t}$입니다."
+   ]
+  },
+  {
+   "h": "법선",
+   "p": [
+    "법선의 기울기는 접선 기울기의 음의 역수입니다."
    ]
   },
   {
    "h": "몫의 미분",
    "p": [
-    "$\\left(\\frac uv\\right)'$."
+    "$(\\frac{\\cos^2t}{\\sin t})'=\\frac{-2\\cos t\\sin^2t-\\cos^3t}{\\sin^2t}$입니다.",
+    "$t=\\frac\\pi3$을 넣으면 $\\frac{-3/4-1/8}{3/4}$입니다."
    ]
   }
  ],
@@ -67,46 +84,43 @@
   },
   {
    "title": "QR",
-   "text": "$$\\overline{{\\mathrm{QR}}}=\\frac{\\sin t}{1-\\cos t}-\\frac{\\sin t}{1+\\cos t}=\\frac{2 \\cos t}{\\sin t}$$",
+   "text": "$$\\overline{{\\mathrm{QR}}}=\\frac{\\sin t}{1-\\cos t}-\\frac{\\sin t}{1+\\cos t}=\\frac{2 \\cos t}{\\sin t}$$ 이고 점 ${\\mathrm{P}}$ 와 직선 $y=1$ 사이의 거리는 $\\cos t$ 이므로 $S(t)=\\frac{\\cos^{2}t}{\\sin t}$ 이다.",
    "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$S$",
-   "text": "이고 점 ${\\mathrm{P}}$ 와 직선 $y=1$ 사이의 거리는 $\\cos t$ 이므로 $S(t)=\\frac{\\cos^{2}t}{\\sin t}$ 이다.",
-   "uses": [
+    "C3",
     "C4"
    ]
   },
   {
    "title": "미분",
-   "text": "$$S'(t)=\\frac{-2 \\cos t \\sin^{2}t-\\cos^{3}t}{\\sin^{2}t},\\,\\,\\,S' \\left(\\frac{\\pi}{3}\\right)=\\frac{-\\frac{3}{4}-\\frac{1}{8}}{\\frac{3}{4}}=-\\frac{7}{6}$$",
+   "text": "$$S'(t)=\\frac{-2 \\cos t \\sin^{2}t-\\cos^{3}t}{\\sin^{2}t},\\,\\,\\,S' \\left(\\frac{\\pi}{3}\\right)=\\frac{-\\frac{3}{4}-\\frac{1}{8}}{\\frac{3}{4}}=-\\frac{7}{6}$$ 이므로 $p+q=6+7=13$ 이다.",
    "uses": [
-    "C4"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이므로 $p+q=6+7=13$ 이다.",
-   "uses": [
+    "C4",
     "C6"
    ]
   }
  ],
  "traps": [
   {
-   "h": "P 아래",
-   "cond": "C3",
+   "h": "$\\frac12$",
+   "cond": "C4",
    "text": [
-    "$1-\\cos t<1$."
+    "삼각형 넓이는 밑변 $\\times$ 높이의 절반입니다.",
+    "그러면 미분값도 두 배가 됩니다."
    ]
   },
   {
-   "h": "법선 절편",
+   "h": "높이",
    "cond": "C3",
    "text": [
-    "$(t,0)$ 지남."
+    "P의 $y$좌표 $1-\\cos t$와 $1$의 차는 $\\cos t$입니다."
+   ]
+  },
+  {
+   "h": "QR",
+   "cond": "C3",
+   "text": [
+    "$\\frac{\\sin t}{1-\\cos t}-\\frac{\\sin t}{1+\\cos t}=\\frac{2\\sin t\\cos t}{\\sin^2t}$입니다.",
+    "정리하면 $\\frac{2\\cos t}{\\sin t}$입니다."
    ]
   }
  ],
@@ -118,7 +132,16 @@
    ],
    "answer": 9,
    "hint": "$S'\\left(\\frac\\pi4\\right)=-\\frac{3\\sqrt2}2$."
+  },
+  {
+   "h": "변형 2 · 넓이",
+   "lead": "함숫값을 묻습니다.",
+   "body": [
+    "같은 곡선에서 $12\\sqrt3\\times S(\\frac\\pi3)$의 값을 구하시오."
+   ],
+   "answer": 6,
+   "hint": "$S=\\frac{1/4}{\\sqrt3/2}=\\frac1{2\\sqrt3}$."
   }
  ],
- "line": "사이클로이드 접선 성질 → 넓이 함수."
+ "line": "접선·법선이 수평선과 만나는 점 — 높이로 계산."
 }
