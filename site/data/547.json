@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2022학년도 9월 모의평가 29번 변형",
  "rate": "",
- "wrong": "예상 오답 — 교선을 AB나 AD로 잡아 각을 틀린 경우",
+ "wrong": "예상 오답 **75** — 점 $\\mathrm G$와 직선 $\\mathrm{AC}$ 사이 거리를 $3$으로 잘못 두어 $\\tan\\theta=\\frac{\\sqrt3}3$, $\\cos^2\\theta=\\frac34$로 계산한 경우",
  "answer": 60,
  "full": true,
  "body": [
@@ -33,7 +33,7 @@
    ],
    "text": "한 변의 길이가 $8$ 인 정사각형 ${\\mathrm{ABCD}}$ 에 두 선분 ${\\mathrm{AB}}$ , ${\\mathrm{BC}}$ 를 각각 지름으로 하는 두 반원이 붙어 있는 모양의 종이가 있다.",
    "label": "종이",
-   "why": "정사각형(변 $8$) + AB, BC 위 반원.",
+   "why": "정사각형에 두 반원이 붙은 종이입니다.",
    "uses": [
     1
    ]
@@ -45,8 +45,8 @@
     1
    ],
    "text": "두 반원은 모두 정사각형의 외부에 있다.",
-   "label": "",
-   "why": "",
+   "label": "위치",
+   "why": "두 반원이 정사각형 밖에 있다는 단서입니다.",
    "uses": []
   },
   {
@@ -57,7 +57,7 @@
    ],
    "text": "선분 ${\\mathrm{AB}}$ 를 지름으로 하는 반원의 호 위의 점 ${\\mathrm{P}}$ 는 $\\angle{\\mathrm{PBA}}=\\frac{\\pi}{3}$ 를 만족시키고, 선분 ${\\mathrm{BC}}$ 를 지름으로 하는 반원의 호 위의 점 ${\\mathrm{Q}}$ 는 $\\angle{\\mathrm{QCB}}=\\frac{\\pi}{6}$ 를 만족시킨다.",
    "label": "점",
-   "why": "$\\angle$PBA$=\\frac\\pi3$, $\\angle$QCB$=\\frac\\pi6$.",
+   "why": "호 위의 두 점을 각 조건으로 정합니다.",
    "uses": [
     2,
     3
@@ -71,7 +71,7 @@
    ],
    "text": "이 종이에서 두 선분 ${\\mathrm{AB}}$ , ${\\mathrm{BC}}$ 를 접는 선으로 하여 두 반원을 접어 올렸더니, 두 점 ${\\mathrm{P}}$ , ${\\mathrm{Q}}$ 에서 평면 ${\\mathrm{ABCD}}$ 에 내린 수선의 발이 모두 정사각형 ${\\mathrm{ABCD}}$ 의 내부에 있고, 두 점 ${\\mathrm{P}}$ , ${\\mathrm{Q}}$ 와 평면 ${\\mathrm{ABCD}}$ 사이의 거리가 모두 $\\sqrt{3}$ 이었다.",
    "label": "접기",
-   "why": "수선의 발 내부, 높이 모두 $\\sqrt3$.",
+   "why": "두 반원을 접어 올려 수선의 발이 같은 점이 됩니다.",
    "uses": [
     2,
     3
@@ -85,12 +85,11 @@
    ],
    "text": "두 평면 ${\\mathrm{APQ}}$ 와 ${\\mathrm{ABCD}}$ 가 이루는 각의 크기를 $\\theta$ 라 할 때, $100 \\cos^{2}\\theta$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "평면 APQ와 ABCD의 각 $\\theta$, $100\\cos^2\\theta$.",
+   "why": "두 평면이 이루는 각의 코사인 제곱의 $100$배를 구합니다.",
    "uses": [
     4,
     5,
-    6,
-    7
+    6
    ]
   },
   {
@@ -101,26 +100,34 @@
    ],
    "text": "(단, 종이의 두께는 고려하지 않는다.) [4점]",
    "label": "단서",
-   "why": "두께 무시.",
+   "why": "종이 두께를 무시한다는 단서입니다.",
    "uses": []
   }
  ],
  "intro": [
-  "P$(6,3,\\sqrt3)$, Q$(5,2,\\sqrt3)$ — 높이 같음 → 교선 ∥ PQ.",
-  "교선은 AC → P의 발에서 AC까지 거리로 $\\tan\\theta$."
+  "$\\mathrm P$는 $\\overline{\\mathrm{BP}}=4$, $\\mathrm Q$는 $\\overline{\\mathrm{CQ}}=4\\sqrt3$이고, 접어 올린 뒤 수선의 발이 같은 점 $\\mathrm G$라는 조건으로 두 점의 높이가 같아 직선 $\\mathrm{PQ}$가 평면에 평행합니다. 그래서 교선은 $\\mathrm A$를 지나고 $\\mathrm{PQ}$에 평행한 직선, 즉 $\\mathrm{AC}$입니다.",
+  "$\\mathrm G(6,3,0)$과 직선 $y=x$ 사이 거리는 $\\frac3{\\sqrt2}$이고 높이는 $\\sqrt3$이라 삼수선 정리로 $\\tan\\theta=\\frac{\\sqrt6}3$입니다. $\\cos^2\\theta=\\frac35$이라 $60$입니다."
  ],
  "topic": "공간도형과 공간좌표",
  "concepts": [
   {
-   "h": "원주각",
+   "h": "반원의 직각",
    "p": [
-    "지름 위 각 $\\frac\\pi2$."
+    "지름에 대한 원주각은 직각이라 $\\angle\\mathrm{APB}=\\frac\\pi2$입니다.",
+    "$\\angle\\mathrm{PBA}=\\frac\\pi3$이라 $\\overline{\\mathrm{BP}}=8\\cos\\frac\\pi3=4$입니다."
    ]
   },
   {
-   "h": "이면각",
+   "h": "같은 높이",
    "p": [
-    "교선까지 거리와 높이."
+    "두 점의 높이가 같으면 $\\mathrm{PQ}$가 밑면에 평행합니다."
+   ]
+  },
+  {
+   "h": "삼수선",
+   "p": [
+    "교선까지의 수직 거리와 높이로 이면각의 탄젠트를 구합니다.",
+    "$\\mathrm G$에서 교선에 내린 수선과 높이로 직각삼각형을 만듭니다."
    ]
   }
  ],
@@ -169,34 +176,36 @@
   },
   {
    "n": 6,
-   "text": "$$\\tan \\theta=\\frac{\\sqrt{3}}{\\frac{3}{\\sqrt{2}}}=\\frac{\\sqrt{6}}{3},\\,\\,\\,\\cos^{2}\\theta=\\frac{1}{1+\\frac{2}{3}}=\\frac{3}{5}$$",
+   "text": "$$\\tan \\theta=\\frac{\\sqrt{3}}{\\frac{3}{\\sqrt{2}}}=\\frac{\\sqrt{6}}{3},\\,\\,\\,\\cos^{2}\\theta=\\frac{1}{1+\\frac{2}{3}}=\\frac{3}{5}$$ 이다. 따라서 $100 \\cos^{2}\\theta=60$ 이다.",
    "uses": [
     "C5"
    ],
    "title": "$\\tan$"
-  },
-  {
-   "n": 7,
-   "text": "이다. 따라서 $100 \\cos^{2}\\theta=60$ 이다.",
-   "uses": [
-    "C5"
-   ],
-   "title": "답"
   }
  ],
  "traps": [
   {
-   "h": "$\\vec{\\mathrm{QP}}=(1,1,0)$",
+   "h": "점과 직선 거리",
    "cond": "C5",
    "text": [
-    "AC 방향."
+    "$\\frac{|6-3|}{\\sqrt2}=\\frac3{\\sqrt2}$입니다.",
+    "그 경우 $75$가 나옵니다."
    ]
   },
   {
-   "h": "PK$=2\\sqrt3$",
-   "cond": "C3",
+   "h": "교선",
+   "cond": "C5",
    "text": [
-    "높이 $\\sqrt3$ → 안쪽 $3$."
+    "$\\mathrm{PQ}$와 평행한 방향이 $\\mathrm{AC}$입니다.",
+    "그래서 교선은 $y=x$입니다."
+   ]
+  },
+  {
+   "h": "높이",
+   "cond": "C4",
+   "text": [
+    "$\\overline{\\mathrm{PK}}=2\\sqrt3$인 반원을 접어 올리면 높이는 접은 각에 따라 줄어듭니다.",
+    "수선의 발이 $\\mathrm G$가 되는 조건에서 높이 $\\sqrt3$이 정해집니다."
    ]
   }
  ],
@@ -208,8 +217,17 @@
    ],
    "answer": 6,
    "hint": "P$(2,3,\\sqrt3)$, Q$(5,6,\\sqrt3)$: 교선 AC, 거리 $\\frac1{\\sqrt2}$."
+  },
+  {
+   "h": "변형 2 · 탄젠트",
+   "lead": "탄젠트를 묻습니다.",
+   "body": [
+    "같은 설정에서 $3\\tan^2\\theta$의 값을 구하시오."
+   ],
+   "answer": 2,
+   "hint": "$3\\cdot\\frac23$."
   }
  ],
- "line": "같은 높이 → 교선 ∥ PQ → 이면각.",
+ "line": "평행한 직선을 품은 평면 — 교선은 그 방향.",
  "note": ""
 }
