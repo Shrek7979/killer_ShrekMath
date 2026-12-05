@@ -1,47 +1,53 @@
 {
- "wrong": "예상 오답 — $\\vec{\\mathrm{FP}}=3\\vec{\\mathrm{FQ}}$(같은 방향)로 두어 $x$좌표를 틀린 경우",
+ "wrong": "예상 오답 **16** — $\\overline{\\mathrm{PQ}}$를 $\\overline{\\mathrm{PF}}-\\overline{\\mathrm{QF}}$로 두어 $8-\\frac83=\\frac{16}3$으로 계산한 경우",
  "intro": [
-  "F는 포물선 내부 → P, Q 사이. $\\vec{\\mathrm{FP}}=-3\\vec{\\mathrm{FQ}}$와 초점 거리 공식 PF$=x_1+p$를 연립.",
-  "$x_2=\\frac p3$, $x_1=3p$ → 내적 조건으로 $p=2$."
+  "$\\mathrm F$가 $\\mathrm P$와 $\\mathrm Q$ 사이에 있으므로 $\\vec{\\mathrm{FP}}=-3\\vec{\\mathrm{FQ}}$이고 $x_1-p=-3(x_2-p)$, $y_1=-3y_2$입니다. 포물선의 정의 $x_1+p=3(x_2+p)$와 빼면 $x_2=\\frac p3$, $x_1=3p$입니다.",
+  "$y_1y_2=-3y_2^2=-4p^2$이라 $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}=p^2-4p^2=-3p^2=-12$, $p=2$입니다. $\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}+\\overline{\\mathrm{QF}}=8+\\frac83$이라 $3\\overline{\\mathrm{PQ}}=32$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "$y^2=4px$, 초점 F를 지나는 직선이 P, Q에서 만남.",
+   "why": "초점을 지나는 직선이 포물선과 두 점에서 만납니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "조건과 묻는 것",
-   "why": "$\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}=-12$, PF$=3$QF; $3|\\vec{\\mathrm{PQ}}|$.",
+   "why": "내적 조건과 거리 비 조건으로 $3|\\vec{\\mathrm{PQ}}|$를 구합니다.",
    "uses": [
     2,
     3,
-    4,
-    5,
-    6
+    4
    ]
   },
   "C3": {
    "label": "단서",
-   "why": "O는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
-    5
+    4
    ]
   }
  },
  "concepts": [
   {
-   "h": "초점 거리",
+   "h": "내분",
    "p": [
-    "PF$=x_1+p$."
+    "$\\mathrm F$가 선분 $\\mathrm{PQ}$ 위에 있어 벡터가 반대 방향입니다.",
+    "$\\vec{\\mathrm{FP}}=-3\\vec{\\mathrm{FQ}}$입니다."
    ]
   },
   {
-   "h": "내분 벡터",
+   "h": "포물선의 정의",
    "p": [
-    "F가 사이에 있으면 $\\vec{\\mathrm{FP}}=-k\\vec{\\mathrm{FQ}}$."
+    "$\\overline{\\mathrm{PF}}=x_1+p$, $\\overline{\\mathrm{QF}}=x_2+p$입니다.",
+    "두 식으로 $x_1$, $x_2$를 동시에 구합니다."
+   ]
+  },
+  {
+   "h": "초점현 성질",
+   "p": [
+    "$x_1x_2=p^2$, $y_1y_2=-4p^2$이라 내적은 항상 $-3p^2$입니다."
    ]
   }
  ],
@@ -55,14 +61,7 @@
   },
   {
    "title": "좌표 관계",
-   "text": "$$x_{1}-p=-3(x_{2}-p),\\,\\,\\,y_{1}=-3 y_{2}$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "$x_1$, $x_2$",
-   "text": "이다. 또 포물선의 정의에 의하여 $\\overline{{\\mathrm{PF}}}=x_{1}+p$ , $\\overline{{\\mathrm{QF}}}=x_{2}+p$ 이므로 $x_{1}+p=3(x_{2}+p)$ 이다. 두 식을 빼면 $-2 p=-6 x_{2}$ 이므로 $x_{2}=\\frac{p}{3}$ , $x_{1}=3 p$ 이다.",
+   "text": "$$x_{1}-p=-3(x_{2}-p),\\,\\,\\,y_{1}=-3 y_{2}$$ 이다. 또 포물선의 정의에 의하여 $\\overline{{\\mathrm{PF}}}=x_{1}+p$ , $\\overline{{\\mathrm{QF}}}=x_{2}+p$ 이므로 $x_{1}+p=3(x_{2}+p)$ 이다. 두 식을 빼면 $-2 p=-6 x_{2}$ 이므로 $x_{2}=\\frac{p}{3}$ , $x_{1}=3 p$ 이다.",
    "uses": [
     "C2"
    ]
@@ -76,33 +75,36 @@
   },
   {
    "title": "$p$",
-   "text": "$$\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OQ}}}=x_{1}x_{2}+y_{1}y_{2}=p^{2}-4 p^{2}=-3 p^{2}=-12$$",
+   "text": "$$\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OQ}}}=x_{1}x_{2}+y_{1}y_{2}=p^{2}-4 p^{2}=-3 p^{2}=-12$$ 에서 $p=2$ 이다. 따라서 $|\\vec{{\\mathrm{PQ}}}|=\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{QF}}}=(6+2)+\\left(\\frac{2}{3}+2 \\right)=\\frac{32}{3}$ 이고 $3|\\vec{{\\mathrm{PQ}}}|=32$ 이다.",
    "uses": [
     "C2",
     "C3"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "에서 $p=2$ 이다. 따라서 $|\\vec{{\\mathrm{PQ}}}|=\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{QF}}}=(6+2)+\\left(\\frac{2}{3}+2 \\right)=\\frac{32}{3}$ 이고 $3|\\vec{{\\mathrm{PQ}}}|=32$ 이다.",
-   "uses": [
-    "C2"
    ]
   }
  ],
  "traps": [
   {
-   "h": "반대 방향",
-   "cond": "C1",
+   "h": "길이의 합",
+   "cond": "C2",
    "text": [
-    "$-3$배."
+    "$\\mathrm F$가 사이에 있으므로 $\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}+\\overline{\\mathrm{QF}}$입니다.",
+    "빼면 $\\frac{16}3$이 되어 답이 달라집니다."
    ]
   },
   {
-   "h": "PQ",
+   "h": "$y$의 부호",
    "cond": "C2",
    "text": [
-    "PF+QF$=(x_1+p)+(x_2+p)$."
+    "$y_1=-3y_2$로 부호가 반대입니다.",
+    "그래서 $y_1y_2<0$입니다."
+   ]
+  },
+  {
+   "h": "$x$ 관계",
+   "cond": "C2",
+   "text": [
+    "두 식을 빼면 $-2p=-6x_2$입니다.",
+    "그래서 $x_2=\\frac p3$, $x_1=3p$입니다."
    ]
   }
  ],
@@ -114,7 +116,16 @@
    ],
    "answer": 27,
    "hint": "$x_2=\\frac p2$, $x_1=2p$, $-3p^2=-12$ → $p=2$, PQ$=6+3$."
+  },
+  {
+   "h": "변형 2 · 곱",
+   "lead": "거리의 곱을 묻습니다.",
+   "body": [
+    "같은 조건에서 $3\\times\\overline{\\mathrm{PF}}\\times\\overline{\\mathrm{QF}}$의 값을 구하시오."
+   ],
+   "answer": 64,
+   "hint": "$3\\cdot8\\cdot\\frac83$."
   }
  ],
- "line": "초점을 지나는 현: 내분 벡터 + 초점 거리 공식."
+ "line": "초점현: $x_1x_2=p^2$, $y_1y_2=-4p^2$."
 }
