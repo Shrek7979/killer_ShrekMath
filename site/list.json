@@ -15073,7 +15073,7 @@
   "rate": "",
   "full": true,
   "nconds": 8,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -15113,7 +15113,7 @@
   "rate": "",
   "full": true,
   "nconds": 4,
-  "nsteps": 8,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -15133,7 +15133,7 @@
   "rate": "",
   "full": true,
   "nconds": 7,
-  "nsteps": 12,
+  "nsteps": 8,
   "art": "",
   "snip": [
    {
@@ -15213,7 +15213,7 @@
   "rate": "",
   "full": true,
   "nconds": 4,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
