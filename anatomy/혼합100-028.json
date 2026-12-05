@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 **370** — $\\beta$를 $2\\sqrt3$으로 계산한 경우 등",
+ "wrong": "예상 오답 **95** — 내접원 반지름을 $r=\\frac{\\text{넓이}}{\\text{둘레}}$로 보아 $\\frac12$배인 $\\alpha=\\frac16$으로 계산한 경우",
  "intro": [
-  "사인법칙으로 BC, CA를 $\\theta$의 식으로. 넓이 $\\frac12\\cdot1\\cdot\\mathrm{CA}\\sin2\\theta$.",
-  "$\\theta\\to0$: $r=\\frac{2S}l$. $\\theta\\to\\frac\\pi3$: $\\frac{\\pi-3\\theta}{\\sin3\\theta}\\to1$."
+  "$\\angle\\mathrm C=\\pi-3\\theta$이고 사인법칙으로 $\\overline{\\mathrm{BC}}=\\frac{\\sin2\\theta}{\\sin3\\theta}$, $\\overline{\\mathrm{CA}}=\\frac{\\sin\\theta}{\\sin3\\theta}$입니다. $\\theta\\to0+$이면 두 변이 $\\frac23$, $\\frac13$으로 가고 넓이는 $\\frac\\theta3$ 정도입니다.",
+  "$r=\\frac{2\\times\\text{넓이}}{l}$이므로 $\\alpha=\\frac13$이고, $\\theta\\to\\frac\\pi3-$에서 $\\frac{\\pi-3\\theta}{\\sin3\\theta}\\to1$이라 $\\beta=\\sin\\frac{2\\pi}3+\\sin\\frac\\pi3=\\sqrt3$입니다. $30(\\frac13+3)=100$입니다."
  ],
  "conds": {
   "C1": {
    "label": "삼각형",
-   "why": "AB$=1$, $\\angle\\mathrm A=2\\theta$, $\\angle\\mathrm B=\\theta$.",
+   "why": "$\\overline{\\mathrm{AB}}=1$이고 두 각이 $2\\theta$, $\\theta$인 삼각형입니다.",
    "uses": [
     1,
     2
@@ -15,25 +15,25 @@
   },
   "C2": {
    "label": "함수",
-   "why": "내접원 반지름 $r$, 둘레 $l$.",
+   "why": "내접원 반지름 $r$과 둘레 $l$입니다.",
    "uses": [
-    3
+    2
    ]
   },
   "C3": {
    "label": "극한",
-   "why": "$\\alpha=\\lim\\frac r\\theta$, $\\beta=\\lim(\\pi-3\\theta)l$.",
+   "why": "두 극한값 $\\alpha$, $\\beta$입니다.",
    "uses": [
+    3,
     4,
-    5,
-    6
+    5
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$30(\\alpha+\\beta^2)$.",
+   "why": "$30(\\alpha+\\beta^2)$을 구합니다.",
    "uses": [
-    7
+    5
    ]
   }
  },
@@ -41,13 +41,20 @@
   {
    "h": "사인법칙",
    "p": [
-    "$\\frac a{\\sin A}=\\frac b{\\sin B}$."
+    "$\\frac{\\overline{\\mathrm{BC}}}{\\sin2\\theta}=\\frac{\\overline{\\mathrm{CA}}}{\\sin\\theta}=\\frac1{\\sin3\\theta}$입니다."
    ]
   },
   {
-   "h": "내접원",
+   "h": "작은 각 극한",
    "p": [
-    "$r=\\frac{2S}{l}$."
+    "$\\frac{\\sin k\\theta}{\\sin3\\theta}\\to\\frac k3$입니다."
+   ]
+  },
+  {
+   "h": "$\\sin3\\theta$ 변환",
+   "p": [
+    "$\\sin3\\theta=\\sin(\\pi-3\\theta)$로 바꾸면 $0$으로 가는 각이 드러납니다.",
+    "그래서 $(\\pi-3\\theta)$를 곱하면 극한이 존재합니다."
    ]
   }
  ],
@@ -61,15 +68,9 @@
   },
   {
    "title": "변",
-   "text": "$$\\overline{{\\mathrm{BC}}}=\\frac{\\sin 2 \\theta}{\\sin 3 \\theta},\\,\\,\\,\\overline{{\\mathrm{CA}}}=\\frac{\\sin \\theta}{\\sin 3 \\theta}$$",
+   "text": "$$\\overline{{\\mathrm{BC}}}=\\frac{\\sin 2 \\theta}{\\sin 3 \\theta},\\,\\,\\,\\overline{{\\mathrm{CA}}}=\\frac{\\sin \\theta}{\\sin 3 \\theta}$$ 이고, 넓이는 $\\frac{1}{2}\\times 1 \\times \\overline{{\\mathrm{CA}}}\\times \\sin 2 \\theta=\\frac{\\sin \\theta \\sin 2 \\theta}{2 \\sin 3 \\theta}$ 이다.",
    "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "넓이",
-   "text": "이고, 넓이는 $\\frac{1}{2}\\times 1 \\times \\overline{{\\mathrm{CA}}}\\times \\sin 2 \\theta=\\frac{\\sin \\theta \\sin 2 \\theta}{2 \\sin 3 \\theta}$ 이다.",
-   "uses": [
+    "C1",
     "C2"
    ]
   },
@@ -89,32 +90,36 @@
   },
   {
    "title": "$\\beta$",
-   "text": "$$(\\pi-3 \\theta)l(\\theta)=\\pi-3 \\theta+\\frac{\\pi-3 \\theta}{\\sin 3 \\theta}\\left(\\sin 2 \\theta+\\sin \\theta \\right)\\to \\sin \\frac{2 \\pi}{3}+\\sin \\frac{\\pi}{3}=\\sqrt{3}$$",
+   "text": "$$(\\pi-3 \\theta)l(\\theta)=\\pi-3 \\theta+\\frac{\\pi-3 \\theta}{\\sin 3 \\theta}\\left(\\sin 2 \\theta+\\sin \\theta \\right)\\to \\sin \\frac{2 \\pi}{3}+\\sin \\frac{\\pi}{3}=\\sqrt{3}$$ 이다. 따라서 $\\beta=\\sqrt{3}$ 이고 $30 \\left(\\frac{1}{3}+3 \\right)=100$ 이다.",
    "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이다. 따라서 $\\beta=\\sqrt{3}$ 이고 $30 \\left(\\frac{1}{3}+3 \\right)=100$ 이다.",
-   "uses": [
+    "C3",
     "C4"
    ]
   }
  ],
  "traps": [
   {
-   "h": "$\\sin3\\theta=\\sin(\\pi-3\\theta)$",
-   "cond": "C3",
+   "h": "내접원 공식",
+   "cond": "C2",
    "text": [
-    "$\\frac{\\pi-3\\theta}{\\sin(\\pi-3\\theta)}\\to1$."
+    "$\\text{넓이}=\\frac12rl$이므로 $r=\\frac{2\\times\\text{넓이}}l$입니다.",
+    "$l\\to2$이므로 $\\alpha=\\frac{2\\cdot\\frac13}2=\\frac13$입니다."
    ]
   },
   {
-   "h": "$l\\to2$",
+   "h": "$\\beta$의 $\\pi-3\\theta$ 항",
    "cond": "C3",
    "text": [
-    "$1+\\frac23+\\frac13$."
+    "$(\\pi-3\\theta)\\cdot\\overline{\\mathrm{AB}}=\\pi-3\\theta\\to0$입니다.",
+    "남는 것은 $\\sin2\\theta+\\sin\\theta$의 극한입니다."
+   ]
+  },
+  {
+   "h": "$\\beta^2$",
+   "cond": "C4",
+   "text": [
+    "$\\beta=\\sqrt3$이므로 $\\beta^2=3$입니다.",
+    "$30(\\frac13+3)=10+90$입니다."
    ]
   }
  ],
@@ -126,7 +131,16 @@
    ],
    "answer": 19,
    "hint": "$\\alpha=\\frac38$, $\\beta=\\sqrt2$."
+  },
+  {
+   "h": "변형 2 · $30\\alpha+\\beta^2$",
+   "lead": "식을 바꿉니다.",
+   "body": [
+    "같은 $\\alpha$, $\\beta$에 대하여 $30\\alpha+\\beta^2$의 값을 구하시오."
+   ],
+   "answer": 13,
+   "hint": "$10+3$."
   }
  ],
- "line": "사인법칙 → 두 방향의 극한."
+ "line": "사인법칙 + 작은 각 극한."
 }

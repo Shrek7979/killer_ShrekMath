@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — $S'$을 구할 때 $\\alpha$, $\\beta$의 움직임을 무시하거나 부호를 틀린 경우",
+ "wrong": "예상 오답 **40** — 직선 아래 넓이를 $\\int_\\alpha^\\beta tx\\,dx=t(\\beta^2-\\alpha^2)$로 $\\frac12$을 빠뜨려 $S=-2$로 계산한 경우",
  "intro": [
-  "$S(t)=\\int_\\alpha^\\beta(\\ln x-tx)dx$, 교점 $\\alpha$, $\\beta$도 $t$의 함수.",
-  "끝점에서 피적분함수가 $0$이라 끝점 미분 항이 사라짐 → $S'=-\\frac{\\beta^2-\\alpha^2}2$. $t=\\frac{\\ln2}2$면 교점 $2$, $4$."
+  "$\\frac{\\ln x}x$는 $x=e$에서 최댓값 $\\frac1e$을 가지므로 $0<t<\\frac1e$이면 $\\ln x=tx$가 두 근 $\\alpha<e<\\beta$를 갖고, $S(t)=\\int_\\alpha^\\beta(\\ln x-tx)dx$입니다. $t$로 미분하면 경계항이 $\\ln\\beta=t\\beta$ 등으로 상쇄되어 $S'(t)=-\\frac{\\beta^2-\\alpha^2}2$만 남습니다.",
+  "$\\frac{\\ln2}2=\\frac{\\ln4}4$이므로 $\\alpha=2$, $\\beta=4$이고 $S=3\\ln2-2$, $S'=-6$입니다. $p^2+q^2+r^2=4+9+36=49$입니다."
  ],
  "conds": {
   "C1": {
    "label": "넓이",
-   "why": "$y=\\ln x$와 $y=tx$로 둘러싸인 넓이 $S(t)$.",
+   "why": "곡선 $y=\\ln x$와 직선 $y=tx$ 사이의 넓이입니다.",
    "uses": [
     1,
     2
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "미분가능",
-   "why": "$S$는 미분가능.",
+   "why": "$S(t)$가 미분가능하다는 전제입니다.",
    "uses": [
     3,
     4
@@ -23,31 +23,43 @@
   },
   "C3": {
    "label": "값",
-   "why": "$S\\left(\\frac{\\ln2}2\\right)=p+q\\ln2$, $S'\\left(\\frac{\\ln2}2\\right)=r$.",
+   "why": "특정 $t$에서의 함숫값과 미분계수입니다.",
    "uses": [
-    5,
-    6
+    4,
+    5
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$p^2+q^2+r^2$.",
+   "why": "$p^2+q^2+r^2$을 구합니다.",
    "uses": [
-    7
+    6
    ]
+  },
+  "C5": {
+   "label": "단서",
+   "why": "$p$, $q$, $r$가 유리수라는 단서입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "라이프니츠 규칙",
+   "h": "두 교점",
    "p": [
-    "$\\frac{d}{dt}\\int_{\\alpha(t)}^{\\beta(t)}F=F(\\beta)\\beta'-F(\\alpha)\\alpha'+\\int\\partial_tF$."
+    "$\\frac{\\ln x}x=t$의 그래프로 근이 두 개인 범위를 정합니다."
    ]
   },
   {
-   "h": "$\\frac{\\ln x}x$",
+   "h": "경계 미분",
    "p": [
-    "$\\frac{\\ln2}2=\\frac{\\ln4}4$."
+    "$\\frac d{dt}\\int_{\\alpha(t)}^{\\beta(t)}F(x,t)dx$에서 경계값은 $F=0$이 되어 사라집니다.",
+    "남는 것은 $\\int\\frac{\\partial F}{\\partial t}dx=-\\int x\\,dx$입니다."
+   ]
+  },
+  {
+   "h": "특수값",
+   "p": [
+    "$2^4=4^2$에서 $\\frac{\\ln2}2=\\frac{\\ln4}4$입니다."
    ]
   }
  ],
@@ -75,15 +87,9 @@
   },
   {
    "title": "$S'$",
-   "text": "$$S'(t)=\\beta' \\ln \\beta-\\alpha' \\ln \\alpha-\\frac{\\beta^{2}-\\alpha^{2}}{2}-t \\left(\\beta \\beta'-\\alpha \\alpha' \\right)=-\\frac{\\beta^{2}-\\alpha^{2}}{2}$$",
+   "text": "$$S'(t)=\\beta' \\ln \\beta-\\alpha' \\ln \\alpha-\\frac{\\beta^{2}-\\alpha^{2}}{2}-t \\left(\\beta \\beta'-\\alpha \\alpha' \\right)=-\\frac{\\beta^{2}-\\alpha^{2}}{2}$$ 이다. $\\frac{\\ln 2}{2}=\\frac{\\ln 4}{4}$ 이므로 $t=\\frac{\\ln 2}{2}$ 일 때 $\\alpha=2$ , $\\beta=4$ 이다.",
    "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "교점 값",
-   "text": "이다. $\\frac{\\ln 2}{2}=\\frac{\\ln 4}{4}$ 이므로 $t=\\frac{\\ln 2}{2}$ 일 때 $\\alpha=2$ , $\\beta=4$ 이다.",
-   "uses": [
+    "C2",
     "C3"
    ]
   },
@@ -104,17 +110,28 @@
  ],
  "traps": [
   {
-   "h": "끝점 항 소거",
-   "cond": "C2",
+   "h": "$\\frac12$",
+   "cond": "C3",
    "text": [
-    "교점에서 $\\ln x-tx=0$."
+    "$\\int_2^4tx\\,dx=\\frac t2(16-4)=3\\ln2$입니다.",
+    "$\\frac12$을 빠뜨리면 $q=0$이 됩니다."
    ]
   },
   {
-   "h": "$2^4=4^2$",
+   "h": "$x\\ln x-x$",
    "cond": "C3",
    "text": [
-    "$\\frac{\\ln2}2=\\frac{\\ln4}4$."
+    "$[x\\ln x-x]_2^4=(8\\ln2-4)-(2\\ln2-2)=6\\ln2-2$입니다.",
+    "$4\\ln4=8\\ln2$입니다."
+   ]
+  },
+  {
+   "h": "부호",
+   "cond": "C3",
+   "text": [
+    "$S'<0$이므로 $t$가 커질수록 넓이가 줄어듭니다.",
+    "제곱하므로 답에는 영향이 없지만 의미를 확인합니다.",
+    "$p=-2$, $q=3$, $r=-6$입니다."
    ]
   }
  ],
@@ -126,7 +143,16 @@
    ],
    "answer": -5,
    "hint": "$-2+3-6$."
+  },
+  {
+   "h": "변형 2 · 곱",
+   "lead": "식을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $pqr$의 값을 구하시오."
+   ],
+   "answer": 36,
+   "hint": "$(-2)\\cdot3\\cdot(-6)$."
   }
  ],
- "line": "움직이는 적분 구간 → 끝점 항이 $0$이면 피적분함수의 편미분만."
+ "line": "경계가 움직이는 적분 — 경계항 상쇄."
 }
