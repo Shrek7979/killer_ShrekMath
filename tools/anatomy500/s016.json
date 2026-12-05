@@ -1,0 +1,352 @@
+[
+{
+"n": 508,
+"wrong": "예상 오답 **37** — 중선정리로 $\\overline{\\mathrm{PO}}^2=37$을 구한 뒤 $\\overline{\\mathrm{PQ}}=2\\overline{\\mathrm{PO}}$임을 잊고 그대로 답한 경우",
+"intro": [
+"평행사변형의 대각선은 서로를 이등분하므로 $\\overline{\\mathrm{PQ}}$의 중점은 $\\overline{\\mathrm{FF'}}$의 중점인 원점입니다. 둘레에서 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=14$, 넓이에서 $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=48$이라 두 길이는 $6$, $8$입니다.",
+"코사인법칙으로 $\\overline{\\mathrm{FF'}}^2=52$이고, 중선정리 $36+64=2(\\overline{\\mathrm{PO}}^2+13)$에서 $\\overline{\\mathrm{PO}}^2=37$입니다. $\\overline{\\mathrm{PQ}}^2=4\\times37=148$입니다."
+],
+"why": {
+"C1": "쌍곡선 위 두 점 $\\mathrm P$, $\\mathrm Q$가 두 초점과 평행사변형을 이룹니다.",
+"C2": "끼인각 $\\frac\\pi3$, 둘레 $28$, 넓이 $24\\sqrt3$이 주어집니다.",
+"C3": "$\\overline{\\mathrm{PQ}}^2$을 구합니다."
+},
+"concepts": [
+[
+"대각선 이등분",
+[
+"평행사변형의 두 대각선은 서로의 중점에서 만납니다.",
+"$\\mathrm F$, $\\mathrm F'$의 중점이 원점이라 $\\mathrm Q=-\\mathrm P$입니다."
+]
+],
+[
+"둘레와 넓이",
+[
+"넓이는 삼각형 $\\mathrm{PF'F}$의 두 배로 $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}\\sin\\frac\\pi3$입니다.",
+"합 $14$, 곱 $48$이라 $6$과 $8$입니다."
+]
+],
+[
+"중선정리",
+[
+"$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2(\\overline{\\mathrm{PO}}^2+\\overline{\\mathrm{OF}}^2)$입니다."
+]
+]
+],
+"traps": [
+[
+"두 배",
+"C3",
+[
+"$\\overline{\\mathrm{PQ}}=2\\overline{\\mathrm{PO}}$이라 제곱은 $4$배입니다.",
+"$\\overline{\\mathrm{PO}}^2$을 답하면 $37$입니다."
+]
+],
+[
+"길이 배정",
+"C2",
+[
+"오른쪽 가지 위의 점이라 $\\overline{\\mathrm{PF'}}>\\overline{\\mathrm{PF}}$입니다.",
+"그래서 $\\overline{\\mathrm{PF}}=6$, $\\overline{\\mathrm{PF'}}=8$입니다."
+]
+],
+[
+"$\\overline{\\mathrm{OF}}^2$",
+"C3",
+[
+"$\\overline{\\mathrm{FF'}}^2=52$이라 $\\overline{\\mathrm{OF}}^2=13$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 쌍곡선 계수",
+"$b^2$을 묻습니다.",
+"같은 조건에서 쌍곡선의 $b^2$의 값을 구하시오.",
+12,
+"$2a=8-6$에서 $a=1$, $c^2=13$."
+],
+"line": "초점 평행사변형 — 대각선 중점이 원점."
+},
+{
+"n": 509,
+"wrong": "예상 오답 **96** — 삼각형 넓이를 $\\overline{\\mathrm{AB}}\\times$(원점과 직선 사이 거리)로 계산해 $\\frac12$을 빠뜨린 경우",
+"intro": [
+"기울기 $m$인 두 포물선의 접선은 $y=mx+\\frac2m$, $y=mx-qm^2$이므로 공통접선 조건은 $\\frac2m=-qm^2$입니다. $\\overline{\\mathrm{AF}}=10$과 준선 $x=-2$에서 $\\mathrm A$의 $x$좌표는 $8$이고, $q>0$이려면 $m<0$이라 $\\mathrm A(8,-8)$, $m=-\\frac12$입니다.",
+"그러면 $q=16$, 직선 $l:x+2y+8=0$이고 $x^2=64y$ 위 기울기 $-\\frac12$인 점은 $\\mathrm B(-16,4)$입니다. $\\overline{\\mathrm{AB}}=12\\sqrt5$, 원점까지 거리 $\\frac8{\\sqrt5}$이라 넓이는 $48$입니다."
+],
+"why": {
+"C1": "두 포물선에 동시에 접하는 직선 $l$입니다.",
+"C2": "두 접점을 $\\mathrm A$, $\\mathrm B$로 둡니다.",
+"C3": "$\\overline{\\mathrm{AF}}=10$일 때 삼각형 $\\mathrm{OAB}$의 넓이를 구합니다.",
+"C4": "$\\mathrm O$가 원점이라는 단서입니다."
+},
+"concepts": [
+[
+"기울기형 접선",
+[
+"$y^2=4px$의 접선은 $y=mx+\\frac pm$이고, $x^2=4qy$의 접선은 $y=mx-qm^2$입니다.",
+"두 절편이 같아야 같은 직선이라 $\\frac2m=-qm^2$입니다."
+]
+],
+[
+"초점 거리",
+[
+"포물선 위 점과 초점 사이 거리는 준선까지 거리와 같아 $x+2=10$입니다.",
+"그래서 $\\mathrm A$의 $x$좌표가 $8$, $y$좌표는 $\\pm8$입니다."
+]
+],
+[
+"넓이",
+[
+"한 변을 밑변으로, 반대 꼭짓점과의 거리를 높이로 둡니다.",
+"원점과 $x+2y+8=0$ 사이 거리는 $\\frac8{\\sqrt5}$입니다."
+]
+]
+],
+"traps": [
+[
+"$\\frac12$",
+"C3",
+[
+"삼각형 넓이는 밑변×높이의 절반입니다.",
+"빠뜨리면 $96$이 됩니다.",
+"$\\frac12\\cdot12\\sqrt5\\cdot\\frac8{\\sqrt5}=48$입니다."
+]
+],
+[
+"$\\mathrm A$의 부호",
+"C3",
+[
+"$\\mathrm A(8,8)$이면 $m=\\frac12$, $q<0$이 되어 조건에 어긋납니다.",
+"그래서 $\\mathrm A(8,-8)$입니다."
+]
+],
+[
+"$\\mathrm B$ 계산",
+"C2",
+[
+"$x^2=64y$의 접선 기울기는 $\\frac x{32}$이라 $x=-16$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · $q$",
+"상수를 묻습니다.",
+"같은 조건에서 $q$의 값을 구하시오.",
+16,
+"$\\frac2m=-qm^2$, $m=-\\frac12$."
+],
+"line": "기울기형 접선의 절편을 같게 — 공통접선.",
+"label": {
+"C4": "단서"
+}
+},
+{
+"n": 510,
+"wrong": "예상 오답 **144** — 삼각형 $\\mathrm{PF'Q}$의 높이를 $2c$ 대신 $c$로 두어 $c^2=18$을 얻고 $\\overline{\\mathrm{TF}}\\cdot\\overline{\\mathrm{TF'}}=8c^2$을 계산한 경우",
+"intro": [
+"$\\mathrm T(t,0)$에서 그은 접선의 접점은 $x_1=\\frac{a^2}t$를 만족하므로 두 접점은 수직선 위에 있고, 직선 $\\mathrm{PQ}$가 $\\mathrm F$를 지나므로 $x=c$입니다. 그래서 $\\mathrm P\\left(c,\\frac{b^2}a\\right)$, $\\mathrm T\\left(\\frac{a^2}c,0\\right)$입니다.",
+"$\\angle\\mathrm{PTF}=\\frac\\pi6$에서 $\\frac ca=\\tan\\frac\\pi6$라 $a=\\sqrt3c$, $b^2=2c^2$이고, 넓이 $\\frac{2b^2c}a=12\\sqrt3$에서 $c=3$입니다. $\\mathrm T(9,0)$이라 $6\\times12=72$입니다."
+],
+"why": {
+"C1": "초점이 $(\\pm c,0)$인 타원입니다.",
+"C2": "$x$축 위 점 $\\mathrm T$에서 그은 두 접선의 접점을 잇는 직선이 $\\mathrm F$를 지나고 각이 주어집니다.",
+"C3": "삼각형 $\\mathrm{PF'Q}$의 넓이로 $\\overline{\\mathrm{TF}}\\cdot\\overline{\\mathrm{TF'}}$를 구합니다."
+},
+"concepts": [
+[
+"극선",
+[
+"$\\mathrm T(t,0)$의 극선은 $x=\\frac{a^2}t$입니다.",
+"접점들이 이 직선 위에 있습니다.",
+"그래서 $\\mathrm{PQ}$는 $x$축에 수직입니다."
+]
+],
+[
+"초점 현",
+[
+"$x=c$에서 $y=\\pm\\frac{b^2}a$입니다.",
+"이것이 통경의 절반입니다."
+]
+],
+[
+"각 조건",
+[
+"$\\overline{\\mathrm{TF}}=\\frac{a^2}c-c=\\frac{b^2}c$이라 $\\tan\\angle\\mathrm{PTF}=\\frac ca$입니다.",
+"$\\frac ca=\\frac1{\\sqrt3}$에서 $a=\\sqrt3c$입니다."
+]
+]
+],
+"traps": [
+[
+"높이",
+"C3",
+[
+"$\\mathrm{PQ}$는 $x=c$, $\\mathrm F'$는 $x=-c$라 높이는 $2c$입니다.",
+"넓이는 $\\frac12\\cdot\\frac{2b^2}a\\cdot2c$입니다."
+]
+],
+[
+"각의 크기",
+"C2",
+[
+"$\\angle\\mathrm{PTQ}=\\frac\\pi3$이면 $\\angle\\mathrm{PTF}=\\frac\\pi6$입니다."
+]
+],
+[
+"$\\mathrm T$의 위치",
+"C2",
+[
+"$t=\\frac{a^2}c=\\frac{27}3=9$입니다.",
+"$\\overline{\\mathrm{TF}}=6$, $\\overline{\\mathrm{TF'}}=12$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · $b^2$",
+"타원의 계수를 묻습니다.",
+"같은 조건에서 타원의 $b^2$의 값을 구하시오.",
+18,
+"$b^2=2c^2$."
+],
+"line": "$x$축 위 점의 극선 $x=\\frac{a^2}t$ — 초점을 지나면 $t=\\frac{a^2}c$."
+},
+{
+"n": 511,
+"wrong": "예상 오답 **40** — $\\overline{\\mathrm{TN}}$을 $x_1+p$로 두어 중점 관계를 놓치고 $p=2$로 계산한 경우",
+"intro": [
+"$\\mathrm P(x_1,y_1)$의 접선은 $x$축과 $\\mathrm T(-x_1,0)$에서, 법선은 $\\mathrm N(x_1+2p,0)$에서 만나므로 $\\overline{\\mathrm{FT}}=\\overline{\\mathrm{FN}}=x_1+p=\\overline{\\mathrm{FP}}$입니다. $\\mathrm F$는 $\\overline{\\mathrm{TN}}$의 중점이고 $x_1+p=5$입니다.",
+"$\\angle\\mathrm{TPN}=\\frac\\pi2$이라 $\\tan\\angle\\mathrm{PTN}=\\frac{\\overline{\\mathrm{PN}}}{\\overline{\\mathrm{PT}}}=\\frac12$이 접선 기울기 $\\frac{2p}{y_1}$와 같습니다. $y_1=4p$, $x_1=4p$에서 $p=1$, $\\mathrm P(4,4)$라 넓이는 $\\frac12\\cdot10\\cdot4=20$입니다."
+],
+"why": {
+"C1": "포물선의 접선과 법선이 $x$축과 만나는 점이 $\\mathrm T$, $\\mathrm N$입니다.",
+"C2": "$\\overline{\\mathrm{TN}}=10$, $\\overline{\\mathrm{PT}}=2\\overline{\\mathrm{PN}}$일 때 넓이를 구합니다."
+},
+"concepts": [
+[
+"접선과 법선의 절편",
+[
+"접선 $y_1y=2p(x+x_1)$에 $y=0$이면 $x=-x_1$입니다.",
+"법선의 $x$절편은 $x_1+2p$입니다."
+]
+],
+[
+"초점이 중점",
+[
+"$\\overline{\\mathrm{FT}}=\\overline{\\mathrm{FN}}=\\overline{\\mathrm{FP}}$이라 $\\mathrm F$가 직각삼각형 빗변의 중점입니다."
+]
+],
+[
+"기울기와 비",
+[
+"직각삼각형에서 $\\tan\\angle\\mathrm T=\\frac{\\overline{\\mathrm{PN}}}{\\overline{\\mathrm{PT}}}$이고, 이것이 접선의 기울기입니다."
+]
+]
+],
+"traps": [
+[
+"반지름",
+"C2",
+[
+"$\\overline{\\mathrm{TN}}=2(x_1+p)=10$입니다.",
+"절반만 쓰면 $p$가 두 배가 됩니다."
+]
+],
+[
+"$y_1$",
+"C2",
+[
+"$\\frac{2p}{y_1}=\\frac12$에서 $y_1=4p$이고 $y_1^2=4px_1$에서 $x_1=4p$입니다.",
+"$x_1+p=5p=5$에서 $p=1$입니다."
+]
+],
+[
+"높이",
+"C2",
+[
+"넓이의 높이는 $\\mathrm P$의 $y$좌표 $4$입니다.",
+"$\\frac12\\cdot10\\cdot4=20$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 초점 거리",
+"거리를 묻습니다.",
+"같은 조건에서 $\\overline{\\mathrm{PF}}$의 값을 구하시오.",
+5,
+"$x_1+p=4+1$."
+],
+"line": "포물선의 접선·법선 $x$절편 — 초점이 중점."
+},
+{
+"n": 512,
+"wrong": "예상 오답 **18** — $r=\\frac92$를 구한 뒤 $4r^2$ 대신 $4r$을 계산한 경우",
+"intro": [
+"원의 중심을 $\\mathrm P(x,y)$라 하면 $\\mathrm F$를 지나므로 $\\overline{\\mathrm{PF}}=r$, 원 $C$에 외접하므로 $\\overline{\\mathrm{PF'}}=r+6$입니다. 즉 $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$이라 중심은 쌍곡선 위에 있습니다.",
+"$y$축에 접하므로 $r=x$이고, $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=20x$에서 $\\overline{\\mathrm{PF}}=\\frac{5x}3-3$입니다. $\\frac{5x}3-3=x$에서 $x=\\frac92$, $y^2=20$으로 존재하므로 $4r^2=81$입니다."
+],
+"why": {
+"C1": "$\\mathrm F'$ 중심, 반지름 $6$인 원 $C$입니다.",
+"C2": "$\\mathrm F$를 지나고 $C$에 외접하며 $y$축에 접하는 원의 반지름 $r$로 $4r^2$을 구합니다."
+},
+"concepts": [
+[
+"거리 차 일정",
+[
+"$\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$은 쌍곡선의 정의입니다.",
+"그래서 $\\mathrm P$는 $\\mathrm F$ 쪽 가지 위에 있습니다."
+]
+],
+[
+"제곱의 차",
+[
+"$(x+5)^2-(x-5)^2=20x$로 $y$가 소거됩니다.",
+"합과 차로 각 거리를 구합니다.",
+"합은 $\\frac{20x}6=\\frac{10x}3$입니다."
+]
+],
+[
+"존재 확인",
+[
+"$x=\\frac92$에서 $y^2=(x-5)^2$을 빼서 $y^2=20>0$인지 확인합니다."
+]
+]
+],
+"traps": [
+[
+"묻는 값",
+"C2",
+[
+"$4r^2=4\\cdot\\frac{81}4=81$입니다.",
+"$4r$과 혼동하지 않습니다."
+]
+],
+[
+"외접",
+"C2",
+[
+"외접이면 중심 거리 $=r+6$입니다.",
+"내접과 혼동하면 부호가 바뀝니다.",
+"그래서 $\\overline{\\mathrm{PF'}}=\\overline{\\mathrm{PF}}+6$입니다."
+]
+],
+[
+"$r=x$",
+"C2",
+[
+"$y$축에 접하면 중심의 $x$좌표가 반지름입니다.",
+"$x>0$이어야 합니다.",
+"$x=\\frac92>0$이라 조건에 맞습니다."
+]
+]
+],
+"v2": [
+"변형 2 · 중심",
+"중심 좌표를 묻습니다.",
+"같은 조건에서 원의 중심의 $y$좌표를 $k$라 할 때, $k^2$의 값을 구하시오.",
+20,
+"$y^2=\\left(\\frac92\\right)^2-\\left(\\frac92-5\\right)^2$."
+],
+"line": "외접 + 지남 ⇒ 거리 차 일정 ⇒ 쌍곡선."
+}
+]

@@ -1,47 +1,53 @@
 {
- "wrong": "예상 오답 — 쌍곡선인데 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$로 둔 경우",
+ "wrong": "예상 오답 **37** — 중선정리로 $\\overline{\\mathrm{PO}}^2=37$을 구한 뒤 $\\overline{\\mathrm{PQ}}=2\\overline{\\mathrm{PO}}$임을 잊고 그대로 답한 경우",
  "intro": [
-  "대각선 이등분 → PQ 중점 = O.",
-  "둘레·넓이 → $6$, $8$ → 코사인법칙 → 중선정리."
+  "평행사변형의 대각선은 서로를 이등분하므로 $\\overline{\\mathrm{PQ}}$의 중점은 $\\overline{\\mathrm{FF'}}$의 중점인 원점입니다. 둘레에서 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=14$, 넓이에서 $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=48$이라 두 길이는 $6$, $8$입니다.",
+  "코사인법칙으로 $\\overline{\\mathrm{FF'}}^2=52$이고, 중선정리 $36+64=2(\\overline{\\mathrm{PO}}^2+13)$에서 $\\overline{\\mathrm{PO}}^2=37$입니다. $\\overline{\\mathrm{PQ}}^2=4\\times37=148$입니다."
  ],
  "conds": {
   "C1": {
    "label": "쌍곡선",
-   "why": "P, Q 위, PF'QF 평행사변형.",
+   "why": "쌍곡선 위 두 점 $\\mathrm P$, $\\mathrm Q$가 두 초점과 평행사변형을 이룹니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "P 제1사분면, $\\angle$F'PF$=\\frac\\pi3$, 둘레 $28$, 넓이 $24\\sqrt3$.",
+   "why": "끼인각 $\\frac\\pi3$, 둘레 $28$, 넓이 $24\\sqrt3$이 주어집니다.",
    "uses": [
     2,
     3,
-    4,
-    5
+    4
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$\\overline{\\mathrm{PQ}}^2$.",
+   "why": "$\\overline{\\mathrm{PQ}}^2$을 구합니다.",
    "uses": [
-    6,
-    7
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "평행사변형",
+   "h": "대각선 이등분",
    "p": [
-    "대각선이 서로 이등분."
+    "평행사변형의 두 대각선은 서로의 중점에서 만납니다.",
+    "$\\mathrm F$, $\\mathrm F'$의 중점이 원점이라 $\\mathrm Q=-\\mathrm P$입니다."
+   ]
+  },
+  {
+   "h": "둘레와 넓이",
+   "p": [
+    "넓이는 삼각형 $\\mathrm{PF'F}$의 두 배로 $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}\\sin\\frac\\pi3$입니다.",
+    "합 $14$, 곱 $48$이라 $6$과 $8$입니다."
    ]
   },
   {
    "h": "중선정리",
    "p": [
-    "$b^2+c^2=2(m^2+\\frac{a^2}4)$."
+    "$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2(\\overline{\\mathrm{PO}}^2+\\overline{\\mathrm{OF}}^2)$입니다."
    ]
   }
  ],
@@ -62,14 +68,7 @@
   },
   {
    "title": "넓이",
-   "text": "$$\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}\\times \\sin \\frac{\\pi}{3}=24 \\sqrt{3},\\,\\,\\,\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}=48$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "길이",
-   "text": "이다. 점 ${\\mathrm{P}}$ 는 제 $1$ 사분면, 즉 쌍곡선의 오른쪽 부분에 있으므로 $\\overline{{\\mathrm{PF'}}}>\\overline{{\\mathrm{PF}}}$ 이고, $\\overline{{\\mathrm{PF}}}=6$ , $\\overline{{\\mathrm{PF'}}}=8$ 이다.",
+   "text": "$$\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}\\times \\sin \\frac{\\pi}{3}=24 \\sqrt{3},\\,\\,\\,\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}=48$$ 이다. 점 ${\\mathrm{P}}$ 는 제 $1$ 사분면, 즉 쌍곡선의 오른쪽 부분에 있으므로 $\\overline{{\\mathrm{PF'}}}>\\overline{{\\mathrm{PF}}}$ 이고, $\\overline{{\\mathrm{PF}}}=6$ , $\\overline{{\\mathrm{PF'}}}=8$ 이다.",
    "uses": [
     "C2"
    ]
@@ -83,14 +82,7 @@
   },
   {
    "title": "중선",
-   "text": "$$\\overline{{\\mathrm{PF}}}^{2}+\\overline{{\\mathrm{PF'}}}^{2}=2 \\left(\\overline{{\\mathrm{PO}}}^{2}+\\overline{{\\mathrm{OF}}}^{2}\\right),\\,\\,\\,100=2 \\overline{{\\mathrm{PO}}}^{2}+26$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이므로 $\\overline{{\\mathrm{PO}}}^{2}=37$ 이다. 따라서 $\\overline{{\\mathrm{PQ}}}^{2}=(2 \\overline{{\\mathrm{PO}}})^{2}=148$ 이다.",
+   "text": "$$\\overline{{\\mathrm{PF}}}^{2}+\\overline{{\\mathrm{PF'}}}^{2}=2 \\left(\\overline{{\\mathrm{PO}}}^{2}+\\overline{{\\mathrm{OF}}}^{2}\\right),\\,\\,\\,100=2 \\overline{{\\mathrm{PO}}}^{2}+26$$ 이므로 $\\overline{{\\mathrm{PO}}}^{2}=37$ 이다. 따라서 $\\overline{{\\mathrm{PQ}}}^{2}=(2 \\overline{{\\mathrm{PO}}})^{2}=148$ 이다.",
    "uses": [
     "C3"
    ]
@@ -98,17 +90,26 @@
  ],
  "traps": [
   {
-   "h": "둘레는 합",
-   "cond": "C2",
+   "h": "두 배",
+   "cond": "C3",
    "text": [
-    "$2(\\mathrm{PF}+\\mathrm{PF'})$."
+    "$\\overline{\\mathrm{PQ}}=2\\overline{\\mathrm{PO}}$이라 제곱은 $4$배입니다.",
+    "$\\overline{\\mathrm{PO}}^2$을 답하면 $37$입니다."
    ]
   },
   {
-   "h": "오른쪽 가지",
+   "h": "길이 배정",
    "cond": "C2",
    "text": [
-    "$\\mathrm{PF'}>\\mathrm{PF}$."
+    "오른쪽 가지 위의 점이라 $\\overline{\\mathrm{PF'}}>\\overline{\\mathrm{PF}}$입니다.",
+    "그래서 $\\overline{\\mathrm{PF}}=6$, $\\overline{\\mathrm{PF'}}=8$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{OF}}^2$",
+   "cond": "C3",
+   "text": [
+    "$\\overline{\\mathrm{FF'}}^2=52$이라 $\\overline{\\mathrm{OF}}^2=13$입니다."
    ]
   }
  ],
@@ -120,7 +121,16 @@
    ],
    "answer": 76,
    "hint": "$4$, $6$: $\\mathrm{FF'}^2=28$, $\\mathrm{PO}^2=19$."
+  },
+  {
+   "h": "변형 2 · 쌍곡선 계수",
+   "lead": "$b^2$을 묻습니다.",
+   "body": [
+    "같은 조건에서 쌍곡선의 $b^2$의 값을 구하시오."
+   ],
+   "answer": 12,
+   "hint": "$2a=8-6$에서 $a=1$, $c^2=13$."
   }
  ],
- "line": "대칭 → 평행사변형 → 코사인 + 중선."
+ "line": "초점 평행사변형 — 대각선 중점이 원점."
 }

@@ -1,40 +1,48 @@
 {
- "wrong": "예상 오답 — 외접 조건을 $\\overline{\\mathrm{PF'}}=r-6$으로 써서 쌍곡선 가지를 틀린 경우",
+ "wrong": "예상 오답 **18** — $r=\\frac92$를 구한 뒤 $4r^2$ 대신 $4r$을 계산한 경우",
  "intro": [
-  "$\\mathrm{PF'}-\\mathrm{PF}=6$ → 쌍곡선, $y$축 접함 → $r=x$.",
-  "$\\mathrm{PF'}^2-\\mathrm{PF}^2=20x$ → $\\mathrm{PF}=\\frac{5x}3-3$."
+  "원의 중심을 $\\mathrm P(x,y)$라 하면 $\\mathrm F$를 지나므로 $\\overline{\\mathrm{PF}}=r$, 원 $C$에 외접하므로 $\\overline{\\mathrm{PF'}}=r+6$입니다. 즉 $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$이라 중심은 쌍곡선 위에 있습니다.",
+  "$y$축에 접하므로 $r=x$이고, $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=20x$에서 $\\overline{\\mathrm{PF}}=\\frac{5x}3-3$입니다. $\\frac{5x}3-3=x$에서 $x=\\frac92$, $y^2=20$으로 존재하므로 $4r^2=81$입니다."
  ],
  "conds": {
   "C1": {
    "label": "원 $C$",
-   "why": "중심 F'$(-5,0)$, 반지름 $6$.",
+   "why": "$\\mathrm F'$ 중심, 반지름 $6$인 원 $C$입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "F를 지나고 $C$에 외접, $y$축에 접하는 원의 반지름 $r$; $4r^2$.",
+   "why": "$\\mathrm F$를 지나고 $C$에 외접하며 $y$축에 접하는 원의 반지름 $r$로 $4r^2$을 구합니다.",
    "uses": [
     1,
     2,
     3,
-    4,
-    5
+    4
    ]
   }
  },
  "concepts": [
   {
-   "h": "쌍곡선 정의",
+   "h": "거리 차 일정",
    "p": [
-    "거리의 차 일정."
+    "$\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$은 쌍곡선의 정의입니다.",
+    "그래서 $\\mathrm P$는 $\\mathrm F$ 쪽 가지 위에 있습니다."
    ]
   },
   {
-   "h": "합차 분해",
+   "h": "제곱의 차",
    "p": [
-    "$a^2-b^2=(a-b)(a+b)$."
+    "$(x+5)^2-(x-5)^2=20x$로 $y$가 소거됩니다.",
+    "합과 차로 각 거리를 구합니다.",
+    "합은 $\\frac{20x}6=\\frac{10x}3$입니다."
+   ]
+  },
+  {
+   "h": "존재 확인",
+   "p": [
+    "$x=\\frac92$에서 $y^2=(x-5)^2$을 빼서 $y^2=20>0$인지 확인합니다."
    ]
   }
  ],
@@ -56,14 +64,7 @@
   },
   {
    "title": "합차",
-   "text": "$$\\overline{{\\mathrm{PF'}}}^{2}-\\overline{{\\mathrm{PF}}}^{2}=(x+5)^{2}-(x-5)^{2}=20 x$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "거리",
-   "text": "이고 $\\overline{{\\mathrm{PF'}}}-\\overline{{\\mathrm{PF}}}=6$ 이므로 $\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}}=\\frac{10 x}{3}$ , $\\overline{{\\mathrm{PF}}}=\\frac{5 x}{3}-3$ 이다.",
+   "text": "$$\\overline{{\\mathrm{PF'}}}^{2}-\\overline{{\\mathrm{PF}}}^{2}=(x+5)^{2}-(x-5)^{2}=20 x$$ 이고 $\\overline{{\\mathrm{PF'}}}-\\overline{{\\mathrm{PF}}}=6$ 이므로 $\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}}=\\frac{10 x}{3}$ , $\\overline{{\\mathrm{PF}}}=\\frac{5 x}{3}-3$ 이다.",
    "uses": [
     "C2"
    ]
@@ -78,17 +79,29 @@
  ],
  "traps": [
   {
-   "h": "존재 확인",
+   "h": "묻는 값",
    "cond": "C2",
    "text": [
-    "$y^2=20>0$."
+    "$4r^2=4\\cdot\\frac{81}4=81$입니다.",
+    "$4r$과 혼동하지 않습니다."
+   ]
+  },
+  {
+   "h": "외접",
+   "cond": "C2",
+   "text": [
+    "외접이면 중심 거리 $=r+6$입니다.",
+    "내접과 혼동하면 부호가 바뀝니다.",
+    "그래서 $\\overline{\\mathrm{PF'}}=\\overline{\\mathrm{PF}}+6$입니다."
    ]
   },
   {
    "h": "$r=x$",
    "cond": "C2",
    "text": [
-    "중심의 $x$좌표."
+    "$y$축에 접하면 중심의 $x$좌표가 반지름입니다.",
+    "$x>0$이어야 합니다.",
+    "$x=\\frac92>0$이라 조건에 맞습니다."
    ]
   }
  ],
@@ -100,7 +113,16 @@
    ],
    "answer": 1024,
    "hint": "$\\mathrm{PF}=\\frac{5x}4-4=x$ → $x=16$, $y^2=135$."
+  },
+  {
+   "h": "변형 2 · 중심",
+   "lead": "중심 좌표를 묻습니다.",
+   "body": [
+    "같은 조건에서 원의 중심의 $y$좌표를 $k$라 할 때, $k^2$의 값을 구하시오."
+   ],
+   "answer": 20,
+   "hint": "$y^2=\\left(\\frac92\\right)^2-\\left(\\frac92-5\\right)^2$."
   }
  ],
- "line": "원의 접촉 → 쌍곡선 정의 → 합차."
+ "line": "외접 + 지남 ⇒ 거리 차 일정 ⇒ 쌍곡선."
 }
