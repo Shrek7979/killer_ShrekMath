@@ -10,7 +10,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — 원 $C$가 반지름 $a$인 원에 항상 내접함을 못 보고 $a$를 구하지 못한 경우",
+ "wrong": "예상 오답 **197** — 접점 $\\mathrm Q$의 방향 단위벡터를 $\\frac{\\overrightarrow{\\mathrm{F'P}}}{10}$ 대신 $\\mathrm P$의 $x$좌표만 $10$으로 나눠 $\\frac{147}{50}$을 얻은 경우",
  "answer": 186,
  "full": true,
  "body": [
@@ -34,7 +34,7 @@
    ],
    "text": "두 초점이 $\\mathrm{F}(5,\\,0)$ , $\\mathrm{F'}(-5,\\,0)$ 인 타원 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ $(a>b>0)$ 위의 점 중 제 $1$ 사분면에 있는 점 $\\mathrm{P}$ 에 대하여 선분 $\\mathrm{PF}$ 를 지름으로 하는 원을 $C$ 라 하자.",
    "label": "원 $C$",
-   "why": "지름 $\\mathrm{PF}$.",
+   "why": "초점반지름 $\\overline{\\mathrm{PF}}$를 지름으로 하는 원 $C$입니다.",
    "uses": [
     2
    ]
@@ -47,7 +47,7 @@
    ],
    "text": "원 $C$ 가 원 $x^{2}+y^{2}=49$ 의 내부에 있으면서 이 원과 한 점 $\\mathrm{Q}$ 에서만 만난다.",
    "label": "내접",
-   "why": "원 $x^2+y^2=49$에 한 점 $\\mathrm{Q}$에서.",
+   "why": "원 $C$가 반지름 $7$인 원에 내접합니다. $a$를 정합니다.",
    "uses": [
     2,
     3
@@ -61,7 +61,7 @@
    ],
    "text": "$\\overline{\\mathrm{PF}}=4$ 일 때, 점 $\\mathrm{Q}$ 의 $x$ 좌표는 $\\frac{q}{p}$ 이다.",
    "label": "$\\overline{\\mathrm{PF}}=4$",
-   "why": "$\\mathrm{Q}$의 $x$좌표 $\\frac qp$.",
+   "why": "$\\overline{\\mathrm{PF}}=4$로 $\\mathrm P$를 정하고 $\\mathrm Q$의 $x$좌표를 분수로 씁니다.",
    "uses": [
     4,
     5
@@ -75,7 +75,7 @@
    ],
    "text": "$p+q$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$p+q$.",
+   "why": "$p+q$를 묻습니다. 기약분수로 정리한 뒤 더합니다.",
    "uses": [
     5
    ]
@@ -88,28 +88,34 @@
    ],
    "text": "(단, $p$ 와 $q$ 는 서로소인 자연수이다.) [4점]",
    "label": "단서",
-   "why": "서로소.",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
     5
    ]
   }
  ],
  "intro": [
-  "$\\mathrm{M}$은 $\\mathrm{PF}$의 중점: $\\overline{\\mathrm{OM}}=\\frac12\\overline{\\mathrm{PF'}}$, $\\mathrm{OM}\\parallel\\mathrm{F'P}$.",
-  "$\\overline{\\mathrm{OM}}+\\frac12\\overline{\\mathrm{PF}}=a$ — 항상 반지름 $a$인 원에 내접."
+  "원 $C$의 중심 $\\mathrm M$은 $\\overline{\\mathrm{PF}}$의 중점이고, $\\mathrm O$는 $\\overline{\\mathrm{FF'}}$의 중점이라 중점연결정리로 $\\overline{\\mathrm{OM}}=\\frac12\\overline{\\mathrm{PF'}}$입니다. 그래서 $\\overline{\\mathrm{OM}}+(\\text{반지름})=\\frac12(\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}})=a$로, 원 $C$는 $\\mathrm P$와 무관하게 반지름 $a$인 원에 내접합니다.",
+  "내접 조건에서 $a=7$이 바로 나오고, 접점 $\\mathrm Q$는 반직선 $\\mathrm{OM}$ 위, 곧 $\\overrightarrow{\\mathrm{F'P}}$ 방향으로 원점에서 $7$만큼 간 점입니다. $\\overline{\\mathrm{PF}}=4$로 $\\mathrm P$의 $x$좌표 $\\frac{21}5$를 구해 방향을 정합니다."
  ],
  "topic": "타원 — 초점반지름을 지름으로 하는 원이 중심이 원점인 원에 내접",
  "concepts": [
   {
    "h": "중점연결정리",
    "p": [
-    "$\\overline{\\mathrm{OM}}=\\frac12\\overline{\\mathrm{PF'}}$."
+    "삼각형 $\\mathrm{PF'F}$에서 두 변의 중점 $\\mathrm O$, $\\mathrm M$을 이은 선분은 $\\overline{\\mathrm{F'P}}$와 평행하고 길이가 절반입니다."
    ]
   },
   {
-   "h": "내접 조건",
+   "h": "항상 내접",
    "p": [
-    "중심 거리 $=$ 반지름의 차."
+    "$\\overline{\\mathrm{OM}}+r=a$는 두 원의 중심 거리 = 반지름의 차입니다. 그래서 원 $x^2+y^2=a^2$에 항상 내접합니다."
+   ]
+  },
+  {
+   "h": "접점의 방향",
+   "p": [
+    "내접하는 두 원의 접점은 두 중심을 잇는 직선 위 바깥쪽입니다. $\\overrightarrow{\\mathrm{OM}}\\parallel\\overrightarrow{\\mathrm{F'P}}$라 그 방향입니다."
    ]
   }
  ],
@@ -167,17 +173,24 @@
  ],
  "traps": [
   {
-   "h": "접점의 방향",
-   "cond": "C2",
+   "h": "단위벡터",
+   "cond": "C3",
    "text": [
-    "$\\vec{\\mathrm{OQ}}\\parallel\\vec{\\mathrm{F'P}}$, 크기 $7$."
+    "$\\overrightarrow{\\mathrm{F'P}}=\\left(\\frac{21}5+5,y\\right)$이고 길이 $10$입니다. $x$성분은 $\\frac{46}5$를 $10$으로 나눕니다."
    ]
   },
   {
-   "h": "$x$좌표",
+   "h": "초점 거리 공식",
    "cond": "C3",
    "text": [
-    "$7\\times\\frac{x_P+5}{10}$."
+    "$b^2=49-25=24$이고 $\\overline{\\mathrm{PF}}=7-\\frac57x$입니다. $4$를 넣으면 $x=\\frac{21}5$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{PF'}}$",
+   "cond": "C3",
+   "text": [
+    "$2a-4=10$입니다. 이 값이 단위벡터의 분모입니다."
    ]
   }
  ],
@@ -189,8 +202,17 @@
    ],
    "answer": 79,
    "hint": "$a=5$, $\\overline{\\mathrm{PF}}=5-\\frac45x=3$ → $x=\\frac52$, $\\overline{\\mathrm{PF'}}=7$. $5\\times\\frac{13/2}7=\\frac{65}{14}$."
+  },
+  {
+   "h": "변형 2 · 원 $C$의 중심",
+   "lead": "중심을 묻습니다.",
+   "body": [
+    "같은 조건에서 원 $C$의 중심의 $x$좌표가 $\\frac qp$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수)"
+   ],
+   "answer": 28,
+   "hint": "$\\frac12\\left(\\frac{21}5+5\\right)=\\frac{23}5$."
   }
  ],
- "line": "초점반지름을 지름으로 한 원은 반지름 $a$의 원에 내접.",
+ "line": "초점반지름을 지름으로 하는 원은 늘 반지름 $a$인 원에 내접.",
  "note": ""
 }
