@@ -1,59 +1,65 @@
 {
- "wrong": "예상 오답 — $\\alpha=\\arcsin s$를 그대로 적분하려다 막힌 경우",
+ "wrong": "예상 오답 **13** — 둘째 적분의 부분적분에서 $\\frac23$을 한 번 빠뜨려 $\\frac23\\int\\sin^3$ 대신 $\\int\\sin^3=\\frac23$으로 계산한 경우",
  "intro": [
-  "$A(s)=2\\cos\\alpha-s(\\pi-2\\alpha)$, $s=\\sin\\alpha$.",
-  "치환 후 부분적분 — $\\pi$ 소거."
+  "수평선 $y=s$ 위쪽 넓이 $A(s)$는 교점 $\\alpha=\\arcsin s$를 써서 $2\\cos\\alpha-s(\\pi-2\\alpha)$로 쓸 수 있습니다. 가중치 $\\frac kn$이 곱해진 평균은 $\\int_0^1sA(s)ds$로 수렴합니다.",
+  "$\\alpha$가 $s$의 역함수 꼴이라 $s=\\sin\\alpha$로 치환하는 것이 자연스럽습니다. 둘째 적분은 $\\frac{\\sin^3\\alpha}3$를 이용한 부분적분으로 $\\pi$가 사라지고, 결과는 유리수 $\\frac29$입니다."
  ],
  "conds": {
   "C1": {
    "label": "넓이",
-   "why": "",
+   "why": "사인 곡선과 수평선 사이의 넓이 $A_k$입니다.",
    "uses": [
     2
    ]
   },
   "C2": {
-   "label": "",
-   "why": "",
+   "label": "단서",
+   "why": "$k=n$이면 넓이가 $0$입니다.",
    "uses": [
     2
    ]
   },
   "C3": {
    "label": "극한",
-   "why": "",
+   "why": "가중치 $\\frac kn$이 붙은 평균의 극한입니다. $\\int_0^1sA(s)ds$.",
    "uses": [
+    2,
     3,
-    4,
-    5
+    4
    ]
   },
   "C4": {
-   "label": "",
-   "why": "",
+   "label": "구하는 값",
+   "why": "$\\frac29$의 $p+q$를 묻습니다.",
    "uses": [
-    6
+    5
    ]
   },
   "C5": {
    "label": "단서",
-   "why": "",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
-    6
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "구분구적",
+   "h": "넓이 함수",
    "p": [
-    "$\\int sA(s)ds$."
+    "$\\int_\\alpha^{\\pi-\\alpha}(\\sin x-s)dx=2\\cos\\alpha-s(\\pi-2\\alpha)$."
    ]
   },
   {
-   "h": "치환과 부분적분",
+   "h": "교점 치환",
    "p": [
-    "교점 각."
+    "$s=\\sin\\alpha$, $ds=\\cos\\alpha\\,d\\alpha$. $\\alpha$를 $s$로 쓰지 않아도 됩니다."
+   ]
+  },
+  {
+   "h": "부분적분",
+   "p": [
+    "$\\int(\\pi-2\\alpha)\\sin^2\\alpha\\cos\\alpha=(\\pi-2\\alpha)\\frac{\\sin^3\\alpha}3+\\frac23\\int\\sin^3\\alpha$."
    ]
   }
  ],
@@ -67,16 +73,10 @@
   },
   {
    "title": "$A(s)$",
-   "text": "$0 \\le s \\le 1$ 에 대하여 곡선 $y=\\sin x$ 와 직선 $y=s$ 의 교점의 $x$ 좌표를 $\\alpha$ , $\\pi-\\alpha \\,\\left(0 \\le \\alpha \\le \\frac{\\pi}{2}\\right)$ 라 하면 둘러싸인 부분의 넓이는 $$A(s)=\\int_{\\alpha}^{\\pi-\\alpha}(\\sin x-s)dx=2 \\cos \\alpha-s(\\pi-2 \\alpha)$$",
+   "text": "$0 \\le s \\le 1$ 에 대하여 곡선 $y=\\sin x$ 와 직선 $y=s$ 의 교점의 $x$ 좌표를 $\\alpha$ , $\\pi-\\alpha \\,\\left(0 \\le \\alpha \\le \\frac{\\pi}{2}\\right)$ 라 하면 둘러싸인 부분의 넓이는 $$A(s)=\\int_{\\alpha}^{\\pi-\\alpha}(\\sin x-s)dx=2 \\cos \\alpha-s(\\pi-2 \\alpha)$$ 이고 $A_{k}=A \\left(\\frac{k}{n}\\right)$ 이므로 구하는 극한값은 $L=\\int_{0}^{1}s A(s)ds$ 이다.",
    "uses": [
     "C1",
-    "C2"
-   ]
-  },
-  {
-   "title": "극한",
-   "text": "이고 $A_{k}=A \\left(\\frac{k}{n}\\right)$ 이므로 구하는 극한값은 $L=\\int_{0}^{1}s A(s)ds$ 이다.",
-   "uses": [
+    "C2",
     "C3"
    ]
   },
@@ -105,17 +105,24 @@
  ],
  "traps": [
   {
-   "h": "$ds=\\cos\\alpha\\,d\\alpha$",
+   "h": "계수",
    "cond": "C3",
    "text": [
-    "가중치."
+    "$\\frac23\\int_0^{\\pi/2}\\sin^3\\alpha\\,d\\alpha=\\frac23\\cdot\\frac23=\\frac49$입니다."
    ]
   },
   {
    "h": "경계항",
    "cond": "C3",
    "text": [
-    "$\\pi-2\\alpha=0$."
+    "$\\alpha=\\frac\\pi2$에서 $\\pi-2\\alpha=0$, $\\alpha=0$에서 $\\sin\\alpha=0$이라 사라집니다."
+   ]
+  },
+  {
+   "h": "첫째 적분",
+   "cond": "C3",
+   "text": [
+    "$\\int2\\sin\\alpha\\cos^2\\alpha=-\\frac23\\cos^3\\alpha$, 값 $\\frac23$입니다."
    ]
   }
  ],
@@ -127,7 +134,16 @@
    ],
    "answer": 25,
    "hint": "$\\int_0^{\\pi/2}\\{2\\cos\\alpha-\\sin\\alpha(\\pi-2\\alpha)\\}\\cos\\alpha\\,d\\alpha=\\frac\\pi4$."
+  },
+  {
+   "h": "변형 2 · 가중치 $1-\\frac kn$",
+   "lead": "가중치를 바꿉니다.",
+   "body": [
+    "같은 $A_k$에 대하여 $\\lim\\frac1n\\sum_{k=1}^n\\left(1-\\frac kn\\right)A_k=a\\pi+b$일 때, $36(a-b)$의 값을 구하시오. (단, $a$, $b$는 유리수)"
+   ],
+   "answer": 17,
+   "hint": "$\\int_0^1A=\\frac\\pi4$, $\\int sA=\\frac29$: $\\frac\\pi4-\\frac29$."
   }
  ],
- "line": "교점의 각을 적분변수로."
+ "line": "교점 $\\alpha$로 치환 — $\\pi$가 사라진다."
 }
