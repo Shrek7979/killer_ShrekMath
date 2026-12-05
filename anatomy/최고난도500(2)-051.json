@@ -1,40 +1,45 @@
 {
- "wrong": "예상 오답 — 두 점을 동시에 움직여 최댓값과 최솟값을 같은 위치에서 찾으려 한 경우",
+ "wrong": "예상 오답 **40** — 최댓값과 최솟값이 모두 $\\mathrm Q=\\mathrm B$에서 생긴다고 보아 $m=0$으로 계산한 경우",
  "intro": [
-  "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PQ}}=|\\vec{\\mathrm{PN}}|^2-\\frac14|\\vec{\\mathrm{AQ}}|^2$ ($\\mathrm{N}$은 $\\mathrm{AQ}$의 중점).",
-  "$\\mathrm{Q}$ 고정 → $\\mathrm{P}$로 최대·최소, 남은 식은 선분 위에서 볼록 → 끝점."
+  "선분 $\\mathrm{AQ}$의 중점 $\\mathrm N$을 쓰면 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PQ}}=|\\overrightarrow{\\mathrm{PN}}|^2-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$입니다. $\\mathrm Q$를 고정하면 원 위의 $\\mathrm P$에 대한 최대·최소는 $\\mathrm N$에서 원까지의 최대·최소 거리로 정해집니다.",
+  "정리하면 최대 $f_1=|\\overrightarrow{\\mathrm{ON}}|^2+4|\\overrightarrow{\\mathrm{ON}}|+4-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$이고, $|\\overrightarrow{\\mathrm{ON}}|^2-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2=\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OQ}}$입니다. 이것이 $\\mathrm Q$에 대해 일차식과 볼록함수의 합이라 끝점만 조사하면 됩니다."
  ],
  "conds": {
   "C1": {
    "label": "두 동점",
-   "why": "원 위의 $\\mathrm{P}$, 선분 $\\mathrm{BC}$ 위의 $\\mathrm{Q}$.",
+   "why": "원 위의 $\\mathrm P$와 선분 위의 $\\mathrm Q$, 두 점이 움직입니다.",
    "uses": [
     2,
-    5
+    4
    ]
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PQ}}$의 $M-m$.",
+   "why": "내적의 최댓값과 최솟값의 차를 묻습니다.",
    "uses": [
     3,
     4,
-    5,
-    6
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "중선 내적",
+   "h": "중점 공식",
    "p": [
-    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PQ}}=\\mathrm{PN}^2-\\frac{\\mathrm{AQ}^2}4$."
+    "$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PQ}}=|\\overrightarrow{\\mathrm{PN}}|^2-|\\overrightarrow{\\mathrm{NA}}|^2$입니다. 두 벡터의 끝점의 중점을 기준으로 합니다."
    ]
   },
   {
-   "h": "볼록함수",
+   "h": "원 위 거리의 최대·최소",
    "p": [
-    "선분 위 최대는 끝점."
+    "원 밖의 점 $\\mathrm N$에서 원까지 거리는 $|\\overrightarrow{\\mathrm{ON}}|\\pm2$입니다. 원 안이면 최소가 $2-|\\overrightarrow{\\mathrm{ON}}|$입니다."
+   ]
+  },
+  {
+   "h": "끝점 조사",
+   "p": [
+    "$\\mathrm Q$가 선분 위를 움직이면 $\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OQ}}$는 일차, $|\\overrightarrow{\\mathrm{ON}}|$은 볼록입니다. 최대는 끝점에서 나옵니다."
    ]
   }
  ],
@@ -56,16 +61,10 @@
   },
   {
    "title": "정리",
-   "text": "한편 $\\left|\\vec{\\mathrm{ON}}\\right|^{2}-\\frac{1}{4}\\left|\\vec{\\mathrm{AQ}}\\right|^{2}=\\left|\\frac{\\vec{\\mathrm{OA}}+\\vec{\\mathrm{OQ}}}{2}\\right|^{2}-\\left|\\frac{\\vec{\\mathrm{OQ}}-\\vec{\\mathrm{OA}}}{2}\\right|^{2}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}$ 이므로, 점 $\\mathrm{Q}$ 를 고정할 때 $$f_{1}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}+4 \\left|\\vec{\\mathrm{ON}}\\right|+4,\\,\\,\\,f_{2}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}-4 \\left|\\vec{\\mathrm{ON}}\\right|+4$$",
+   "text": "한편 $\\left|\\vec{\\mathrm{ON}}\\right|^{2}-\\frac{1}{4}\\left|\\vec{\\mathrm{AQ}}\\right|^{2}=\\left|\\frac{\\vec{\\mathrm{OA}}+\\vec{\\mathrm{OQ}}}{2}\\right|^{2}-\\left|\\frac{\\vec{\\mathrm{OQ}}-\\vec{\\mathrm{OA}}}{2}\\right|^{2}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}$ 이므로, 점 $\\mathrm{Q}$ 를 고정할 때 $$f_{1}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}+4 \\left|\\vec{\\mathrm{ON}}\\right|+4,\\,\\,\\,f_{2}=\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}-4 \\left|\\vec{\\mathrm{ON}}\\right|+4$$ 이다. 점 $\\mathrm{Q}$ 가 선분 위를 움직일 때 $\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}$ 는 일차식이고 $\\left|\\vec{\\mathrm{ON}}\\right|$ (점 $\\mathrm{N}$ 은 선분 위를 움직임)은 아래로 볼록하므로 $f_{1}$ 의 최댓값과 $f_{2}$ 의 최솟값은 모두 선분의 양 끝점에서 생긴다. 이것이 핵심 관문이다.",
    "uses": [
+    "C1",
     "C2"
-   ]
-  },
-  {
-   "title": "끝점",
-   "text": "이다. 점 $\\mathrm{Q}$ 가 선분 위를 움직일 때 $\\vec{\\mathrm{OA}}\\cdot \\vec{\\mathrm{OQ}}$ 는 일차식이고 $\\left|\\vec{\\mathrm{ON}}\\right|$ (점 $\\mathrm{N}$ 은 선분 위를 움직임)은 아래로 볼록하므로 $f_{1}$ 의 최댓값과 $f_{2}$ 의 최솟값은 모두 선분의 양 끝점에서 생긴다. 이것이 핵심 관문이다.",
-   "uses": [
-    "C1"
    ]
   },
   {
@@ -85,17 +84,24 @@
  ],
  "traps": [
   {
-   "h": "$|\\vec{\\mathrm{PN}}|$ 최소",
+   "h": "최솟값의 위치",
    "cond": "C2",
    "text": [
-    "$||\\vec{\\mathrm{ON}}|-2|$ — 제곱하면 부호 무관."
+    "$\\mathrm Q=\\mathrm C$에서 $\\mathrm N(1,0)$이 원 안이라 최소 $(2-1)^2-9=-8$입니다. $\\mathrm B$만 보면 $0$입니다."
    ]
   },
   {
-   "h": "볼록성",
+   "h": "$\\mathrm N$의 이동",
    "cond": "C1",
    "text": [
-    "$|\\vec{\\mathrm{ON}}|$은 아래로 볼록."
+    "$\\mathrm N$은 $\\mathrm Q$의 절반만큼 움직여 선분 위를 갑니다. 그래서 $|\\overrightarrow{\\mathrm{ON}}|$이 볼록입니다."
+   ]
+  },
+  {
+   "h": "$\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$",
+   "cond": "C2",
+   "text": [
+    "$\\mathrm Q=\\mathrm B$이면 $|\\overrightarrow{\\mathrm{AB}}|^2=36$이라 $9$를 뺍니다. 이 항도 $\\mathrm Q$에 따라 변합니다."
    ]
   }
  ],
@@ -107,7 +113,16 @@
    ],
    "answer": 56,
    "hint": "$\\mathrm{Q}=\\mathrm{B}$: $\\mathrm{N}(0,3)$, $f_1=0$, $f_2=-24$. $\\mathrm{Q}=\\mathrm{C}$: $\\mathrm{N}(3,4)$, $f_1=32$, $f_2=-8$."
+  },
+  {
+   "h": "변형 2 · 합",
+   "lead": "차 대신 합을 묻습니다.",
+   "body": [
+    "같은 조건에서 $M+m$의 값을 구하시오."
+   ],
+   "answer": 32,
+   "hint": "$40+(-8)$."
   }
  ],
- "line": "내적은 중점까지의 거리로, 선분은 끝점으로."
+ "line": "내적은 중점까지 거리로 — 남은 식은 끝점에서."
 }

@@ -1,0 +1,331 @@
+[
+{
+"n": 1253,
+"wrong": "예상 오답 **40** — 최댓값과 최솟값이 모두 $\\mathrm Q=\\mathrm B$에서 생긴다고 보아 $m=0$으로 계산한 경우",
+"intro": [
+"선분 $\\mathrm{AQ}$의 중점 $\\mathrm N$을 쓰면 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PQ}}=|\\overrightarrow{\\mathrm{PN}}|^2-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$입니다. $\\mathrm Q$를 고정하면 원 위의 $\\mathrm P$에 대한 최대·최소는 $\\mathrm N$에서 원까지의 최대·최소 거리로 정해집니다.",
+"정리하면 최대 $f_1=|\\overrightarrow{\\mathrm{ON}}|^2+4|\\overrightarrow{\\mathrm{ON}}|+4-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$이고, $|\\overrightarrow{\\mathrm{ON}}|^2-\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2=\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OQ}}$입니다. 이것이 $\\mathrm Q$에 대해 일차식과 볼록함수의 합이라 끝점만 조사하면 됩니다."
+],
+"why": {
+"C1": "원 위의 $\\mathrm P$와 선분 위의 $\\mathrm Q$, 두 점이 움직입니다.",
+"C2": "내적의 최댓값과 최솟값의 차를 묻습니다."
+},
+"concepts": [
+[
+"중점 공식",
+[
+"$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PQ}}=|\\overrightarrow{\\mathrm{PN}}|^2-|\\overrightarrow{\\mathrm{NA}}|^2$입니다. 두 벡터의 끝점의 중점을 기준으로 합니다."
+]
+],
+[
+"원 위 거리의 최대·최소",
+[
+"원 밖의 점 $\\mathrm N$에서 원까지 거리는 $|\\overrightarrow{\\mathrm{ON}}|\\pm2$입니다. 원 안이면 최소가 $2-|\\overrightarrow{\\mathrm{ON}}|$입니다."
+]
+],
+[
+"끝점 조사",
+[
+"$\\mathrm Q$가 선분 위를 움직이면 $\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OQ}}$는 일차, $|\\overrightarrow{\\mathrm{ON}}|$은 볼록입니다. 최대는 끝점에서 나옵니다."
+]
+]
+],
+"traps": [
+[
+"최솟값의 위치",
+"C2",
+[
+"$\\mathrm Q=\\mathrm C$에서 $\\mathrm N(1,0)$이 원 안이라 최소 $(2-1)^2-9=-8$입니다. $\\mathrm B$만 보면 $0$입니다."
+]
+],
+[
+"$\\mathrm N$의 이동",
+"C1",
+[
+"$\\mathrm N$은 $\\mathrm Q$의 절반만큼 움직여 선분 위를 갑니다. 그래서 $|\\overrightarrow{\\mathrm{ON}}|$이 볼록입니다."
+]
+],
+[
+"$\\frac14|\\overrightarrow{\\mathrm{AQ}}|^2$",
+"C2",
+[
+"$\\mathrm Q=\\mathrm B$이면 $|\\overrightarrow{\\mathrm{AB}}|^2=36$이라 $9$를 뺍니다. 이 항도 $\\mathrm Q$에 따라 변합니다."
+]
+]
+],
+"v2": [
+"변형 2 · 합",
+"차 대신 합을 묻습니다.",
+"같은 조건에서 $M+m$의 값을 구하시오.",
+32,
+"$40+(-8)$."
+],
+"line": "내적은 중점까지 거리로 — 남은 식은 끝점에서."
+},
+{
+"n": 1254,
+"wrong": "예상 오답 **432** — 넓이 제곱을 $|\\vec a|^2|\\vec b|^2$으로 써서 $(\\vec a\\cdot\\vec b)^2$을 빼지 않은 경우",
+"intro": [
+"대각선 교점 $\\mathrm M$은 두 대각선의 중점이라 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PC}}=|\\overrightarrow{\\mathrm{PM}}|^2-\\frac14\\overline{\\mathrm{AC}}^2$, $\\overrightarrow{\\mathrm{PB}}\\cdot\\overrightarrow{\\mathrm{PD}}=|\\overrightarrow{\\mathrm{PM}}|^2-\\frac14\\overline{\\mathrm{BD}}^2$입니다. 네 벡터의 합은 $4\\overrightarrow{\\mathrm{PM}}$이라 (나)에서 $|\\overrightarrow{\\mathrm{PM}}|=2$입니다.",
+"그래서 두 대각선의 길이 제곱 $44$, $52$가 정해지고, $\\vec a=\\overrightarrow{\\mathrm{AB}}$, $\\vec b=\\overrightarrow{\\mathrm{AD}}$로 더하고 빼면 $|\\vec a|^2+|\\vec b|^2=48$, $\\vec a\\cdot\\vec b=-2$입니다. 넓이 제곱은 $|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2$입니다."
+],
+"why": {
+"C1": "한 변 $2\\sqrt3$인 평행사변형과 점 $\\mathrm P$입니다.",
+"C2": "두 대각선 끝을 향하는 내적입니다.",
+"C3": "네 벡터의 합의 크기입니다. $\\overline{\\mathrm{PM}}$을 정합니다.",
+"C4": "넓이의 제곱을 묻습니다. 넓이에 근호가 있습니다."
+},
+"concepts": [
+[
+"대각선 중점",
+[
+"평행사변형의 대각선은 서로를 이등분합니다. 그래서 두 내적이 같은 $\\mathrm M$을 기준으로 정리됩니다."
+]
+],
+[
+"네 벡터의 합",
+[
+"$\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PC}}=2\\overrightarrow{\\mathrm{PM}}$, $\\overrightarrow{\\mathrm{PB}}+\\overrightarrow{\\mathrm{PD}}=2\\overrightarrow{\\mathrm{PM}}$입니다."
+]
+],
+[
+"넓이 공식",
+[
+"평행사변형 넓이 $=|\\vec a||\\vec b|\\sin\\theta$이고 제곱하면 $|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2$입니다."
+]
+]
+],
+"traps": [
+[
+"내적 항",
+"C4",
+[
+"$\\sin^2\\theta=1-\\cos^2\\theta$라 $(\\vec a\\cdot\\vec b)^2$을 빼야 합니다. 빠뜨리면 직사각형으로 본 것입니다."
+]
+],
+[
+"$|\\vec b|^2$",
+"C1",
+[
+"$|\\vec a|^2=12$이고 합 $48$에서 $|\\vec b|^2=36$입니다."
+]
+],
+[
+"$\\vec a\\cdot\\vec b$",
+"C2",
+[
+"$\\overline{\\mathrm{AC}}^2-\\overline{\\mathrm{BD}}^2=4\\vec a\\cdot\\vec b=-8$입니다. 그래서 $-2$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 다른 변",
+"변의 길이를 묻습니다.",
+"같은 조건에서 $\\overline{\\mathrm{AD}}$의 길이를 구하시오.",
+6,
+"$|\\vec b|^2=48-12=36$."
+],
+"line": "평행사변형의 두 내적은 대각선 교점 기준 — 차가 일정."
+},
+{
+"n": 1255,
+"wrong": "예상 오답 **40** — $d<r<3$에서 원이 두 빗변과 각각 두 점에서 만나 $6$개가 되는 것을 놓치고 $4$개로 센 경우",
+"intro": [
+"$\\overline{\\mathrm{AB}}$의 중점 $\\mathrm N$에 대해 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PN}}^2-9$이므로 $f(k)$는 삼각형 둘레 위에서 $\\mathrm N$까지 거리가 $r=\\sqrt{k+9}$인 점의 개수, 곧 원과 둘레의 교점 수입니다.",
+"높이 $h$가 $3$ 이하이면 $f=4$인 $k$가 무수히 많거나 조건에 맞지 않으므로 $h>3$이고, $\\mathrm N$에서 빗변까지 거리 $d$와 $3$에서 $f=4$입니다. 두 $k$의 합 조건에서 $h=4$를 정한 뒤 정수 $k$마다 개수를 셉니다."
+],
+"why": {
+"C1": "밑변 $6$인 이등변삼각형입니다.",
+"C2": "둘레 위에서 내적이 $k$인 점의 개수 $f(k)$입니다.",
+"C3": "$f=4$인 $k$가 둘이고 합이 주어집니다. 높이를 정합니다.",
+"C4": "$k=-9$부터 $20$까지 $f(k)$의 합을 묻습니다."
+},
+"concepts": [
+[
+"거리로 바꾸기",
+[
+"$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PN}}^2-\\frac14\\overline{\\mathrm{AB}}^2$입니다. 개수 문제가 원과 다각형의 교점 문제가 됩니다."
+]
+],
+[
+"반지름별 교점",
+[
+"$r$이 $0$에서 커지며 밑변, 빗변에 차례로 닿습니다. $d$는 $\\mathrm N$에서 빗변까지 거리 $\\frac{3h}{\\sqrt{9+h^2}}$입니다."
+]
+],
+[
+"$h$ 결정",
+[
+"$f=4$인 $k$는 $d^2-9$와 $0$입니다. 합 $d^2-9=-\\frac{81}{25}$에서 $d^2=\\frac{144}{25}$, $h=4$입니다."
+]
+]
+],
+"traps": [
+[
+"$6$개 구간",
+"C4",
+[
+"$d<r<3$이면 밑변에 $2$개, 두 빗변에 $2$개씩 $6$개입니다. 이 구간은 $k=-3,-2,-1$입니다."
+]
+],
+[
+"$r=3$",
+"C4",
+[
+"$r=3$이면 $\\mathrm A$, $\\mathrm B$와 빗변 위 두 점으로 $4$개입니다. 꼭짓점을 두 번 세지 않습니다."
+]
+],
+[
+"$h$의 경우",
+"C3",
+[
+"$h<3$이면 $f=4$인 $k$가 무수히 많고, $h=3$이면 $f=4$인 $k$가 없습니다. 그래서 $h>3$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 부분합",
+"범위를 줄입니다.",
+"같은 $f(k)$에 대하여 $\\sum_{k=-9}^{0}f(k)$의 값을 구하시오.",
+33,
+"$1+2\\cdot5+6\\cdot3+4$."
+],
+"line": "내적은 중점까지 거리 — 개수 함수는 원과 둘레의 교점."
+},
+{
+"n": 1256,
+"wrong": "예상 오답 **256** — 뺄 부분을 정사각형 $16$으로만 보고 두 활꼴을 빠뜨려 넓이 $16$을 얻은 경우",
+"intro": [
+"$\\overrightarrow{\\mathrm{OQ}}=\\frac{32}{|\\overrightarrow{\\mathrm{OP}}|^2}\\overrightarrow{\\mathrm{OP}}$는 방향이 같고 크기의 곱이 $32$인 관계(원에 대한 반전)입니다. 직선 $x+y=8$ 위의 $\\mathrm P$에 대해 $\\mathrm Q$는 원 $(x-2)^2+(y-2)^2=8$ 위에 놓입니다.",
+"$|\\overrightarrow{\\mathrm{OP}}|\\ge4\\sqrt2$이라 $\\mathrm Q$가 늘 $\\mathrm P$보다 원점에 가깝고, 선분 $\\mathrm{PQ}$는 반원과 선분 $\\mathrm{AB}$ 사이를 휩씁니다. 삼각형 $\\mathrm{OAB}$에서 원점 쪽 부분(정사각형 + 활꼴 두 개)을 빼서 넓이를 구합니다."
+],
+"why": {
+"C1": "선분 $\\mathrm{AB}$ 위를 움직이는 점입니다.",
+"C2": "크기의 역수배로 정의된 점 $\\mathrm Q$입니다.",
+"C3": "$\\mathrm Q$를 정의하는 연결 문장입니다.",
+"C4": "선분 $\\mathrm{PQ}$가 지나간 부분의 넓이입니다.",
+"C5": "$a^2+b^2$을 묻습니다.",
+"C6": "$\\mathrm O$가 원점이고 $a$, $b$가 유리수라는 단서입니다."
+},
+"concepts": [
+[
+"크기의 곱 일정",
+[
+"$|\\overrightarrow{\\mathrm{OP}}||\\overrightarrow{\\mathrm{OQ}}|=32$이고 방향이 같습니다. 그래서 역관계 $\\overrightarrow{\\mathrm{OP}}=\\frac{32}{|\\overrightarrow{\\mathrm{OQ}}|^2}\\overrightarrow{\\mathrm{OQ}}$도 성립합니다."
+]
+],
+[
+"직선 → 원",
+[
+"$x_1+y_1=8$에 $\\mathrm P$를 $\\mathrm Q$로 나타내 넣으면 $\\frac{32(x+y)}{x^2+y^2}=8$입니다. 원점을 지나는 원입니다."
+]
+],
+[
+"뺄 부분",
+[
+"원점, $(4,0)$, 호, $(0,4)$로 둘러싸인 부분은 정사각형 $16$과 중심각 $\\frac\\pi2$인 활꼴 둘입니다. 활꼴 하나는 $\\frac12\\cdot8\\left(\\frac\\pi2-1\\right)=2\\pi-4$입니다."
+]
+]
+],
+"traps": [
+[
+"활꼴",
+"C4",
+[
+"호는 정사각형 밖으로 볼록하게 나와 있습니다. 활꼴 두 개를 더해 뺄 부분이 $16+(4\\pi-8)=8+4\\pi$입니다."
+]
+],
+[
+"$\\mathrm Q$의 범위",
+"C4",
+[
+"$\\mathrm P$가 $\\mathrm A$에서 $\\mathrm B$로 가면 $\\mathrm Q$는 $(4,0)$에서 $(0,4)$로 반원을 그립니다. 원 전체가 아닙니다."
+]
+],
+[
+"위치 관계",
+"C4",
+[
+"$|\\overrightarrow{\\mathrm{OQ}}|\\le|\\overrightarrow{\\mathrm{OP}}|$라 선분 $\\mathrm{PQ}$는 반원 바깥, 선분 안쪽에 있습니다."
+]
+]
+],
+"v2": [
+"변형 2 · $\\mathrm Q$의 자취 길이",
+"곡선의 길이를 묻습니다.",
+"같은 조건에서 점 $\\mathrm Q$가 그리는 곡선의 길이를 $l$이라 할 때, $\\left(\\frac l\\pi\\right)^2$의 값을 구하시오.",
+8,
+"반지름 $2\\sqrt2$인 반원: $l=2\\sqrt2\\pi$."
+],
+"line": "크기의 곱이 일정한 위치벡터 — 직선이 원으로."
+},
+{
+"n": 1257,
+"wrong": "예상 오답 **25** — 내적이 $0$인 경계(원 둘레)를 제외해 $\\vec{\\mathrm{XP}}\\cdot\\vec{\\mathrm{XQ}}<0$인 격자점만 센 경우",
+"intro": [
+"$\\mathrm X$를 고정하면 $\\overrightarrow{\\mathrm{XP}}\\cdot\\overrightarrow{\\mathrm{XQ}}$는 $\\mathrm P$에 대해서도 $\\mathrm Q$에 대해서도 일차식입니다. 선분 위의 점은 끝점의 내분점이므로, '모든 $\\mathrm P$, $\\mathrm Q$'는 끝점 네 쌍에서 성립하는 것과 같습니다.",
+"$\\overrightarrow{\\mathrm{XP}}\\cdot\\overrightarrow{\\mathrm{XQ}}\\le0$은 $\\mathrm X$가 $\\overline{\\mathrm{PQ}}$를 지름으로 하는 원의 내부 또는 둘레에 있다는 뜻입니다. 네 원의 공통부분에 있는 격자점을 $x$좌표별로 셉니다."
+],
+"why": {
+"C1": "네 점으로 두 선분 $\\mathrm{OA}$, $\\mathrm{BC}$를 만듭니다.",
+"C2": "조건을 소개하는 연결 문장입니다.",
+"C3": "두 선분 위 모든 점에 대한 내적 부등식입니다.",
+"C4": "조건을 만족하는 격자점의 개수를 묻습니다."
+},
+"concepts": [
+[
+"일차식과 끝점",
+[
+"일차식은 구간 끝에서 최대입니다. 두 변수 모두 일차라 네 끝점 조합만 확인하면 됩니다."
+]
+],
+[
+"지름 원",
+[
+"$\\overrightarrow{\\mathrm{XP}}\\cdot\\overrightarrow{\\mathrm{XQ}}\\le0$은 $\\angle\\mathrm{PXQ}\\ge90^\\circ$입니다. 지름 원의 안쪽입니다."
+]
+],
+[
+"열별 세기",
+[
+"각 $x$에서 네 원이 허용하는 $|y-4|$의 범위 중 가장 좁은 것을 택합니다. $x=3\\sim8$에서 $3,5,7,9,7,1$개입니다."
+]
+]
+],
+"traps": [
+[
+"경계 포함",
+"C3",
+[
+"조건이 $\\le0$이라 원 둘레의 점도 포함합니다. 엄격한 부등호로 세면 $25$개입니다.",
+"둘레의 격자점이 $7$개입니다."
+]
+],
+[
+"'모든'",
+"C3",
+[
+"한 쌍에서만 성립하면 원 하나의 조건입니다. 네 원 모두 만족해야 합니다.",
+"그래서 공통부분을 구합니다."
+]
+],
+[
+"가장 좁은 원",
+"C4",
+[
+"$x\\le5$에서는 넷째 원, $x=6$에서는 여러 원이 함께 제한합니다. 열마다 다시 확인합니다.",
+"그래서 합은 $32$입니다.",
+"$x\\le2$이나 $x\\ge9$에서는 점이 없습니다."
+]
+]
+],
+"v2": [
+"변형 2 · 한 열",
+"한 직선 위만 셉니다.",
+"같은 조건을 만족시키는 점 $\\mathrm X$ 중 직선 $x=6$ 위에 있고 $y$좌표가 정수인 점의 개수를 구하시오.",
+9,
+"$x=6$ 열의 $9$개."
+],
+"line": "'모든 점' 조건은 끝점 쌍으로 — 지름 원들의 공통부분."
+}
+]

@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 내적 조건을 현의 길이와 중점의 자취로 바꾸지 못한 경우",
+ "wrong": "예상 오답 **410** — $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-9$에서 $9$를 빼지 않고 $361+49$를 답한 경우",
  "intro": [
-  "$\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OB}}=7$ → $\\overline{\\mathrm{AB}}=6$, 중점 $\\mathrm{M}$은 반지름 $4$인 원 위.",
-  "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-9$ — 두 원 사이의 거리."
+  "$\\overline{\\mathrm{AB}}$의 중점 $\\mathrm M$으로 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-\\frac14\\overline{\\mathrm{AB}}^2$입니다. 조건 $\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OB}}=7$은 $\\overline{\\mathrm{AB}}^2=36$, $|\\overrightarrow{\\mathrm{OM}}|^2=16$으로, '길이 $6$인 현'이라는 뜻입니다.",
+  "그래서 $\\mathrm M$은 반지름 $4$인 원 위를, $\\mathrm P$는 중심 $(12,5)$ 반지름 $2$인 원 위를 움직입니다. 두 원 위의 점 사이 거리는 중심 거리 $13$에 반지름을 더하고 빼서 $7$에서 $19$ 사이입니다."
  ],
  "conds": {
   "C1": {
    "label": "세 점",
-   "why": "$\\mathrm{A},\\mathrm{B}$는 반지름 $5$인 원 위, $\\mathrm{P}$는 다른 원 위.",
+   "why": "한 원 위의 두 점과 다른 원 위의 점입니다.",
    "uses": [
     2,
     3
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "최댓값과 최솟값의 합.",
+   "why": "내적의 최댓값과 최솟값의 합을 묻습니다.",
    "uses": [
     4,
     5
@@ -23,7 +23,7 @@
   },
   "C3": {
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
     3
    ]
@@ -31,15 +31,21 @@
  },
  "concepts": [
   {
-   "h": "중선 내적",
+   "h": "중점 공식",
    "p": [
-    "$\\mathrm{PM}^2-\\frac{\\mathrm{AB}^2}4$."
+    "$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-\\overline{\\mathrm{MA}}^2$입니다."
    ]
   },
   {
-   "h": "두 원 위 점 사이 거리",
+   "h": "현의 길이",
    "p": [
-    "중심 거리 $\\pm$ 반지름의 합."
+    "$\\overline{\\mathrm{AB}}^2=50-2\\cdot7$, $|\\overrightarrow{\\mathrm{OA}}+\\overrightarrow{\\mathrm{OB}}|^2=50+14$입니다. 중점은 원점에서 $4$ 거리입니다."
+   ]
+  },
+  {
+   "h": "두 원 사이 거리",
+   "p": [
+    "중심 거리 $13$이 반지름의 합 $6$보다 커서 두 원이 떨어져 있습니다. 최소 $13-6$, 최대 $13+6$입니다."
    ]
   }
  ],
@@ -90,17 +96,24 @@
  ],
  "traps": [
   {
-   "h": "$|\\vec{\\mathrm{OM}}|$",
-   "cond": "C1",
+   "h": "$-9$",
+   "cond": "C2",
    "text": [
-    "$\\frac14|\\vec{\\mathrm{OA}}+\\vec{\\mathrm{OB}}|^2=16$."
+    "$\\frac14\\overline{\\mathrm{AB}}^2=9$를 빼야 내적입니다. 빼지 않으면 거리 제곱의 합입니다."
    ]
   },
   {
-   "h": "두 원은 떨어져 있다",
+   "h": "중점의 자취",
+   "cond": "C1",
+   "text": [
+    "$\\mathrm A$, $\\mathrm B$가 바뀌어도 현의 길이가 $6$이라 중점은 늘 원점에서 $4$입니다. 그래서 원을 그립니다."
+   ]
+  },
+  {
+   "h": "독립성",
    "cond": "C2",
    "text": [
-    "$13>4+2$."
+    "$\\mathrm M$과 $\\mathrm P$는 서로 독립으로 움직여 두 원 위의 임의의 쌍이 가능합니다. 그래서 극값이 실제로 얻어집니다."
    ]
   }
  ],
@@ -112,7 +125,16 @@
    ],
    "answer": 200,
    "hint": "$\\overline{\\mathrm{AB}}^2=64$, $|\\vec{\\mathrm{OM}}|=3$. $\\overline{\\mathrm{PM}}\\in[6,14]$ → $180+20$."
+  },
+  {
+   "h": "변형 2 · 최솟값",
+   "lead": "한 값을 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}$의 최솟값을 구하시오."
+   ],
+   "answer": 40,
+   "hint": "$7^2-9$."
   }
  ],
- "line": "내적 조건은 현의 길이 — 중점은 원을 그린다."
+ "line": "내적 조건은 현의 길이 — 중점의 자취는 원."
 }

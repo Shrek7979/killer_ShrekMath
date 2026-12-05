@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 우변 $\\vec{\\mathrm{AB}}$를 놓치고 $\\vec{\\mathrm{AP}}=\\frac{2\\vec b+3\\vec c}6$으로 둔 경우",
+ "wrong": "예상 오답 **66** — $\\overline{\\mathrm{AP}}:\\overline{\\mathrm{PD}}=2:1$에서 삼각형 $\\mathrm{PBC}$를 $\\triangle\\mathrm{ABC}$의 $\\frac23$로 잡아 $S^2=60$으로 계산한 경우",
  "intro": [
-  "시점을 $\\mathrm{A}$로 통일: $\\vec{\\mathrm{AP}}=\\frac{\\vec b+3\\vec c}6$.",
-  "수직 조건 → $\\vec b\\cdot\\vec c=6$, 내분 구조 → 넓이 $\\frac13$."
+  "$\\vec b=\\overrightarrow{\\mathrm{AB}}$, $\\vec c=\\overrightarrow{\\mathrm{AC}}$로 (가)를 정리하면 우변의 $\\vec b$까지 옮겨 $\\overrightarrow{\\mathrm{AP}}=\\frac{\\vec b+3\\vec c}6$입니다. (나)의 수직 조건에 넣으면 $\\vec b\\cdot\\vec c=6$으로 사잇각이 정해집니다.",
+  "$\\overrightarrow{\\mathrm{AP}}=\\frac23\\cdot\\frac{\\vec b+3\\vec c}4$라 직선 $\\mathrm{AP}$는 $\\mathrm{BC}$를 $3:1$로 내분하는 점 $\\mathrm D$를 지나고 $\\overline{\\mathrm{AP}}:\\overline{\\mathrm{PD}}=2:1$입니다. 그래서 $\\triangle\\mathrm{PBC}$는 $\\triangle\\mathrm{ABC}$의 $\\frac13$입니다."
  ],
  "conds": {
   "C1": {
    "label": "삼각형",
-   "why": "$\\overline{\\mathrm{AB}}=6$, $\\overline{\\mathrm{AC}}=4$.",
+   "why": "두 변의 길이가 주어진 삼각형과 점 $\\mathrm P$입니다.",
    "uses": [
     3,
     4
@@ -15,21 +15,21 @@
   },
   "C2": {
    "label": "(가)",
-   "why": "벡터 등식.",
+   "why": "우변에 벡터가 있는 위치벡터 등식입니다.",
    "uses": [
     2
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "$\\mathrm{AP}\\perp\\mathrm{BC}$.",
+   "why": "$\\mathrm{AP}\\perp\\mathrm{BC}$입니다. 사잇각을 정합니다.",
    "uses": [
     3
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$|\\vec{\\mathrm{AP}}|^2+S^2$.",
+   "why": "$|\\overrightarrow{\\mathrm{AP}}|^2+S^2$을 묻습니다.",
    "uses": [
     4,
     5
@@ -40,13 +40,19 @@
   {
    "h": "시점 통일",
    "p": [
-    "$\\vec{\\mathrm{PB}}=\\vec b-\\vec{\\mathrm{AP}}$."
+    "모든 벡터를 $\\mathrm A$ 기준으로 바꾸면 $-\\overrightarrow{\\mathrm{AP}}+2(\\vec b-\\overrightarrow{\\mathrm{AP}})+3(\\vec c-\\overrightarrow{\\mathrm{AP}})=\\vec b$입니다."
    ]
   },
   {
-   "h": "넓이",
+   "h": "수직과 내적",
    "p": [
-    "$\\frac12\\sqrt{|\\vec b|^2|\\vec c|^2-(\\vec b\\cdot\\vec c)^2}$."
+    "$(\\vec b+3\\vec c)\\cdot(\\vec c-\\vec b)=0$을 전개하면 $\\vec b\\cdot\\vec c$만 미지수입니다."
+   ]
+  },
+  {
+   "h": "넓이비",
+   "p": [
+    "$\\mathrm P$가 $\\overline{\\mathrm{AD}}$를 $2:1$로 나누면 $\\mathrm{BC}$까지 높이가 $\\frac13$입니다. 그래서 넓이도 $\\frac13$입니다."
    ]
   }
  ],
@@ -97,17 +103,24 @@
  ],
  "traps": [
   {
-   "h": "우변",
-   "cond": "C2",
+   "h": "넓이 비율",
+   "cond": "C4",
    "text": [
-    "$\\vec{\\mathrm{AB}}=\\vec b$가 우변에 남는다."
+    "$\\overline{\\mathrm{PD}}$가 $\\overline{\\mathrm{AD}}$의 $\\frac13$이라 높이도 $\\frac13$입니다. $\\frac23$은 $\\overline{\\mathrm{AP}}$ 쪽입니다."
    ]
   },
   {
-   "h": "비율",
+   "h": "우변 처리",
+   "cond": "C2",
+   "text": [
+    "우변의 $\\vec b$를 빠뜨리면 $\\overrightarrow{\\mathrm{AP}}=\\frac{2\\vec b+3\\vec c}6$이 되어 전혀 다른 점입니다."
+   ]
+  },
+  {
+   "h": "$\\sin A$",
    "cond": "C4",
    "text": [
-    "$\\overline{\\mathrm{AP}}:\\overline{\\mathrm{PD}}=2:1$ → $\\frac13$."
+    "$\\cos A=\\frac6{24}=\\frac14$라 $\\sin A=\\frac{\\sqrt{15}}4$입니다. $\\triangle\\mathrm{ABC}=3\\sqrt{15}$입니다."
    ]
   }
  ],
@@ -119,7 +132,16 @@
    ],
    "answer": 65,
    "hint": "$108-64-2\\vec b\\cdot\\vec c=0$ → $22$. $|\\vec{\\mathrm{AP}}|^2=\\frac{520}{36}$, $S^2=\\frac{455}9$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{BC}}$",
+   "lead": "셋째 변을 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{BC}}^2$의 값을 구하시오."
+   ],
+   "answer": 40,
+   "hint": "$36+16-2\\cdot6$."
   }
  ],
- "line": "시점을 하나로 — 우변의 벡터도 같이."
+ "line": "우변까지 시점을 맞춰 정리 — 수직 조건이 사잇각을 정한다."
 }
