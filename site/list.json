@@ -15673,7 +15673,7 @@
   "rate": "",
   "full": true,
   "nconds": 2,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
@@ -15733,7 +15733,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 11,
+  "nsteps": 8,
   "art": "",
   "snip": [
    {
@@ -15753,7 +15753,7 @@
   "rate": "",
   "full": true,
   "nconds": 5,
-  "nsteps": 9,
+  "nsteps": 7,
   "art": "",
   "snip": [
    {
@@ -15813,7 +15813,7 @@
   "rate": "",
   "full": true,
   "nconds": 1,
-  "nsteps": 10,
+  "nsteps": 7,
   "art": "",
   "snip": [
    {
@@ -15833,7 +15833,7 @@
   "rate": "",
   "full": true,
   "nconds": 1,
-  "nsteps": 15,
+  "nsteps": 11,
   "art": "",
   "snip": [
    {
