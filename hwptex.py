@@ -9,6 +9,8 @@ root {3} of {x}, rarrow, ` 공백 …)으로 작성되어 있다. 웹에서 KaTe
 """
 import re
 
+SPACED = False   # True: 논술 원문처럼 붙여 쓴 첨자·분모가 다음 공백까지 이어진다고 본다 (build.essay_items에서만 켬)
+
 WORDS = {
     'pi': r'\pi', 'alpha': r'\alpha', 'beta': r'\beta', 'gamma': r'\gamma', 'theta': r'\theta',
     'lambda': r'\lambda', 'mu': r'\mu', 'omega': r'\omega', 'phi': r'\phi', 'delta': r'\delta',
@@ -32,7 +34,7 @@ WORDS = {
     'rarrow': r'\rightarrow', 'larrow': r'\leftarrow', 'rightarrow': r'\rightarrow', 'leftarrow': r'\leftarrow',
     'lrarrow': r'\leftrightarrow', 'uparrow': r'\uparrow', 'downarrow': r'\downarrow',
     'circ': r'\circ', 'ast': r'\ast', 'star': r'\star', 'oplus': r'\oplus', 'otimes': r'\otimes',
-    'binom': r'\binom', 'choose': r'\binom', 'vert': r'\vert',
+    'binom': r'\binom', 'choose': r'\binom', 'vert': r'\vert', 'bullet': r'\cdot', 'arrow': r'\rightarrow', 'nearrow': r'\nearrow', 'searrow': r'\searrow', 'nwarrow': r'\nwarrow', 'swarrow': r'\swarrow',
     'varepsilon': r'\varepsilon', 'varphi': r'\varphi', 'eta': r'\eta', 'psi': r'\psi', 'kappa': r'\kappa',
     'zeta': r'\zeta', 'chi': r'\chi', 'omicron': r'o', 'mapsto': r'\mapsto',
 }
@@ -48,7 +50,13 @@ TOK = re.compile(r"""
 
 def _pre(s):
     s = s.replace('`', ' ')                       # 한글 수식의 작은 공백
-    s = re.sub(r'([_^])\s*((?:[A-Za-z]=)?-?\d{2,}|[A-Za-z]=-?\d+|-\d+)(?=[\s$#&)}^_\\{]|$)', r'\1{\2}', s)   # sum_n=1 ^126, x_46, int_-2 : 중괄호 없는 여러 글자 첨자
+    s = re.sub(r'(?i)pile\s*\{[\s#]*\}', ' ', s)            # pile{#} : 빈 줄 맞춤 자리
+    s = re.sub(r'(?i)\bpile\s*\{', '{', s)
+    s = re.sub(r'([_^])\s*((?:[A-Za-z]=)?-?\d{2,}|[A-Za-z]=-?\d+|-\d+)(?=[\s$#&)}^_\\{]|$)', r'\1{\2}', s)
+    if SPACED:   # 논술 원문(한글 수식): 붙여 쓴 첨자·분모는 다음 공백까지 (ar^n-1 , 1overn+1 t^n+1 → r^{n-1}, 1/(n+1))
+        s = re.sub(r'([_^])([A-Za-z0-9]+(?:[-+][A-Za-z0-9]+)+)(?=\s|$)', r'\1{\2}', s)
+        s = re.sub(r'over([A-Za-z0-9]+(?:[-+][A-Za-z0-9]+)+)(?=\s|$)', r'over {\1}', s)
+        s = re.sub(r'(?<![\w}])([A-Za-z]\([^()\s]{1,6}\))\s*over\b', r'{\1} over', s)   # h(a) over a → {h(a)} over a   # sum_n=1 ^126, x_46, int_-2 : 중괄호 없는 여러 글자 첨자
     s = re.sub(r'"([^"]*)"', lambda m: ' ' + ' '.join(m.group(1)) + ' ', s)   # rm "OF" 처럼 따옴표 문자열: 글자 사이를 띄워 키워드(of, in …)로 오인하지 않게 (\mathrm 안 공백은 무시됨)
     s = s.replace('×', ' times ').replace('÷', ' div ').replace('·', ' cdot ').replace('≤', ' le ').replace('≥', ' ge ').replace('≠', ' ne ').replace('∞', ' inf ').replace('π', ' pi ').replace('°', ' deg ').replace('√', ' sqrt ')
     s = re.sub(r'[_^]\{\s*\}', ' ', s)                       # ^{} _{} 빈 첨자

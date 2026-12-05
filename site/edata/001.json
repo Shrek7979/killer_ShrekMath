@@ -52,7 +52,7 @@
     "$D$ 의 두 원소를 지나는 직선의 식이 $y=\\frac{9-1}{\\ln 3-0}x+1=\\frac{8}{\\ln 3}x+1$ 이므로",
     "$h(x)=\\frac{8}{\\ln 3}x+1$ 이고 곡선 $y=g(x)$ 와 $(0,1)$ , $(\\ln 3,9)$ 에서 만난다.",
     "또한 구간 $\\left[0,\\ln 3 \\right]$ 에서 $h(x)\\ge g(x)$ 이므로,",
-    "$S=\\int_{0}^{\\ln 3}{\\left(\\frac{8}{\\ln 3}x+1-e^{2 x}\\right)dx=\\left[\\frac{4}{\\ln 3}x^{2}+x-\\frac{1}{2}e^{2 x}\\right]\\pi \\le{^{\\ln 3}\\\\_{0}}}=5 \\ln 3-4$"
+    "$S=\\int_{0}^{\\ln 3}{\\left(\\frac{8}{\\ln 3}x+1-e^{2 x}\\right)dx=\\left[\\frac{4}{\\ln 3}x^{2}+x-\\frac{1}{2}e^{2 x}\\right]{^{\\ln 3}\\\\_{0}}}=5 \\ln 3-4$"
    ],
    "rubric": []
   }

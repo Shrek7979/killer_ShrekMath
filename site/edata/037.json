@@ -72,11 +72,11 @@
     "제시문 [가]에 의해",
     "$g \\left(\\frac{\\pi}{2}-x \\right)=\\frac{9 \\sin^3 x}{(1+\\sin x)\\cos^2 x}$",
     "이고",
-    "$\\frac{g \\left(\\frac{\\pi}{2}-x \\right)}{x^n}=\\frac{9}{(1+\\sin x)\\cos^2 x}\\times \\left(\\frac{\\sin x}{x}\\right)^3 \\times x^3-n$",
-    "$\\lim_x \\to 0+\\frac{9}{(1+\\sin x)\\cos^2 x}=9$ , $\\lim_x \\to 0+\\frac{\\sin x}{x}=1$ 이므로 $\\lim_x \\to 0+\\frac{g \\left(\\frac{\\pi}{2}-x \\right)}{x^n}$ 이 수렴할 필요충분조건은 $\\lim_x \\to 0+x^3-n$ 이 수렴하는 것이다.",
-    "(ⅰ) $n=1,2$ 일 때, $\\lim_x \\to 0+x^3-n=0$ 이므로 주어진 극한은 수렴하고 그 극한값은 $0$ 이다.",
-    "(ⅱ) $n=3$ 일 때, $\\lim_x \\to 0+x^3-n=1$ 이므로 주어진 극한은 수렴하고 그 극한값은 $9$ 이다.",
-    "(ⅲ) $n>3$ 일 때, $\\lim_x \\to 0+x^3-n=\\infty$ 이므로 주어진 극한은 발산한다."
+    "$\\frac{g \\left(\\frac{\\pi}{2}-x \\right)}{x^n}=\\frac{9}{(1+\\sin x)\\cos^2 x}\\times \\left(\\frac{\\sin x}{x}\\right)^3 \\times x^{3-n}$",
+    "$\\lim_x \\to 0+\\frac{9}{(1+\\sin x)\\cos^2 x}=9$ , $\\lim_x \\to 0+\\frac{\\sin x}{x}=1$ 이므로 $\\lim_x \\to 0+\\frac{g \\left(\\frac{\\pi}{2}-x \\right)}{x^n}$ 이 수렴할 필요충분조건은 $\\lim_x \\to 0+x^{3-n}$ 이 수렴하는 것이다.",
+    "(ⅰ) $n=1,2$ 일 때, $\\lim_x \\to 0+x^{3-n}=0$ 이므로 주어진 극한은 수렴하고 그 극한값은 $0$ 이다.",
+    "(ⅱ) $n=3$ 일 때, $\\lim_x \\to 0+x^{3-n}=1$ 이므로 주어진 극한은 수렴하고 그 극한값은 $9$ 이다.",
+    "(ⅲ) $n>3$ 일 때, $\\lim_x \\to 0+x^{3-n}=\\infty$ 이므로 주어진 극한은 발산한다."
    ],
    "rubric": []
   },
@@ -105,8 +105,7 @@
     "교점의 개수는 다음과 같다.",
     "(ⅰ) $\\frac{2-\\pi}{6}<k<\\frac{{3 \\sqrt{3}}-2 \\pi}{9}$ 이면 교점의 개수는 $2$ 개",
     "(ⅱ) $k=\\frac{2-\\pi}{6}$ 이거나 $\\frac{{3 \\sqrt{3}}-2 \\pi}{9}\\le k<0$ 이면 교점의 개수는 $1$ 개",
-    "(ⅲ) $k<\\frac{2-\\pi}{6}$ 이거나 $k \\ge 0$ 이면 교점의 개수는 $0$ 개",
-    "서강대학교 홈페이지"
+    "(ⅲ) $k<\\frac{2-\\pi}{6}$ 이거나 $k \\ge 0$ 이면 교점의 개수는 $0$ 개"
    ],
    "rubric": []
   }

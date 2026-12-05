@@ -44,7 +44,7 @@
     "한편, $\\left\\{d \\left(s \\right)\\right\\}^{2}={\\overline{P Q}}^{2}=\\left(a-x \\right)^{2}+\\left(a^{2}-y \\right)^{2}$ 이므로",
     "$2 d \\left(s \\right)\\times d' \\left(s \\right)=\\frac{d}{ds}\\left(d \\left(s \\right)^{2}\\right)=2 \\left(a-x \\right){\\dot{\\times \\left(a'-x' \\right)+2 \\left(a^{2}-y \\right)\\times \\left(2 a \\times a'-y' \\right)}}$",
     "이고",
-    "$2 d \\left(-4 \\right)B U L \\le T d' \\left(-4 \\right)=2 \\left(-1+5 \\right){\\dot{B U L \\le T \\left(\\frac{4}{9}-2 \\right)+2 \\left(1-\\left(-1 \\right)\\right)B U L \\le T \\left(\\left(-2 B U L \\le T \\frac{4}{9}\\right)+1 \\right)}}=-\\frac{112}{9}+\\frac{4}{9}=-12$",
+    "$2 d \\left(-4 \\right)\\cdot d' \\left(-4 \\right)=2 \\left(-1+5 \\right){\\dot{\\cdot \\left(\\frac{4}{9}-2 \\right)+2 \\left(1-\\left(-1 \\right)\\right)\\cdot \\left(\\left(-2 \\cdot \\frac{4}{9}\\right)+1 \\right)}}=-\\frac{112}{9}+\\frac{4}{9}=-12$",
     "이다. 그리고 $d \\left(-4 \\right)=2 \\sqrt{5}$ 이므로 $d' \\left(-4 \\right)=-\\frac{12}{4 \\sqrt{5}}=-\\frac{3 \\sqrt{5}}{5}$ 이다.",
     "(2-3) (10점)",
     "최소가 되는 점 $\\mathrm{P}$ , $\\mathrm{Q}$ , $\\mathrm{R}$ 이 있다고 하자. 원 $\\left(x-3 \\right)^{2}+y^{2}=1$ 의 중심을 $\\mathrm{S}$ 라 하자. 직선 $\\mathrm{PR}$ 은 점 $\\mathrm{R}$ 에서 원 $\\left(x-3 \\right)^{2}+y^{2}=1$ 의 접선과 수직이므로, 점 $\\mathrm{S}$ 를 지나야 한다. 따라서 직선 $\\mathrm{PR}$ 은 점 $\\mathrm{P}$ 와 $\\mathrm{S}$ 를 잇는 직선이고, 신분 $\\mathrm{PR}$ 의 길이는 ${\\overline{P S}}-1$ 이다.",

@@ -86,13 +86,7 @@
    "label": "[1-4]",
    "points": null,
    "text": [
-    "문제 [1-3]에서 주어진 함수 $f \\left(x \\right)$ 의 정의역이 열린구간 $\\left(0,\\infty \\right)$ 일 때, $f \\left(x \\right)$ 의 치역을 구하시오.",
-    "풀어보기",
-    "문제1. 그림과 같이 $x$ 축과 직선 $l:y=m x$ ( $m>0$ )에 동시에 접하는 반지름의 길이가 $2$ 인 원이 있다. $x$ 축과 원이 만나는 점을 $\\mathrm{P}$ , 직선 $l$ 과 원이 만나는 점을 $\\mathrm{Q}$ , 두 점 $\\mathrm{P}$ , $\\mathrm{Q}$ 를 지나는 직선이 $y$ 축과 만나는 점을 $\\mathrm{R}$ 라 하자. 삼각형 $\\mathrm{ROP}$ 의 넓이가 $16$ 일 때, $60 m$ 의 값을 구하시오. (단, 원의 중심은 제 $1$ 사분면 위에 있고, $\\mathrm{O}$ 는 원점이다.)",
-    "(2022년 9월 1학년 전국연합)",
-    "[그림]",
-    "문제2. 그림과 같이 중심이 점 $\\mathrm{A}\\left(1,0 \\right)$ 이고 반지름의 길이가 $1$ 인 원 $C_1$ 과 중심이 점 $\\mathrm{B}\\left(-2,0 \\right)$ 이고 반지름의 길이가 $2$ 인 원 $C_2$ 가 있다. $y$ 축 위의 점 $\\mathrm{P}\\left(0,a \\right)$ $\\left(a>\\sqrt{2}\\right)$ 에서 원 $C_1$ 에 그은 접선 중 $y$ 축이 아닌 직선이 원 $C_1$ 과 접하는 점을 $\\mathrm{Q}$ , 원 $C_2$ 에 그은 접선 중 $y$ 축이 아닌 직선이 원 $C_2$ 와 접하는 점을 $\\mathrm{R}$ 라 하고 $\\angle \\mathrm{RPQ}=\\theta$ 라 하자. $\\tan \\theta=\\frac{4}{3}$ 일 때, $\\left(a-3 \\right)^2$ 의 값을 구하시오. (2019년 4월 전국연합)",
-    "[그림]"
+    "문제 [1-3]에서 주어진 함수 $f \\left(x \\right)$ 의 정의역이 열린구간 $\\left(0,\\infty \\right)$ 일 때, $f \\left(x \\right)$ 의 치역을 구하시오."
    ],
    "answer": [
     "$\\sqrt{1+4 x^2}+1=t$ ( $x>0$ )라 두면 $x=\\frac{\\sqrt{t^2-2 t}}{2}$ ( $t>2$ )이다. $F \\left(t \\right)=f \\left(\\frac{\\sqrt{t^2-2 t}}{2}\\right)$ 라 두면 $F \\left(t \\right)=f \\left(\\frac{\\sqrt{t^2-2 t}}{2}\\right)=\\frac{t}{t-1+\\sqrt{t^2-2 t}}=\\frac{1}{1-\\frac{1}{t}+\\sqrt{1-\\frac{2}{t}}}$ ( $t>2$ )가 된다. 제시문 [라]에 의해, $t$ 에 관한 함수 $1-\\frac{1}{t}$ 와 $1-\\frac{2}{t}$ 는 $t>2$ 인 구간에서 증가하고, 함수 $F \\left(t \\right)$ 는 이 구간에서 감소한다. $x$ 에 관한 함수 $\\sqrt{1+4 x^2}+1$ 는 $x>0$ 인 구간에서 증가하므로, 함수 $f \\left(x \\right)=F \\left(\\sqrt{1+4 x^2}+1 \\right)$ 는 정의역인 $x>0$ 인 구간에서 감소한다.",

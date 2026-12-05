@@ -12,6 +12,7 @@
 실행:  python3 build.py
 """
 import json, re, glob, os, html, shutil, base64
+import hwptex
 from hwptex import convert_text, hwp2tex
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -172,9 +173,12 @@ def essay_level(univ):
     return 1
 
 
-_ELAB = re.compile(r'\$[^$]{1,8}\$|[A-Za-z]')
+_ELAB = re.compile(r'\$[^$]{1,8}\$|[A-Za-z]|-?\d+(\.\d+)?')
 def essay_clean(lines):
     """논술 원문 정리: 그림 라벨·표 칸 조각(짧은 수식 한 줄이 3줄 이상 이어짐)은 한 줄로 모으고 '※ 제시문을 읽고…' 안내문은 뺀다"""
+    for k, t in enumerate(lines):   # 원문 판권(집필·편집·표지 담당자 명단)은 싣지 않는다
+        if t.strip() in ('집필', '집필진', '편집', '감수', '표지', '발행'):
+            lines = lines[:k]; break
     out, run = [], []
     for t in lines + [None]:
         if t is not None and _ELAB.fullmatch(t.strip()):
@@ -187,7 +191,7 @@ def essay_clean(lines):
         run = []
         if t is None:
             break
-        if re.fullmatch(r'\s*※\s*제시문을 읽고 (문제|물음)에 답하시오\.?\s*', t):
+        if re.fullmatch(r'\s*※\s*제시문을 읽고 (문제|물음)에 답하시오\.?\s*', t) or re.fullmatch(r'\s*(\d+\)?\s*)?\S*(대학교|KAIST)(\s*입학처)?\s*홈페이지\s*', t) or re.fullmatch(r'\s*(발행일\s*\d{4}년.*|인쇄처.*|발행처.*|\d{4}학년도 수리논술 나침반.*)', t):
             continue
         out.append(t)
     return out
@@ -215,12 +219,13 @@ def essay_items():
         with open(f, encoding='utf-8') as fp:
             for it in json.load(fp):
                 ct = convert_text
+                hwptex.SPACED = True
                 subs = []
                 for sub in it['subs']:
                     ans, rub = essay_rubric(essay_clean(sub['answer']))
                     subs.append({'k': sub['k'], 'label': sub['label'], 'points': sub['points'],
                                  'text': [ct(t) for t in essay_clean(sub['text'])],
-                                 'answer': [ct(t) for t in ans], 'rubric': [ct(t) for t in joinlines(sub['rubric']) + rub if not re.fullmatch(r'\s*(하위|문항|하위 문항|배점|채점 기준)\s*', t)]})
+                                 'answer': [ct(t) for t in ans], 'rubric': [ct(t) for t in essay_clean(joinlines(sub['rubric'])) + rub if not re.fullmatch(r'\s*(하위|문항|하위 문항|배점|채점 기준)\s*', t)]})
                 head = re.sub(r'^\[[^\]]*\]\s*', '', it['head'] or '')
                 passage = [t for t in it['passage'] if t.strip() != head.strip()]
                 topic = (it['info'] or {}).get('concepts', '')
@@ -231,13 +236,14 @@ def essay_items():
                     'title': it.get('title') or (f"문제 {it['n']}" + (f" · {it['points']}점" if it['points'] else '')),
                     'head': ct(head), 'points': it['points'], 'minutes': it['minutes'], 'info': it['info'],
                     'pre': [ct(t) for t in essay_clean(it['pre'])], 'passage': [ct(t) for t in essay_clean(passage)],
-                    'subs': subs, 'answer': [ct(t) for t in it['answer']], 'rubric': [ct(t) for t in joinlines(it['rubric'])],
+                    'subs': subs, 'answer': [ct(t) for t in essay_clean(it['answer'])], 'rubric': [ct(t) for t in essay_clean(joinlines(it['rubric']))],
                     'field': (topic.split(',')[0].strip() if topic else ''),
                 })
                 if it.get('qimg'):   # PDF에서 이미지로 실은 문항(시즌 17·문제은행): 문제지·예시답안 원본 이미지
                     out[-1]['qimg'] = it['qimg']; out[-1]['aimg'] = it.get('aimg', [])
                 for k in ('src', 'alink'):   # 문제은행(items_zz_bank): 이미지는 별도 저장소(essx/), 영상 해설 링크
                     if it.get(k): out[-1][k] = it[k]
+    hwptex.SPACED = False
     return out
 
 

@@ -37,7 +37,7 @@
     "$\\frac{a}{b}s+a=-\\frac{a}{c}r+a$",
     "이다. 따라서 $c s+b r=0$ . 또한, $\\overline{\\mathrm{QR}}=\\overline{S R}$ 이므로",
     "$-\\frac{a}{c}r+a=r-s=r+\\frac{b r}{c}$",
-    "이다. 따라서 $r=\\frac{a c}{a}+b+c$ , $s=-\\frac{a b}{a}+b+c$ 이고 정사각형 $\\mathrm{PQRS}$ 의 변의 길이는 $\\frac{a \\left(b+c \\right)}{a}+b+c$ 이다. 따라서 넓이는 $\\frac{a^2 \\left(b+c \\right)^2}{\\left(a+b+c \\right)^2}$ 이다."
+    "이다. 따라서 $r=\\frac{a c}{a+b+c}$ , $s=-\\frac{a b}{a+b+c}$ 이고 정사각형 $\\mathrm{PQRS}$ 의 변의 길이는 $\\frac{a \\left(b+c \\right)}{a+b+c}$ 이다. 따라서 넓이는 $\\frac{a^2 \\left(b+c \\right)^2}{\\left(a+b+c \\right)^2}$ 이다."
    ],
    "rubric": [
     "(3점) 직선 $\\mathrm{AB}$ 와 $\\mathrm{AC}$ 의 직선의 방정식을 구하면",

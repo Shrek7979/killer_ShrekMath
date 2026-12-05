@@ -51,8 +51,7 @@
     "$\\cos \\theta=\\frac{9+2-7}{6 \\sqrt{2}}=\\frac{\\sqrt{2}}{3}$ 이고, $0 \\le \\theta \\le \\frac{\\pi}{2}$ 이므로 $\\sin \\theta=\\frac{\\sqrt{7}}{3}$ 이다.",
     "점 $\\ P$ 의 $x$ 좌표는 $3 \\cos \\left(\\theta+\\frac{\\pi}{4}\\right)$ $=3 \\left(\\cos \\theta \\cos \\frac{\\pi}{4}-\\sin \\theta \\sin \\frac{\\pi}{4}\\right)$ $=1-\\frac{\\sqrt{14}}{2}$ 이다.",
     "점 $\\ P$ 의 $y$ 좌표는 $3 \\sin \\left(\\theta+\\frac{\\pi}{4}\\right)=3 \\left(\\sin \\theta \\cos \\frac{\\pi}{4}+\\cos \\theta \\sin \\frac{\\pi}{4}\\right)=1+\\frac{\\sqrt{14}}{2}$ 이다.",
-    "[그림]",
-    "건국대학교 홈페이지"
+    "[그림]"
    ],
    "rubric": []
   }

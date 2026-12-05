@@ -16,7 +16,7 @@
  },
  "pre": [],
  "passage": [
-  "함수 $f \\left(x \\right)$ 에 대하여 좌극한 $\\lim_{x \\to a-}{\\frac{f \\left(x \\right)-f \\left(a \\right)}{x}-a}$ 와 우극한 $\\lim_{x \\to a+}{\\frac{f \\left(x \\right)-f \\left(a \\right)}{x}-a}$ 가 각각 조재하고, 그 값이 서로 같다면 $f \\left(x \\right)$ 는 $x=a$ 에서 미분가능하다고 한다.",
+  "함수 $f \\left(x \\right)$ 에 대하여 좌극한 $\\lim_{x \\to a-}{\\frac{f \\left(x \\right)-f \\left(a \\right)}{x-a}}$ 와 우극한 $\\lim_{x \\to a+}{\\frac{f \\left(x \\right)-f \\left(a \\right)}{x-a}}$ 가 각각 존재하고, 그 값이 서로 같다면 $f \\left(x \\right)$ 는 $x=a$ 에서 미분가능하다고 한다.",
   "구간 $\\left(-\\infty,t \\right]$ 에서 $p \\left(x \\right)$ 는 $x=\\alpha$ 일 때 최솟값을 갖는다. (단, $\\alpha \\le t$ )"
  ],
  "subs": [

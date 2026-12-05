@@ -62,7 +62,7 @@
     "$g' \\left(t \\right)=12 \\left(t+1 \\right)^{2}+24>0$ 이므로, $t \\ge 1$ 일 때 $g \\left(t \\right)>0$ 라는 것을 알 수 있다. 따라서 함수 $f \\left(x \\right)$ 는 $x=0$ , $t=3$ (즉, $x=\\pm 12 \\sqrt{2}$ )에서 극값을 가진다. 여기서",
     "$f \\left(\\pm 12 \\sqrt{2}\\right)=\\left(12 \\sqrt{2}\\right)^{2}+1<105^{2}=f \\left(0 \\right)$ 이므로 $x_{1}=-12 \\sqrt{2}$ , $x_{2}=12 \\sqrt{2}$ 임을 알 수 있다.",
     "곡선의 길이를 구하기 위해 적분 $\\int_{-12 \\sqrt{2}}^{12 \\sqrt{2}}{\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^{2}}}dx$ 를 계산해야 하는데, 적분 함수를",
-    "$\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^{2}}=\\sqrt{1+\\left(6 \\sqrt{1+\\frac{x^{2}}{36}}B U L \\le T \\frac{x}{18}\\right)^{2}}=1+\\frac{x^{2}}{18}$",
+    "$\\sqrt{1+\\left(\\frac{dy}{dx}\\right)^{2}}=\\sqrt{1+\\left(6 \\sqrt{1+\\frac{x^{2}}{36}}\\cdot \\frac{x}{18}\\right)^{2}}=1+\\frac{x^{2}}{18}$",
     "로 정리한 후 계산하면 정답 $152 \\sqrt{2}$ 를 얻을 수 있다."
    ],
    "rubric": []

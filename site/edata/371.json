@@ -25,7 +25,7 @@
    "label": "[1-1]",
    "points": null,
    "text": [
-    "${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 $p$ 와 $q$ 에 대한 식으로 나타내시오."
+    "$\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 $p$ 와 $q$ 에 대한 식으로 나타내시오."
    ],
    "answer": [
     "접점을 $(x_1,y_1)$ 이라고 두면, 접선의 방정식은 $y=2 x_1(x-x_1)+x_1^{2}+\\frac{5}{4}$ 이고 이 접선이 점 $\\mathrm{A}(a,b)$ 를 지나므로",
@@ -36,12 +36,12 @@
     "$a=\\frac{p+q}{2},b=p q+\\frac{5}{4}$",
     "이다.",
     "한편, $\\mathrm{A}(a,b)$ , $\\mathrm{P}\\left(p,p^2+\\frac{5}{4}\\right)$ , $\\mathrm{Q}\\left(q,q^2+\\frac{5}{4}\\right)$ 에 의해서",
-    "${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}=\\frac{\\left(a-p \\right)^2+\\left(b-p^2-\\frac{5}{4}\\right)^2+\\left(a-q \\right)^2+\\left(b-q^2-\\frac{5}{4}\\right)^2}{(q-p)^2+(q^2-p^2)^2}$",
+    "$\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}=\\frac{\\left(a-p \\right)^2+\\left(b-p^2-\\frac{5}{4}\\right)^2+\\left(a-q \\right)^2+\\left(b-q^2-\\frac{5}{4}\\right)^2}{(q-p)^2+(q^2-p^2)^2}$",
     "$=\\frac{\\left(\\frac{p+q}{2}-p \\right)^2+\\left(p q+\\frac{5}{4}-p^2-\\frac{5}{4}\\right)^2+\\left(\\frac{p+q}{2}-q \\right)^2+\\left(p q+\\frac{5}{4}-q^2-\\frac{5}{4}\\right)^2}{(q-p)^2+(q^2-p^2)^2}$",
     "$=\\frac{\\left(\\frac{q-p}{2}\\right)^2+p^2 \\left(q-p \\right)^2+\\left(\\frac{q-p}{2}\\right)^2+q^2 \\left(q-p \\right)^2}{(q-p)^2(1+(q+p)^2)}$",
     "$=\\frac{\\frac{1}{4}+p^2+\\frac{1}{4}+q^2}{1+(p+q)^2}$ $=\\frac{2 p^2+2 q^2+1}{2+2(p+q)^2}$",
-    "따라서 ${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 $p$ 와 $q$ 에 대한 식으로 나타내면",
-    "${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ $=\\frac{2 p^2+2 q^2+1}{2+2(p+q)^2}$",
+    "따라서 $\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 $p$ 와 $q$ 에 대한 식으로 나타내면",
+    "$\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ $=\\frac{2 p^2+2 q^2+1}{2+2(p+q)^2}$",
     "이다."
    ],
    "rubric": []
@@ -51,13 +51,13 @@
    "label": "[1-2]",
    "points": null,
    "text": [
-    "점 $\\mathrm{A}$ 가 곡선 $C$ 와 만나지 않는 직선 $y=\\frac{3}{2}x$ 위에 있을 때, ${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 점 $\\mathrm{A}$ 의 $x$ 좌표 $a$ 에 대한 식으로 나타내시오."
+    "점 $\\mathrm{A}$ 가 곡선 $C$ 와 만나지 않는 직선 $y=\\frac{3}{2}x$ 위에 있을 때, $\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ 의 값을 점 $\\mathrm{A}$ 의 $x$ 좌표 $a$ 에 대한 식으로 나타내시오."
    ],
    "answer": [
     "$p+q=2 a$ 이고, 점 $\\mathrm{A}(a,b)$ 가 직선 $y=\\frac{3}{2}x$ 위의 점이므로",
     "$b=\\frac{3}{2}a$ , $p q=b-\\frac{5}{4}=\\frac{3}{2}a-\\frac{5}{4}$ , $4 p q=6 a-5$",
     "이다. 그러므로",
-    "${\\overline{\\mathrm{AP}}}^{2}+\\frac{{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ $=\\frac{2 p^2+2 q^2+1}{2+2(p+q)^2}=\\frac{2(p+q)^2-4 p q+1}{2+2(p+q)^2}=\\frac{2(2 a)^2-(6 a-5)+1}{2+2(2 a)^2}$",
+    "$\\frac{{\\overline{\\mathrm{AP}}}^{2}+{\\overline{\\mathrm{AQ}}}^{2}}{{\\overline{\\mathrm{PQ}}}^{2}}$ $=\\frac{2 p^2+2 q^2+1}{2+2(p+q)^2}=\\frac{2(p+q)^2-4 p q+1}{2+2(p+q)^2}=\\frac{2(2 a)^2-(6 a-5)+1}{2+2(2 a)^2}$",
     "$=\\frac{4 a^2-3 a+3}{4 a^2+1}$",
     "이다."
    ],

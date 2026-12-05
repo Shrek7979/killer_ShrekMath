@@ -95,8 +95,7 @@
     "$0 \\le 2 \\sin^{2}\\frac{\\pi}{6 n}\\sum_{k=1}^{n}\\tan \\frac{(2 k-1)\\pi}{6 n}\\le 2 \\sqrt{3}n \\sin^{2}\\frac{\\pi}{6 n}$ 이고,",
     "$\\lim_{n \\to \\infty}{\\left(2 \\sqrt{3}n \\sin^{2}\\frac{\\pi}{6 n}\\right)}=$ $\\lim_{n \\to \\infty}{2 \\sqrt{3}\\left(\\frac{\\sin \\frac{\\pi}{6 n}}{\\frac{\\pi}{6 n}}\\right)^{2}\\left(\\frac{\\pi}{6 n}\\right)^{2}n=0}$ 이므로",
     "$\\lim_{n \\to \\infty}{\\left\\{2 \\sin^{2}\\frac{\\pi}{6 n}\\sum_{k=1}^{n}\\tan \\frac{(2 k-1)\\pi}{6 n}\\right\\}}=0$",
-    "(ⅰ), (ⅱ), (ⅲ)에 의하여 $\\lim_{n \\to \\infty}{S_{n}}=2 \\int_{0}^{\\frac{\\pi}{3}}{\\sec x dx}-\\frac{\\pi}{3}$ 이다.",
-    "부산대학교 홈페이지"
+    "(ⅰ), (ⅱ), (ⅲ)에 의하여 $\\lim_{n \\to \\infty}{S_{n}}=2 \\int_{0}^{\\frac{\\pi}{3}}{\\sec x dx}-\\frac{\\pi}{3}$ 이다."
    ],
    "rubric": [
     "넓이가 $T_{k}$ 인 직사각형의 짧은 변의 길이를 $2 \\sin \\frac{\\pi}{6 n}$ 로 나타낼 수 있다. (5점)",

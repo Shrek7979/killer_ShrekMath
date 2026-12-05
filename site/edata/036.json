@@ -27,7 +27,22 @@
   "$\\lim_x \\to 0(1+x)^{\\frac{1}{x}}=e$",
   "[라] 곡선 $y=f(x)$ 위의 점 $\\mathrm{P}(a,f(a))$ 에 대하여 $x=a$ 의 좌우에서 곡선의 모양이 아래로 볼록에서 위로 볼록으로 바뀌거나 위로 볼록에서 아래로 볼록으로 바뀔 때, 이 점 $\\mathrm{P}$ 를 곡선 $y=f(x)$ 의 변곡점이라고 한다."
  ],
- "passage": [],
+ "passage": [
+  "[제시문]",
+  "[가] 임의의 $\\theta$ 에 대하여",
+  "$\\sin(\\pi+\\theta)=-\\sin \\theta$ $\\cos(\\pi+\\theta)=-\\cos \\theta$",
+  "$\\sin \\left(\\frac{\\pi}{2}+\\theta \\right)=\\cos \\theta$ $\\cos \\left(\\frac{\\pi}{2}+\\theta \\right)=-\\sin \\theta$",
+  "[나] 함수 $f(x)$ 와 실수 $a$ 에 대하여",
+  "(ⅰ) 함수 $f(x)$ 가 $x=a$ 에서 정의되고",
+  "(ⅱ) 극한값 $\\lim_x \\to a f(x)$ 가 존재하며",
+  "(ⅲ) $\\lim_x \\to a f(x)=f(a)$",
+  "일 때, 함수 $f(x)$ 는 $x=a$ 에서 연속이라고 한다.",
+  "[다] 삼각함수의 덧셈정리",
+  "$\\sin(\\alpha+\\beta)=\\sin \\alpha \\cos \\beta+\\cos \\alpha \\sin \\beta$ $\\cos(\\alpha+\\beta)=\\cos \\alpha \\cos \\beta-\\sin \\alpha \\sin \\beta$",
+  "$\\sin(\\alpha-\\beta)=\\sin \\alpha \\cos \\beta-\\cos \\alpha \\sin \\beta$ $\\cos(\\alpha-\\beta)=\\cos \\alpha \\cos \\beta+\\sin \\alpha \\sin \\beta$",
+  "$\\tan(\\alpha+\\beta)=\\frac{\\tan \\alpha+\\tan \\beta}{1-\\tan \\alpha \\tan \\beta}$",
+  "$\\tan(\\alpha-\\beta)=\\frac{\\tan \\alpha-\\tan \\beta}{1+\\tan \\alpha \\tan \\beta}$"
+ ],
  "subs": [
   {
    "k": "1",
@@ -109,21 +124,7 @@
    "label": "[1-4]",
    "points": null,
    "text": [
-    "곡선 $y=k x^3+x^2-x \\ln x(x>0)$ 의 변곡점의 개수를 실수 $k$ 의 값에 따라 조사하시오.",
-    "[제시문]",
-    "[가] 임의의 $\\theta$ 에 대하여",
-    "$\\sin(\\pi+\\theta)=-\\sin \\theta$ $\\cos(\\pi+\\theta)=-\\cos \\theta$",
-    "$\\sin \\left(\\frac{\\pi}{2}+\\theta \\right)=\\cos \\theta$ $\\cos \\left(\\frac{\\pi}{2}+\\theta \\right)=-\\sin \\theta$",
-    "[나] 함수 $f(x)$ 와 실수 $a$ 에 대하여",
-    "(ⅰ) 함수 $f(x)$ 가 $x=a$ 에서 정의되고",
-    "(ⅱ) 극한값 $\\lim_x \\to a f(x)$ 가 존재하며",
-    "(ⅲ) $\\lim_x \\to a f(x)=f(a)$",
-    "일 때, 함수 $f(x)$ 는 $x=a$ 에서 연속이라고 한다.",
-    "[다] 삼각함수의 덧셈정리",
-    "$\\sin(\\alpha+\\beta)=\\sin \\alpha \\cos \\beta+\\cos \\alpha \\sin \\beta$ $\\cos(\\alpha+\\beta)=\\cos \\alpha \\cos \\beta-\\sin \\alpha \\sin \\beta$",
-    "$\\sin(\\alpha-\\beta)=\\sin \\alpha \\cos \\beta-\\cos \\alpha \\sin \\beta$ $\\cos(\\alpha-\\beta)=\\cos \\alpha \\cos \\beta+\\sin \\alpha \\sin \\beta$",
-    "$\\tan(\\alpha+\\beta)=\\frac{\\tan \\alpha+\\tan \\beta}{1-\\tan \\alpha \\tan \\beta}$",
-    "$\\tan(\\alpha-\\beta)=\\frac{\\tan \\alpha-\\tan \\beta}{1+\\tan \\alpha \\tan \\beta}$"
+    "곡선 $y=k x^3+x^2-x \\ln x(x>0)$ 의 변곡점의 개수를 실수 $k$ 의 값에 따라 조사하시오."
    ],
    "answer": [
     "$f(x)=k x^3+x^2-x \\ln x$ 라고 하면 $f'(x)=3 k x^2+2 x-\\ln x-1$ $f''(x)=6 k x+2-\\frac{1}{x}=\\frac{6 k x^2+2 x-1}{x}$",

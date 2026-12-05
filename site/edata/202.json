@@ -17,7 +17,7 @@
  "pre": [],
  "passage": [
   "(ㄱ) 함수 $f(t)$ 를 다음과 같이 정의한다.",
-  "$f(t)=\\int_0^t \\left\\{\\pi \\le{\\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}-\\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}}\\right\\} dx$",
+  "$f(t)=\\int_0^t \\left\\{{\\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}-\\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}}\\right\\} dx$",
   "(ㄴ) 제시문 (ㄱ)의 함수 $f(t)$ 에 대하여 수직선 위를 움직이는 점 $\\ P$ 의 시각 $t$ 에서의 속도 $v(t)$ 는 다음과 같다.",
   "$v(t)=3 t^2 \\left\\{f(t)+1 \\right\\}$",
   "(ㄷ) 제시문 (ㄴ)의 점 $\\ P$ 에 대하여 $s$ 는 $t=0$ 에서 $t=1$ 까지 점 $\\ P$ 가 움직인 거리이다.",
@@ -33,7 +33,7 @@
     "(논제) (180점)",
     "$F(x)=x$ , $G(x)=\\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}$ 라 하면 $F'(x)=1$ , $G'(x)=-\\frac{x^3}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}$ 이다.",
     "부분적분법에 의해",
-    "$\\int_0^t \\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}dx$ $=\\int_0^t F'(x)G(x)dx$ $=\\left[\\pi \\le{\\\\}F(x)G(x)\\right]_0^t-\\int_0^t F(x)G'(x)dx$ $=\\left[\\frac{x}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}\\right]_0^t+\\int_0^t \\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}dx$ (…80점)",
+    "$\\int_0^t \\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}dx$ $=\\int_0^t F'(x)G(x)dx$ $=\\left[F(x)G(x)\\right]_0^t-\\int_0^t F(x)G'(x)dx$ $=\\left[\\frac{x}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}\\right]_0^t+\\int_0^t \\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}dx$ (…80점)",
     "따라서, 제시문 (ㄱ)의 함수는 다음과 같다.",
     "$f(t)$ $=\\int_0^t \\frac{1}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}dx-\\int_0^t \\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}dx$ $=\\left[\\frac{x}{\\left(1+x^4 \\right)^{\\frac{1}{4}}}\\right]_0^t+\\int_0^t \\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}dx-\\int_0^t \\frac{x^4}{\\left(1+x^4 \\right)^{\\frac{5}{4}}}dx$ $=\\frac{t}{\\left(1+t^4 \\right)^{\\frac{1}{4}}}$ (…40점)",
     "$f(t)$ 가 $[0,1]$ 에서 $f(t)\\ge 0$ 이므로 제시문 (ㄷ)의 $s$ 는",

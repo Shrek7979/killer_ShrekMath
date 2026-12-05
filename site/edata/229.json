@@ -18,18 +18,7 @@
  "passage": [
   "좌표평면 위의 두 점 $\\mathrm{F}\\left(5,0 \\right)$ , $\\mathrm{F'}\\left(-5,0 \\right)$ 을 초점으로 하는 타원 $C_{1}$ 과 두 점 $\\mathrm{F}$ , $\\mathrm{F'}$ 을 초점으로 하는 쌍곡선 $C_{2}$ 가 있다. 두 곡선 $C_{1}$ , $C_{2}$ 의 제 $1$ 사분면 위의 교점 $\\mathrm{P}$ 에 대하여 $\\overline{\\mathrm{PF}}\\times \\overline{P F'}=20$ 일 때, 다음에 답하여라.",
   "(a) $\\frac{\\overline{P F}}{\\overline{P F'}}$ 의 값의 범위를 구하여라. (75점)",
-  "(b) $\\angle F P F'=\\frac{\\pi}{3}$ 일 때, $\\frac{\\overline{P F}}{\\overline{P F'}}$ 의 값을 구하여라. (40점)",
-  "풀어보기",
-  "문제1. 닫힌구간 $\\left[0,1 \\right]$ 에서 연속인 함수 $f \\left(x \\right)$ 가",
-  "$f \\left(0 \\right)=0$ , $f \\left(1 \\right)=1$ , $\\int_{0}^{1}{f \\left(x \\right)dx=\\frac{1}{6}}$",
-  "을 만족시킨다. 실수 전체의 집합에서 정의된 함수 $g \\left(x \\right)$ 가 다음 조건을 만족시킬 때, $\\int_{-3}^{2}{g \\left(x \\right)dx}$ 의 값은? (2021년 6월 평가원)",
-  "(가) $g \\left(x \\right)={\\begin{cases}\\,-f \\left(x+1 \\right)+1 \\,\\,&\\left(-1<x<0 \\right)\\\\&\\\\\\,\\,\\,f \\left(x \\right)\\,\\,&\\left(0 \\le x \\le 1 \\right)\\end{cases}}$",
-  "(나)모든 실수 $x$ 에 대하여 $g \\left(x+2 \\right)=g \\left(x \\right)$ 이다.",
-  "① $\\frac{5}{2}$ ② $\\frac{17}{6}$ ③ $\\frac{19}{6}$ ④ $\\frac{7}{2}$ ⑤ $\\frac{23}{6}$",
-  "문제2. 다음 조건을 만족시키는 자연수 $a$ , $b$ , $c$ 의 모든 순서쌍 $\\left(a,b,c \\right)$ 의 개수를 구하시오.",
-  "(2020년 10월 전국연합)",
-  "(가) $a<b<c \\le 20$",
-  "(나)세 변의 길이가 $a$ , $b$ , $c$ 인 삼각형이 존재한다."
+  "(b) $\\angle F P F'=\\frac{\\pi}{3}$ 일 때, $\\frac{\\overline{P F}}{\\overline{P F'}}$ 의 값을 구하여라. (40점)"
  ],
  "subs": [
   {

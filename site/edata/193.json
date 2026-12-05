@@ -24,7 +24,7 @@
   "3. 좌표평면에서 선분 $\\mathrm{AB}$ 를 아랫변으로 하는 사다리꼴 $\\mathrm{ABCD}$ 가 다음 조건을 만족시킨다.",
   "(ⅰ) ${\\overline{C D}}=1$ , $\\overline{\\mathrm{DA}}=5$",
   "(ⅱ) $\\cos \\angle D A B=\\frac{3}{5}$ , $\\cos \\angle B C D=-\\frac{1}{\\sqrt{5}}$",
-  "점 $\\mathrm{P}$ 가 $\\left({\\vec{A P}}+\\vec{C P}\\right)B U L \\le T \\left(2 \\vec{B P}+\\vec{D P}\\right)=\\frac{67}{8}$ 을 만족시킬 때, $\\left|\\vec{A P}\\right|$ 의 최댓값을 구하시오."
+  "점 $\\mathrm{P}$ 가 $\\left({\\vec{A P}}+\\vec{C P}\\right)\\cdot \\left(2 \\vec{B P}+\\vec{D P}\\right)=\\frac{67}{8}$ 을 만족시킬 때, $\\left|\\vec{A P}\\right|$ 의 최댓값을 구하시오."
  ],
  "subs": [
   {
@@ -63,8 +63,8 @@
     "${\\overline{H' B}}={\\overline{B C}}\\cos \\left(\\pi-\\angle B C D \\right)=-2 \\sqrt{5}\\cos \\angle \\mathrm{BCD}=2 \\sqrt{5}\\times \\frac{1}{\\sqrt{5}}=2$ 이고,",
     "$\\overline{\\mathrm{AB}}=\\overline{A H}+\\overline{C D}+\\overline{H' B}=3+1+2=6$ .",
     "점 $\\mathrm{A}$ 가 원점, 선분 $\\mathrm{AB}$ 가 $x$ 축에 놓여 있다고 하면, 점 $\\mathrm{A}$ 의 좌표는 $\\left(0,0 \\right)$ , 점 $\\mathrm{B}$ 의 좌표는 $\\left(6,0 \\right)$ , 점 $\\mathrm{C}$ 의 좌표는 $\\left(4,4 \\right)$ , 점 $\\mathrm{D}$ 의 좌표는 $\\left(3,4 \\right)$ 이다.",
-    "점 $\\mathrm{P}$ 의 좌표를 $\\left(x,y \\right)$ 라 하면, $\\left(\\vec{A P}+\\vec{C P}\\right)B U L \\le T \\left(2 \\vec{B P}+\\vec{D P}\\right)=\\frac{67}{8}$ 로부터",
-    "$\\left(\\left(x,y \\right)+\\left(x-4,y-4 \\right)\\right)B U L \\le T \\left(2 \\left(x-6,y \\right)+\\left(x-3,y-4 \\right)\\right)=\\left(2 x-4,2 y-4 \\right)b u l \\le t \\left(3 x-15,3 y-4 \\right)$",
+    "점 $\\mathrm{P}$ 의 좌표를 $\\left(x,y \\right)$ 라 하면, $\\left(\\vec{A P}+\\vec{C P}\\right)\\cdot \\left(2 \\vec{B P}+\\vec{D P}\\right)=\\frac{67}{8}$ 로부터",
+    "$\\left(\\left(x,y \\right)+\\left(x-4,y-4 \\right)\\right)\\cdot \\left(2 \\left(x-6,y \\right)+\\left(x-3,y-4 \\right)\\right)=\\left(2 x-4,2 y-4 \\right)\\cdot \\left(3 x-15,3 y-4 \\right)$",
     "$=\\left(2 x-4 \\right)\\left(3 x-15 \\right)+\\left(2 y-4 \\right)\\left(3 y-4 \\right)=\\frac{67}{8}$",
     "즉, $\\left(x-\\frac{7}{2}\\right)^{2}+\\left(y-\\frac{5}{3}\\right)^{2}=\\frac{541}{144}$ 이다. 따라서 점 $\\mathrm{P}$ 는 중심이 $\\mathrm{Q}\\left(\\frac{7}{2},\\frac{5}{3}\\right)$ 이고 반지름이 $\\frac{\\sqrt{541}}{12}$ 인 원 위에 있다.",
     "$\\left|\\vec{A P}\\right|$ 의 최댓값은 $\\overline{\\mathrm{AQ}}+\\frac{\\sqrt{541}}{12}=\\sqrt{\\left(\\frac{7}{2}\\right)^{2}+\\left(\\frac{5}{3}\\right)^{2}}+\\frac{\\sqrt{541}}{12}=\\frac{\\sqrt{541}}{6}+\\frac{\\sqrt{541}}{12}=\\frac{\\sqrt{541}}{4}$"

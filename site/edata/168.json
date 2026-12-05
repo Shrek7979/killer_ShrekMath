@@ -20,16 +20,7 @@
   "(1) 두 점 $\\mathrm{A}$ , $\\mathrm{B}$ 를 지나는 직선의 방정식을 구하시오.",
   "(2) 호 $\\mathrm{AB}$ 의 길이를 구하시오, (단, 호 $\\mathrm{AB}$ 는 제 $1$ 사분면에 있다)",
   "(3) 문항 (2)의 호 $\\ A B$ 와 선분 $\\ A B$ 로 둘러싸인 도형의 넓이를 구하시오.",
-  "(4) 좌표평면의 집합 $C=\\left\\{\\left(\\cos \\theta-1,\\sin \\theta \\right)\\vert 0 \\le \\theta<2 \\pi \\right\\}$ 에 속하는 점 $\\mathrm{P}\\left(\\cos \\theta-1,\\sin \\theta \\right)$ 에 대하여 문항 (2)의 호 $\\mathrm{AB}$ 와 두 선분 $\\mathrm{AP}$ , $\\mathrm{BP}$ 로 둘러싸인 도형의 넓이를 $S \\left(\\theta \\right)$ 라 할 때, $S \\left(\\theta \\right)$ 의 최댓값을 구하시오.",
-  "풀어보기",
-  "문제 1. $\\int_{e^{2}}^{e^{3}}{\\frac{a+\\ln x}{x}dx}$ $=$ $\\int_{0}^{\\frac{\\pi}{2}}{\\left(1+\\sin x \\right)\\cos x dx}$ 가 성립할 때, 상수 $a$ 의 값은?",
-  "(2014년 4월 학력평가)",
-  "① $-2$ ② $-1$ ③ $0$ ④ $1$ ⑤ $2$",
-  "문제 2. 함수 $f(x)=(x^2-2 x-7)e^x$ 의 극댓값과 극솟값을 각각 $a,b$ 라 할 때, $a \\times b$ 의 값은?",
-  "(2020년 11월 대수능)",
-  "① $-32$ ② $-30$ ③ $-28$ ④ $-26$ ⑤ $-24$",
-  "문제3. 그림과 같이 $\\angle \\mathrm{BAC}=\\frac{2}{3}\\pi$ 이고 ${\\overline{\\mathrm{AB}}}>{\\overline{A C}}$ 인 삼각형 $\\mathrm{ABC}$ 가 있다. ${\\overline{\\mathrm{BD}}}={\\overline{C D}}$ 인 선분 $\\mathrm{AB}$ 위의 점 $\\mathrm{D}$ 에 대하여 $\\angle \\mathrm{CBD}=\\alpha$ , $\\angle \\mathrm{ACD}=\\beta$ 라 하자. $\\cos^{2}\\alpha=\\frac{7+\\sqrt{21}}{14}$ 일 때, $54 \\sqrt{3}\\times \\tan \\beta$ 의 값을 구하시오. (2021년 4월 학력평가)",
-  "[그림]"
+  "(4) 좌표평면의 집합 $C=\\left\\{\\left(\\cos \\theta-1,\\sin \\theta \\right)\\vert 0 \\le \\theta<2 \\pi \\right\\}$ 에 속하는 점 $\\mathrm{P}\\left(\\cos \\theta-1,\\sin \\theta \\right)$ 에 대하여 문항 (2)의 호 $\\mathrm{AB}$ 와 두 선분 $\\mathrm{AP}$ , $\\mathrm{BP}$ 로 둘러싸인 도형의 넓이를 $S \\left(\\theta \\right)$ 라 할 때, $S \\left(\\theta \\right)$ 의 최댓값을 구하시오."
  ],
  "subs": [
   {
@@ -55,8 +46,7 @@
     "$\\sqrt{\\left\\{\\left(\\sqrt{6}-\\sqrt{2}\\right)-\\left(\\sqrt{6}+\\sqrt{2}\\right)\\right\\}^{2}+\\left\\{\\left(\\sqrt{6}+\\sqrt{2}\\right)-\\left(\\sqrt{6}-\\sqrt{2}\\right)\\right\\}^{2}}=4$",
     "이므로 도형의 넓이 $S(\\theta)$ 가 최댓값일 때의 삼각형 $\\mathrm{PAB}$ 의 넓이는",
     "$\\frac{1}{2}\\times 4 \\times \\left(\\frac{\\sqrt{2}}{2}+2 \\sqrt{3}+1 \\right)=\\sqrt{2}+4 \\sqrt{3}+2$",
-    "이다. 문항 (3)에서 구한 호 $\\ A B$ 로 둘러싸인 도형의 넓이 $\\frac{8 \\pi}{3}-4 \\sqrt{3}$ 를 더하면 구하는 넓이의 최댓값은 $\\left(\\frac{8 \\pi}{3}-4 \\sqrt{3}\\right)+\\left(\\sqrt{2}+4 \\sqrt{3}+2 \\right)=\\frac{8}{3}\\pi+\\sqrt{2}+2$ 이다.",
-    "이화여자대학교 홈페이지"
+    "이다. 문항 (3)에서 구한 호 $\\ A B$ 로 둘러싸인 도형의 넓이 $\\frac{8 \\pi}{3}-4 \\sqrt{3}$ 를 더하면 구하는 넓이의 최댓값은 $\\left(\\frac{8 \\pi}{3}-4 \\sqrt{3}\\right)+\\left(\\sqrt{2}+4 \\sqrt{3}+2 \\right)=\\frac{8}{3}\\pi+\\sqrt{2}+2$ 이다."
    ],
    "rubric": []
   }

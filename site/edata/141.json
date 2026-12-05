@@ -60,25 +60,14 @@
    "label": "[3.3]",
    "points": null,
    "text": [
-    "급수 $\\sum_{k=N}^{\\infty}\\left(-\\frac{1}{2}\\right)^{k-1}\\int_{k-1}^{k}{\\pi \\sin \\left(\\pi x \\right)dx}$ 의 합을 구하시오.",
-    "풀어보기",
-    "문제1. 그림과 같이 곡선",
-    "$y=\\sqrt{\\left(1-2 x \\right)\\cos x}\\,\\left(\\frac{3}{4}\\pi \\le x \\le \\frac{5}{4}\\pi \\right)$",
-    "와 $x$ 축 및 두 직선 $x=\\frac{3}{4}\\pi$ , $x=\\frac{5}{4}\\pi$ 로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$ 축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는? (2023년 11월 대수능)",
-    "[그림]",
-    "① $\\sqrt{2}\\pi-\\sqrt{2}$ ② $\\sqrt{2}\\pi-1$ ③ $2 \\sqrt{2}\\pi-\\sqrt{2}$",
-    "④ $2 \\sqrt{2}\\pi-1$ ⑤ $2 \\sqrt{2}\\pi$",
-    "문제2. 좌표평면 위를 움직이는 점 $\\mathrm{P}$ 의 시각 $t(t>0)$ 에서의 위치가 곡선 $y=x^2$ 과 직선 $y=t^2 x-\\frac{\\ln t}{8}$ 가 만나는 서로 다른 두 점의 중점일 때, 시각 $t=1$ 에서 $t=e$ 까지 점 $\\mathrm{P}$ 가 움직인 거리는? (2021년 11월 대수능)",
-    "① $\\frac{e^4}{2}-\\frac{3}{8}$ ② $\\frac{e^4}{2}-\\frac{5}{18}$ ③ $\\frac{e^4}{2}-\\frac{1}{4}$",
-    "④ $\\frac{e^4}{2}-\\frac{3}{16}$ ⑤ $\\frac{e^4}{2}-\\frac{1}{8}$"
+    "급수 $\\sum_{k=N}^{\\infty}\\left(-\\frac{1}{2}\\right)^{k-1}\\int_{k-1}^{k}{\\pi \\sin \\left(\\pi x \\right)dx}$ 의 합을 구하시오."
    ],
    "answer": [
     "정적분을 계산하면",
     "$\\int_{k-1}^{k}{\\pi \\sin \\left(\\pi x \\right)dx=\\left[-\\cos \\left(\\pi x \\right)\\right]_{k-1}^{k}=-\\cos \\left(k \\pi \\right)+\\cos \\left(k-1 \\right)\\pi=2 \\left(-1 \\right)^{k-1}}$ (…5점)",
     "이고 $N=5$ 이므로",
     "$\\sum_{k=5}^{\\infty}\\left(-\\frac{1}{2}\\right)^{k-1}\\times \\left\\{2 \\left(-1 \\right)^{k-1}\\right\\}=\\sum_{k=5}^{\\infty}\\left(\\frac{1}{2}\\right)^{k-2}=\\frac{\\frac{1}{8}}{1-\\frac{1}{2}}=\\frac{1}{4}$",
-    "이다.(…5점)",
-    "서울과학기술대학교 홈페이지"
+    "이다.(…5점)"
    ],
    "rubric": []
   }

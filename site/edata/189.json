@@ -48,7 +48,7 @@
     "$\\left(\\frac{12}{1}-m,0 \\right)$",
     "$1-\\frac{1}{m}$",
     "$n:1$ 로 외분",
-    "$\\left(x_1,\\frac{8 n}{n}-1 \\right)$",
+    "$\\left(x_1,\\frac{8 n}{n-1}\\right)$",
     "$1-\\frac{2}{n}$",
     "(2) 일반적으로 $\\left(m,n \\right)$ 인 경우 $\\mathrm{A}_1 \\left(x_1,0 \\right)$ 과 $\\mathrm{A}_2 \\left(x,y_1 \\right)$ 은 다음과 같이 계산할 수 있다.",
     "(3) $m=2$ , $n=3$ 인 경우",

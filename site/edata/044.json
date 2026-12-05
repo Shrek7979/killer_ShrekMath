@@ -76,8 +76,7 @@
    ],
    "rubric": [
     "(3점) $\\lim_{t \\rightarrow \\infty}{\\frac{S \\left(t \\right)}{t^{k}}}$ 의 극한값이 존재하게 하는 가장 작은 자연수 $k$ 의 값을 구할 수 있다.",
-    "(3점) $\\lim_{t \\rightarrow \\infty}{\\frac{S \\left(t \\right)}{t^{k}}}$ 의 극한값을 구할 수 있다.",
-    "서울시립대학교 홈페이지"
+    "(3점) $\\lim_{t \\rightarrow \\infty}{\\frac{S \\left(t \\right)}{t^{k}}}$ 의 극한값을 구할 수 있다."
    ]
   }
  ],

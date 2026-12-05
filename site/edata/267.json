@@ -32,8 +32,8 @@
    "text": [],
    "answer": [
     "(논제 1)",
-    "$\\left({\\vec{A B}}+\\frac{3}{2}{\\vec{B C}}\\right)B U L \\le T \\left({\\vec{A B}}+\\frac{3}{2}{\\vec{B C}}\\right)=4$ 이고 ${\\vec{A B}}B U L \\le T{\\vec{B C}}=-\\left({\\vec{B A}}B U L \\le T{\\vec{B C}}\\right)$ 이므로",
-    "$\\left|{\\vec{A B}}\\right|^{2}+\\frac{9}{4}\\left|{\\vec{B C}}\\right|^{2}-3({\\vec{B A}}B U L \\le T{\\vec{B C}})=4$",
+    "$\\left({\\vec{A B}}+\\frac{3}{2}{\\vec{B C}}\\right)\\cdot \\left({\\vec{A B}}+\\frac{3}{2}{\\vec{B C}}\\right)=4$ 이고 ${\\vec{A B}}\\cdot{\\vec{B C}}=-\\left({\\vec{B A}}\\cdot{\\vec{B C}}\\right)$ 이므로",
+    "$\\left|{\\vec{A B}}\\right|^{2}+\\frac{9}{4}\\left|{\\vec{B C}}\\right|^{2}-3({\\vec{B A}}\\cdot{\\vec{B C}})=4$",
     "$\\cos \\mathrm{B}=\\frac{1}{4}$ 이다. $\\left|{\\vec{A B}}\\right|=4 d$ 라 하면 $\\left|{\\vec{B C}}\\right|=2 d$ 이므로",
     "위의 등식으로부터 $19 d^{2}=4$ 임을 알 수 있다. 따라서, ${\\overline{A B}}=\\left|{\\vec{A B}}\\right|=\\frac{8}{\\sqrt{19}}$ 이다.",
     "(논제 2)",

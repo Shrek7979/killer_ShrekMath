@@ -46,7 +46,7 @@
     "$H' \\left(x \\right)=h \\left(x \\right)$",
     "$1$ $+$ $0$ $-$ $-1$ $-$ $0$ $+$ $1$",
     "$H \\left(x \\right)$",
-    "$\\ne A R R O W$ $S E A R R O W$ $S E A R R O W$ $\\ne A R R O W$",
+    "$\\nearrow$ $\\searrow$ $\\searrow$ $\\nearrow$",
     "또한 $\\alpha=\\int_{4}^{5}{h \\left(t \\right)dt=\\int_{0}^{1}{h \\left(t \\right)dt=\\int_{0}^{1}{t \\left|1-2 t \\right|dt=\\frac{1}{4}}}}$ 이고, $\\beta=\\int_{1}^{2}{h \\left(t \\right)dt=\\frac{1}{2}}$ 이다.",
     "그리고 $\\int_{2}^{3}{h \\left(t \\right)dt=-\\alpha=-\\frac{1}{4}}$ 이고 $\\int_{3}^{4}{h \\left(t \\right)dt=-\\beta=-\\frac{1}{2}}$ 이다. 이로부터",
     "$H \\left(1 \\right)=0$ , $H \\left(2 \\right)=\\frac{1}{2}$ , $H \\left(3 \\right)=\\frac{1}{2}-\\frac{1}{4}=\\frac{1}{4}$ , $H \\left(4 \\right)=\\frac{1}{4}-\\frac{1}{2}=-\\frac{1}{4}$ , $H \\left(5 \\right)=0$",

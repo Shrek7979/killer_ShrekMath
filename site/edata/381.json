@@ -38,7 +38,7 @@
     "(1) (20점)",
     "점 $\\mathrm{P}$ 의 좌표를 $\\left(x,y \\right)$ 라고 하고, 점 $\\mathrm{P}$ 에서 $x$ 축에 내린 수선의 발을 $\\mathrm{Q}$ 라고 하면, 점 $\\mathrm{Q}$ 의 좌표는 $\\left(x,0 \\right)$ 이다. $\\overline{\\mathrm{AP}}=4+x$ 이며 $\\overline{\\mathrm{AQ}}=4-x$ 이다.",
     "[그림]",
-    "$0<\\theta<\\frac{\\pi}{2}$ 에서 $\\cos \\theta=4-\\frac{x}{4}+x$ , $\\frac{y}{4}+x=\\sin \\theta=\\sqrt{1-\\cos^2 \\theta}=\\frac{4 \\sqrt{4}}{4}+x$ 이므로 곡선 $C$ 의 방정식은 $y=4 \\sqrt{x}$ ( $0<x<4$ )이다. $f \\left(x \\right)=4 \\sqrt{x}$ 라고 하자. 또한 위의 계산으로부터",
+    "$0<\\theta<\\frac{\\pi}{2}$ 에서 $\\cos \\theta=4-\\frac{x}{4+x}$ , $\\frac{y}{4+x}=\\sin \\theta=\\sqrt{1-\\cos^2 \\theta}=\\frac{4 \\sqrt{4}}{4+x}$ 이므로 곡선 $C$ 의 방정식은 $y=4 \\sqrt{x}$ ( $0<x<4$ )이다. $f \\left(x \\right)=4 \\sqrt{x}$ 라고 하자. 또한 위의 계산으로부터",
     "$x=\\frac{4 \\left(1-\\cos \\theta \\right)}{1+\\cos \\theta}$ … (*)",
     "$\\sin \\theta=\\frac{4}{5}$ 인 $\\theta$ 를 $\\alpha$ , $\\sin \\theta=\\frac{2 \\sqrt{2}}{3}$ 인 $\\theta$ 를 $\\beta$ 라고 하고 점 $\\mathrm{P}_1$ 과 $\\mathrm{P}_2$ 에서 $x$ 축에 내린 수선의 발을 각각 $\\mathrm{Q}_1$ 과 $\\mathrm{Q}_2$ 라고 하자. 두 선분 $\\mathrm{AP}_1$ , $\\mathrm{AP}_2$ 와 곡선 $C$ 로 둘러싸인 도형의 넓이를 $B$ 라고 하면,",
     "$B=\\left(\\text{ 도형 }\\,\\mathrm{P}_2 P_1 Q_1 Q_2\\text{ 의 넓이 }\\right)+\\left(\\text{ 삼각형 }\\,A P_2 Q_2\\text{ 의 넓이 }\\right)-\\left(\\text{ 삼각형 }\\,A P_1 Q_1\\text{ 의 넓이 }\\right)$ … (**)",

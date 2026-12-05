@@ -27,9 +27,9 @@
   "(2) $f' \\left(x \\right)<0$ 이면 $f \\left(x \\right)$ 는 그 열린구간에서 감소한다."
  ],
  "passage": [
-  "$x=\\frac{4}{2 n}+1 t^{2 n+\\frac{1}{2}}-\\frac{4}{2 n}+1$ , $y=\\frac{1}{2 n}+1 t^{2 n+1}-\\ln t-\\frac{1}{2 n}+1$ 일 때, 다음 물음에 답하시오. (단, $t \\ge 1$ )",
+  "$x=\\frac{4}{2 n+1}t^{2 n+\\frac{1}{2}}-\\frac{4}{2 n+1}$ , $y=\\frac{1}{2 n+1}t^{2 n+1}-\\ln t-\\frac{1}{2 n}+1$ 일 때, 다음 물음에 답하시오. (단, $t \\ge 1$ )",
   "(1) $\\frac{dy}{d x}=n$ 이 되는 점 $\\mathrm{P}$ 의 $x$ 좌표를 $a_n$ 이라고 할 때, $\\lim_{n \\to \\infty}{a_n}$ 을 구하고, 그 근거를 논술하시오. (15점)",
-  "(2) 시각 $t=1$ 에서 $t=e^{\\frac{1}{2 n}+1}$ 까지 점 $\\mathrm{P}$ 가 움직인 거리를 $l$ 이라고 하고, 시각 $t=e^{\\frac{1}{2 n}+1}$ 에서 점 $\\mathrm{P}$ 의 $y$ 좌표를 $m$ 이라고 하자. 이때 $\\frac{l}{m}$ 을 구하고, 그 근거를 논술하시오.",
+  "(2) 시각 $t=1$ 에서 $t=e^{\\frac{1}{2 n+1}}$ 까지 점 $\\mathrm{P}$ 가 움직인 거리를 $l$ 이라고 하고, 시각 $t=e^{\\frac{1}{2 n}+1}$ 에서 점 $\\mathrm{P}$ 의 $y$ 좌표를 $m$ 이라고 하자. 이때 $\\frac{l}{m}$ 을 구하고, 그 근거를 논술하시오.",
   "(15점)"
  ],
  "subs": [
@@ -46,16 +46,16 @@
     "$n=\\frac{dy}{d x}=\\frac{1}{2}\\left(u-\\frac{1}{u}\\right)$ 로부터, $u^2-2 n u-1=0$ 이다.",
     "$u=n \\pm \\sqrt{n^2+1}$ 에서 $t \\ge 1$ 이므로 $u=n+\\sqrt{n^2+1}$ 을 얻는다.",
     "따라서 이때 점 $\\mathrm{P}$ 의 $x$ 좌표는",
-    "$a_n=\\frac{4}{2 n}+1 u-\\frac{4}{2 n}+1=\\frac{4}{2 n}+1 \\left(n-1+\\sqrt{n^2+1}\\right)$",
+    "$a_n=\\frac{4}{2 n+1}u-\\frac{4}{2 n+1}=\\frac{4}{2 n+1}\\left(n-1+\\sqrt{n^2+1}\\right)$",
     "그러므로",
-    "$\\lim_{n \\to \\infty}{a_n}=\\lim_{n \\to \\infty}{\\left(\\frac{4 \\left(n-1 \\right)}{2 n}+1+\\frac{4 \\sqrt{n^2+1}}{2 n}+1 \\right)}=2+2=4$"
+    "$\\lim_{n \\to \\infty}{a_n}=\\lim_{n \\to \\infty}{\\left(\\frac{4 \\left(n-1 \\right)}{2 n+1}+\\frac{4 \\sqrt{n^2+1}}{2 n+1}\\right)}=2+2=4$"
    ],
    "rubric": [
     "(6점) $x' \\left(t \\right)$ 와 $y' \\left(t \\right)$ 를 이용하여 $\\frac{dy}{d x}$ 를 구한다.",
     "(6점) $a_n$ 을 구한다.",
     "(3점) $\\lim_{n \\to \\infty}{a_n}$ 을 구한다.",
     "(2) (15점)",
-    "점 $\\mathrm{P}$ 의 속력은 $\\sqrt{\\left\\{x' \\left(t \\right)\\right\\}^2+\\left\\{y' \\left(t \\right)\\right\\}^2}=\\sqrt{4 t^2 n-1+t^4 n-2 t^2 n-1+\\frac{1}{t^2}}=\\sqrt{\\left(t^2 n+\\frac{1}{t}\\right)^2}=t^2 n+\\frac{1}{t}$ $b=e^{\\frac{1}{2 n}+1}$ 이라고 할 때, 시각 $t=1$ 에서 시각 $t=b$ 까지 점 $\\mathrm{P}$ 가 움직인 거리는 $l=\\int_{1}^{b}{\\left(t^2 n+\\frac{1}{t}\\right)}dt=\\frac{1}{2 n}+1 b^2 n+1+\\ln b-\\frac{1}{2 n}+1=\\frac{e}{2 n}+1+\\frac{1}{2 n}+1-\\frac{1}{2 n}+1=\\frac{e}{2 n}+1$ $t=b$ 일 때의 점 $\\mathrm{P}$ 의 $y$ 좌표는 $m=\\frac{1}{2 n+1}b^2 n+1-\\ln b-\\frac{1}{2 n}+1=e-\\frac{2}{2 n}+1$ 이므로 $\\frac{l}{m}=\\frac{e}{e}-2$",
+    "점 $\\mathrm{P}$ 의 속력은 $\\sqrt{\\left\\{x' \\left(t \\right)\\right\\}^2+\\left\\{y' \\left(t \\right)\\right\\}^2}=\\sqrt{4 t^{2 n-1}+t^4 n-2 t^{2 n-1}+\\frac{1}{t^2}}=\\sqrt{\\left(t^2 n+\\frac{1}{t}\\right)^2}=t^2 n+\\frac{1}{t}$ $b=e^{\\frac{1}{2 n}+1}$ 이라고 할 때, 시각 $t=1$ 에서 시각 $t=b$ 까지 점 $\\mathrm{P}$ 가 움직인 거리는 $l=\\int_{1}^{b}{\\left(t^2 n+\\frac{1}{t}\\right)}dt=\\frac{1}{2 n+1}b^{2 n+1}+\\ln b-\\frac{1}{2 n+1}=\\frac{e}{2 n+1}+\\frac{1}{2 n+1}-\\frac{1}{2 n+1}=\\frac{e}{2 n}+1$ $t=b$ 일 때의 점 $\\mathrm{P}$ 의 $y$ 좌표는 $m=\\frac{1}{2 n+1}b^{2 n+1}-\\ln b-\\frac{1}{2 n}+1=e-\\frac{2}{2 n}+1$ 이므로 $\\frac{l}{m}=\\frac{e}{e}-2$",
     "(6점) 점 $\\mathrm{P}$ 의 속력을 구한다.",
     "(6점) 거리 $l$ 을 구한다.",
     "(3점) $\\frac{l}{m}$ 을 구한다."

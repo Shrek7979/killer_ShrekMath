@@ -3413,7 +3413,21 @@
    "[라] 곡선 $y=f(x)`$ 위의 점 $rm P(it a,``f(a) )`$ 에 대하여 $x=a`$ 의 좌우에서 곡선의 모양이 아래로 볼록에서 위로 볼록으로 바뀌거나 위로 볼록에서 아래로 볼록으로 바뀔 때, 이 점 $rm P`$ 를 곡선 $y=f(x)`$ 의 변곡점이라고 한다."
   ],
   "passage": [
-   "제시문 [가]～[라]를 참고하여 다음 물음에 답하시오."
+   "제시문 [가]～[라]를 참고하여 다음 물음에 답하시오.",
+   "[제시문]",
+   "[가] 임의의 $theta`$ 에 대하여",
+   "$sin(pi + theta ) =` -sin`theta `$ $cos(pi + theta ) =` -cos`theta`$",
+   "$sin left (pi over 2 + theta right) = cos`theta `$ $cos left (pi over 2 + theta right) =` - sin`theta `$",
+   "[나] 함수 $f(x)`$ 와 실수 $a`$ 에 대하여",
+   "(ⅰ) 함수 $f(x)`$ 가 $x=a`$ 에서 정의되고",
+   "(ⅱ) 극한값 $lim_x->a f(x)`$ 가 존재하며",
+   "(ⅲ) $lim_x->a f(x) =f(a)$",
+   "일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 연속이라고 한다.",
+   "[다] 삼각함수의 덧셈정리",
+   "$sin(alpha +beta) = sin`alpha``cos`beta + cos`alpha``sin`beta`$ $cos(alpha +beta) = cos`alpha``cos`beta - sin`alpha``sin`beta`$",
+   "$sin(alpha - beta) = sin`alpha``cos`beta - cos`alpha``sin`beta`$ $cos(alpha - beta) = cos`alpha``cos`beta + sin`alpha``sin`beta`$",
+   "$tan(alpha + beta) = { tan`alpha+ tan`beta} over{ 1- tan`alpha``tan`beta} `$",
+   "$tan(alpha - beta) = { tan`alpha- tan`beta} over{ 1+ tan`alpha``tan`beta} `$"
   ],
   "subs": [
    {
@@ -3495,21 +3509,7 @@
     "k": "4",
     "label": "[1-4]",
     "text": [
-     "곡선 $y=kx^3 +x^2 -x ln`x```(x>0)$ 의 변곡점의 개수를 실수 $k$ 의 값에 따라 조사하시오.",
-     "[제시문]",
-     "[가] 임의의 $theta`$ 에 대하여",
-     "$sin(pi + theta ) =` -sin`theta `$ $cos(pi + theta ) =` -cos`theta`$",
-     "$sin left (pi over 2 + theta right) = cos`theta `$ $cos left (pi over 2 + theta right) =` - sin`theta `$",
-     "[나] 함수 $f(x)`$ 와 실수 $a`$ 에 대하여",
-     "(ⅰ) 함수 $f(x)`$ 가 $x=a`$ 에서 정의되고",
-     "(ⅱ) 극한값 $lim_x->a f(x)`$ 가 존재하며",
-     "(ⅲ) $lim_x->a f(x) =f(a)$",
-     "일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 연속이라고 한다.",
-     "[다] 삼각함수의 덧셈정리",
-     "$sin(alpha +beta) = sin`alpha``cos`beta + cos`alpha``sin`beta`$ $cos(alpha +beta) = cos`alpha``cos`beta - sin`alpha``sin`beta`$",
-     "$sin(alpha - beta) = sin`alpha``cos`beta - cos`alpha``sin`beta`$ $cos(alpha - beta) = cos`alpha``cos`beta + sin`alpha``sin`beta`$",
-     "$tan(alpha + beta) = { tan`alpha+ tan`beta} over{ 1- tan`alpha``tan`beta} `$",
-     "$tan(alpha - beta) = { tan`alpha- tan`beta} over{ 1+ tan`alpha``tan`beta} `$"
+     "곡선 $y=kx^3 +x^2 -x ln`x```(x>0)$ 의 변곡점의 개수를 실수 $k$ 의 값에 따라 조사하시오."
     ],
     "points": null,
     "answer": [
@@ -3675,7 +3675,18 @@
    "[나] 급수 $sum_n=1^inf` a_n `$ 에서 첫째항부터 제 $n`$ 항까지의 합 $S_n `$ , 즉 $S_n = a_1 +a_2 +a_3 +`cdots`+a_n = sum_k=1^n a_k$ 를 이 급수의 제 $n`$ 항까지의 부분합이라고 한다. 급수 $sum_n=1^inf` a_n `$ 의 부분합으로 이루어진 수열 $left{S_n `right}`$ 이 일정한 값 $S`$ 에 수렴할 때, 즉 $lim_n->inf S_n ` = lim_n->inf sum_k=1^n a_k = S`$ 일 때, 이 급수는 $S`$ 에 수렴한다고 한다. 이때 $S`$ 를 이 급수의 합이라고 하고, $a_1 +a_2 + a_3 + `cdots `+ a_n + `cdots `= S`$ 또는 $sum_n=1^inf a_n =S`$ 와 같이 나타낸다. 한편, 급수 $sum_n=1^inf` a_n `$ 의 부분합으로 이루어진 수열 $left{S_n `right}`$ 이 발산할 때, 이 급수는 발산한다고 한다."
   ],
   "passage": [
-   "제시문 [가]와 [나]를 참고하여 다음 물음에 답하시오."
+   "제시문 [가]와 [나]를 참고하여 다음 물음에 답하시오.",
+   "[제시문]",
+   "[가] 좌표평면 위의 두 점 $rm A(it x_1 ,```y_1 ),```rm B(it x_2 ,``` y_2 ) `$ 사이의 거리는",
+   "$rm bar{AB} `= it root{(x_2 -x_1 )^2 + (y_2 - y_1 )^2} `$",
+   "[나] 세 함수 $f(x),```g(x),```h(x)`$ 와 $a`$ 에 가까운 모든 실수 $x`$ 에 대하여",
+   "① $f(x) le g(x) `$ 이고 극한값 $lim_x->a f(x) `$ 와 $lim_x->a g(x) `$ 가 존재하면",
+   "$lim_x->a f(x) le lim_x->a g(x) `$",
+   "② $f(x) le h(x) le g(x) `$ 이고 $lim_x->a f(x) = lim_x->a g(x) =L `$ 이면",
+   "$lim_x->a h(x) =L `$",
+   "[다] 함수 $f(x)`$ 가 $x=a`$ 를 포함하는 어떤 열린구간에 속하는 모든 $x`$ 에 대하여 $f(a) ge f(x) `$ 일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 극대라고 하며 이때의 함숫값 $f(a)`$ 를 극댓값이라고 한다. 또, 함수 $f(x)`$ 가 $x=a`$ 를 포함하는 어떤 열린구간에 속하는 모든 $x`$ 에 대하여 $f(a) le f(x) `$ 일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 극소라고 하며 이때의 함숫값 $f(a)`$ 를 극솟값이라고 한다.",
+   "[라] 무리수 $e`$ 의 정의",
+   "$lim_x->0 (1+x)^{1overx} = e `$"
   ],
   "subs": [
    {
@@ -3749,18 +3760,7 @@
     "k": "4",
     "label": "[1-4]",
     "text": [
-     "$t>0`$ 일 때, 곡선 $y=kx^3 `$ 위의 점 $rm P(it t,```kt^3 )`$ 에서의 접선을 $l`$ 이라고 하자. 접선 $l`$ 이 곡선 $y=kx^3 `$ 과 만나는 점 중에서 $rm P`$ 가 아닌 점을 $rm A`$ , 점 $rm A`$ 에서 $y`$ 축에 내린 수선의 발을 $rm B`$ , 접선 $l`$ 이 $y`$ 축과 만나는 점을 $rm C`$ 라고 하자. 삼각형 $rm ABC`$ 에 내접하는 원의 둘레의 길이를 $L(t)`$ 라고 할 때, $lim_t->inf L(t) over t `$ 의 값을 구하시오. (단, $k`$ 는 $0`$ 보다 큰 상수)",
-     "[제시문]",
-     "[가] 좌표평면 위의 두 점 $rm A(it x_1 ,```y_1 ),```rm B(it x_2 ,``` y_2 ) `$ 사이의 거리는",
-     "$rm bar{AB} `= it root{(x_2 -x_1 )^2 + (y_2 - y_1 )^2} `$",
-     "[나] 세 함수 $f(x),```g(x),```h(x)`$ 와 $a`$ 에 가까운 모든 실수 $x`$ 에 대하여",
-     "① $f(x) le g(x) `$ 이고 극한값 $lim_x->a f(x) `$ 와 $lim_x->a g(x) `$ 가 존재하면",
-     "$lim_x->a f(x) le lim_x->a g(x) `$",
-     "② $f(x) le h(x) le g(x) `$ 이고 $lim_x->a f(x) = lim_x->a g(x) =L `$ 이면",
-     "$lim_x->a h(x) =L `$",
-     "[다] 함수 $f(x)`$ 가 $x=a`$ 를 포함하는 어떤 열린구간에 속하는 모든 $x`$ 에 대하여 $f(a) ge f(x) `$ 일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 극대라고 하며 이때의 함숫값 $f(a)`$ 를 극댓값이라고 한다. 또, 함수 $f(x)`$ 가 $x=a`$ 를 포함하는 어떤 열린구간에 속하는 모든 $x`$ 에 대하여 $f(a) le f(x) `$ 일 때, 함수 $f(x)`$ 는 $x=a`$ 에서 극소라고 하며 이때의 함숫값 $f(a)`$ 를 극솟값이라고 한다.",
-     "[라] 무리수 $e`$ 의 정의",
-     "$lim_x->0 (1+x)^{1overx} = e `$"
+     "$t>0`$ 일 때, 곡선 $y=kx^3 `$ 위의 점 $rm P(it t,```kt^3 )`$ 에서의 접선을 $l`$ 이라고 하자. 접선 $l`$ 이 곡선 $y=kx^3 `$ 과 만나는 점 중에서 $rm P`$ 가 아닌 점을 $rm A`$ , 점 $rm A`$ 에서 $y`$ 축에 내린 수선의 발을 $rm B`$ , 접선 $l`$ 이 $y`$ 축과 만나는 점을 $rm C`$ 라고 하자. 삼각형 $rm ABC`$ 에 내접하는 원의 둘레의 길이를 $L(t)`$ 라고 할 때, $lim_t->inf L(t) over t `$ 의 값을 구하시오. (단, $k`$ 는 $0`$ 보다 큰 상수)"
     ],
     "points": null,
     "answer": [
@@ -6634,7 +6634,7 @@
   "pre": [],
   "passage": [
    "다음 제시문을 읽고 물음에 답하시오. (35점)",
-   "함수 $f LEFT ( x RIGHT )`$ 에 대하여 좌극한 $lim _{ x`->`a-} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} overx-a }`$ 와 우극한 $lim _{ x`->`a+} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} overx-a }`$ 가 각각 존재하고, 그 값이 서로 같다면 $f LEFT ( x RIGHT )`$ 는 $x=a`$ 에서 미분가능하다고 한다.",
+   "함수 $f LEFT ( x RIGHT )`$ 에 대하여 좌극한 $lim _{ x`->`a-} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} over {x-a} }`$ 와 우극한 $lim _{ x`->`a+} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} over {x-a} }`$ 가 각각 존재하고, 그 값이 서로 같다면 $f LEFT ( x RIGHT )`$ 는 $x=a`$ 에서 미분가능하다고 한다.",
    "(※) 다항함수 $f LEFT ( x RIGHT ) `$ 는 $f LEFT ( 2 RIGHT )=4`$ 를 만족하고, 함수 $g LEFT ( x RIGHT )`$ 는 다음과 같다.",
    "$g LEFT ( x RIGHT ) = cases{`left|x+1 right| &~ LEFT ( x le0 RIGHT )#`&`#`~~1 overx&~ LEFT ( 0<x le1 RIGHT ) #`&`#`~~x&~ LEFT ( x>1 RIGHT )}`$"
   ],
@@ -7211,7 +7211,7 @@
     "k": "1",
     "label": "[문제 2-ⅰ]",
     "text": [
-     "점 $rmA`$ 의 좌표가 $LEFT ( `a`,``b` RIGHT )`$ 일 때, 점 $rmP LEFT ( it `a+1`,``b+4` RIGHT )`$ 는 직선 $rmCD`$ 와곡선 $y=2^x-1 +4`$ 의 교점임을 보이시오. (10점)"
+     "점 $rmA`$ 의 좌표가 $LEFT ( `a`,``b` RIGHT )`$ 일 때, 점 $rmP LEFT ( it `a+1`,``b+4` RIGHT )`$ 는 직선 $rmCD`$ 와 곡선 $y=2^x-1 +4`$ 의 교점임을 보이시오. (10점)"
     ],
     "points": 10,
     "answer": [
@@ -7251,7 +7251,7 @@
     "k": "3",
     "label": "[문제 2-ⅲ]",
     "text": [
-     "사각형 $rmABCD`$ 가 평행사변혀일 때, 사각형 $rmABCD`$ 의 넓이를 구하시오.",
+     "사각형 $rmABCD`$ 가 평행사변형일 때, 사각형 $rmABCD`$ 의 넓이를 구하시오.",
      "(15점)"
     ],
     "points": 15,
@@ -7292,7 +7292,7 @@
   "pre": [],
   "passage": [
    "다음 제시문을 읽고 물음에 답하시오. (30점)",
-   "함수 $f LEFT ( x RIGHT )`$ 에 대하여 좌극한 $lim _{ x`->`a-} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} overx-a }`$ 와 우극한 $lim _{ x`->`a+} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} overx-a }`$ 가 각각 조재하고, 그 값이 서로 같다면 $f LEFT ( x RIGHT )`$ 는 $x=a`$ 에서 미분가능하다고 한다.",
+   "함수 $f LEFT ( x RIGHT )`$ 에 대하여 좌극한 $lim _{ x`->`a-} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} over {x-a} }`$ 와 우극한 $lim _{ x`->`a+} { {f LEFT ( x RIGHT ) -f LEFT ( a RIGHT )} over {x-a} }`$ 가 각각 존재하고, 그 값이 서로 같다면 $f LEFT ( x RIGHT )`$ 는 $x=a`$ 에서 미분가능하다고 한다.",
    "구간 $LEFT ( `-inf`,``t` RIGHT ]`$ 에서 $p LEFT ( x RIGHT )`$ 는 $x= alpha`$ 일 때 최솟값을 갖는다. (단, $alpha let$ )"
   ],
   "subs": [

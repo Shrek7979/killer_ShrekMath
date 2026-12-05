@@ -27,10 +27,10 @@
    "points": 10,
    "text": [
     "수열 $\\left\\{a_n \\right\\}$ 의 일반항이 $a_n=\\int_{0}^{\\ln \\left(n+1 \\right)}{\\left(2 e^2 x-e^x \\right)}dx$ 일 때, 다음 식의 값을 구하시오. [10점]",
-    "$\\sum_{k=1}^{99}\\left(\\frac{1}{k}+\\frac{1}{k}+1+1 \\right)\\frac{1}{a_k}$"
+    "$\\sum_{k=1}^{99}\\left(\\frac{1}{k}+\\frac{1}{k+1}+1 \\right)\\frac{1}{a_k}$"
    ],
    "answer": [
-    "정적분하면 $a_n=\\int_{0}^{\\ln \\left(n+1 \\right)}{\\left(2 e^2 x-e^x \\right)}dx=\\left[e^2 x-e^x \\right]_0^{\\ln \\left(n+1 \\right)}=n \\left(n+1 \\right)$ 이다. $\\frac{1}{a_k}=\\frac{1}{k \\left(k+1 \\right)}=\\frac{1}{k}-\\frac{1}{k}+1$ 이므로 주어진 식의 값은 $\\sum_{k=1}^{99}\\left(\\frac{1}{k}+\\frac{1}{k}+1+1 \\right)\\frac{1}{a_k}=\\sum_{k=1}^{99}\\left(\\frac{1}{k^2}-\\frac{1}{\\left(k+1 \\right)^2}\\right)+\\sum_{k=1}^{99}\\left(\\frac{1}{k}-\\frac{1}{k}+1 \\right)=\\frac{9999}{10000}+\\frac{99}{100}=\\frac{19899}{10000}$"
+    "정적분하면 $a_n=\\int_{0}^{\\ln \\left(n+1 \\right)}{\\left(2 e^2 x-e^x \\right)}dx=\\left[e^2 x-e^x \\right]_0^{\\ln \\left(n+1 \\right)}=n \\left(n+1 \\right)$ 이다. $\\frac{1}{a_k}=\\frac{1}{k \\left(k+1 \\right)}=\\frac{1}{k}-\\frac{1}{k}+1$ 이므로 주어진 식의 값은 $\\sum_{k=1}^{99}\\left(\\frac{1}{k}+\\frac{1}{k}+1+1 \\right)\\frac{1}{a_k}=\\sum_{k=1}^{99}\\left(\\frac{1}{k^2}-\\frac{1}{\\left(k+1 \\right)^2}\\right)+\\sum_{k=1}^{99}\\left(\\frac{1}{k}-\\frac{1}{k+1}\\right)=\\frac{9999}{10000}+\\frac{99}{100}=\\frac{19899}{10000}$"
    ],
    "rubric": []
   },

@@ -119,8 +119,7 @@
     "2) $n=3 m+1$ 일 때 $p(X=k)={\\begin{cases}\\frac{6(n-3 k+1)}{n(n-1)}\\,\\,\\,\\,\\left(1 \\le k \\le \\frac{n-1}{3}-1 \\right)\\\\\\frac{12}{n(n-1)}\\,\\,\\,\\,\\,\\,\\,\\,\\left(k=\\frac{n-1}{3}\\right)\\\\ 0 \\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\left(\\frac{n-1}{3}<k \\le n \\right)\\end{cases}}$",
     "3) $n=3 m+2$ 일 때 $p(X=k)={\\begin{cases}\\frac{6(n-3 k+1)}{n(n-1)}\\,\\,\\,\\,\\left(1 \\le k \\le \\frac{n+1}{3}-1 \\right)\\\\\\frac{2}{n(n-1)}\\,\\,\\,\\,\\,\\,\\,\\,\\left(k=\\frac{n+1}{3}\\right)\\\\ 0 \\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\left(\\frac{n+1}{3}<k \\le n \\right)\\end{cases}}$",
     "30 $n$ 이 $29$ 일 때의 $X$ 의 기댓값은 $a=E(X)=\\sum_{k=1}^{9}\\frac{6(29-3 k+1)}{29 \\times 28}\\times k+10 \\times \\frac{2}{29 \\times 28}$ $=\\frac{1}{29 \\times 28}\\left[180 \\sum_{k=1}^{9}{k}-18 \\sum_{k=1}^{9}{k^2}+20 \\right]$ $=\\frac{1495}{406}$",
-    "35 $n$ 이 $30$ 일때의 $X$ 의 기댓값은 $$\\begin{aligned}b=E(X)&=\\sum_{k=1}^{9}\\frac{6(30+1-3 k)}{30 \\times 29}\\times k+10 \\times \\frac{6}{30 \\times 29}\\\\&=\\frac{1}{30 \\times 29}\\left[186 \\sum_{k=1}^{9}k-18 \\sum_{k=1}^{9}k^2+60 \\right]\\\\&=\\frac{110}{29}\\end{aligned}$$",
-    "35 건국대학교 홈페이지"
+    "35 $n$ 이 $30$ 일때의 $X$ 의 기댓값은 $$\\begin{aligned}b=E(X)&=\\sum_{k=1}^{9}\\frac{6(30+1-3 k)}{30 \\times 29}\\times k+10 \\times \\frac{6}{30 \\times 29}\\\\&=\\frac{1}{30 \\times 29}\\left[186 \\sum_{k=1}^{9}k-18 \\sum_{k=1}^{9}k^2+60 \\right]\\\\&=\\frac{110}{29}\\end{aligned}$$"
    ]
   }
  ],

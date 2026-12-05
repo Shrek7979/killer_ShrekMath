@@ -68,29 +68,7 @@
    "label": "[3-2]",
    "points": 25,
    "text": [
-    "삼각형 $\\mathrm{EGI}$ 내부의 점 $\\mathrm{R}$ 에 대하여 삼각형 $\\mathrm{PQR}$ 의 넓이가 $\\frac{13}{7}$ 이 되도록 하는 모든 점 $\\mathrm{R}$ 이 나타내는 도형과 선분 $\\mathrm{EG}$ 로 둘러싸인 부분의 넓이를 구하시오. (25점)",
-    "풀어보기",
-    "문제1. 실수 전체의 집합에서 정의된 함수 $f(x)$ 와 역함수가 존재하는 삼차함수",
-    "$g(x)=x^3+a x^2+b x+c$ 가 다음 조건을 만족시킨다.",
-    "모든 실수 $x$ 에 대하여 $2 f(x)=g(x)-g(-x)$ 이다.",
-    "<보기>에서 옳은 것만을 있는 대로 고른 것은? (단, $a$ , $b$ , $c$ 는 상수이다.)",
-    "(2021년 10월 전국연합)",
-    "< 보 기 >",
-    "ㄱ. $a^2 \\le 3 b$",
-    "ㄴ.방정식 $f'(x)=0$ 은 서로 다른 두 실근을 갖는다.",
-    "ㄷ.방정식 $f'(x)=0$ 이 실근을 가지면 $g'(1)=1$ 이다.",
-    "① ㄱ② ㄱ, ㄴ③ ㄱ, ㄷ",
-    "④ ㄴ, ㄷ⑤ ㄱ, ㄴ, ㄷ",
-    "문제2. 곡선 $y$ $=x^{2}-4$ 위의 점 $\\mathrm{P}\\left(t,t^{2}-4 \\right)$ 에서 원 $x^{2}+y^{2}$ $=4$ 에 그은 두 접선의 접점을 각각 $\\mathrm{A}$ , $\\mathrm{B}$ 라 하자. 삼각형 $\\mathrm{OAB}$ 의 넓이를 $S(t)$ , 삼각형 $\\mathrm{PBA}$ 의 넓이를 $T(t)$ 라 할 때,",
-    "$\\lim_{t \\rightarrow 2+}{\\frac{T(t)}{(t-2)S(t)}}$ $+\\lim_{t \\rightarrow \\infty}{\\frac{T(t)}{(t^{4}-2)S(t)}}$",
-    "의 값은? (단, $\\mathrm{O}$ 는 원점이고, $t>2$ 이다.) (2021년 10월 전국연합)",
-    "① $1$ ② $\\frac{5}{4}$ ③ $\\frac{3}{2}$ ④ $\\frac{7}{4}$ ⑤ $2$",
-    "[그림]",
-    "문제3. 그림과 같이 한 변의 길이가 $4$ 인 정삼각형을 밑면으로 하고 높이가 $4+2 \\sqrt{3}$ 인 정삼각기둥 $\\mathrm{ABC}-D E F$ 와 ${\\overline{D G}}=4$ 인 선분 $\\mathrm{AD}$ 위의 점 $\\mathrm{G}$ 가 있다. 점 $\\mathrm{H}$ 가 다음 조건을 만족시킨다.",
-    "(가)삼각형 $\\mathrm{CGH}$ 의 평면 $\\mathrm{ADEB}$ 위로의 정사영은 정삼각형이다.",
-    "(나)삼각형 $\\mathrm{CGH}$ 의 평면 $\\mathrm{DEF}$ 위로의 정사영의 내부와 삼각형 $\\mathrm{DEF}$ 의 내부의 공통부분의 넓이는 $2 \\sqrt{3}$ 이다.",
-    "삼각형 $\\mathrm{CGH}$ 의 평면 $\\mathrm{ADFC}$ 위로의 정사영의 넓이를 $S$ 라 할 때, $S^{2}$ 의 값을 구하시오. (2022년 10월 전국연합)",
-    "[그림]"
+    "삼각형 $\\mathrm{EGI}$ 내부의 점 $\\mathrm{R}$ 에 대하여 삼각형 $\\mathrm{PQR}$ 의 넓이가 $\\frac{13}{7}$ 이 되도록 하는 모든 점 $\\mathrm{R}$ 이 나타내는 도형과 선분 $\\mathrm{EG}$ 로 둘러싸인 부분의 넓이를 구하시오. (25점)"
    ],
    "answer": [
     "두 점 $\\mathrm{P}$ , $\\mathrm{Q}$ 는 각각 선분 $\\mathrm{BG}$ , 선분 $\\mathrm{HI}$ 위의 점이므로 두 점 $\\mathrm{P}$ , $\\mathrm{Q}$ 에서 평면 $\\mathrm{ABC}$ 에 내린 수선의 발은 점 $\\mathrm{P'}$ 이다.",
@@ -107,8 +85,7 @@
     "${\\overline{\\mathrm{PQ}}}={\\overline{\\mathrm{PP}'}}-{\\overline{\\mathrm{QP}'}}=\\frac{1}{7}\\left(32-{\\overline{\\mathrm{AI}}}\\right)=\\frac{26}{7}$ 이므로 ${\\overline{\\mathrm{AI}}}=6$ 이다.",
     "삼각형 $\\mathrm{EGI}$ 에서 ${\\overline{\\mathrm{GI}}}=\\sqrt{{\\overline{\\mathrm{DG}}}^{2}+{\\overline{\\mathrm{DI}}}^{2}}=\\sqrt{3^{2}+2^{2}}=\\sqrt{13}$ , ${\\overline{\\mathrm{EI}}}=\\sqrt{{\\overline{\\mathrm{DE}}}^{2}+{\\overline{\\mathrm{DI}}}^{2}}=\\sqrt{4^{2}+2^{2}}=2 \\sqrt{5}$ , $\\overline{\\mathrm{GE}}$ $=\\sqrt{13}$ 이므로 삼각형 $\\mathrm{EGI}$ 는 ${\\overline{\\mathrm{GI}}}={\\overline{\\mathrm{GE}}}=\\sqrt{13}$ 인 이등변삼각형이고 선분 $\\mathrm{EI}$ 를 밑변이라 하면 높이는 $\\sqrt{\\left(\\sqrt{13}\\right)^{2}-\\left(\\sqrt{5}\\right)^{2}}=2 \\sqrt{2}$ 이므로 삼각형 $\\mathrm{EGI}$ 의 넓이는",
     "$2 \\sqrt{5}\\times 2 \\sqrt{2}\\times \\frac{1}{2}=2 \\sqrt{10}$ 이다. 삼각형 $\\mathrm{EGI}$ 의 평면 $\\mathrm{ABC}$ 위로의 정사영은 삼각형 $\\mathrm{BG}' A$ 이고 그 넓이는",
-    "$\\frac{\\sqrt{3}}{4}\\times 4^{2}\\times \\frac{3}{4}=3 \\sqrt{3}$ 이므로 $2 \\sqrt{10}\\times \\cos \\theta=3 \\sqrt{3}$ 에서 $\\cos \\theta=\\frac{3 \\sqrt{30}}{20}$ 따라서 $S \\times \\frac{3 \\sqrt{30}}{20}=\\frac{\\pi}{2}$ 에서 $S=\\frac{\\sqrt{30}\\pi}{9}$ 이다.",
-    "부산대학교 홈페이지"
+    "$\\frac{\\sqrt{3}}{4}\\times 4^{2}\\times \\frac{3}{4}=3 \\sqrt{3}$ 이므로 $2 \\sqrt{10}\\times \\cos \\theta=3 \\sqrt{3}$ 에서 $\\cos \\theta=\\frac{3 \\sqrt{30}}{20}$ 따라서 $S \\times \\frac{3 \\sqrt{30}}{20}=\\frac{\\pi}{2}$ 에서 $S=\\frac{\\sqrt{30}\\pi}{9}$ 이다."
    ],
    "rubric": []
   }

@@ -125,7 +125,7 @@
     "$y=\\left|g \\left(f(x)\\right)\\right|$",
     "$y=\\left|g \\left(0 \\right)\\right|$",
     "$p$",
-    "그러므로 구하는 함수 $h(t)={\\begin{cases}0&(t<0)\\\\ 1 \\pi \\le{\\\\}&\\left(t=0\\text{ 또는 }t>p \\right)\\\\ 2&(0<t<\\left|g(0)\\right|)\\\\ 3 \\pi \\le{\\\\}&\\left(t=\\left|g(0)\\right|\\text{ 또는 }t=p \\right)\\\\ 5&(\\vert g(0)\\vert<t<p)\\end{cases}}$ 이다.",
+    "그러므로 구하는 함수 $h(t)={\\begin{cases}0&(t<0)\\\\ 1&\\left(t=0\\text{ 또는 }t>p \\right)\\\\ 2&(0<t<\\left|g(0)\\right|)\\\\ 3&\\left(t=\\left|g(0)\\right|\\text{ 또는 }t=p \\right)\\\\ 5&(\\vert g(0)\\vert<t<p)\\end{cases}}$ 이다.",
     "따라서 $\\lim_{t \\to p+}h(t)+\\lim_{t \\to p-}h(t)+h(g(0))$ $=1+5+0=6$ 이다."
    ],
    "rubric": [
