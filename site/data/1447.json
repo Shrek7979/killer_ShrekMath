@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\beta\\approx-\\ln t$로만 보고 $q=0$이라 한 경우",
+ "wrong": "예상 오답 **200** — $\\beta(t)+\\ln t$가 $0$으로 간다고 보아 $q=0$으로 둔 경우",
  "answer": 210,
  "full": true,
  "body": [
@@ -41,7 +41,7 @@
    ],
    "text": "$0<t<\\frac{1}{e}$ 인 실수 $t$ 에 대하여 $x$ 에 대한 방정식 $x e^{-x}=t$ 의 두 실근을 $\\alpha(t)$ , $\\beta(t)$ $(\\alpha(t)<\\beta(t))$ 라 하자.",
    "label": "두 근",
-   "why": "",
+   "why": "$h(x)=xe^{-x}$의 최댓값 $\\frac1e$ 아래에서 두 근이 있습니다.",
    "uses": [
     2
    ]
@@ -54,7 +54,7 @@
    ],
    "text": "$p=\\lim_{t \\to 0+}\\frac{\\alpha(t)}{t},\\,\\,\\,q=\\lim_{t \\to 0+}\\frac{\\beta(t)+\\ln t}{\\ln(-\\ln t)}$",
    "label": "극한",
-   "why": "",
+   "why": "작은 근의 비와 큰 근의 이차 근사를 묻는 두 극한입니다.",
    "uses": [
     3,
     4,
@@ -70,28 +70,34 @@
    ],
    "text": "일 때, $200 p+10 q$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "",
+   "why": "$200p+10q$를 묻습니다.",
    "uses": [
     6
    ]
   }
  ],
  "intro": [
-  "$\\beta=L+\\ln\\beta$, $L=-\\ln t$ — 되먹임.",
-  "$\\frac\\beta L\\to1$ → $\\frac{\\ln\\beta}{\\ln L}\\to1$."
+  "$xe^{-x}=t$의 두 근은 $t\\to0+$에서 하나는 $0$으로, 하나는 $\\infty$로 갑니다. 작은 근은 $\\frac\\alpha t=e^\\alpha\\to1$로 쉽게 처리됩니다.",
+  "큰 근은 로그를 취하면 $\\beta=L+\\ln\\beta$ ($L=-\\ln t$)라 자기 자신이 오른쪽에 다시 들어옵니다. $\\frac{\\ln\\beta}\\beta\\to0$에서 $\\frac\\beta L\\to1$을 얻고, 이를 다시 $\\ln\\beta=\\ln L+\\ln\\frac\\beta L$에 넣으면 $q=1$입니다."
  ],
  "topic": "방정식 xe^{-x}=t의 두 근의 극한 — 로그로 되먹임",
  "concepts": [
   {
-   "h": "로그의 성장",
+   "h": "작은 근",
    "p": [
-    "$\\frac{\\ln x}x\\to0$."
+    "$\\alpha e^{-\\alpha}=t$이므로 $\\frac\\alpha t=e^\\alpha$. $\\alpha\\to0$이라 $1$."
    ]
   },
   {
    "h": "되먹임",
    "p": [
-    "자기 자신으로 표현."
+    "$\\beta=L+\\ln\\beta$. 오른쪽의 $\\ln\\beta$는 $\\beta$보다 훨씬 작아 $\\beta\\approx L$."
+   ]
+  },
+  {
+   "h": "이차 근사",
+   "p": [
+    "$\\beta-L=\\ln\\beta\\approx\\ln L$. 그래서 $\\frac{\\beta+\\ln t}{\\ln(-\\ln t)}=\\frac{\\ln\\beta}{\\ln L}\\to1$."
    ]
   }
  ],
@@ -148,17 +154,24 @@
  ],
  "traps": [
   {
-   "h": "$\\alpha$",
+   "h": "$q=0$",
    "cond": "C2",
    "text": [
-    "$e^\\alpha\\to1$."
+    "$\\beta+\\ln t=\\ln\\beta$는 $\\infty$로 갑니다. 다만 $\\ln L$과 같은 속도라 비가 $1$입니다."
    ]
   },
   {
-   "h": "$\\ln\\frac\\beta L\\to0$",
+   "h": "$\\frac\\beta L\\to1$",
    "cond": "C2",
    "text": [
-    "분자에서 사라진다."
+    "$\\frac\\beta L=\\frac1{1-\\frac{\\ln\\beta}\\beta}$입니다. $\\frac{\\ln\\beta}\\beta\\to0$이 근거입니다."
+   ]
+  },
+  {
+   "h": "근의 위치",
+   "cond": "C1",
+   "text": [
+    "$x\\le0$이면 $h\\le0$이라 근은 모두 양수이고 $0<\\alpha<1<\\beta$입니다."
    ]
   }
  ],
@@ -170,8 +183,17 @@
    ],
    "answer": 260,
    "hint": "$2\\beta=L+\\ln\\beta$: $r=\\frac12$, $q=1$, $p=1$."
+  },
+  {
+   "h": "변형 2 · 작은 근의 이차",
+   "lead": "작은 근을 더 자세히 봅니다.",
+   "body": [
+    "같은 $\\alpha(t)$에 대하여 $\\lim_{t\\to0+}\\frac{100}t\\left(\\frac{\\alpha(t)}t-1\\right)$의 값을 구하시오."
+   ],
+   "answer": 100,
+   "hint": "$\\frac\\alpha t-1=e^\\alpha-1\\approx\\alpha\\approx t$."
   }
  ],
- "line": "큰 근은 로그로 되먹인다.",
+ "line": "큰 근은 $\\beta=L+\\ln\\beta$로 되먹인다.",
  "note": ""
 }
