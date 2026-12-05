@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2026학년도 9월 모의평가 29번 변형",
  "rate": "",
- "wrong": "예상 오답 — $\\overline{\\mathrm{AQ}}\\times\\overline{\\mathrm{A'R}}=b^2$를 찾지 못해 접점을 직접 구하려다 막힌 경우",
+ "wrong": "예상 오답 **68** — 직각삼각형의 넓이에서 $\\frac12$을 빠뜨려 $|\\vec{\\mathrm{F'Q}}||\\vec{\\mathrm{F'R}}|=68$로 답한 경우",
  "answer": 34,
  "full": true,
  "body": [
@@ -30,7 +30,7 @@
    ],
    "text": "두 초점이 ${\\mathrm{F}}(c,\\,0)$ , ${\\mathrm{F'}}(-c,\\,0)$ $(c>0)$ 인 타원 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ $(a>b>0)$ 의 두 꼭짓점 ${\\mathrm{A}}(a,\\,0)$ , ${\\mathrm{A'}}(-a,\\,0)$ 이 있다.",
    "label": "타원",
-   "why": "초점 $(\\pm c,0)$, 꼭짓점 A, A'.",
+   "why": "타원과 두 초점, 두 꼭짓점입니다.",
    "uses": []
   },
   {
@@ -41,7 +41,7 @@
    ],
    "text": "이 타원 위의 제1사분면에 있는 점 ${\\mathrm{P}}$ 에서의 접선이 두 직선 $x=a$ , $x=-a$ 와 만나는 점을 각각 ${\\mathrm{Q}}$ , ${\\mathrm{R}}$ 라 하자.",
    "label": "접선",
-   "why": "P(제1사분면)의 접선이 $x=\\pm a$와 Q, R.",
+   "why": "P에서의 접선과 두 꼭짓점 접선의 교점 Q, R입니다.",
    "uses": [
     1
    ]
@@ -54,31 +54,39 @@
    ],
    "text": "$\\overline{{\\mathrm{AQ}}}=2$ , $\\overline{{\\mathrm{A'R}}}=8$ , $\\overline{{\\mathrm{FQ}}}=2 \\sqrt{2}$ 일 때, 삼각형 ${\\mathrm{QF'R}}$ 의 넓이를 구하시오. [4점]",
    "label": "조건",
-   "why": "AQ$=2$, A'R$=8$, FQ$=2\\sqrt2$; △QF'R 넓이.",
+   "why": "세 길이 조건으로 넓이를 구합니다.",
    "uses": [
     2,
     3,
-    4,
-    5
+    4
    ]
   }
  ],
  "intro": [
-  "$y=mx+n$, $n^2=a^2m^2+b^2$ → $\\mathrm{AQ}\\cdot\\mathrm{A'R}=n^2-a^2m^2=b^2=16$.",
-  "FQ → $a-c=2$ → $a=5$, $c=3$."
+  "접선 $y=mx+n$은 $n^2=a^2m^2+b^2$을 만족하고 Q$(a,ma+n)$, R$(-a,-ma+n)$이므로 $\\overline{\\mathrm{AQ}}\\times\\overline{\\mathrm{A'R}}=n^2-a^2m^2=b^2=16$입니다. 이는 꼭짓점 접선 사이의 유명한 성질입니다.",
+  "$\\overline{\\mathrm{FQ}}^2=(a-c)^2+4=8$에서 $a-c=2$, $(a-c)(a+c)=16$에서 $a=5$, $c=3$입니다. $\\vec{\\mathrm{F'Q}}=(8,2)$, $\\vec{\\mathrm{F'R}}=(-2,8)$이 수직이고 길이가 $\\sqrt{68}$이므로 넓이는 $34$입니다."
  ],
  "topic": "이차곡선",
  "concepts": [
   {
-   "h": "기울기형 접선",
+   "h": "접선 조건",
    "p": [
-    "$n^2=a^2m^2+b^2$."
+    "$y=mx+n$이 타원에 접하면 $n^2=a^2m^2+b^2$입니다.",
+    "Q, R은 각각 $x=\\pm a$ 위에 있습니다."
    ]
   },
   {
-   "h": "수직 판정",
+   "h": "곱의 성질",
    "p": [
-    "내적 $0$."
+    "$(n+ma)(n-ma)=b^2$입니다.",
+    "$\\overline{\\mathrm{AQ}}\\cdot\\overline{\\mathrm{A'R}}=b^2$은 P에 무관합니다."
+   ]
+  },
+  {
+   "h": "수직",
+   "p": [
+    "$\\vec{\\mathrm{F'Q}}\\cdot\\vec{\\mathrm{F'R}}=-16+16=0$입니다.",
+    "그래서 삼각형 QF'R은 F'에서 직각입니다."
    ]
   }
  ],
@@ -93,7 +101,7 @@
   },
   {
    "n": 2,
-   "text": "$$\\overline{{\\mathrm{AQ}}}\\times \\overline{{\\mathrm{A'R}}}=n^{2}-a^{2}m^{2}=b^{2}=16$$",
+   "text": "$$\\overline{{\\mathrm{AQ}}}\\times \\overline{{\\mathrm{A'R}}}=n^{2}-a^{2}m^{2}=b^{2}=16$$ 이다. $\\overline{{\\mathrm{FQ}}}^{2}=(a-c)^{2}+4=8$ 에서 $a-c=2$ 이고, $(a-c)(a+c)=b^{2}=16$ 에서 $a+c=8$ 이므로 $a=5$ , $c=3$ 이다.",
    "uses": [
     "C3"
    ],
@@ -101,14 +109,6 @@
   },
   {
    "n": 3,
-   "text": "이다. $\\overline{{\\mathrm{FQ}}}^{2}=(a-c)^{2}+4=8$ 에서 $a-c=2$ 이고, $(a-c)(a+c)=b^{2}=16$ 에서 $a+c=8$ 이므로 $a=5$ , $c=3$ 이다.",
-   "uses": [
-    "C3"
-   ],
-   "title": "$a$, $c$"
-  },
-  {
-   "n": 4,
    "text": "${\\mathrm{Q}}(5,\\,2)$ , ${\\mathrm{R}}(-5,\\,8)$ , ${\\mathrm{F'}}(-3,\\,0)$ 에서 $\\vec{{\\mathrm{F'Q}}}=(8,\\,2)$ , $\\vec{{\\mathrm{F'R}}}=(-2,\\,8)$ 이므로 $\\vec{{\\mathrm{F'Q}}}\\cdot \\vec{{\\mathrm{F'R}}}=0$ 이고 $|\\vec{{\\mathrm{F'Q}}}|=|\\vec{{\\mathrm{F'R}}}|=\\sqrt{68}$ 이다.",
    "uses": [
     "C3"
@@ -116,7 +116,7 @@
    "title": "좌표"
   },
   {
-   "n": 5,
+   "n": 4,
    "text": "따라서 삼각형 ${\\mathrm{QF'R}}$ 의 넓이는 $\\frac{1}{2}\\times 68=34$ 이다.",
    "uses": [
     "C3"
@@ -126,17 +126,28 @@
  ],
  "traps": [
   {
-   "h": "$(a-c)(a+c)=b^2$",
+   "h": "$\\frac12$",
    "cond": "C3",
    "text": [
-    "$c^2=a^2-b^2$."
+    "직각삼각형 넓이는 두 직각변 곱의 절반입니다.",
+    "$\\frac12\\cdot68=34$입니다."
    ]
   },
   {
-   "h": "직각이등변",
+   "h": "$b^2$",
    "cond": "C3",
    "text": [
-    "$\\vec{\\mathrm{F'Q}}\\perp\\vec{\\mathrm{F'R}}$."
+    "$b^2=a^2-c^2=(a-c)(a+c)$입니다.",
+    "$a+c=\\frac{16}2=8$입니다."
+   ]
+  },
+  {
+   "h": "좌표",
+   "cond": "C2",
+   "text": [
+    "Q$(5,2)$, R$(-5,8)$, F'$(-3,0)$입니다.",
+    "$y$좌표가 각각 $\\overline{\\mathrm{AQ}}$, $\\overline{\\mathrm{A'R}}$입니다.",
+    "Q와 R의 $y$좌표가 모두 양수인 것은 P가 제1사분면이기 때문입니다."
    ]
   }
  ],
@@ -148,8 +159,17 @@
    ],
    "answer": 41,
    "hint": "$b^2=9$, $a=5$, $c=4$: Q$(5,1)$, R$(-5,9)$, F'$(-4,0)$ → $\\frac{82}2$."
+  },
+  {
+   "h": "변형 2 · 삼각형 QFR",
+   "lead": "다른 초점을 씁니다.",
+   "body": [
+    "같은 조건에서 삼각형 QFR의 넓이를 구하시오."
+   ],
+   "answer": 16,
+   "hint": "$\\vec{\\mathrm{FQ}}=(2,2)$, $\\vec{\\mathrm{FR}}=(-8,8)$, 수직."
   }
  ],
- "line": "평행 접선 사이 절편 곱 $=b^2$.",
+ "line": "꼭짓점 접선의 곱 = $b^2$.",
  "note": ""
 }
