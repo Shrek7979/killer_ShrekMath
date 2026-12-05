@@ -32900,7 +32900,7 @@
   "rate": "",
   "full": true,
   "nconds": 6,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -32927,7 +32927,7 @@
   "rate": "",
   "full": true,
   "nconds": 4,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -32981,7 +32981,7 @@
   "rate": "",
   "full": true,
   "nconds": 5,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
@@ -33004,7 +33004,7 @@
   "rate": "",
   "full": true,
   "nconds": 6,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
@@ -33127,7 +33127,7 @@
   "rate": "",
   "full": true,
   "nconds": 5,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
