@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\alpha$의 근삿값으로 계산해 정확한 값을 얻지 못한 경우",
+ "wrong": "예상 오답 **1** — $B-A^2+A=1$을 구한 뒤 $10$배를 하지 않고 답한 경우",
  "answer": 10,
  "full": true,
  "body": [
@@ -42,7 +42,7 @@
    ],
    "text": "방정식 $\\cos x=x$ 의 실근을 $\\alpha$ 라 하자.",
    "label": "근 $\\alpha$",
-   "why": "",
+   "why": "$\\cos x=x$의 유일한 근입니다. 이 값을 구할 수 없으므로 $s=\\sin\\alpha$로 두고 소거합니다.",
    "uses": [
     2
    ]
@@ -55,7 +55,7 @@
    ],
    "text": "두 극한값",
    "label": "두 극한",
-   "why": "",
+   "why": "두 극한을 정의하겠다는 연결 문장입니다.",
    "uses": [
     3
    ]
@@ -68,7 +68,7 @@
    ],
    "text": "$A=\\lim_{x \\to \\alpha}\\frac{\\cos(\\cos x)-x}{\\cos x-x},\\,\\,\\,B=\\lim_{x \\to \\alpha}\\frac{\\cos(\\cos(\\cos x))-x}{\\cos x-x}$",
    "label": "정의",
-   "why": "",
+   "why": "분자는 두 번, 세 번 합성입니다. 분모는 공통으로 $\\cos x-x$.",
    "uses": [
     3,
     4,
@@ -83,28 +83,34 @@
    ],
    "text": "에 대하여 $10 \\left(B-A^{2}+A \\right)$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "",
+   "why": "$B-A^2+A=1$이 되어 $s$가 사라집니다. $10$배를 묻습니다.",
    "uses": [
     6
    ]
   }
  ],
  "intro": [
-  "$\\cos\\alpha=\\alpha$ → 반복 합성의 모든 $\\sin$이 $s=\\sin\\alpha$.",
-  "$A=1-s$, $B=1-s+s^2$ — 조합하면 $s$가 사라진다."
+  "$\\cos\\alpha=\\alpha$이면 $\\cos(\\cos\\alpha)=\\cos\\alpha=\\alpha$이므로 분자와 분모가 모두 $x=\\alpha$에서 $0$입니다. 미분계수의 정의로 극한은 두 도함수의 비 $\\frac{k'(\\alpha)}{h'(\\alpha)}$가 됩니다.",
+  "합성함수를 미분하면 $\\sin(\\cos\\alpha)$, $\\sin(\\cos(\\cos\\alpha))$ 같은 항이 나오는데, 모두 $\\sin\\alpha$와 같습니다. 그래서 $A=1-s$, $B=1-s+s^2$로 $s=\\sin\\alpha$의 다항식이 되고, $s$가 지워지는 조합을 묻습니다."
  ],
  "topic": "합성함수의 미분과 미분계수의 정의 — cos x=x의 근에서 반복 합성함수의 극한",
  "concepts": [
   {
-   "h": "미분계수의 정의",
+   "h": "미분계수의 비",
    "p": [
-    "$\\frac{k(x)-k(\\alpha)}{x-\\alpha}$."
+    "$k(\\alpha)=h(\\alpha)=0$이면 $\\frac{k(x)}{h(x)}=\\frac{(k(x)-k(\\alpha))/(x-\\alpha)}{(h(x)-h(\\alpha))/(x-\\alpha)}\\to\\frac{k'(\\alpha)}{h'(\\alpha)}$."
    ]
   },
   {
-   "h": "합성함수 미분",
+   "h": "고정점에서의 합성",
    "p": [
-    "연쇄 법칙."
+    "$\\cos\\alpha=\\alpha$이면 몇 번 합성해도 값이 $\\alpha$입니다. 그래서 $\\sin$ 안의 값도 모두 $\\alpha$입니다."
+   ]
+  },
+  {
+   "h": "다항식 소거",
+   "p": [
+    "$A=1-s$, $B=1-s+s^2=A+(1-A)^2$. 알 수 없는 $s$를 지우는 조합을 찾습니다."
    ]
   }
  ],
@@ -161,17 +167,24 @@
  ],
  "traps": [
   {
-   "h": "분모 $\\ne0$",
-   "cond": "C3",
+   "h": "10배",
+   "cond": "C4",
    "text": [
-    "$h$ 감소."
+    "$B-A^2+A=1$에서 멈추면 안 됩니다. 묻는 것은 $10(B-A^2+A)$입니다."
    ]
   },
   {
-   "h": "$\\sin(\\cos\\alpha)=\\sin\\alpha$",
+   "h": "합성 미분의 부호",
    "cond": "C3",
    "text": [
-    "$\\cos\\alpha=\\alpha$."
+    "$\\frac d{dx}\\cos(\\cos x)=\\sin(\\cos x)\\sin x$로 부호가 두 번 바뀌어 양수입니다. 세 번 합성은 다시 음수입니다."
+   ]
+  },
+  {
+   "h": "$h'(\\alpha)\\ne0$",
+   "cond": "C1",
+   "text": [
+    "$h'(\\alpha)=-\\sin\\alpha-1$이고 $0<\\alpha<\\frac\\pi2$라 $0$이 아닙니다. 비로 바꾸는 근거입니다."
    ]
   }
  ],
@@ -183,8 +196,17 @@
    ],
    "answer": 10,
    "hint": "$D=\\frac{1-s^4}{1+s}=(1-s)(1+s^2)$, $\\frac DA=1+s^2$."
+  },
+  {
+   "h": "변형 2 · 다른 소거",
+   "lead": "같은 $A$, $B$로 다른 조합을 묻습니다.",
+   "body": [
+    "같은 $A$, $B$에 대하여 $\\frac{7(B-A)}{(1-A)^2}$의 값을 구하시오."
+   ],
+   "answer": 7,
+   "hint": "$B-A=s^2$, $1-A=s$."
   }
  ],
- "line": "고정점에서는 합성의 미분계수가 같은 $\\sin$.",
+ "line": "고정점에서는 $\\sin(\\cos\\alpha)=\\sin\\alpha$ — 모두 $s$의 다항식.",
  "note": ""
 }
