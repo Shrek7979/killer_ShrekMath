@@ -26250,7 +26250,7 @@
   "rate": "",
   "full": true,
   "nconds": 4,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
@@ -26489,7 +26489,7 @@
   "rate": "",
   "full": true,
   "nconds": 1,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
