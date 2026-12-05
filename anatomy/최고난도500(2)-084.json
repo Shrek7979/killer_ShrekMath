@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 이면각을 예각 $\\frac\\pi3$으로 잡아 수선의 발을 $\\mathrm{F}$ 쪽에 둔 경우",
+ "wrong": "예상 오답 **12** — 이면각 $\\frac{2\\pi}3$을 그대로 써서 $\\mathrm{B}'$을 $\\mathrm F$ 쪽에 두고 높이를 $2\\sqrt3-\\sqrt3$으로 계산한 경우",
  "intro": [
-  "$\\mathrm{BL}$, $\\mathrm{FL}$ 모두 $\\mathrm{AD}$에 수직 → $\\angle\\mathrm{BLF}$가 이면각.",
-  "$\\cos\\theta=-\\frac12$ — 둔각, 수선의 발은 $\\mathrm{F}$ 반대쪽."
+  "접기 전 $\\mathrm B$, $\\mathrm F$는 $\\mathrm{AD}$에 대칭이라 교점 $\\mathrm L$에서 $\\overline{\\mathrm{BL}}=\\overline{\\mathrm{FL}}=2\\sqrt3$이고, 접은 뒤 $\\angle\\mathrm{BLF}$가 이면각 $\\theta$입니다. 코사인법칙 $36=24-24\\cos\\theta$에서 $\\theta=\\frac{2\\pi}3$으로 둔각입니다.",
+  "둔각이라 접힌 면은 평면 $\\mathrm{ADEF}$와 $\\frac\\pi3$을 이루며 $\\mathrm F$의 반대쪽으로 기울어 있습니다. 그래서 $\\mathrm B$의 수선의 발 $\\mathrm{B}'$은 $\\mathrm L$에서 $\\sqrt3$만큼 $\\mathrm F$ 반대쪽에 있고, 정사영 삼각형의 높이는 $3\\sqrt3$입니다."
  ],
  "conds": {
   "C1": {
    "label": "접은 정육각형",
-   "why": "한 변 $4$, $\\overline{\\mathrm{BF}}=6$.",
+   "why": "대각선을 따라 접은 정육각형 종이와 접은 뒤의 거리입니다.",
    "uses": [
     2,
     3
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$S^2$.",
+   "why": "삼각형 $\\mathrm{BCF}$의 정사영 넓이의 제곱을 묻습니다.",
    "uses": [
     4,
     5
@@ -23,7 +23,7 @@
   },
   "C3": {
    "label": "단서",
-   "why": "두께 무시.",
+   "why": "두께를 무시한다는 단서입니다.",
    "uses": [
     2
    ]
@@ -33,13 +33,19 @@
   {
    "h": "이면각",
    "p": [
-    "교선에 수직인 두 반직선의 각."
+    "$\\mathrm{BL}\\perp\\mathrm{AD}$, $\\mathrm{FL}\\perp\\mathrm{AD}$라 $\\angle\\mathrm{BLF}$가 두 면의 이면각입니다."
    ]
   },
   {
-   "h": "정사영",
+   "h": "보각과 수선의 발",
    "p": [
-    "$\\overline{\\mathrm{LB'}}=\\overline{\\mathrm{LB}}\\cos(\\pi-\\theta)$."
+    "이면각이 $\\frac{2\\pi}3$이면 접힌 면이 바닥 평면과 이루는 예각은 $\\frac\\pi3$입니다. 수선의 발까지 $2\\sqrt3\\cos\\frac\\pi3$입니다."
+   ]
+  },
+  {
+   "h": "정사영 삼각형",
+   "p": [
+    "$\\mathrm{B}'\\mathrm{C}'\\parallel\\mathrm{AD}$이고 길이 $4$입니다. $\\mathrm F$까지 거리 $2\\sqrt3+\\sqrt3$이 높이입니다."
    ]
   }
  ],
@@ -86,14 +92,21 @@
    "h": "둔각",
    "cond": "C1",
    "text": [
-    "$\\frac{2\\pi}3$ — 접힌 면은 반대편으로 기울지 않는다."
+    "$\\cos\\theta=-\\frac12$라 접힌 면은 $90^\\circ$를 넘겨 반대쪽으로 넘어갔습니다. $\\mathrm{B}'$은 $\\mathrm F$ 반대쪽입니다."
    ]
   },
   {
-   "h": "높이",
+   "h": "$\\overline{\\mathrm{BL}}$",
+   "cond": "C1",
+   "text": [
+    "정육각형에서 $\\overline{\\mathrm{BF}}=4\\sqrt3$이라 절반이 $2\\sqrt3$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{B'C'}}$",
    "cond": "C2",
    "text": [
-    "$2\\sqrt3+\\sqrt3$."
+    "$\\mathrm{BC}\\parallel\\mathrm{AD}$라 정사영해도 길이 $4$가 유지됩니다."
    ]
   }
  ],
@@ -105,7 +118,16 @@
    ],
    "answer": 48,
    "hint": "$24-24\\cos\\theta=24$ → $\\theta=\\frac\\pi2$, $\\mathrm{B'}$, $\\mathrm{C'}$은 $\\mathrm{AD}$ 위. $S=\\frac12\\cdot4\\cdot2\\sqrt3$."
+  },
+  {
+   "h": "변형 2 · 높이",
+   "lead": "점의 높이를 묻습니다.",
+   "body": [
+    "같은 조건에서 점 $\\mathrm B$와 평면 $\\mathrm{ADEF}$ 사이의 거리의 제곱을 구하시오."
+   ],
+   "answer": 9,
+   "hint": "$2\\sqrt3\\sin\\frac\\pi3=3$."
   }
  ],
- "line": "접는 선에 수직인 두 선분의 각이 이면각."
+ "line": "접은 종이 — 거리 조건으로 이면각, 둔각이면 보각으로 수선의 발."
 }

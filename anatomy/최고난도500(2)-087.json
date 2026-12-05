@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — 직각 조건을 $\\mathrm{A'B}$, $\\mathrm{A'C}$ 길이로만 풀다 막힌 경우",
+ "wrong": "예상 오답 **108** — 수선의 발 $\\mathrm H$와 $\\mathrm{BC}$ 사이 거리를 $\\overline{\\mathrm{LH}}=\\sqrt3$으로 잘못 잡아 $S=6\\sqrt3$을 얻은 경우",
  "intro": [
-  "$\\angle\\mathrm{BA'C}=\\frac\\pi2$ ⟺ $\\overline{\\mathrm{A'O}}=\\frac12\\overline{\\mathrm{BC}}=6$.",
-  "삼각형 $\\mathrm{A'LO}$에서 이면각 $\\cos\\theta=\\frac13$."
+  "$\\overline{\\mathrm{BC}}$의 중점 $\\mathrm O$, $\\overline{\\mathrm{DE}}$의 중점 $\\mathrm L$에 대해 $\\overline{\\mathrm{OL}}=\\overline{\\mathrm{LA}'}=3\\sqrt3$이고, 접은 뒤 $\\angle\\mathrm{A'LO}$가 이면각 $\\theta$입니다. $\\mathrm{A}'$은 대칭면 위에 있어 $\\overline{\\mathrm{A'B}}=\\overline{\\mathrm{A'C}}$입니다.",
+  "$\\angle\\mathrm{BA'C}=90^\\circ$이면 빗변의 중점까지 거리 $\\overline{\\mathrm{A'O}}=\\frac12\\overline{\\mathrm{BC}}=6$입니다. 삼각형 $\\mathrm{A'LO}$의 코사인법칙에서 $\\cos\\theta=\\frac13$이고, 수선의 발 $\\mathrm H$는 $\\mathrm{LO}$ 위 $\\overline{\\mathrm{LH}}=\\sqrt3$인 점입니다."
  ],
  "conds": {
   "C1": {
    "label": "정삼각형과 중점",
-   "why": "한 변 $12$, $\\mathrm{D}$, $\\mathrm{E}$.",
+   "why": "한 변 $12$인 정삼각형과 두 중점입니다.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "접기와 직각",
-   "why": "$\\angle\\mathrm{BA'C}=\\frac\\pi2$.",
+   "why": "중점연결선으로 접어 $\\mathrm{A}'$에서 직각이 됩니다.",
    "uses": [
     3,
     4
@@ -22,14 +22,14 @@
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$S^2$.",
+   "why": "삼각형 $\\mathrm{A'BC}$의 정사영 넓이의 제곱을 묻습니다.",
    "uses": [
     5
    ]
   },
   "C4": {
    "label": "단서",
-   "why": "$\\mathrm{A'}$은 평면 밖.",
+   "why": "$\\mathrm{A}'$이 평면 밖이라는 단서입니다. 완전히 펴진 경우를 뺍니다.",
    "uses": [
     4
    ]
@@ -37,15 +37,21 @@
  },
  "concepts": [
   {
-   "h": "빗변의 중점",
+   "h": "직각과 중선",
    "p": [
-    "직각삼각형의 외심."
+    "직각삼각형의 빗변 중점은 외심이라 세 꼭짓점까지 거리가 같습니다. 그래서 $\\overline{\\mathrm{A'O}}=6$입니다."
    ]
   },
   {
    "h": "이면각",
    "p": [
-    "$\\angle\\mathrm{A'LO}$."
+    "$\\mathrm{A'L}\\perp\\mathrm{DE}$, $\\mathrm{OL}\\perp\\mathrm{DE}$라 $\\angle\\mathrm{A'LO}$가 이면각입니다. $36=27+27-54\\cos\\theta$입니다."
+   ]
+  },
+  {
+   "h": "정사영",
+   "p": [
+    "$\\mathrm H$는 $\\mathrm L$에서 $3\\sqrt3\\cos\\theta=\\sqrt3$입니다. 정사영 삼각형 $\\mathrm{HBC}$의 높이는 $\\overline{\\mathrm{OH}}=2\\sqrt3$입니다."
    ]
   }
  ],
@@ -89,17 +95,24 @@
  ],
  "traps": [
   {
-   "h": "수직이등분면",
-   "cond": "C2",
+   "h": "높이 기준",
+   "cond": "C3",
    "text": [
-    "$\\mathrm{A'B}=\\mathrm{A'C}$."
+    "정사영 삼각형의 높이는 $\\mathrm H$에서 $\\mathrm{BC}$까지, 곧 $\\overline{\\mathrm{OH}}$입니다. $\\overline{\\mathrm{LH}}$가 아닙니다."
    ]
   },
   {
-   "h": "수선의 발",
-   "cond": "C3",
+   "h": "$\\overline{\\mathrm{OL}}$",
+   "cond": "C1",
    "text": [
-    "$\\mathrm{H}$는 $\\mathrm{LO}$ 위, $\\overline{\\mathrm{OH}}=2\\sqrt3$."
+    "정삼각형의 높이 $6\\sqrt3$의 절반이라 $3\\sqrt3$입니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm H$의 위치",
+   "cond": "C2",
+   "text": [
+    "$\\cos\\theta>0$이라 $\\mathrm H$는 $\\mathrm L$과 $\\mathrm O$ 사이에 있습니다."
    ]
   }
  ],
@@ -111,7 +124,16 @@
    ],
    "answer": 972,
    "hint": "$\\overline{\\mathrm{A'O}}^2=90-36=54$ → $\\cos\\theta=0$, $\\mathrm{H}=\\mathrm{L}$, $\\overline{\\mathrm{OH}}=3\\sqrt3$."
+  },
+  {
+   "h": "변형 2 · 높이",
+   "lead": "$\\mathrm{A}'$의 높이를 묻습니다.",
+   "body": [
+    "같은 조건에서 점 $\\mathrm{A}'$과 평면 $\\mathrm{DBCE}$ 사이의 거리의 제곱을 구하시오."
+   ],
+   "answer": 24,
+   "hint": "$3\\sqrt3\\cdot\\frac{2\\sqrt2}3=2\\sqrt6$."
   }
  ],
- "line": "직각은 빗변의 중점까지의 거리로."
+ "line": "직각 조건 = 빗변 중점까지 거리가 빗변의 절반."
 }
