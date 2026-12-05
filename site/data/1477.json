@@ -10,7 +10,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 30번형",
  "rate": "",
- "wrong": "예상 오답 — 부분적분을 시도해 더 어려운 적분으로 바뀐 경우",
+ "wrong": "예상 오답 **9** — 치환에서 나오는 $\\frac1{\\sqrt3}$을 빠뜨려 적분을 $\\frac{\\pi\\ln2}3$으로 계산한 경우",
  "answer": 27,
  "full": true,
  "body": [
@@ -40,9 +40,9 @@
    ],
    "text": "양수 $k$ 에 대하여",
    "label": "양수 $k$",
-   "why": "",
+   "why": "양수 $k$입니다. 적분값이 양수라 $k>0$입니다.",
    "uses": [
-    6
+    5
    ]
   },
   {
@@ -53,11 +53,11 @@
    ],
    "text": "$\\int_{0}^{3}\\frac{\\ln(1+x)}{3+x^{2}}dx=\\frac{\\pi \\ln 2}{k}$",
    "label": "적분",
-   "why": "",
+   "why": "원시함수가 없는 로그 적분입니다. 치환과 대칭으로 계산합니다.",
    "uses": [
     2,
-    4,
-    5
+    3,
+    4
    ]
   },
   {
@@ -68,28 +68,34 @@
    ],
    "text": "일 때, $k^{2}$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "",
+   "why": "$k=3\\sqrt3$에서 $k^2=27$을 묻습니다.",
    "uses": [
-    6
+    5
    ]
   }
  ],
  "intro": [
-  "$x=\\sqrt3\\tan\\theta$ → $\\ln(1+\\sqrt3\\tan\\theta)$.",
-  "합성 후 $\\theta\\to\\frac\\pi3-\\theta$로 로그 상쇄."
+  "$\\frac{\\ln(1+x)}{3+x^2}$은 원시함수를 구할 수 없습니다. $x=\\sqrt3\\tan\\theta$로 치환하면 분모가 정리되어 $\\frac1{\\sqrt3}\\int_0^{\\pi/3}\\ln(1+\\sqrt3\\tan\\theta)d\\theta$가 됩니다.",
+  "로그 안을 합성하면 $\\frac{2\\cos\\left(\\frac\\pi3-\\theta\\right)}{\\cos\\theta}$입니다. $\\theta\\to\\frac\\pi3-\\theta$의 대칭으로 $\\ln\\cos\\left(\\frac\\pi3-\\theta\\right)$와 $\\ln\\cos\\theta$의 적분이 같아 지워지고 $\\ln2$만 남습니다."
  ],
  "topic": "치환적분 — 탄젠트 치환 후 로그 적분의 상쇄",
  "concepts": [
   {
    "h": "탄젠트 치환",
    "p": [
-    "$\\frac{dx}{3+x^2}$."
+    "$x=\\sqrt3\\tan\\theta$: $dx=\\sqrt3\\sec^2\\theta d\\theta$, $3+x^2=3\\sec^2\\theta$. 비가 $\\frac1{\\sqrt3}$."
    ]
   },
   {
-   "h": "킹 규칙",
+   "h": "합성",
    "p": [
-    "$\\int_0^af(x)=\\int_0^af(a-x)$."
+    "$\\cos\\theta+\\sqrt3\\sin\\theta=2\\cos\\left(\\theta-\\frac\\pi3\\right)$."
+   ]
+  },
+  {
+   "h": "구간 뒤집기",
+   "p": [
+    "$\\int_0^a g(a-\\theta)d\\theta=\\int_0^ag(\\theta)d\\theta$."
    ]
   }
  ],
@@ -104,7 +110,7 @@
   },
   {
    "n": 2,
-   "text": "$x=\\sqrt{3}\\tan \\theta$ $\\left(0 \\le \\theta \\le \\frac{\\pi}{3}\\right)$ 로 치환하면 $dx=\\sqrt{3}\\frac{1}{\\cos^{2}\\theta}d \\theta$ , $3+x^{2}=\\frac{3}{\\cos^{2}\\theta}$ 이므로 $$\\int_{0}^{3}\\frac{\\ln(1+x)}{3+x^{2}}dx=\\frac{1}{\\sqrt{3}}\\int_{0}^{\\frac{\\pi}{3}}\\ln \\left(1+\\sqrt{3}\\tan \\theta \\right)d \\theta$$",
+   "text": "$x=\\sqrt{3}\\tan \\theta$ $\\left(0 \\le \\theta \\le \\frac{\\pi}{3}\\right)$ 로 치환하면 $dx=\\sqrt{3}\\frac{1}{\\cos^{2}\\theta}d \\theta$ , $3+x^{2}=\\frac{3}{\\cos^{2}\\theta}$ 이므로 $$\\int_{0}^{3}\\frac{\\ln(1+x)}{3+x^{2}}dx=\\frac{1}{\\sqrt{3}}\\int_{0}^{\\frac{\\pi}{3}}\\ln \\left(1+\\sqrt{3}\\tan \\theta \\right)d \\theta$$ 이다. 핵심 관문은 로그 안을 삼각함수의 합성으로 정리하는 것이다.",
    "uses": [
     "C2"
    ],
@@ -112,14 +118,6 @@
   },
   {
    "n": 3,
-   "text": "이다. 핵심 관문은 로그 안을 삼각함수의 합성으로 정리하는 것이다.",
-   "uses": [
-    "C2"
-   ],
-   "title": "방향"
-  },
-  {
-   "n": 4,
    "text": "$$1+\\sqrt{3}\\tan \\theta=\\frac{\\cos \\theta+\\sqrt{3}\\sin \\theta}{\\cos \\theta}=\\frac{2 \\cos \\left(\\frac{\\pi}{3}-\\theta \\right)}{\\cos \\theta}$$",
    "uses": [
     "C2"
@@ -127,7 +125,7 @@
    "title": "합성"
   },
   {
-   "n": 5,
+   "n": 4,
    "text": "따라서 적분은 $\\int_{0}^{\\frac{\\pi}{3}}\\left\\{\\ln 2+\\ln \\cos \\left(\\frac{\\pi}{3}-\\theta \\right)-\\ln \\cos \\theta \\right\\} d \\theta$ 이다. $\\theta$ 를 $\\frac{\\pi}{3}-\\theta$ 로 치환하면 $\\int_{0}^{\\frac{\\pi}{3}}\\ln \\cos \\left(\\frac{\\pi}{3}-\\theta \\right)d \\theta=\\int_{0}^{\\frac{\\pi}{3}}\\ln \\cos \\theta \\,d \\theta$ 이므로 두 로그 적분은 서로 지워진다.",
    "uses": [
     "C2"
@@ -135,7 +133,7 @@
    "title": "상쇄"
   },
   {
-   "n": 6,
+   "n": 5,
    "text": "따라서 주어진 적분은 $\\frac{1}{\\sqrt{3}}\\times \\frac{\\pi}{3}\\ln 2=\\frac{\\pi \\ln 2}{3 \\sqrt{3}}$ 이고 $k=3 \\sqrt{3}$ 이므로 $k^{2}=27$ 이다.",
    "uses": [
     "C1",
@@ -146,17 +144,26 @@
  ],
  "traps": [
   {
-   "h": "계수",
+   "h": "$\\frac1{\\sqrt3}$",
    "cond": "C2",
    "text": [
-    "$\\frac1{\\sqrt3}$."
+    "$\\frac{\\sqrt3\\sec^2\\theta}{3\\sec^2\\theta}=\\frac1{\\sqrt3}$입니다. 빠뜨리면 $k=3$이 됩니다."
    ]
   },
   {
-   "h": "구간",
+   "h": "상한",
    "cond": "C2",
    "text": [
-    "$\\theta$는 $0$~$\\frac\\pi3$."
+    "$x=3$이면 $\\tan\\theta=\\sqrt3$, $\\theta=\\frac\\pi3$입니다. 이 값이 대칭을 가능하게 합니다.",
+    "상한이 $\\frac\\pi3$이 아니면 두 로그 적분이 지워지지 않습니다."
+   ]
+  },
+  {
+   "h": "$k$의 제곱",
+   "cond": "C3",
+   "text": [
+    "$k=3\\sqrt3$이라 $k^2=27$입니다.",
+    "$k=3\\sqrt3$은 $\\frac1{\\sqrt3}\\cdot\\frac\\pi3$의 역수입니다."
    ]
   }
  ],
@@ -168,8 +175,17 @@
    ],
    "answer": 64,
    "hint": "$x=\\tan\\theta$, $1+\\tan\\theta=\\frac{\\sqrt2\\cos(\\frac\\pi4-\\theta)}{\\cos\\theta}$: $\\frac\\pi4\\cdot\\frac{\\ln2}2$."
+  },
+  {
+   "h": "변형 2 · 분모 $1+x^2$",
+   "lead": "분모와 상한을 바꿉니다.",
+   "body": [
+    "$\\int_0^{\\sqrt3}\\frac{\\ln(1+\\sqrt3x)}{1+x^2}dx=\\frac{\\pi\\ln2}k$일 때, $10k$의 값을 구하시오."
+   ],
+   "answer": 30,
+   "hint": "$x=\\tan\\theta$, $\\theta\\in\\left[0,\\frac\\pi3\\right]$: 같은 합성으로 $\\frac\\pi3\\ln2$."
   }
  ],
- "line": "합성 + 구간 뒤집기로 로그 상쇄.",
+ "line": "치환 → 합성 → 구간 뒤집기로 상쇄.",
  "note": ""
 }
