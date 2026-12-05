@@ -1,53 +1,62 @@
 {
- "wrong": "예상 오답 — $\\varphi'(s)$를 곱하지 않고 $\\int s^2ds$만 계산한 경우",
+ "wrong": "예상 오답 **8** — 치환 $t=\\varphi(s)$에서 $dt=\\varphi'(s)ds$를 빠뜨려 $\\int_1^es^2ds$로 계산한 경우",
  "intro": [
-  "$\\varphi=x+\\frac{\\ln x}x$ 증가 → $g=\\varphi^{-1}$.",
-  "$\\int g^2dt=\\int_1^es^2\\varphi'(s)ds$."
+  "$D(x)=(x-t)^2+(\\ln x)^2$에서 $D'=2(\\varphi(x)-t)$, $\\varphi(x)=x+\\frac{\\ln x}x$이고 $\\varphi$는 증가하므로 $g(t)=\\varphi^{-1}(t)$입니다.",
+  "$t=\\varphi(s)$로 치환하면 $\\int\\{g(t)\\}^2dt=\\int_1^es^2\\varphi'(s)ds=\\int_1^e(s^2+1-\\ln s)ds=\\frac13e^3+e-\\frac73$이므로 $12(p+q-r)=44$입니다."
  ],
  "conds": {
   "C1": {
    "label": "$g$",
-   "why": "$(t,0)$과 $y=\\ln x$의 최소 거리점 $x$좌표.",
+   "why": "$(t,0)$에서 $y=\\ln x$까지 거리가 최소인 점의 $x$좌표가 $g(t)$입니다.",
    "uses": [
     1,
-    2,
-    3
+    2
    ]
   },
   "C2": {
    "label": "적분",
-   "why": "$\\int_1^{e+1/e}g^2=pe^3+qe+r$.",
+   "why": "$g^2$의 정적분을 나타냅니다.",
    "uses": [
-    4,
-    5
+    3,
+    4
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$12(p+q-r)$.",
+   "why": "$12(p+q-r)$을 구합니다.",
    "uses": [
-    6
+    5
    ]
   },
   "C4": {
    "label": "단서",
-   "why": "유리수.",
+   "why": "$p$, $q$, $r$가 유리수라는 단서입니다.",
    "uses": [
-    6
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "역함수 치환",
+   "h": "최소 조건",
    "p": [
-    "$t=\\varphi(s)$, $dt=\\varphi'(s)ds$."
+    "$D'(s)=0$이면 $t=\\varphi(s)$입니다.",
+    "$D(x)$를 미분하면 $2(x-t)+2\\ln x\\cdot\\frac1x$입니다."
    ]
   },
   {
-   "h": "증가 판정",
+   "h": "역함수 적분 치환",
    "p": [
-    "$\\ln x\\le x-1$."
+    "$g=\\varphi^{-1}$이므로 $t=\\varphi(s)$로 바꿉니다.",
+    "$\\varphi'>0$이라 역함수가 존재합니다."
+   ]
+  },
+  {
+   "h": "간단해지는 곱",
+   "p": [
+    "$s^2\\varphi'(s)=s^2+1-\\ln s$입니다.",
+    "$\\varphi'=\\frac{s^2+1-\\ln s}{s^2}$이기 때문입니다.",
+    "그래서 적분이 다항식과 로그로 바뀝니다."
    ]
   }
  ],
@@ -61,14 +70,7 @@
   },
   {
    "title": "$\\varphi'$",
-   "text": "$$\\varphi'(x)=1+\\frac{1-\\ln x}{x^{2}}=\\frac{x^{2}+1-\\ln x}{x^{2}}$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "단조",
-   "text": "이고 $\\ln x \\le x-1<x^{2}+1$ 이므로 $\\varphi'(x)>0$ 이다. 또 $\\lim_{x \\to 0+}\\varphi(x)=-\\infty$ , $\\lim_{x \\to \\infty}\\varphi(x)=\\infty$ 이므로 $\\varphi(s)=t$ 인 양수 $s$ 가 오직 하나 있고, $D'(x)$ 의 부호는 $x=s$ 에서 음에서 양으로 바뀐다. 따라서 $g(t)=s$ , 즉 $g$ 는 $\\varphi$ 의 역함수이다.",
+   "text": "$$\\varphi'(x)=1+\\frac{1-\\ln x}{x^{2}}=\\frac{x^{2}+1-\\ln x}{x^{2}}$$ 이고 $\\ln x \\le x-1<x^{2}+1$ 이므로 $\\varphi'(x)>0$ 이다. 또 $\\lim_{x \\to 0+}\\varphi(x)=-\\infty$ , $\\lim_{x \\to \\infty}\\varphi(x)=\\infty$ 이므로 $\\varphi(s)=t$ 인 양수 $s$ 가 오직 하나 있고, $D'(x)$ 의 부호는 $x=s$ 에서 음에서 양으로 바뀐다. 따라서 $g(t)=s$ , 즉 $g$ 는 $\\varphi$ 의 역함수이다.",
    "uses": [
     "C1"
    ]
@@ -98,17 +100,28 @@
  ],
  "traps": [
   {
-   "h": "$s^2\\varphi'$",
+   "h": "$\\varphi'$",
    "cond": "C2",
    "text": [
-    "$s^2+1-\\ln s$."
+    "$dt=\\varphi'(s)ds$를 곱해야 합니다.",
+    "빠뜨리면 $\\frac{e^3-1}3$만 남습니다."
    ]
   },
   {
    "h": "구간",
    "cond": "C2",
    "text": [
-    "$1\\to e$."
+    "$\\varphi(1)=1$, $\\varphi(e)=e+\\frac1e$입니다.",
+    "$t=1$이면 $s=1$, $t=e+\\frac1e$이면 $s=e$입니다."
+   ]
+  },
+  {
+   "h": "$\\int\\ln s$",
+   "cond": "C2",
+   "text": [
+    "$\\int_1^e\\ln s\\,ds=1$입니다.",
+    "그래서 상수항이 $-\\frac13-1-1=-\\frac73$입니다.",
+    "$12(\\frac13+1+\\frac73)=44$입니다."
    ]
   }
  ],
@@ -120,7 +133,16 @@
    ],
    "answer": 18,
    "hint": "$\\int_1^e(s^3+s-s\\ln s)ds=\\frac{e^4}4+\\frac{e^2}4-1$."
+  },
+  {
+   "h": "변형 2 · $g(t)$",
+   "lead": "피적분함수를 바꿉니다.",
+   "body": [
+    "같은 $g$에 대하여 $\\int_1^{e+\\frac1e}g(t)dt=pe^2+q$일 때 $12(p-q)$의 값을 구하시오."
+   ],
+   "answer": 6,
+   "hint": "$\\int_1^e(s+\\frac{1-\\ln s}s)ds=\\frac{e^2}2$."
   }
  ],
- "line": "거리 최소 → 역함수 → 치환적분."
+ "line": "최근접점 함수 = 역함수 — 치환으로 적분."
 }

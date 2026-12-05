@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — $[\\pi,2\\pi]$ 부분을 $\\frac\\pi2S$로만 계산해 $a$를 잘못 구한 경우",
+ "wrong": "예상 오답 **140** — $\\int_0^\\pi xg(\\sin x)dx=\\frac\\pi2\\int_0^\\pi g(\\sin x)dx$의 $\\frac12$을 빠뜨려 $2\\pi-\\frac{8\\pi}3\\ln2$로 계산한 경우",
  "intro": [
-  "$S(a)=\\int_0^\\pi\\frac{\\sin x}{a^2-\\cos^2x}dx=\\frac1a\\ln\\frac{a+1}{a-1}$.",
-  "$[0,\\pi]$: $\\frac\\pi2S$, $[\\pi,2\\pi]$: $x=\\pi+u$로 $\\frac{3\\pi}2S$ → 합 $2\\pi S$, 단조로 $a=3$."
+  "$S(a)=\\int_0^\\pi\\frac{\\sin x}{a^2-\\cos^2x}dx=\\frac1a\\ln\\frac{a+1}{a-1}$이고, $[0,\\pi]$와 $[\\pi,2\\pi]$로 나누어 $x=\\pi-u$, $x=\\pi+u$로 치환하면 주어진 적분은 $2\\pi S(a)$입니다. $\\frac1a\\ln\\frac{a+1}{a-1}$은 감소하므로 $\\frac13\\ln2$를 주는 $a=3$뿐입니다.",
+  "같은 대칭으로 $\\int_0^\\pi\\frac{x\\sin^3x}{9-\\cos^2x}dx=\\frac\\pi2\\int_{-1}^1\\frac{1-u^2}{9-u^2}du=\\pi-\\frac43\\pi\\ln2$이므로 $30(p-q)=70$입니다."
  ],
  "conds": {
   "C1": {
    "label": "$a$",
-   "why": "$a>1$.",
+   "why": "$a$는 $1$보다 큰 실수입니다.",
    "uses": [
     6
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "$\\int_0^{2\\pi}\\frac{x|\\sin x|}{a^2-\\cos^2x}=\\frac{2\\pi}3\\ln2$.",
+   "why": "절댓값이 있는 적분의 값이 주어집니다.",
    "uses": [
     1,
     2,
@@ -26,7 +26,7 @@
   },
   "C4": {
    "label": "적분",
-   "why": "$\\int_0^\\pi\\frac{x\\sin^3x}{a^2-\\cos^2x}=p\\pi+q\\pi\\ln2$.",
+   "why": "구할 적분을 $p\\pi+q\\pi\\ln2$로 나타냅니다.",
    "uses": [
     7,
     8
@@ -34,30 +34,50 @@
   },
   "C6": {
    "label": "묻는 것",
-   "why": "$30(p-q)$.",
+   "why": "$30(p-q)$를 구합니다.",
    "uses": [
     9
    ]
   },
   "C7": {
    "label": "단서",
-   "why": "유리수.",
+   "why": "$p$, $q$가 유리수라는 단서입니다.",
    "uses": [
     9
    ]
+  },
+  "C3": {
+   "label": "연결",
+   "why": "조건이 주어졌다는 연결 문장입니다.",
+   "uses": []
+  },
+  "C5": {
+   "label": "연결",
+   "why": "값이 그렇게 표현된다는 연결 문장입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "$x\\to\\pi-x$ 대칭",
+   "h": "킹 치환",
    "p": [
-    "$\\int_0^\\pi xh(\\sin x,\\cos^2x)dx=\\frac\\pi2\\int_0^\\pi h\\,dx$."
+    "$x=\\pi-u$로 바꾸면 $x$가 $\\frac\\pi2$로 바뀝니다.",
+    "그래서 $\\int_0^\\pi\\frac{x\\sin x}{a^2-\\cos^2x}dx=\\frac\\pi2S(a)$입니다."
    ]
   },
   {
    "h": "부분분수",
    "p": [
-    "$\\frac1{a^2-u^2}=\\frac1{2a}\\left(\\frac1{a-u}+\\frac1{a+u}\\right)$."
+    "$\\frac1{a^2-u^2}=\\frac1{2a}(\\frac1{a-u}+\\frac1{a+u})$입니다.",
+    "$\\frac1{2a}[\\ln\\frac{a+u}{a-u}]_{-1}^1=\\frac1a\\ln\\frac{a+1}{a-1}$입니다."
+   ]
+  },
+  {
+   "h": "단조성",
+   "p": [
+    "$\\frac1a\\ln(1+\\frac2{a-1})$은 $a$에 대해 감소합니다.",
+    "그래서 $a=3$이 유일합니다.",
+    "$\\frac13\\ln\\frac42=\\frac13\\ln2$로 $a=3$이 맞습니다."
    ]
   }
  ],
@@ -130,17 +150,28 @@
  ],
  "traps": [
   {
-   "h": "$\\pi S$ 추가",
-   "cond": "C2",
+   "h": "$\\frac\\pi2$",
+   "cond": "C4",
    "text": [
-    "$x=\\pi+u$의 $\\pi$ 부분."
+    "$\\int_0^\\pi xg\\,dx=\\frac\\pi2\\int_0^\\pi g\\,dx$입니다.",
+    "빠뜨리면 값이 두 배가 됩니다."
    ]
   },
   {
-   "h": "유일성",
+   "h": "$[\\pi,2\\pi]$",
    "cond": "C2",
    "text": [
-    "$\\frac1a$, $\\ln\\frac{a+1}{a-1}$ 모두 감소."
+    "$x=\\pi+u$이면 $x$ 자체가 $\\pi+u$라 $\\pi S+\\frac\\pi2S$입니다.",
+    "합하면 $2\\pi S(a)$입니다."
+   ]
+  },
+  {
+   "h": "$\\sin^3$",
+   "cond": "C4",
+   "text": [
+    "$\\sin^3x\\,dx=-(1-u^2)du$입니다.",
+    "$\\frac{1-u^2}{9-u^2}=1-\\frac8{9-u^2}$입니다.",
+    "$\\int_{-1}^1\\frac8{9-u^2}du=\\frac83\\ln2$입니다."
    ]
   }
  ],
@@ -152,7 +183,16 @@
    ],
    "answer": 35,
    "hint": "$a=2$: $\\pi-\\frac34\\pi\\ln3$."
+  },
+  {
+   "h": "변형 2 · $x\\sin x$",
+   "lead": "피적분함수를 바꿉니다.",
+   "body": [
+    "같은 $a$에 대하여 $\\int_0^\\pi\\frac{x\\sin x}{a^2-\\cos^2x}dx=p\\pi+q\\pi\\ln2$일 때 $30(p-q)$의 값을 구하시오."
+   ],
+   "answer": -5,
+   "hint": "$\\frac\\pi2S(3)=\\frac\\pi6\\ln2$."
   }
  ],
- "line": "$x$가 곱해진 삼각 적분 → 대칭으로 $x$ 제거."
+ "line": "$x\\cdot g(\\sin x,\\cos^2x)$ — 대칭으로 $x$ 제거."
 }
