@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2024학년도 6월 모의평가 30번 변형",
  "rate": "",
- "wrong": "예상 오답 **42** — $\\tan\\frac{2\\pi}3=-\\sqrt3$의 부호를 틀려 $b=-\\frac13$으로 쓴 경우",
+ "wrong": "예상 오답 **12** — 부분합의 첫 항 $\\frac1{2^N\\tan(x/2^N)}$이 $0$으로 간다고 보아 $f(x)=-\\cot x$로 두고 $a=0$, $b=\\frac13$을 얻은 경우",
  "answer": 66,
  "full": true,
  "body": [
@@ -40,9 +40,9 @@
    ],
    "text": "$0<x<\\pi$ 인 실수 $x$ 에 대하여",
    "label": "범위",
-   "why": "$0<x<\\pi$.",
+   "why": "$x$가 $(0,\\pi)$에 있다는 범위입니다.",
    "uses": [
-    4
+    3
    ]
   },
   {
@@ -53,11 +53,10 @@
    ],
    "text": "$f(x)=\\sum_{n=1}^{\\infty}\\frac{1}{2^{n}}\\tan \\frac{x}{2^{n}}$",
    "label": "급수",
-   "why": "$f(x)=\\sum\\frac1{2^n}\\tan\\frac x{2^n}$.",
+   "why": "반각을 반복하는 탄젠트 급수입니다.",
    "uses": [
     1,
-    2,
-    3
+    2
    ]
   },
   {
@@ -67,8 +66,8 @@
     0
    ],
    "text": "이라 하자.",
-   "label": "",
-   "why": "",
+   "label": "연결",
+   "why": "정의를 마무리하는 연결 문장입니다.",
    "uses": []
   },
   {
@@ -79,9 +78,9 @@
    ],
    "text": "$f \\left(\\frac{2 \\pi}{3}\\right)=\\frac{a}{\\pi}+b \\sqrt{3}$ 일 때, $36(a+b)$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$f\\left(\\frac{2\\pi}3\\right)=\\frac a\\pi+b\\sqrt3$, $36(a+b)$.",
+   "why": "$f\\left(\\frac{2\\pi}3\\right)=\\frac a\\pi+b\\sqrt3$에서 $36(a+b)$를 구합니다.",
    "uses": [
-    5
+    3
    ]
   },
   {
@@ -91,27 +90,35 @@
     2
    ],
    "text": "(단, $a$ , $b$ 는 유리수이다.) [4점]",
-   "label": "",
-   "why": "",
+   "label": "단서",
+   "why": "$a$, $b$가 유리수라는 단서입니다.",
    "uses": []
   }
  ],
  "intro": [
-  "배각 공식 $\\tan2y=\\frac{2\\tan y}{1-\\tan^2y}$를 뒤집으면 $\\tan y=\\frac1{\\tan y}-\\frac2{\\tan2y}$ — 망원 구조.",
-  "부분합의 남는 항 $\\frac1{2^N\\tan(x/2^N)}\\to\\frac1x$. 그래서 $f(x)=\\frac1x-\\frac1{\\tan x}$."
+  "$\\cot y-2\\cot2y=\\tan y$라는 항등식에 $y=\\frac x{2^n}$을 넣고 $2^n$으로 나누면 각 항이 $\\frac1{2^n\\tan(x/2^n)}-\\frac1{2^{n-1}\\tan(x/2^{n-1})}$로 쪼개져 망원급수가 됩니다. 부분합은 $\\frac1{2^N\\tan(x/2^N)}-\\cot x$입니다.",
+  "$\\frac1{2^N\\tan y_N}=\\frac1x\\cdot\\frac{y_N}{\\tan y_N}\\to\\frac1x$이므로 $f(x)=\\frac1x-\\cot x$입니다. $f\\left(\\frac{2\\pi}3\\right)=\\frac3{2\\pi}+\\frac{\\sqrt3}3$이라 $36(a+b)=66$입니다."
  ],
  "topic": "급수",
  "concepts": [
   {
-   "h": "배각 공식으로 망원",
+   "h": "배각 항등식",
    "p": [
-    "$\\frac1{2^n}\\tan\\frac x{2^n}=\\frac1{2^n\\tan\\frac x{2^n}}-\\frac1{2^{n-1}\\tan\\frac x{2^{n-1}}}$."
+    "$\\frac2{\\tan2y}=\\frac1{\\tan y}-\\tan y$입니다. 배각 공식에서 바로 나옵니다.",
+    "$\\tan y=\\frac1{\\tan y}-\\frac2{\\tan2y}$로 바꿉니다."
    ]
   },
   {
-   "h": "$\\frac{\\tan y}y\\to1$",
+   "h": "망원 구조",
    "p": [
-    "부분합 극한에서."
+    "각 항이 이웃한 두 값의 차가 되어 중간 항이 모두 지워집니다.",
+    "그래서 부분합은 처음과 끝 항만 남습니다."
+   ]
+  },
+  {
+   "h": "기본 극한",
+   "p": [
+    "$\\frac{y}{\\tan y}\\to1$이라 $\\frac1{2^N\\tan(x/2^N)}\\to\\frac1x$입니다."
    ]
   }
  ],
@@ -126,7 +133,7 @@
   },
   {
    "n": 2,
-   "text": "$$\\frac{1}{2^{n}}\\tan \\frac{x}{2^{n}}=\\frac{1}{2^{n}\\tan \\frac{x}{2^{n}}}-\\frac{1}{2^{n-1}\\tan \\frac{x}{2^{n-1}}}$$",
+   "text": "$$\\frac{1}{2^{n}}\\tan \\frac{x}{2^{n}}=\\frac{1}{2^{n}\\tan \\frac{x}{2^{n}}}-\\frac{1}{2^{n-1}\\tan \\frac{x}{2^{n-1}}}$$ 이다. 제 $N$ 항까지의 부분합은 $\\frac{1}{2^{N}\\tan \\frac{x}{2^{N}}}-\\frac{1}{\\tan x}$ 이고, $y_{N}=\\frac{x}{2^{N}}$ 이라 하면 $\\frac{1}{2^{N}\\tan y_{N}}=\\frac{1}{x}\\times \\frac{y_{N}}{\\tan y_{N}}\\to \\frac{1}{x}$ 이다. 따라서",
    "uses": [
     "C2"
    ],
@@ -134,42 +141,36 @@
   },
   {
    "n": 3,
-   "text": "이다. 제 $N$ 항까지의 부분합은 $\\frac{1}{2^{N}\\tan \\frac{x}{2^{N}}}-\\frac{1}{\\tan x}$ 이고, $y_{N}=\\frac{x}{2^{N}}$ 이라 하면 $\\frac{1}{2^{N}\\tan y_{N}}=\\frac{1}{x}\\times \\frac{y_{N}}{\\tan y_{N}}\\to \\frac{1}{x}$ 이다. 따라서",
+   "text": "$$f(x)=\\frac{1}{x}-\\frac{1}{\\tan x}$$ 이다. $f \\left(\\frac{2 \\pi}{3}\\right)=\\frac{3}{2 \\pi}-\\frac{1}{-\\sqrt{3}}=\\frac{3}{2 \\pi}+\\frac{\\sqrt{3}}{3}$ 이므로 $a=\\frac{3}{2}$ , $b=\\frac{1}{3}$ 이고 $36(a+b)=54+12=66$ 이다.",
    "uses": [
-    "C2"
-   ],
-   "title": "부분합"
-  },
-  {
-   "n": 4,
-   "text": "$$f(x)=\\frac{1}{x}-\\frac{1}{\\tan x}$$",
-   "uses": [
-    "C1"
-   ],
-   "title": "$f(x)$"
-  },
-  {
-   "n": 5,
-   "text": "이다. $f \\left(\\frac{2 \\pi}{3}\\right)=\\frac{3}{2 \\pi}-\\frac{1}{-\\sqrt{3}}=\\frac{3}{2 \\pi}+\\frac{\\sqrt{3}}{3}$ 이므로 $a=\\frac{3}{2}$ , $b=\\frac{1}{3}$ 이고 $36(a+b)=54+12=66$ 이다.",
-   "uses": [
+    "C1",
     "C4"
    ],
-   "title": "답"
+   "title": "$f(x)$"
   }
  ],
  "traps": [
   {
-   "h": "부호",
+   "h": "남는 항",
    "cond": "C4",
    "text": [
-    "$-\\frac1{\\tan\\frac{2\\pi}3}=+\\frac1{\\sqrt3}$."
+    "$2^N$과 $\\tan$이 함께 변해 $0$이 아니라 $\\frac1x$로 갑니다.",
+    "이 항을 $0$으로 두면 $\\frac3{2\\pi}$가 사라집니다."
    ]
   },
   {
-   "h": "남는 항",
-   "cond": "C2",
+   "h": "$\\cot$의 부호",
+   "cond": "C4",
    "text": [
-    "앞쪽은 $-\\frac1{\\tan x}$, 뒤쪽은 $\\frac1x$로 수렴."
+    "$\\tan\\frac{2\\pi}3=-\\sqrt3$이라 $-\\cot x=+\\frac{\\sqrt3}3$입니다."
+   ]
+  },
+  {
+   "h": "범위",
+   "cond": "C1",
+   "text": [
+    "$0<x<\\pi$이면 모든 $\\frac x{2^n}$이 $(0,\\frac\\pi2)$라 탄젠트가 정의됩니다.",
+    "$x$가 $\\pi$ 이상이면 $\\frac x2$에서 탄젠트가 문제될 수 있습니다."
    ]
   }
  ],
@@ -181,8 +182,17 @@
    ],
    "answer": 96,
    "hint": "$\\frac3\\pi-\\frac{\\sqrt3}3$ → $36\\left(3-\\frac13\\right)=96$."
+  },
+  {
+   "h": "변형 2 · $\\frac\\pi4$",
+   "lead": "다른 점에서 묻습니다.",
+   "body": [
+    "같은 함수에서 $f\\left(\\frac\\pi4\\right)=\\frac a\\pi+b$일 때, $36(a+b)$의 값을 구하시오. (단, $a$, $b$는 유리수)"
+   ],
+   "answer": 108,
+   "hint": "$\\frac4\\pi-1$."
   }
  ],
- "line": "배각 공식을 뒤집어 망원급수로.",
+ "line": "$\\tan y=\\cot y-2\\cot2y$ — 반각 급수는 망원.",
  "note": ""
 }
