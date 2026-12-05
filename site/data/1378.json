@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\overline{\\mathrm{OB}}$를 $2\\sin\\theta$로 잡은 경우",
+ "wrong": "예상 오답 **23** — 점 $\\mathrm P$의 $x$좌표를 $2\\sin^2\\theta$ 대신 $2\\cos^2\\theta=\\frac25$로 잘못 써서 $a+b=\\frac{18}5$로 계산한 경우",
  "answer": 29,
  "full": true,
  "body": [
@@ -35,7 +35,7 @@
    ],
    "text": "좌표평면에서 원 $(x-1)^{2}+y^{2}=1$ 과 직선 $x=2$ 가 있다.",
    "label": "원과 직선",
-   "why": "",
+   "why": "원점에서 $y$축에 접하는 지름 $2$인 원과 그 접선 $x=2$입니다.",
    "uses": [
     2
    ]
@@ -48,7 +48,7 @@
    ],
    "text": "$0<\\theta<\\frac{\\pi}{2}$ 인 $\\theta$ 에 대하여 원점 $\\mathrm{O}$ 를 지나고 $x$ 축의 양의 방향과 이루는 각의 크기가 $\\theta$ 인 직선이 원과 만나는 점 중 $\\mathrm{O}$ 가 아닌 점을 $\\mathrm{B}$ , 직선 $x=2$ 와 만나는 점을 $\\mathrm{C}$ 라 하자.",
    "label": "두 점",
-   "why": "",
+   "why": "원점을 지나는 직선이 원과 $x=2$에 만나는 두 점입니다.",
    "uses": [
     2
    ]
@@ -61,7 +61,7 @@
    ],
    "text": "선분 $\\mathrm{OC}$ 위에 $\\overline{\\mathrm{OP}}=\\overline{\\mathrm{BC}}$ 인 점 $\\mathrm{P}$ 를 잡을 때, $\\theta$ 가 변하면서 점 $\\mathrm{P}$ 가 그리는 곡선 위의 점 중 접선의 기울기가 $7$ 인 점의 좌표를 $(a,\\,b)$ 라 하자.",
    "label": "점 $\\mathrm{P}$",
-   "why": "기울기 $7$.",
+   "why": "$\\overline{\\mathrm{OP}}=\\overline{\\mathrm{BC}}$로 잡은 점의 자취에서 기울기 $7$인 점을 찾습니다.",
    "uses": [
     3,
     4,
@@ -77,7 +77,7 @@
    ],
    "text": "$a+b=\\frac{q}{p}$ 일 때, $p+q$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "",
+   "why": "$a+b=\\frac{24}5$의 $p+q$를 묻습니다.",
    "uses": [
     7
    ]
@@ -90,28 +90,34 @@
    ],
    "text": "(단, $p$ 와 $q$ 는 서로소인 자연수이다.) [4점]",
    "label": "단서",
-   "why": "",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
     7
    ]
   }
  ],
  "intro": [
-  "$\\overline{\\mathrm{OP}}=\\frac2{\\cos\\theta}-2\\cos\\theta=\\frac{2\\sin^2\\theta}{\\cos\\theta}$.",
-  "기울기 $=\\frac{u(3+u^2)}2$, $u=\\tan\\theta$."
+  "원과 직선 $x=2$로 작도한 점 $\\mathrm P$의 자취는 디오클레스의 시소이드입니다. 지름 $2$인 원에서 $\\overline{\\mathrm{OB}}=2\\cos\\theta$, $\\overline{\\mathrm{OC}}=\\frac2{\\cos\\theta}$이므로 $\\overline{\\mathrm{OP}}=\\frac{2\\sin^2\\theta}{\\cos\\theta}$이고, 각 $\\theta$ 방향으로 놓으면 매개변수 식이 나옵니다.",
+  "접선의 기울기를 $u=\\tan\\theta$로 정리하면 $\\frac{u(3+u^2)}2$라는 삼차식이 됩니다. 기울기 $7$에서 $u^3+3u-14=0$을 인수분해해 $u=2$를 얻습니다."
  ],
  "topic": "매개변수로 나타낸 함수의 미분 — 원과 접선으로 작도한 시소이드",
  "concepts": [
   {
-   "h": "원주각",
+   "h": "원 위의 현",
    "p": [
-    "지름 위 직각."
+    "지름 $2$, 원점에서 $x$축과 각 $\\theta$인 현의 길이는 $2\\cos\\theta$. 원주각이 직각인 삼각형으로 봅니다."
    ]
   },
   {
-   "h": "매개변수 미분",
+   "h": "$\\tan$으로 정리",
    "p": [
-    "$\\tan\\theta$로 정리."
+    "$\\frac{\\sin\\theta(3\\cos^2\\theta+\\sin^2\\theta)}{2\\cos^3\\theta}$를 $\\cos^3\\theta$로 나누면 $\\frac{u(3+u^2)}2$."
+   ]
+  },
+  {
+   "h": "삼차방정식",
+   "p": [
+    "$u^3+3u-14=(u-2)(u^2+2u+7)$. 이차 인수는 판별식이 음수라 해는 $u=2$뿐."
    ]
   }
  ],
@@ -177,17 +183,24 @@
  ],
  "traps": [
   {
-   "h": "$\\cos^3$",
+   "h": "좌표",
    "cond": "C3",
    "text": [
-    "분모를 $\\cos^3\\theta$로 나눈다."
+    "$\\mathrm P=\\overline{\\mathrm{OP}}(\\cos\\theta,\\sin\\theta)=(2\\sin^2\\theta,\\,2\\sin^2\\theta\\tan\\theta)$. 코사인과 사인을 바꾸면 틀립니다."
    ]
   },
   {
-   "h": "유일한 실근",
+   "h": "$\\overline{\\mathrm{BC}}$",
    "cond": "C3",
    "text": [
-    "$u^2+2u+7>0$."
+    "$\\frac2{\\cos\\theta}-2\\cos\\theta=\\frac{2(1-\\cos^2\\theta)}{\\cos\\theta}$. 통분을 정확히 합니다."
+   ]
+  },
+  {
+   "h": "$b$의 계산",
+   "cond": "C3",
+   "text": [
+    "$b=2\\cdot\\frac45\\cdot2=\\frac{16}5$. $\\tan\\theta=2$를 그대로 씁니다."
    ]
   }
  ],
@@ -199,8 +212,17 @@
    ],
    "answer": 41,
    "hint": "$u=3$: $a=\\frac95$, $b=2\\sin^2\\theta\\tan\\theta=\\frac{27}5$."
+  },
+  {
+   "h": "변형 2 · 기울기 $2$",
+   "lead": "기울기를 바꿉니다.",
+   "body": [
+    "같은 곡선 위의 점 중 접선의 기울기가 $2$인 점의 좌표를 $(a,b)$라 할 때, $a+b$의 값을 $\\frac qp$라 하면 $p+q$의 값을 구하시오. (단, $p$, $q$는 서로소인 자연수)"
+   ],
+   "answer": 3,
+   "hint": "$u^3+3u-4=0$에서 $u=1$: $a=1$, $b=1$, $a+b=2$."
   }
  ],
- "line": "시소이드의 기울기는 $\\tan\\theta$의 삼차식.",
+ "line": "작도 → 매개변수 → $\\tan\\theta$의 삼차식.",
  "note": ""
 }
