@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2024학년도 대학수학능력시험 30번 변형",
  "rate": "",
- "wrong": "예상 오답 **19** — $x\\sin^3x$의 적분을 대칭 없이 $\\frac43\\pi$로 계산한 경우",
+ "wrong": "예상 오답 **-7** — $\\int_0^\\pi x^2\\sin x\\,dx$의 부분적분에서 부호를 잘못 처리해 $\\pi^2+4$로 계산한 경우",
  "answer": 17,
  "full": true,
  "body": [
@@ -33,7 +33,7 @@
    ],
    "text": "$\\int_{0}^{\\pi}\\left(x \\sin^{3}x+x^{2}\\sin x \\right)dx=p \\pi^{2}+q \\pi+r$",
    "label": "적분",
-   "why": "$\\int_0^\\pi(x\\sin^3x+x^2\\sin x)dx=p\\pi^2+q\\pi+r$.",
+   "why": "정적분을 $p\\pi^2+q\\pi+r$로 나타냅니다.",
    "uses": [
     1,
     2,
@@ -49,9 +49,9 @@
    ],
    "text": "일 때, $3(p+q-r)$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$3(p+q-r)$.",
+   "why": "$3(p+q-r)$을 구합니다.",
    "uses": [
-    5
+    4
    ]
   },
   {
@@ -61,27 +61,36 @@
     1
    ],
    "text": "(단, $p$ , $q$ , $r$ 는 유리수이다.) [4점]",
-   "label": "",
-   "why": "",
+   "label": "단서",
+   "why": "$p$, $q$, $r$가 유리수라는 단서입니다.",
    "uses": []
   }
  ],
  "intro": [
-  "$x\\to\\pi-x$ 대칭: $\\int_0^\\pi xf(\\sin x)dx=\\frac\\pi2\\int_0^\\pi f(\\sin x)dx$.",
-  "$\\int x^2\\sin x$는 부분적분 두 번."
+  "$I=\\int_0^\\pi x\\sin^3x\\,dx$는 $x=\\pi-u$ 치환으로 $I=\\pi\\int_0^\\pi\\sin^3u\\,du-I$가 되어 $I=\\frac\\pi2\\cdot\\frac43=\\frac{2\\pi}3$입니다.",
+  "$\\int_0^\\pi x^2\\sin x\\,dx$는 부분적분을 두 번 하여 $\\pi^2-4$이므로 합은 $\\pi^2+\\frac23\\pi-4$이고 $3(p+q-r)=17$입니다."
  ],
  "topic": "여러 가지 적분법",
  "concepts": [
   {
-   "h": "$x\\to\\pi-x$ 대칭",
+   "h": "킹 치환",
    "p": [
-    "$I=\\pi\\int\\sin^3-I$."
+    "$\\int_0^\\pi xg(\\sin x)dx=\\frac\\pi2\\int_0^\\pi g(\\sin x)dx$입니다.",
+    "$x$와 $\\pi-x$를 더하면 $\\pi$가 되는 성질을 이용합니다."
    ]
   },
   {
-   "h": "부분적분",
+   "h": "$\\sin^3$ 적분",
    "p": [
-    "$\\int x^2\\sin x=-x^2\\cos x+2\\int x\\cos x$."
+    "$\\sin^3x=\\sin x(1-\\cos^2x)$로 바꾸고 $\\cos x$를 치환합니다.",
+    "$\\int_{-1}^1(1-s^2)ds=\\frac43$입니다."
+   ]
+  },
+  {
+   "h": "부분적분 두 번",
+   "p": [
+    "$x^2$의 차수를 두 번 낮추면 상수만 남습니다.",
+    "그래서 $\\int_0^\\pi x^2\\sin x\\,dx=\\pi^2-4$입니다."
    ]
   }
  ],
@@ -112,34 +121,38 @@
   },
   {
    "n": 4,
-   "text": "$$\\int_{0}^{\\pi}x^{2}\\sin x dx=\\left[-x^{2}\\cos x \\right]_{0}^{\\pi}+2 \\int_{0}^{\\pi}x \\cos x dx=\\pi^{2}+2 \\left[x \\sin x+\\cos x \\right]_{0}^{\\pi}=\\pi^{2}-4$$",
+   "text": "$$\\int_{0}^{\\pi}x^{2}\\sin x dx=\\left[-x^{2}\\cos x \\right]_{0}^{\\pi}+2 \\int_{0}^{\\pi}x \\cos x dx=\\pi^{2}+2 \\left[x \\sin x+\\cos x \\right]_{0}^{\\pi}=\\pi^{2}-4$$ 이다. 따라서 주어진 값은 $\\pi^{2}+\\frac{2}{3}\\pi-4$ 이고 $p=1$ , $q=\\frac{2}{3}$ , $r=-4$ 이므로 $3(p+q-r)=3+2+12=17$ 이다.",
    "uses": [
-    "C1"
-   ],
-   "title": "식"
-  },
-  {
-   "n": 5,
-   "text": "이다. 따라서 주어진 값은 $\\pi^{2}+\\frac{2}{3}\\pi-4$ 이고 $p=1$ , $q=\\frac{2}{3}$ , $r=-4$ 이므로 $3(p+q-r)=3+2+12=17$ 이다.",
-   "uses": [
+    "C1",
     "C2"
    ],
-   "title": "답"
+   "title": "식"
   }
  ],
  "traps": [
   {
-   "h": "$\\frac\\pi2$",
+   "h": "경계항",
    "cond": "C1",
    "text": [
-    "$2I=\\pi\\cdot\\frac43$."
+    "$[-x^2\\cos x]_0^\\pi=\\pi^2$입니다.",
+    "$\\cos\\pi=-1$에 주의합니다.",
+    "$-\\pi^2\\cdot(-1)=\\pi^2$입니다."
    ]
   },
   {
-   "h": "$\\cos\\pi=-1$",
+   "h": "두 번째 적분",
    "cond": "C1",
    "text": [
-    "$[-x^2\\cos x]_0^\\pi=\\pi^2$."
+    "$2\\int_0^\\pi x\\cos x\\,dx=2[x\\sin x+\\cos x]_0^\\pi=-4$입니다.",
+    "$\\pi\\sin\\pi+\\cos\\pi-(0+\\cos0)=-2$입니다."
+   ]
+  },
+  {
+   "h": "$I$ 정리",
+   "cond": "C1",
+   "text": [
+    "$I$가 양변에 나오므로 $2I=\\pi\\cdot\\frac43$로 풉니다.",
+    "그래서 $I=\\frac{2\\pi}3$입니다."
    ]
   }
  ],
@@ -151,8 +164,17 @@
    ],
    "answer": 18,
    "hint": "$\\int_0^\\pi x\\sin x=\\pi$ → $\\pi^2+\\pi-4$."
+  },
+  {
+   "h": "변형 2 · $x\\cos x$",
+   "lead": "둘째 항을 바꿉니다.",
+   "body": [
+    "$\\int_0^\\pi(x\\sin^3x+x\\cos x)dx=p\\pi^2+q\\pi+r$일 때 $3(p+q-r)$의 값을 구하시오."
+   ],
+   "answer": 8,
+   "hint": "$\\frac{2\\pi}3-2$, $p=0$, $q=\\frac23$, $r=-2$."
   }
  ],
- "line": "$x\\to\\pi-x$ 대칭으로 $x$를 $\\frac\\pi2$로.",
+ "line": "$x\\cdot g(\\sin x)$는 $x=\\pi-u$로 대칭.",
  "note": ""
 }
