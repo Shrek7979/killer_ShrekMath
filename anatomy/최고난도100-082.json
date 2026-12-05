@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — $\\mathrm{PF}\\cdot\\mathrm{PF'}$를 $a^2+m^2$로 둔 경우",
+ "wrong": "예상 오답 **57** — $a^2\\times m^2$ 대신 $a^2+m^2=41+16$을 답한 경우",
  "intro": [
-  "두 정의 → PF$=a-m$, PF'$=a+m$ → 곱 $a^2-m^2$.",
-  "내적·넓이 → $a^2-m^2=25$; 중선 → $a^2+m^2=57$."
+  "P는 쌍곡선의 오른쪽 가지에 있으므로 $\\overline{\\mathrm{PF}}=a-m$, $\\overline{\\mathrm{PF'}}=a+m$, 곱은 $a^2-m^2$입니다. 내적 $7$과 넓이 $12$에서 $(a^2-m^2)^2=7^2+24^2$, $a^2-m^2=25$입니다.",
+  "O가 FF'의 중점이므로 $\\overline{\\mathrm{PO}}^2-25=7$, $\\overline{\\mathrm{PO}}^2=32$, 중선 정리로 $\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=114$이고 $a^2=41$, $m^2=16$이라 답은 $656$입니다."
  ],
  "conds": {
   "C1": {
    "label": "곡선",
-   "why": "초점 $(\\pm5,0)$ 공유 타원·쌍곡선, 제1사분면 교점 P.",
+   "why": "F, F'을 공통 초점으로 하는 타원과 쌍곡선의 제$1$사분면 교점이 P입니다.",
    "uses": [
     1,
     2
@@ -15,27 +15,32 @@
   },
   "C2": {
    "label": "조건",
-   "why": "$\\vec{\\mathrm{PF}}\\cdot\\vec{\\mathrm{PF'}}=7$, △PF'F$=12$; $a^2m^2$.",
+   "why": "$\\overrightarrow{\\mathrm{PF}}\\cdot\\overrightarrow{\\mathrm{PF'}}=7$, 넓이 $12$일 때 $a^2m^2$을 구합니다.",
    "uses": [
+    2,
     3,
     4,
-    5,
-    6,
-    7
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "공초점 이차곡선",
+   "h": "두 정의 결합",
    "p": [
-    "합과 차로 두 거리."
+    "합 $2a$, 차 $2m$에서 두 초점 거리를 $a\\pm m$으로 씁니다."
    ]
   },
   {
-   "h": "중점 내적",
+   "h": "내적과 넓이",
    "p": [
-    "$\\vec{\\mathrm{PF}}\\cdot\\vec{\\mathrm{PF'}}=\\mathrm{PO}^2-c^2$."
+    "$|\\mathbf u||\\mathbf v|\\cos\\theta$와 $\\frac12|\\mathbf u||\\mathbf v|\\sin\\theta$를 제곱해 더합니다."
+   ]
+  },
+  {
+   "h": "중선 정리",
+   "p": [
+    "$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2\\overline{\\mathrm{PO}}^2+2\\overline{\\mathrm{OF}}^2$입니다."
    ]
   }
  ],
@@ -49,15 +54,9 @@
   },
   {
    "title": "곱",
-   "text": "$$\\overline{{\\mathrm{PF}}}=a-m,\\,\\,\\,\\overline{{\\mathrm{PF'}}}=a+m,\\,\\,\\,\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}=a^{2}-m^{2}$$",
+   "text": "$$\\overline{{\\mathrm{PF}}}=a-m,\\,\\,\\,\\overline{{\\mathrm{PF'}}}=a+m,\\,\\,\\,\\overline{{\\mathrm{PF}}}\\times \\overline{{\\mathrm{PF'}}}=a^{2}-m^{2}$$ 이다. $\\angle{\\mathrm{F'PF}}=\\theta$ 라 하면 $(a^{2}-m^{2})\\cos \\theta=7$ , $\\frac{1}{2}(a^{2}-m^{2})\\sin \\theta=12$ 이므로 $(a^{2}-m^{2})^{2}=7^{2}+24^{2}=625$ , $a^{2}-m^{2}=25$ 이다.",
    "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "$\\cos$, $\\sin$",
-   "text": "이다. $\\angle{\\mathrm{F'PF}}=\\theta$ 라 하면 $(a^{2}-m^{2})\\cos \\theta=7$ , $\\frac{1}{2}(a^{2}-m^{2})\\sin \\theta=12$ 이므로 $(a^{2}-m^{2})^{2}=7^{2}+24^{2}=625$ , $a^{2}-m^{2}=25$ 이다.",
-   "uses": [
+    "C1",
     "C2"
    ]
   },
@@ -70,14 +69,7 @@
   },
   {
    "title": "식",
-   "text": "$$\\vec{{\\mathrm{PF}}}\\cdot \\vec{{\\mathrm{PF'}}}=(\\vec{{\\mathrm{PO}}}+\\vec{{\\mathrm{OF}}})\\cdot(\\vec{{\\mathrm{PO}}}-\\vec{{\\mathrm{OF}}})=\\overline{{\\mathrm{PO}}}^{2}-25=7$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "중선",
-   "text": "에서 $\\overline{{\\mathrm{PO}}}^{2}=32$ 이다. 또 $\\overline{{\\mathrm{PF}}}^{2}+\\overline{{\\mathrm{PF'}}}^{2}=2 \\overline{{\\mathrm{PO}}}^{2}+2 \\overline{{\\mathrm{OF}}}^{2}=114$ 이고 좌변은 $(a-m)^{2}+(a+m)^{2}=2(a^{2}+m^{2})$ 이므로 $a^{2}+m^{2}=57$ 이다.",
+   "text": "$$\\vec{{\\mathrm{PF}}}\\cdot \\vec{{\\mathrm{PF'}}}=(\\vec{{\\mathrm{PO}}}+\\vec{{\\mathrm{OF}}})\\cdot(\\vec{{\\mathrm{PO}}}-\\vec{{\\mathrm{OF}}})=\\overline{{\\mathrm{PO}}}^{2}-25=7$$ 에서 $\\overline{{\\mathrm{PO}}}^{2}=32$ 이다. 또 $\\overline{{\\mathrm{PF}}}^{2}+\\overline{{\\mathrm{PF'}}}^{2}=2 \\overline{{\\mathrm{PO}}}^{2}+2 \\overline{{\\mathrm{OF}}}^{2}=114$ 이고 좌변은 $(a-m)^{2}+(a+m)^{2}=2(a^{2}+m^{2})$ 이므로 $a^{2}+m^{2}=57$ 이다.",
    "uses": [
     "C2"
    ]
@@ -92,17 +84,27 @@
  ],
  "traps": [
   {
-   "h": "$7^2+24^2$",
+   "h": "묻는 것",
    "cond": "C2",
    "text": [
-    "$625$."
+    "곱 $a^2m^2$을 묻습니다.",
+    "그래서 $a^2m^2=41\\times16=656$입니다."
+   ]
+  },
+  {
+   "h": "오른쪽 가지",
+   "cond": "C1",
+   "text": [
+    "제$1$사분면이라 $\\overline{\\mathrm{PF'}}>\\overline{\\mathrm{PF}}$입니다.",
+    "그래서 $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2m$입니다."
    ]
   },
   {
    "h": "존재 확인",
-   "cond": "C2",
+   "cond": "C1",
    "text": [
-    "교점이 제1사분면."
+    "$b^2=16$, $n^2=9$로 실제 교점이 있습니다.",
+    "P$\\left(\\frac{4\\sqrt{41}}5,\\frac{12}5\\right)$입니다."
    ]
   }
  ],
@@ -114,7 +116,16 @@
    ],
    "answer": 306,
    "hint": "$\\mathrm{PO}^2=18$, $a^2+m^2=43$ → $34\\cdot9$."
+  },
+  {
+   "h": "변형 2 · 내적 $0$",
+   "lead": "내적을 바꿉니다.",
+   "body": [
+    "$\\overrightarrow{\\mathrm{PF}}\\cdot\\overrightarrow{\\mathrm{PF'}}=0$이고 넓이가 $12$일 때 $a^2\\times m^2$을 구하시오."
+   ],
+   "answer": 481,
+   "hint": "$a^2-m^2=24$, $\\overline{\\mathrm{PO}}^2=25$, $a^2=37$, $m^2=13$."
   }
  ],
- "line": "공초점 → 합차 → 내적·넓이·중선."
+ "line": "두 이차곡선 정의 + 중선 정리."
 }

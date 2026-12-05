@@ -1,29 +1,29 @@
 {
- "wrong": "예상 오답 — 내부 조건을 쓰지 않고 $t=1$, $p=4$를 택한 경우",
+ "wrong": "예상 오답 **-40** — 내부 조건을 쓰지 않고 $t=1$, $p=4$를 택해 $S=8$, $m=48$로 계산한 경우",
  "intro": [
-  "F는 △TAB의 외심, $R=p+t$; $\\vec{\\mathrm{XA}}\\cdot\\vec{\\mathrm{XB}}=\\mathrm{XM}^2-16$.",
-  "XM 최대 $2t$ → $t=4$, $p=1$; 최소 $2p$."
+  "$\\mathrm T(-t,0)$이면 접점은 $\\mathrm A(t,2\\sqrt{pt})$, $\\mathrm B(t,-2\\sqrt{pt})$이고, $\\overline{\\mathrm{FA}}=\\overline{\\mathrm{FB}}=\\overline{\\mathrm{FT}}=t+p$라 F가 외심입니다.",
+  "$\\overrightarrow{\\mathrm{XA}}\\cdot\\overrightarrow{\\mathrm{XB}}=\\overline{\\mathrm{XM}}^2-16$이고 $\\overline{\\mathrm{XM}}$은 최대 $2t$, 최소 $2p$이므로 $t=4$, $p=1$, $m=-12$, $S=32$, 답은 $44$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "$y^2=4px$, $x$축 위 T의 두 접선, 접점 A, B.",
+   "why": "$x$축 위의 점 T에서 포물선에 그은 두 접선의 접점이 A, B입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "F는 내부, AB$=8$.",
+   "why": "F가 삼각형 TAB 내부에 있고 $\\overline{\\mathrm{AB}}=8$입니다.",
    "uses": [
     1,
     4,
-    6
+    5
    ]
   },
   "C3": {
    "label": "최대",
-   "why": "외접원 위 X, $\\vec{\\mathrm{XA}}\\cdot\\vec{\\mathrm{XB}}$ 최대 $48$, 최소 $m$.",
+   "why": "외접원 위의 X에 대한 내적의 최댓값이 $48$이고 최솟값이 $m$입니다.",
    "uses": [
     2,
     3,
@@ -32,23 +32,32 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "△TAB 넓이 $S$, $S-m$.",
+   "why": "삼각형의 넓이 $S$에서 $m$을 뺀 값을 구합니다.",
    "uses": [
-    7
+    6
    ]
   }
  },
  "concepts": [
   {
-   "h": "중점 내적",
+   "h": "접점의 $x$좌표",
    "p": [
-    "$\\mathrm{XM}^2-\\mathrm{MA}^2$."
+    "$x$축 위의 점 $(-t,0)$에서 그은 접선의 접점은 $x=t$입니다.",
+    "그래서 $\\overline{\\mathrm{TM}}=2t$입니다."
    ]
   },
   {
-   "h": "원 위 점과 내부 점 거리",
+   "h": "외심",
    "p": [
-    "$R\\pm\\mathrm{FM}$."
+    "포물선의 정의로 F에서 세 꼭짓점까지 거리가 같습니다.",
+    "외접원의 반지름은 $t+p$입니다."
+   ]
+  },
+  {
+   "h": "중점 내적",
+   "p": [
+    "$\\overrightarrow{\\mathrm{XA}}\\cdot\\overrightarrow{\\mathrm{XB}}=\\overline{\\mathrm{XM}}^2-\\overline{\\mathrm{MA}}^2$입니다.",
+    "$\\overline{\\mathrm{MA}}=4$입니다."
    ]
   }
  ],
@@ -84,16 +93,10 @@
   },
   {
    "title": "값",
-   "text": "$$4 t^{2}-16=48,\\,\\,\\,t=4,\\,\\,\\,p=1$$",
+   "text": "$$4 t^{2}-16=48,\\,\\,\\,t=4,\\,\\,\\,p=1$$ 이다. (내부 조건이 없으면 $t=1$ , $p=4$ 도 최댓값 $48$ 을 주지만, 이때 ${\\mathrm{F}}(4,\\,0)$ 은 삼각형 밖에 있다.)",
    "uses": [
+    "C2",
     "C3"
-   ]
-  },
-  {
-   "title": "배제",
-   "text": "이다. (내부 조건이 없으면 $t=1$ , $p=4$ 도 최댓값 $48$ 을 주지만, 이때 ${\\mathrm{F}}(4,\\,0)$ 은 삼각형 밖에 있다.)",
-   "uses": [
-    "C2"
    ]
   },
   {
@@ -106,17 +109,29 @@
  ],
  "traps": [
   {
-   "h": "$p<t$",
+   "h": "내부 조건",
    "cond": "C2",
    "text": [
-    "F가 내부."
+    "$t=1$, $p=4$이면 F$(4,0)$이 삼각형 밖입니다.",
+    "그래서 $p<t$인 해를 택합니다.",
+    "$t=1$이면 $S=\\frac12\\cdot8\\cdot2=8$로 오답 $-40$이 나옵니다."
    ]
   },
   {
-   "h": "FM$=t-p$",
+   "h": "거리 범위",
    "cond": "C3",
    "text": [
-    "$x$축 위."
+    "원 위의 점과 M 사이 거리는 $R\\pm\\overline{\\mathrm{FM}}$입니다.",
+    "최대 $2t$, 최소 $2p$입니다.",
+    "$\\overline{\\mathrm{FM}}$을 $t+p$로 두면 범위가 틀립니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{FM}}$",
+   "cond": "C2",
+   "text": [
+    "$p<t$이므로 $\\overline{\\mathrm{FM}}=t-p$입니다.",
+    "$m=4-16=-12$입니다."
    ]
   }
  ],
@@ -128,7 +143,16 @@
    ],
    "answer": 140,
    "hint": "$pt=9$, $4t^2-36=288$ → $t=9$, $p=1$: $m=-32$, $S=108$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{AB}}=16$",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "$\\overline{\\mathrm{AB}}=16$이고 최댓값이 $192$일 때 $S-m$의 값을 구하시오."
+   ],
+   "answer": 176,
+   "hint": "$4t^2-64=192$에서 $t=8$, $p=2$, $m=-48$, $S=128$."
   }
  ],
- "line": "초점 = 외심 → 중점 내적 → 최대·최소."
+ "line": "F = 외심 → 원 위 거리 범위."
 }

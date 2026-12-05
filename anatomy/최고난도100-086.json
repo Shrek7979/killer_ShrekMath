@@ -1,63 +1,64 @@
 {
- "wrong": "예상 오답 — $f(\\beta)=3$을 (i)의 식 $8\\sqrt k$로만 풀어 $\\beta=\\frac9{64}$로 계산한 경우",
+ "wrong": "예상 오답 **109** — $f(\\beta)=3$에도 (i)의 식 $8\\sqrt k$를 써서 $\\beta=\\frac9{64}$로 구하고 범위를 확인하지 않은 경우",
  "intro": [
-  "$\\vec{\\mathrm{PF}}+k\\vec{\\mathrm{PF'}}=(1+k)\\vec{\\mathrm{PG}}$ — G는 $x$축 위 내분점.",
-  "타원 위 G까지 최소 거리: 꼭짓점이 범위 안이면 내부 최소, 아니면 $x=\\pm5$."
+  "$\\overrightarrow{\\mathrm{PF}}+k\\overrightarrow{\\mathrm{PF'}}=(1+k)\\overrightarrow{\\mathrm{PG}}$, $\\mathrm G\\left(\\frac{3-3k}{1+k},0\\right)$이므로 $f(k)$는 $(1+k)\\times$(타원과 G 사이의 최소 거리)입니다.",
+  "$\\frac14\\le k\\le4$이면 $f(k)=8\\sqrt k$, $k<\\frac14$이면 $8k+2$, $k>4$이면 $2k+8$이므로 $\\alpha=\\frac{25}{16}$, $\\beta=\\frac18$이고 답은 $108$입니다."
  ],
  "conds": {
   "C1": {
    "label": "타원",
-   "why": "$\\frac{x^2}{25}+\\frac{y^2}{16}=1$, F$(3,0)$, F′$(-3,0)$.",
+   "why": "초점 $(\\pm3,0)$인 타원 $\\frac{x^2}{25}+\\frac{y^2}{16}=1$ 위의 점 P입니다.",
    "uses": [
-    3
+    2
    ]
   },
   "C2": {
    "label": "$f(k)$",
-   "why": "$|\\vec{\\mathrm{PF}}+k\\vec{\\mathrm{PF'}}|$의 최솟값.",
+   "why": "$|\\overrightarrow{\\mathrm{PF}}+k\\overrightarrow{\\mathrm{PF'}}|$의 최솟값이 $f(k)$입니다.",
    "uses": [
     1,
-    2,
+    3,
     4,
     5,
-    6,
-    7
+    6
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$f(\\alpha)=10$, $f(\\beta)=3$; $64(\\alpha+\\beta)$.",
+   "why": "$f(\\alpha)=10$, $f(\\beta)=3$인 $\\alpha$, $\\beta$로 $64(\\alpha+\\beta)$를 구합니다.",
    "uses": [
-    8,
-    9
+    7,
+    8
    ]
   }
  },
  "concepts": [
   {
-   "h": "계수 합 묶기",
+   "h": "내분점 벡터",
    "p": [
-    "$\\vec a+k\\vec b=(1+k)\\times$ 내분점 벡터."
+    "$\\mathbf u+k\\mathbf v=(1+k)\\cdot$(내분점 방향 벡터)입니다.",
+    "$\\mathrm G$는 FF'을 $k:1$로 내분하는 점입니다."
    ]
   },
   {
-   "h": "제한된 이차함수",
+   "h": "타원 위 최소 거리",
    "p": [
-    "축이 구간 밖이면 끝점에서 최소."
+    "$\\overline{\\mathrm{PG}}^2$을 $x$의 이차함수로 쓰고 정의역 $[-5,5]$에서 최소를 찾습니다.",
+    "$y^2=16-\\frac{16}{25}x^2$을 대입합니다."
+   ]
+  },
+  {
+   "h": "경우 나누기",
+   "p": [
+    "꼭짓점 $x=\\frac{25g}9$가 범위 안인지 밖인지로 나눕니다.",
+    "$|g|\\le\\frac95$는 $\\frac14\\le k\\le4$와 같습니다."
    ]
   }
  ],
  "steps": [
   {
    "title": "내분점",
-   "text": "$$\\vec{{\\mathrm{PF}}}+k \\vec{{\\mathrm{PF'}}}=(1+k)\\vec{{\\mathrm{PG}}},\\,\\,\\,{\\mathrm{G}}\\left(\\frac{3-3 k}{1+k},\\,0 \\right)$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "거리",
-   "text": "이므로 $f(k)=(1+k)\\times({타 원 위 의 점 과 점 G 사 이 의 거 리 의 최 솟 값})$ 이다. ${\\mathrm{G}}(g,\\,0)$ , ${\\mathrm{P}}(x,\\,y)$ 라 하면",
+   "text": "$$\\vec{{\\mathrm{PF}}}+k \\vec{{\\mathrm{PF'}}}=(1+k)\\vec{{\\mathrm{PG}}},\\,\\,\\,{\\mathrm{G}}\\left(\\frac{3-3 k}{1+k},\\,0 \\right)$$ 이므로 $f(k)=(1+k)\\times({타 원 위 의 점 과 점 G 사 이 의 거 리 의 최 솟 값})$ 이다. ${\\mathrm{G}}(g,\\,0)$ , ${\\mathrm{P}}(x,\\,y)$ 라 하면",
    "uses": [
     "C2"
    ]
@@ -117,14 +118,24 @@
    "h": "범위 확인",
    "cond": "C3",
    "text": [
-    "$\\frac9{64}<\\frac14$ — (i) 밖."
+    "$8\\sqrt k=3$의 해 $\\frac9{64}$는 $\\frac14$보다 작아 (i)이 아닙니다.",
+    "$k<\\frac14$이면 $8k+2=3$에서 $k=\\frac18$입니다."
    ]
   },
   {
-   "h": "연속",
+   "h": "끝점 최소",
    "cond": "C2",
    "text": [
-    "$k=\\frac14$: $8\\cdot\\frac12=4=8\\cdot\\frac14+2$."
+    "$|g|>\\frac95$이면 꼭짓점 $(\\pm5,0)$에서 최소입니다.",
+    "$k=\\frac14$이면 $8\\sqrt k=4=8k+2$로 이어집니다."
+   ]
+  },
+  {
+   "h": "증가 함수",
+   "cond": "C3",
+   "text": [
+    "$f$가 증가하므로 해는 하나씩입니다.",
+    "$f(\\alpha)=10$은 $8\\sqrt\\alpha=10$, $\\alpha=\\frac{25}{16}$입니다."
    ]
   }
  ],
@@ -136,7 +147,16 @@
    ],
    "answer": 356,
    "hint": "$\\alpha=\\frac9{16}$, $\\beta$는 (iii) $2k+8=18$ → $5$."
+  },
+  {
+   "h": "변형 2 · $f(\\alpha)=4$, $f(\\beta)=20$",
+   "lead": "값을 바꿉니다.",
+   "body": [
+    "$f(\\alpha)=4$, $f(\\beta)=20$일 때 $64(\\alpha+\\beta)$의 값을 구하시오."
+   ],
+   "answer": 400,
+   "hint": "$\\alpha=\\frac14$, $\\beta=6$ ($2k+8=20$)."
   }
  ],
- "line": "가중합 벡터 → 내분점, 최솟값은 구간별."
+ "line": "벡터 합 = 내분점까지 거리."
 }
