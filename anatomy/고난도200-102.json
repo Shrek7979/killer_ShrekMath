@@ -1,27 +1,27 @@
 {
- "wrong": "예상 오답 — (가)를 $\\vec{\\mathrm{PA}}\\perp\\vec{\\mathrm{PB}}$ 등으로 읽어 P의 자취를 원으로 잡은 경우",
+ "wrong": "예상 오답 **82** — 중선정리에서 $\\overline{\\mathrm{MB}}$를 $\\mathrm M$의 $x$좌표 $4$로 잘못 두어 $2\\cdot25+2\\cdot16$을 계산한 경우",
  "intro": [
-  "(가) $\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{CB}}=0$ → P는 $y$축 위.",
-  "(나) $2|\\vec{\\mathrm{PM}}|=|\\vec{\\mathrm{PA}}|$ → $y=3$."
+  "(가)는 $\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{CB}}=0$이라 $\\mathrm P$가 $\\mathrm A$를 지나고 $\\mathrm{BC}$에 수직인 직선, 즉 $y$축 위에 있습니다. (나)는 중점 $\\mathrm M(4,0)$으로 $2|\\vec{\\mathrm{PM}}|=|\\vec{\\mathrm{PA}}|$입니다.",
+  "$\\mathrm P(0,y)$로 두면 $4(16+y^2)=(13-y)^2$에서 $y=3$이고 내부 조건으로 $\\mathrm P(0,3)$입니다. $|\\vec{\\mathrm{PB}}|^2+|\\vec{\\mathrm{PC}}|^2=34+178=212$입니다."
  ],
  "conds": {
   "C1": {
    "label": "점",
-   "why": "A$(0,13)$, B$(-5,0)$, C$(13,0)$, P는 내부.",
+   "why": "세 꼭짓점과 내부의 점 $\\mathrm P$입니다.",
    "uses": [
     4
    ]
   },
   "C2": {
    "label": "(가)",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PC}}$.",
+   "why": "두 내적이 같습니다. $\\mathrm{PA}\\perp\\mathrm{BC}$입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "$|\\vec{\\mathrm{PB}}+\\vec{\\mathrm{PC}}|=|\\vec{\\mathrm{PA}}|$.",
+   "why": "두 벡터 합의 크기가 $|\\vec{\\mathrm{PA}}|$와 같습니다.",
    "uses": [
     2,
     3
@@ -29,7 +29,7 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$|\\vec{\\mathrm{PB}}|^2+|\\vec{\\mathrm{PC}}|^2$.",
+   "why": "$|\\vec{\\mathrm{PB}}|^2+|\\vec{\\mathrm{PC}}|^2$을 구합니다.",
    "uses": [
     5,
     6
@@ -38,15 +38,22 @@
  },
  "concepts": [
   {
-   "h": "내적 분배",
+   "h": "내적 차",
    "p": [
-    "$\\vec{\\mathrm{PA}}\\cdot(\\vec{\\mathrm{PB}}-\\vec{\\mathrm{PC}})$."
+    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}-\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PC}}=\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{CB}}$입니다."
    ]
   },
   {
    "h": "중점 벡터",
    "p": [
-    "$\\vec{\\mathrm{PB}}+\\vec{\\mathrm{PC}}=2\\vec{\\mathrm{PM}}$."
+    "$\\vec{\\mathrm{PB}}+\\vec{\\mathrm{PC}}=2\\vec{\\mathrm{PM}}$입니다."
+   ]
+  },
+  {
+   "h": "중선정리",
+   "p": [
+    "$|\\mathrm{PB}|^2+|\\mathrm{PC}|^2=2|\\mathrm{PM}|^2+2|\\mathrm{MB}|^2$입니다.",
+    "$\\overline{\\mathrm{MB}}=9$입니다."
    ]
   }
  ],
@@ -96,17 +103,27 @@
  ],
  "traps": [
   {
-   "h": "$y=-\\frac{35}3$",
-   "cond": "C1",
+   "h": "$\\overline{\\mathrm{MB}}$",
+   "cond": "C4",
    "text": [
-    "외부 — 제외."
+    "$\\mathrm B(-5,0)$, $\\mathrm M(4,0)$이라 거리는 $9$입니다.",
+    "$2\\cdot25+2\\cdot81=212$로 확인합니다."
    ]
   },
   {
-   "h": "중선정리",
-   "cond": "C4",
+   "h": "내부 조건",
+   "cond": "C1",
    "text": [
-    "$2\\mathrm{PM}^2+2\\mathrm{MB}^2$."
+    "$y=-\\frac{35}3$은 삼각형 밖입니다.",
+    "그래서 $0<y<13$인 $y=3$만 남습니다."
+   ]
+  },
+  {
+   "h": "$|\\vec{\\mathrm{PM}}|$",
+   "cond": "C3",
+   "text": [
+    "$\\mathrm P(0,3)$, $\\mathrm M(4,0)$이라 $5$입니다.",
+    "$4\\cdot25=100=(13-3)^2$입니다."
    ]
   }
  ],
@@ -118,7 +135,16 @@
    ],
    "answer": 50,
    "hint": "P$(0,3)$: $10\\times5$."
+  },
+  {
+   "h": "변형 2 · 다른 길이",
+   "lead": "길이를 묻습니다.",
+   "body": [
+    "같은 조건에서 $|\\vec{\\mathrm{PA}}|^2$의 값을 구하시오."
+   ],
+   "answer": 100,
+   "hint": "$(13-3)^2$."
   }
  ],
- "line": "내적 조건 → 수선, 합벡터 → 중점."
+ "line": "내적이 같다 ⇒ 수직, 합의 크기 ⇒ 중점."
 }

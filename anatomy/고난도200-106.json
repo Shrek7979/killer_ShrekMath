@@ -1,58 +1,64 @@
 {
- "wrong": "예상 오답 — 삼수선 정리 없이 P와 접선의 거리를 $\\sqrt{h^2+(5-d)^2}$로 고정한 경우",
+ "wrong": "예상 오답 **1025** — 삼각형 $\\mathrm{PQ_1Q_2}$의 높이를 $f(\\mathrm Q)=\\sqrt{41}$로 잘못 두어 $S=5\\sqrt{41}$로 계산한 경우",
  "intro": [
-  "$f=\\sqrt{h^2+\\overline{\\mathrm{HK}}^2}$, $\\overline{\\mathrm{HK}}=5-d\\cos\\varphi$.",
-  "최대·최소 → $d=2$, $h=4$; $f=\\sqrt{41}$ → $\\cos\\varphi=0$."
+  "$\\overline{\\mathrm{OH}}=d$, $\\overline{\\mathrm{PH}}=h$로 두면 삼수선의 정리로 $f(\\mathrm Q)=\\sqrt{h^2+\\overline{\\mathrm{HK}}^2}$이고 $\\overline{\\mathrm{HK}}=5-d\\cos\\varphi$는 $5-d$부터 $5+d$까지 변합니다. 최댓값과 최솟값으로 $d=2$, $h=4$입니다.",
+  "$f=\\sqrt{41}$이면 $\\overline{\\mathrm{HK}}=5$, $\\cos\\varphi=0$이라 $\\mathrm Q_1$, $\\mathrm Q_2$는 $\\mathrm{OH}$에 수직인 지름의 양 끝입니다. $\\mathrm P$와 직선 $\\mathrm{Q_1Q_2}$ 사이 거리는 $\\sqrt{16+4}=2\\sqrt5$라 $S=10\\sqrt5$, $S^2=500$입니다."
  ],
  "conds": {
   "C1": {
    "label": "원",
-   "why": "평면 $\\alpha$ 위, 중심 O, 반지름 $5$.",
+   "why": "평면 위 반지름 $5$인 원 $C$입니다.",
    "uses": []
   },
   "C2": {
    "label": "점 P",
-   "why": "수선의 발 H는 원 내부, $\\ne$O.",
+   "why": "$\\mathrm P$의 수선의 발이 원 내부에 있고 중심과 다릅니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "$f$",
-   "why": "Q에서의 접선과 P의 거리, 최대 $\\sqrt{65}$, 최소 $5$.",
+   "why": "원 위 점의 접선과 $\\mathrm P$ 사이 거리의 최댓값과 최솟값이 주어집니다.",
    "uses": [
     2,
-    3,
-    4,
-    5
+    3
    ]
   },
   "C4": {
    "label": "조건",
-   "why": "$f=\\sqrt{41}$인 Q$_1$, Q$_2$, △PQ$_1$Q$_2$의 넓이 $S$.",
+   "why": "거리가 $\\sqrt{41}$인 두 점과 $\\mathrm P$의 삼각형 넓이를 $S$로 둡니다.",
    "uses": [
-    6
+    4
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$S^2$.",
+   "why": "$S^2$을 구합니다. $S$는 삼각형 넓이입니다.",
    "uses": [
-    7
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "삼수선 정리",
+   "h": "삼수선",
    "p": [
-    "PH⊥$\\alpha$, HK⊥$l$ ⟹ PK⊥$l$."
+    "$\\mathrm{PH}\\perp\\alpha$, $\\mathrm{HK}\\perp l$이면 $\\mathrm{PK}\\perp l$입니다.",
+    "그래서 거리는 $\\sqrt{h^2+\\overline{\\mathrm{HK}}^2}$입니다."
    ]
   },
   {
-   "h": "접선까지 거리",
+   "h": "$\\overline{\\mathrm{HK}}$의 범위",
    "p": [
-    "$r-d\\cos\\varphi$."
+    "접선은 반지름에 수직이라 $\\overline{\\mathrm{HK}}=5-\\vec{\\mathrm{OH}}$의 반지름 방향 성분입니다."
+   ]
+  },
+  {
+   "h": "연립",
+   "p": [
+    "$h^2+(5\\pm d)^2$이 $65$, $25$입니다.",
+    "빼면 $20d=40$입니다."
    ]
   }
  ],
@@ -66,28 +72,14 @@
   },
   {
    "title": "거리",
-   "text": "$$f({\\mathrm{Q}})=\\sqrt{h^{2}+\\overline{{\\mathrm{HK}}}^{2}}$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$\\overline{\\mathrm{HK}}$",
-   "text": "이다. 접선 $l$ 은 반지름 ${\\mathrm{OQ}}$ 에 수직이므로, $\\angle{\\mathrm{HOQ}}=\\varphi$ 라 하면 $\\overline{{\\mathrm{HK}}}=5-d \\cos \\varphi$ 이고 그 범위는 $5-d \\le \\overline{{\\mathrm{HK}}}\\le 5+d$ 이다. 따라서",
+   "text": "$$f({\\mathrm{Q}})=\\sqrt{h^{2}+\\overline{{\\mathrm{HK}}}^{2}}$$ 이다. 접선 $l$ 은 반지름 ${\\mathrm{OQ}}$ 에 수직이므로, $\\angle{\\mathrm{HOQ}}=\\varphi$ 라 하면 $\\overline{{\\mathrm{HK}}}=5-d \\cos \\varphi$ 이고 그 범위는 $5-d \\le \\overline{{\\mathrm{HK}}}\\le 5+d$ 이다. 따라서",
    "uses": [
     "C3"
    ]
   },
   {
    "title": "연립",
-   "text": "$$h^{2}+(5+d)^{2}=65,\\,\\,\\,h^{2}+(5-d)^{2}=25$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "값",
-   "text": "에서 $20 d=40$ , $d=2$ , $h=4$ 이다.",
+   "text": "$$h^{2}+(5+d)^{2}=65,\\,\\,\\,h^{2}+(5-d)^{2}=25$$ 에서 $20 d=40$ , $d=2$ , $h=4$ 이다.",
    "uses": [
     "C3"
    ]
@@ -109,17 +101,27 @@
  ],
  "traps": [
   {
-   "h": "$\\cos\\varphi=0$",
+   "h": "높이",
    "cond": "C4",
    "text": [
-    "OH에 수직인 지름."
+    "삼각형의 높이는 $\\mathrm P$와 지름 $\\mathrm{Q_1Q_2}$ 사이 거리입니다.",
+    "접선과의 거리 $\\sqrt{41}$과 다릅니다.",
+    "그 경우 $1025$가 되어 틀립니다."
    ]
   },
   {
-   "h": "P와 Q$_1$Q$_2$",
+   "h": "$\\cos\\varphi=0$",
    "cond": "C4",
    "text": [
-    "$\\sqrt{h^2+d^2}=2\\sqrt5$."
+    "$\\overline{\\mathrm{HK}}=5$이면 $d\\cos\\varphi=0$입니다."
+   ]
+  },
+  {
+   "h": "거리 계산",
+   "cond": "C4",
+   "text": [
+    "$\\mathrm H$와 지름 사이 거리는 $d=2$입니다.",
+    "그래서 높이는 $\\sqrt{h^2+d^2}=2\\sqrt5$입니다."
    ]
   }
  ],
@@ -131,7 +133,16 @@
    ],
    "answer": 625,
    "hint": "$d=3$, $h=4$: P와 지름의 거리 $5$ → $S=25$."
+  },
+  {
+   "h": "변형 2 · 거리",
+   "lead": "거리를 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{PO}}^2$의 값을 구하시오."
+   ],
+   "answer": 20,
+   "hint": "$h^2+d^2=16+4$."
   }
  ],
- "line": "삼수선 → 평면 거리로 환원 → 최대·최소로 역산."
+ "line": "접선까지 거리 = 삼수선으로 높이와 평면 거리의 합성."
 }

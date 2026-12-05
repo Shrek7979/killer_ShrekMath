@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 수심 조건을 $\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AB}}=\\frac12|\\vec{\\mathrm{AB}}|^2$로 외심과 혼동한 경우",
+ "wrong": "예상 오답 **69** — 수심 계수가 외심 계수의 두 배라고 착각해 $p=2s$, $q=2t$로 두고 $36\\times3(s+t)$를 계산한 경우",
  "intro": [
-  "외심: $\\vec{\\mathrm{AO}}\\cdot\\vec{\\mathrm{AB}}=\\frac12|\\mathrm{AB}|^2$.",
-  "수심: $\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AB}}=\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AC}}=\\vec{\\mathrm{AB}}\\cdot\\vec{\\mathrm{AC}}$."
+  "$|\\vec{\\mathrm{AB}}|^2=36$, $|\\vec{\\mathrm{AC}}|^2=64$, $\\vec{\\mathrm{AB}}\\cdot\\vec{\\mathrm{AC}}=24$입니다. 외심은 각 변의 중점에서 수직이므로 $\\vec{\\mathrm{AO}}\\cdot\\vec{\\mathrm{AB}}=18$, $\\vec{\\mathrm{AO}}\\cdot\\vec{\\mathrm{AC}}=32$를 연립해 $s=\\frac29$, $t=\\frac5{12}$입니다.",
+  "수심은 $\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{BC}}=0$, $\\vec{\\mathrm{BH}}\\cdot\\vec{\\mathrm{AC}}=0$에서 $\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AB}}=\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AC}}=24$이라 $p=\\frac59$, $q=\\frac16$입니다. $36$을 곱해 더하면 $49$입니다."
  ],
  "conds": {
   "C1": {
    "label": "삼각형",
-   "why": "AB$=6$, AC$=8$, $\\angle$A$=\\frac\\pi3$, 외심 O, 수심 H.",
+   "why": "두 변과 끼인각이 주어진 삼각형의 외심과 수심입니다.",
    "uses": [
     1,
     2,
@@ -16,7 +16,7 @@
   },
   "C3": {
    "label": "분해",
-   "why": "$\\vec{\\mathrm{AO}}=s\\vec{\\mathrm{AB}}+t\\vec{\\mathrm{AC}}$, $\\vec{\\mathrm{AH}}=p\\vec{\\mathrm{AB}}+q\\vec{\\mathrm{AC}}$.",
+   "why": "외심과 수심을 $\\vec{\\mathrm{AB}}$, $\\vec{\\mathrm{AC}}$로 분해합니다.",
    "uses": [
     3,
     4,
@@ -26,23 +26,35 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$36(s+t+p+q)$.",
+   "why": "$36(s+t+p+q)$를 구합니다.",
    "uses": [
     8
    ]
+  },
+  "C2": {
+   "label": "연결",
+   "why": "네 실수를 둔다는 연결 문장입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
    "h": "외심 내적",
    "p": [
-    "중점으로의 사영."
+    "외심에서 변에 내린 수선의 발은 중점이라 $\\vec{\\mathrm{AO}}\\cdot\\vec{\\mathrm{AB}}=\\frac12|\\vec{\\mathrm{AB}}|^2$입니다."
    ]
   },
   {
    "h": "수심 내적",
    "p": [
-    "$\\vec{\\mathrm{AH}}\\perp\\vec{\\mathrm{BC}}$, $\\vec{\\mathrm{BH}}\\perp\\vec{\\mathrm{AC}}$."
+    "$\\vec{\\mathrm{AH}}\\perp\\vec{\\mathrm{BC}}$이면 $\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AB}}=\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AC}}$입니다.",
+    "$\\vec{\\mathrm{BH}}\\perp\\vec{\\mathrm{AC}}$에서 그 값이 $\\vec{\\mathrm{AB}}\\cdot\\vec{\\mathrm{AC}}$입니다."
+   ]
+  },
+  {
+   "h": "연립",
+   "p": [
+    "두 내적을 $\\begin{pmatrix}36&24\\\\24&64\\end{pmatrix}$로 풉니다."
    ]
   }
  ],
@@ -106,17 +118,26 @@
  ],
  "traps": [
   {
-   "h": "오일러",
+   "h": "관계 착각",
    "cond": "C3",
    "text": [
-    "$\\vec{\\mathrm{AH}}=\\vec{\\mathrm{AB}}+\\vec{\\mathrm{AC}}-2\\vec{\\mathrm{AO}}$ 검산."
+    "오일러 직선 관계는 외심을 기준으로 할 때 성립합니다.",
+    "$\\mathrm A$ 기준 계수가 단순히 두 배가 되지 않습니다.",
+    "올바른 값은 $p=\\frac59$, $q=\\frac16$입니다."
    ]
   },
   {
-   "h": "$24$",
-   "cond": "C1",
+   "h": "수심 값",
+   "cond": "C3",
    "text": [
-    "$6\\cdot8\\cdot\\frac12$."
+    "$\\vec{\\mathrm{AH}}\\cdot\\vec{\\mathrm{AC}}=\\vec{\\mathrm{AB}}\\cdot\\vec{\\mathrm{AC}}=24$입니다."
+   ]
+  },
+  {
+   "h": "계산",
+   "cond": "C4",
+   "text": [
+    "$8+15+20+6=49$입니다."
    ]
   }
  ],
@@ -128,7 +149,16 @@
    ],
    "answer": 50,
    "hint": "$s=\\frac16$, $t=\\frac49$, $p=\\frac23$, $q=\\frac19$."
+  },
+  {
+   "h": "변형 2 · 외심만",
+   "lead": "외심 계수만 묻습니다.",
+   "body": [
+    "같은 삼각형에서 $36(s+t)$의 값을 구하시오."
+   ],
+   "answer": 23,
+   "hint": "$8+15$."
   }
  ],
- "line": "외심·수심 → 내적 연립."
+ "line": "외심은 중점 내적, 수심은 수직 내적으로 연립."
 }
