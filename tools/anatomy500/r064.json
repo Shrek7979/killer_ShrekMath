@@ -1,0 +1,328 @@
+[
+{
+"n": 1268,
+"wrong": "예상 오답 **218** — 교차항을 없앤 뒤 $|\\overrightarrow{\\mathrm{PW}}|^2$의 계수 $1+2+3=6$을 빠뜨리고 $1+84$, $49+84$로 계산한 경우",
+"intro": [
+"가중치 $1:2:3$의 무게중심 $\\mathrm W=\\frac{\\mathrm A+2\\mathrm B+3\\mathrm C}6=(4,0)$을 잡으면 $\\overrightarrow{\\mathrm{WA}}+2\\overrightarrow{\\mathrm{WB}}+3\\overrightarrow{\\mathrm{WC}}=\\vec0$입니다. 각 벡터를 $\\overrightarrow{\\mathrm{PW}}+\\overrightarrow{\\mathrm{W}\\cdot}$로 나누면 교차항이 이 합에 비례해 사라집니다.",
+"그래서 식은 $6|\\overrightarrow{\\mathrm{PW}}|^2+(\\text{상수})$로 한 점까지의 거리 문제가 됩니다. 원 위의 점에서 $\\mathrm W$까지의 거리는 $4\\pm3$이라 $1$에서 $7$ 사이입니다."
+],
+"why": {
+"C1": "세 점과 원 위를 움직이는 점입니다.",
+"C2": "가중치가 다른 거리 제곱의 합입니다.",
+"C3": "최댓값과 최솟값의 합을 묻습니다."
+},
+"concepts": [
+[
+"가중 무게중심",
+[
+"$\\vec w=\\frac{\\sum m_i\\vec a_i}{\\sum m_i}$이면 $\\sum m_i\\overrightarrow{\\mathrm{W}\\mathrm A_i}=\\vec0$입니다."
+]
+],
+[
+"교차항 소거",
+[
+"$\\sum m_i|\\overrightarrow{\\mathrm{PW}}+\\overrightarrow{\\mathrm{WA}_i}|^2=(\\sum m_i)|\\overrightarrow{\\mathrm{PW}}|^2+\\sum m_i|\\overrightarrow{\\mathrm{WA}_i}|^2$입니다."
+]
+],
+[
+"원 위 거리",
+[
+"원점 중심 반지름 $3$ 원 위의 점에서 $\\mathrm W(4,0)$까지 거리는 $1\\sim7$입니다."
+]
+]
+],
+"traps": [
+[
+"계수 $6$",
+"C2",
+[
+"가중치의 합 $6$이 $|\\overrightarrow{\\mathrm{PW}}|^2$에 붙습니다. 빠뜨리면 변동 폭이 $\\frac16$이 됩니다."
+]
+],
+[
+"상수항",
+"C2",
+[
+"$|\\overrightarrow{\\mathrm{WA}}|^2=36$, $|\\overrightarrow{\\mathrm{WB}}|^2=18$, $|\\overrightarrow{\\mathrm{WC}}|^2=4$에 가중치를 곱합니다. $36+36+12=84$입니다."
+]
+],
+[
+"$\\mathrm W$ 계산",
+"C2",
+[
+"$x$: $\\frac{10+2+12}6=4$, $y$: $\\frac{0+6-6}6=0$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 최솟값",
+"한 값을 묻습니다.",
+"같은 조건에서 주어진 식의 최솟값을 구하시오.",
+90,
+"$6\\cdot1+84$."
+],
+"line": "가중치 무게중심으로 교차항을 없앤다."
+},
+{
+"n": 1269,
+"wrong": "예상 오답 **324** — 최솟값을 $(x-16)(52-x)=0$이 되는 $x=16$에서의 $0$으로 잡아 범위 끝을 확인하지 않은 경우",
+"intro": [
+"(가)는 두 현 $\\mathrm{AC}$, $\\mathrm{BD}$의 중점이 같다는 뜻이고, 원에서 중점이 원점이 아닌 현은 그 중점에 대해 하나뿐이라 두 현이 모두 지름이어야 합니다. 그래서 $\\mathrm{ABCD}$는 원에 내접하는 직사각형입니다.",
+"(나)에서 $\\overline{\\mathrm{AB}}=8$, $\\overline{\\mathrm{BC}}=6$이고, 두 내적은 각각 변의 중점까지 거리로 $\\overline{\\mathrm{PM}}^2-16$, $\\overline{\\mathrm{PM'}}^2-16$입니다. 중선정리로 두 거리 제곱의 합이 $68$로 일정해 곱은 $x=\\overline{\\mathrm{PM}}^2$의 이차함수입니다."
+],
+"why": {
+"C1": "반지름 $5$인 원 위의 서로 다른 네 점입니다.",
+"C2": "두 대각선의 중점이 같다는 조건입니다. 직사각형입니다.",
+"C3": "내적으로 한 변의 길이 $8$을 줍니다.",
+"C4": "원 위의 점에서 두 내적의 곱의 최대·최소의 차를 묻습니다.",
+"C5": "$\\mathrm O$가 원점이라는 단서입니다."
+},
+"concepts": [
+[
+"중점이 같은 두 현",
+[
+"중점 $\\mathrm K\\ne\\mathrm O$이면 그 중점을 갖는 현은 $\\mathrm{OK}$에 수직인 하나뿐입니다. 그래서 $\\mathrm K=\\mathrm O$, 두 현이 지름입니다."
+]
+],
+[
+"직각에서의 내적",
+[
+"$\\angle\\mathrm{ABC}=90^\\circ$라 $\\overrightarrow{\\mathrm{AB}}\\cdot\\overrightarrow{\\mathrm{AC}}=|\\overrightarrow{\\mathrm{AB}}|^2$입니다. 정사영이 $\\overline{\\mathrm{AB}}$이기 때문입니다."
+]
+],
+[
+"합이 일정",
+[
+"$\\mathrm M$, $\\mathrm M'$은 원점 대칭이라 $\\overline{\\mathrm{PM}}^2+\\overline{\\mathrm{PM'}}^2=2\\cdot25+2\\cdot9=68$입니다."
+]
+]
+],
+"traps": [
+[
+"범위 끝",
+"C4",
+[
+"$\\overline{\\mathrm{OM}}=3$이라 $2\\le\\overline{\\mathrm{PM}}\\le8$, $x\\in[4,64]$입니다. 끝에서 $-576$이 최소입니다."
+]
+],
+[
+"두 내적의 부호",
+"C4",
+[
+"한 내적이 음수, 다른 하나가 양수면 곱이 음수입니다. 최솟값은 음수입니다."
+]
+],
+[
+"$16$",
+"C3",
+[
+"$\\frac14\\overline{\\mathrm{AB}}^2=16$이고 $\\overline{\\mathrm{CD}}=8$도 같습니다. 두 내적에서 같은 수를 뺍니다."
+]
+]
+],
+"v2": [
+"변형 2 · 최솟값",
+"최솟값의 크기를 묻습니다.",
+"같은 조건에서 $|m|$의 값을 구하시오.",
+576,
+"$x=4$: $(-12)\\cdot48$."
+],
+"line": "중점이 같은 두 현은 지름 — 두 내적의 합이 일정."
+},
+{
+"n": 1270,
+"wrong": "예상 오답 **500/3** — 무게중심으로 정리한 뒤 상수항 $-\\frac{100}3$을 빠뜨리고 $3\\overline{\\mathrm{PG}}^2$의 최대·최소만 더한 경우",
+"intro": [
+"세 내적의 합에 $\\overrightarrow{\\mathrm{PA}}=\\overrightarrow{\\mathrm{PG}}+\\overrightarrow{\\mathrm{GA}}$를 넣으면 $\\overrightarrow{\\mathrm{GA}}+\\overrightarrow{\\mathrm{GB}}+\\overrightarrow{\\mathrm{GC}}=\\vec0$ 덕분에 교차항이 사라져 $3|\\overrightarrow{\\mathrm{PG}}|^2+(\\overrightarrow{\\mathrm{GA}}\\cdot\\overrightarrow{\\mathrm{GB}}+\\cdots)$입니다. 상수는 $-\\frac12\\sum\\overline{\\mathrm{GA}}^2=-\\frac{100}3$입니다.",
+"직각삼각형이라 외심은 빗변의 중점 $\\mathrm O$, 반지름 $5$이고 무게중심 $\\mathrm G$는 중선 $\\mathrm{CO}$ 위에서 $\\overline{\\mathrm{OG}}=\\frac53$입니다. 원 위에서 $\\overline{\\mathrm{PG}}$는 $\\frac{10}3$에서 $\\frac{20}3$ 사이입니다."
+],
+"why": {
+"C1": "직각삼각형과 그 외접원 위의 점입니다.",
+"C2": "세 내적의 합입니다. 무게중심으로 정리됩니다.",
+"C3": "최댓값과 최솟값의 합을 묻습니다."
+},
+"concepts": [
+[
+"무게중심 정리",
+[
+"$\\sum\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=3\\overline{\\mathrm{PG}}^2+\\sum\\overrightarrow{\\mathrm{GA}}\\cdot\\overrightarrow{\\mathrm{GB}}$입니다."
+]
+],
+[
+"상수 계산",
+[
+"$|\\overrightarrow{\\mathrm{GA}}+\\overrightarrow{\\mathrm{GB}}+\\overrightarrow{\\mathrm{GC}}|^2=0$을 전개하면 내적 합 $=-\\frac12\\sum\\overline{\\mathrm{GA}}^2$입니다. $\\sum\\overline{\\mathrm{GA}}^2=\\frac13(36+64+100)$입니다."
+]
+],
+[
+"외심과 무게중심",
+[
+"직각삼각형의 외심은 빗변 중점입니다. 무게중심은 중선을 $2:1$로 나눕니다."
+]
+]
+],
+"traps": [
+[
+"상수항",
+"C2",
+[
+"$3\\overline{\\mathrm{PG}}^2$만 보면 상수 $-\\frac{100}3$이 빠집니다. 최솟값이 $0$이 되는지로 검산합니다."
+]
+],
+[
+"$\\overline{\\mathrm{OG}}$",
+"C1",
+[
+"$\\overline{\\mathrm{OC}}=5$라 $\\overline{\\mathrm{OG}}=\\frac53$입니다. $\\mathrm G$는 $\\mathrm C$ 쪽에 있습니다."
+]
+],
+[
+"최솟값 위치",
+"C3",
+[
+"$\\mathrm P=\\mathrm C$에서 $\\overline{\\mathrm{PG}}=\\frac{10}3$, 값 $0$입니다. 세 내적 중 둘이 $0$이 되는 자리입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 최대 거리",
+"거리를 묻습니다.",
+"같은 조건에서 $\\overline{\\mathrm{PG}}$의 최댓값을 $d$라 할 때, $9d^2$의 값을 구하시오.",
+400,
+"$5+\\frac53=\\frac{20}3$."
+],
+"line": "세 내적의 합은 무게중심까지 거리 — 상수는 $-\\frac12\\sum\\overline{\\mathrm{GA}}^2$."
+},
+{
+"n": 1271,
+"wrong": "예상 오답 **144** — 조건 (나)를 무시하고 $-1\\le\\cos\\theta\\le1$ 전체에서 $24$와 $120$을 더한 경우",
+"intro": [
+"(가)는 $\\overrightarrow{\\mathrm{OP}}$와 $\\overrightarrow{\\mathrm{AQ}}$가 이루는 각이 $0$, 곧 방향이 같다는 뜻입니다. 단위벡터 $\\vec e$ 하나로 $\\overrightarrow{\\mathrm{OP}}=2\\vec e$, $\\overrightarrow{\\mathrm{OQ}}=\\overrightarrow{\\mathrm{OA}}+4\\vec e$로 두 점을 동시에 매개화합니다.",
+"$\\overrightarrow{\\mathrm{PQ}}=\\overrightarrow{\\mathrm{OA}}+2\\vec e$라 (나)는 $\\cos\\theta\\le-\\frac18$이고, 구하는 내적은 $72+48\\cos\\theta$로 $\\cos\\theta$의 일차식입니다. 범위의 양 끝에서 최대·최소입니다."
+],
+"why": {
+"C1": "반지름 $2$, $4$인 두 원 위의 점입니다.",
+"C2": "내적이 크기의 곱이라는 조건입니다. 같은 방향입니다.",
+"C3": "두 점 사이 거리의 상한입니다. 각의 범위를 줄입니다.",
+"C4": "$\\overrightarrow{\\mathrm{PQ}}\\cdot\\overrightarrow{\\mathrm{OQ}}$의 최대·최소의 합을 묻습니다.",
+"C5": "$\\mathrm O$, $\\mathrm A$의 좌표입니다."
+},
+"concepts": [
+[
+"같은 방향",
+[
+"$\\vec a\\cdot\\vec b=|\\vec a||\\vec b|$이면 $\\cos=1$입니다. 두 반지름이 평행하고 같은 쪽을 향합니다."
+]
+],
+[
+"한 각으로 매개화",
+[
+"두 점이 같은 $\\vec e$로 표현되어 변수가 $\\theta$ 하나입니다. 닮음의 중심에서 본 대응점입니다."
+]
+],
+[
+"일차식의 범위",
+[
+"$72+48\\cos\\theta$는 $\\cos\\theta$에 대해 증가입니다. $\\cos\\theta\\in[-1,-\\frac18]$에서 $24\\sim66$입니다."
+]
+]
+],
+"traps": [
+[
+"(나) 무시",
+"C3",
+[
+"$|\\overrightarrow{\\mathrm{PQ}}|^2=68+32\\cos\\theta\\le64$에서 $\\cos\\theta\\le-\\frac18$입니다. 빠뜨리면 최댓값이 $120$이 됩니다."
+]
+],
+[
+"반대 방향",
+"C2",
+[
+"각이 $\\pi$이면 내적은 $-|\\vec a||\\vec b|$입니다. 조건은 같은 방향만 허용합니다."
+]
+],
+[
+"전개",
+"C4",
+[
+"$(\\overrightarrow{\\mathrm{OA}}+2\\vec e)\\cdot(\\overrightarrow{\\mathrm{OA}}+4\\vec e)=64+6\\overrightarrow{\\mathrm{OA}}\\cdot\\vec e+8$입니다. $\\overrightarrow{\\mathrm{OA}}\\cdot\\vec e=8\\cos\\theta$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 최댓값",
+"한 값을 묻습니다.",
+"같은 조건에서 $\\overrightarrow{\\mathrm{PQ}}\\cdot\\overrightarrow{\\mathrm{OQ}}$의 최댓값을 구하시오.",
+66,
+"$72+48\\cdot\\left(-\\frac18\\right)$."
+],
+"line": "내적 = 크기의 곱이면 같은 방향 — 한 각으로 매개화."
+},
+{
+"n": 1272,
+"wrong": "예상 오답 **47** — 최솟값을 $\\mathrm{N}$에 가장 가까워 보이는 $(3,0)$에서 잡아 $m=7$로 계산한 경우",
+"intro": [
+"$\\overline{\\mathrm{AB}}$의 중점 $\\mathrm K(3,0)$으로 (가)는 $\\overline{\\mathrm{XK}}\\le3$, (나)는 $|2\\overrightarrow{\\mathrm{XK}}|\\ge4$, 곧 $\\overline{\\mathrm{XK}}\\ge2$입니다. (다)와 함께 $\\mathrm X$는 $\\mathrm K$ 중심의 위쪽 반원환에 있습니다.",
+"$\\overrightarrow{\\mathrm{XC}}\\cdot\\overrightarrow{\\mathrm{XD}}=\\overline{\\mathrm{XN}}^2-9$이고 $\\overline{\\mathrm{XN}}^2=\\overline{\\mathrm{XK}}^2+8y+16$으로 분해됩니다. $\\overline{\\mathrm{XK}}^2$과 $y$를 각각 최소·최대로 만드는 점이 동시에 존재하는지 확인합니다."
+],
+"why": {
+"C1": "네 점과 조건을 만족하는 점 $\\mathrm X$입니다.",
+"C2": "$\\overline{\\mathrm{AB}}$를 지름으로 하는 원판입니다.",
+"C3": "$\\mathrm K$에서 $2$ 이상 떨어져야 합니다.",
+"C4": "$y\\ge0$인 위쪽 반평면입니다. 반원환이 됩니다.",
+"C5": "$\\overrightarrow{\\mathrm{XC}}\\cdot\\overrightarrow{\\mathrm{XD}}$의 최대·최소의 합을 묻습니다."
+},
+"concepts": [
+[
+"조건의 번역",
+[
+"$\\overrightarrow{\\mathrm{XA}}\\cdot\\overrightarrow{\\mathrm{XB}}=\\overline{\\mathrm{XK}}^2-9$, $\\overrightarrow{\\mathrm{XA}}+\\overrightarrow{\\mathrm{XB}}=2\\overrightarrow{\\mathrm{XK}}$입니다."
+]
+],
+[
+"거리 분해",
+[
+"$\\mathrm N=\\mathrm K+(0,-4)$라 $\\overline{\\mathrm{XN}}^2=(x-3)^2+(y+4)^2=\\overline{\\mathrm{XK}}^2+8y+16$입니다."
+]
+],
+[
+"동시 최적",
+[
+"최소는 $\\overline{\\mathrm{XK}}=2$, $y=0$인 $(1,0)$, $(5,0)$입니다. 최대는 $\\overline{\\mathrm{XK}}=3$, $y=3$인 $(3,3)$입니다."
+]
+]
+],
+"traps": [
+[
+"$(3,0)$ 제외",
+"C3",
+[
+"$(3,0)$은 $\\overline{\\mathrm{XK}}=0$이라 (나)를 어깁니다. 가장 가까워 보여도 영역 밖입니다."
+]
+],
+[
+"$y\\le\\overline{\\mathrm{XK}}$",
+"C5",
+[
+"$y\\le\\overline{\\mathrm{XK}}\\le3$이라 $8y\\le24$입니다. 등호는 꼭대기 $(3,3)$입니다."
+]
+],
+[
+"$-9$",
+"C5",
+[
+"$\\frac14\\overline{\\mathrm{CD}}^2=9$를 빼야 내적입니다. $m=20-9$, $M=49-9$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 최솟값",
+"한 값을 묻습니다.",
+"같은 조건에서 $m$의 값을 구하시오.",
+11,
+"$\\mathrm X(1,0)$: $20-9$."
+],
+"line": "세 조건은 반원환 — 거리를 $\\overline{\\mathrm{XK}}^2$과 $y$로 분해."
+}
+]
