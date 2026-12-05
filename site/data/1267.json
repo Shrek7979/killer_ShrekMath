@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\mathrm{P}$, $\\mathrm{Q}$를 동시에 극단에 두어 $|\\vec{\\mathrm{OP}}|$ 항을 빼먹은 경우",
+ "wrong": "예상 오답 **17** — $\\mathrm Q$를 원의 중심 $\\mathrm K$로 고정하고 $\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{DK}}$의 범위 $[-9,8]$만 구한 경우",
  "answer": 24,
  "full": true,
  "body": [
@@ -32,7 +32,7 @@
    ],
    "text": "좌표평면 위의 네 점 $\\mathrm{O}(0,\\,0)$ , $\\mathrm{A}(4,\\,0)$ , $\\mathrm{B}(4,\\,3)$ , $\\mathrm{C}(0,\\,3)$ 을 꼭짓점으로 하는 직사각형 $\\mathrm{OABC}$ 의 둘레 위를 움직이는 점 $\\mathrm{P}$ 와 원 $(x-7)^{2}+(y-1)^{2}=1$ 위를 움직이는 점 $\\mathrm{Q}$ 가 있다.",
    "label": "두 동점",
-   "why": "직사각형 둘레 위 $\\mathrm{P}$, 원 위 $\\mathrm{Q}$.",
+   "why": "직사각형 둘레 위의 점과 원 위의 점, 두 점이 움직입니다.",
    "uses": [
     2,
     3
@@ -46,7 +46,7 @@
    ],
    "text": "점 $\\mathrm{D}(5,\\,4)$ 에 대하여 $\\vec{\\mathrm{OP}}\\cdot \\vec{\\mathrm{DQ}}$ 의 최댓값을 $M$ , 최솟값을 $m$ 이라 할 때, $M-m$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{DQ}}$의 $M-m$.",
+   "why": "$\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{DQ}}$의 최대·최소의 차를 묻습니다.",
    "uses": [
     2,
     4,
@@ -55,21 +55,27 @@
   }
  ],
  "intro": [
-  "$\\vec{\\mathrm{DQ}}=\\vec{\\mathrm{DK}}+\\vec e$ — 원은 중심과 단위벡터로.",
-  "$\\mathrm{P}$ 고정 시 $\\pm|\\vec{\\mathrm{OP}}|$, 남은 함수는 볼록 → 꼭짓점만 비교."
+  "원 위의 점을 중심과 단위벡터로 나누면 $\\overrightarrow{\\mathrm{DQ}}=\\overrightarrow{\\mathrm{DK}}+\\vec e$이고, $\\mathrm P$를 고정했을 때 $\\overrightarrow{\\mathrm{OP}}\\cdot\\vec e$의 범위는 $\\pm|\\overrightarrow{\\mathrm{OP}}|$입니다. 그래서 최댓값은 $g_1=\\overrightarrow{\\mathrm{OP}}\\cdot(2,-3)+|\\overrightarrow{\\mathrm{OP}}|$, 최솟값은 $g_2=\\overrightarrow{\\mathrm{OP}}\\cdot(2,-3)-|\\overrightarrow{\\mathrm{OP}}|$입니다.",
+  "$g_1$은 일차식 + 볼록함수라 각 변에서 최대가 꼭짓점이고, $g_2$는 오목이라 최소가 꼭짓점입니다. 네 꼭짓점만 비교하면 됩니다."
  ],
  "topic": "내적 — 직사각형 둘레 위의 점과 원 위의 점",
  "concepts": [
   {
-   "h": "단위벡터와의 내적",
+   "h": "중심과 단위벡터",
    "p": [
-    "$\\vec a\\cdot\\vec e\\in[-|\\vec a|,|\\vec a|]$."
+    "원 위의 점은 중심 + 반지름 방향 단위벡터입니다. 단위벡터와의 내적은 $\\pm$크기 사이입니다."
    ]
   },
   {
    "h": "볼록성",
    "p": [
-    "선분 위 볼록함수의 최대는 끝점."
+    "$|\\overrightarrow{\\mathrm{OP}}|$은 선분 위에서 아래로 볼록입니다. 일차식과 더하면 최대가 끝점에서 나옵니다."
+   ]
+  },
+  {
+   "h": "꼭짓점 비교",
+   "p": [
+    "$\\overrightarrow{\\mathrm{OP}}\\cdot(2,-3)$은 $0,8,-1,-9$, 크기는 $0,4,5,3$입니다. $g_1$ 최대 $12$, $g_2$ 최소 $-12$입니다."
    ]
   }
  ],
@@ -118,17 +124,24 @@
  ],
  "traps": [
   {
-   "h": "최댓값과 최솟값의 함수",
+   "h": "$\\vec e$ 무시",
    "cond": "C2",
    "text": [
-    "최대는 $g_1$, 최소는 $g_2$ — 다른 함수."
+    "$\\mathrm Q$는 중심이 아니라 원 위를 움직입니다. 단위벡터 부분이 $\\pm|\\overrightarrow{\\mathrm{OP}}|$을 더합니다."
    ]
   },
   {
-   "h": "원점",
-   "cond": "C1",
+   "h": "최소의 위치",
+   "cond": "C2",
    "text": [
-    "$\\mathrm{P}=\\mathrm{O}$이면 값은 $0$."
+    "$g_2$의 최소는 $\\mathrm C(0,3)$에서 $-9-3=-12$입니다. $\\mathrm B$가 아닙니다."
+   ]
+  },
+  {
+   "h": "변 위 내부",
+   "cond": "C2",
+   "text": [
+    "$g_2$는 오목이라 최소가 끝점이지만 최대는 내부일 수 있습니다. 필요한 쪽만 꼭짓점으로 줄입니다."
    ]
   }
  ],
@@ -140,8 +153,17 @@
    ],
    "answer": 22,
    "hint": "$\\vec{\\mathrm{DK}}=(3,-1)$. 꼭짓점 내적 $0,12,9,-3$, 크기 $0,4,5,3$. $g_1$ 최대 $16$, $g_2$ 최소 $-6$."
+  },
+  {
+   "h": "변형 2 · 최댓값",
+   "lead": "한 값을 묻습니다.",
+   "body": [
+    "같은 조건에서 $M$의 값을 구하시오."
+   ],
+   "answer": 12,
+   "hint": "$\\mathrm P=\\mathrm A(4,0)$: $8+4$."
   }
  ],
- "line": "원 위의 점 = 중심 + 단위벡터.",
+ "line": "원 위의 점 = 중심 + 단위벡터 — 남은 식은 볼록성으로 꼭짓점.",
  "note": ""
 }

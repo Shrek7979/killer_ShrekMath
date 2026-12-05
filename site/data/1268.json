@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — 가중 무게중심을 쓰지 않고 좌표로 전개하다 계산이 꼬인 경우",
+ "wrong": "예상 오답 **218** — 교차항을 없앤 뒤 $|\\overrightarrow{\\mathrm{PW}}|^2$의 계수 $1+2+3=6$을 빠뜨리고 $1+84$, $49+84$로 계산한 경우",
  "answer": 468,
  "full": true,
  "body": [
@@ -41,10 +41,10 @@
    ],
    "text": "좌표평면 위의 세 점 $\\mathrm{A}(10,\\,0)$ , $\\mathrm{B}(1,\\,3)$ , $\\mathrm{C}(4,\\,-2)$ 와 원 $x^{2}+y^{2}=9$ 위를 움직이는 점 $\\mathrm{P}$ 에 대하여",
    "label": "세 점과 원",
-   "why": "$\\mathrm{A},\\mathrm{B},\\mathrm{C}$, 반지름 $3$.",
+   "why": "세 점과 원 위를 움직이는 점입니다.",
    "uses": [
     2,
-    5
+    4
    ]
   },
   {
@@ -55,11 +55,10 @@
    ],
    "text": "$\\left|\\vec{\\mathrm{PA}}\\right|^{2}+2 \\left|\\vec{\\mathrm{PB}}\\right|^{2}+3 \\left|\\vec{\\mathrm{PC}}\\right|^{2}$",
    "label": "가중 합",
-   "why": "$1:2:3$.",
+   "why": "가중치가 다른 거리 제곱의 합입니다.",
    "uses": [
     2,
-    3,
-    4
+    3
    ]
   },
   {
@@ -70,29 +69,35 @@
    ],
    "text": "의 최댓값과 최솟값의 합을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "최댓값과 최솟값의 합.",
+   "why": "최댓값과 최솟값의 합을 묻습니다.",
    "uses": [
-    4,
-    5
+    3,
+    4
    ]
   }
  ],
  "intro": [
-  "가중 무게중심 $\\mathrm{W}=\\frac{\\mathrm{A}+2\\mathrm{B}+3\\mathrm{C}}6=(4,0)$.",
-  "교차항이 사라져 $6|\\vec{\\mathrm{PW}}|^2+$ 상수."
+  "가중치 $1:2:3$의 무게중심 $\\mathrm W=\\frac{\\mathrm A+2\\mathrm B+3\\mathrm C}6=(4,0)$을 잡으면 $\\overrightarrow{\\mathrm{WA}}+2\\overrightarrow{\\mathrm{WB}}+3\\overrightarrow{\\mathrm{WC}}=\\vec0$입니다. 각 벡터를 $\\overrightarrow{\\mathrm{PW}}+\\overrightarrow{\\mathrm{W}\\cdot}$로 나누면 교차항이 이 합에 비례해 사라집니다.",
+  "그래서 식은 $6|\\overrightarrow{\\mathrm{PW}}|^2+(\\text{상수})$로 한 점까지의 거리 문제가 됩니다. 원 위의 점에서 $\\mathrm W$까지의 거리는 $4\\pm3$이라 $1$에서 $7$ 사이입니다."
  ],
  "topic": "벡터의 크기 — 가중치가 있는 거리 제곱의 합과 원 위의 점",
  "concepts": [
   {
    "h": "가중 무게중심",
    "p": [
-    "$\\sum w_i\\vec{\\mathrm{WX_i}}=\\vec0$."
+    "$\\vec w=\\frac{\\sum m_i\\vec a_i}{\\sum m_i}$이면 $\\sum m_i\\overrightarrow{\\mathrm{W}\\mathrm A_i}=\\vec0$입니다."
    ]
   },
   {
-   "h": "원 위 점까지 거리",
+   "h": "교차항 소거",
    "p": [
-    "$|\\overline{\\mathrm{OW}}\\pm r|$."
+    "$\\sum m_i|\\overrightarrow{\\mathrm{PW}}+\\overrightarrow{\\mathrm{WA}_i}|^2=(\\sum m_i)|\\overrightarrow{\\mathrm{PW}}|^2+\\sum m_i|\\overrightarrow{\\mathrm{WA}_i}|^2$입니다."
+   ]
+  },
+  {
+   "h": "원 위 거리",
+   "p": [
+    "원점 중심 반지름 $3$ 원 위의 점에서 $\\mathrm W(4,0)$까지 거리는 $1\\sim7$입니다."
    ]
   }
  ],
@@ -116,22 +121,15 @@
   },
   {
    "n": 3,
-   "text": "$\\vec{\\mathrm{PA}}=\\vec{\\mathrm{PW}}+\\vec{\\mathrm{WA}}$ 등을 대입하면 교차항 $2 \\vec{\\mathrm{PW}}\\cdot(\\vec{\\mathrm{WA}}+2 \\vec{\\mathrm{WB}}+3 \\vec{\\mathrm{WC}})$ 가 사라져 $$\\left|\\vec{\\mathrm{PA}}\\right|^{2}+2 \\left|\\vec{\\mathrm{PB}}\\right|^{2}+3 \\left|\\vec{\\mathrm{PC}}\\right|^{2}=6 \\left|\\vec{\\mathrm{PW}}\\right|^{2}+\\left|\\vec{\\mathrm{WA}}\\right|^{2}+2 \\left|\\vec{\\mathrm{WB}}\\right|^{2}+3 \\left|\\vec{\\mathrm{WC}}\\right|^{2}$$",
+   "text": "$\\vec{\\mathrm{PA}}=\\vec{\\mathrm{PW}}+\\vec{\\mathrm{WA}}$ 등을 대입하면 교차항 $2 \\vec{\\mathrm{PW}}\\cdot(\\vec{\\mathrm{WA}}+2 \\vec{\\mathrm{WB}}+3 \\vec{\\mathrm{WC}})$ 가 사라져 $$\\left|\\vec{\\mathrm{PA}}\\right|^{2}+2 \\left|\\vec{\\mathrm{PB}}\\right|^{2}+3 \\left|\\vec{\\mathrm{PC}}\\right|^{2}=6 \\left|\\vec{\\mathrm{PW}}\\right|^{2}+\\left|\\vec{\\mathrm{WA}}\\right|^{2}+2 \\left|\\vec{\\mathrm{WB}}\\right|^{2}+3 \\left|\\vec{\\mathrm{WC}}\\right|^{2}$$ 이다. 상수항은 $36+2 \\times 18+3 \\times 4=84$ 이다.",
    "uses": [
-    "C2"
+    "C2",
+    "C3"
    ],
    "title": "교차항 소거"
   },
   {
    "n": 4,
-   "text": "이다. 상수항은 $36+2 \\times 18+3 \\times 4=84$ 이다.",
-   "uses": [
-    "C3"
-   ],
-   "title": "상수"
-  },
-  {
-   "n": 5,
    "text": "$\\overline{\\mathrm{OW}}=4$ 이므로 원 위의 점 $\\mathrm{P}$ 에 대하여 $1 \\le \\left|\\vec{\\mathrm{PW}}\\right|\\le 7$ 이다. 최솟값은 $6+84=90$ , 최댓값은 $294+84=378$ 이고 합은 $468$ 이다.",
    "uses": [
     "C1",
@@ -142,17 +140,24 @@
  ],
  "traps": [
   {
-   "h": "상수항",
-   "cond": "C3",
+   "h": "계수 $6$",
+   "cond": "C2",
    "text": [
-    "$36+2\\cdot18+3\\cdot4$."
+    "가중치의 합 $6$이 $|\\overrightarrow{\\mathrm{PW}}|^2$에 붙습니다. 빠뜨리면 변동 폭이 $\\frac16$이 됩니다."
    ]
   },
   {
-   "h": "거리 범위",
-   "cond": "C1",
+   "h": "상수항",
+   "cond": "C2",
    "text": [
-    "$4-3$부터 $4+3$."
+    "$|\\overrightarrow{\\mathrm{WA}}|^2=36$, $|\\overrightarrow{\\mathrm{WB}}|^2=18$, $|\\overrightarrow{\\mathrm{WC}}|^2=4$에 가중치를 곱합니다. $36+36+12=84$입니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm W$ 계산",
+   "cond": "C2",
+   "text": [
+    "$x$: $\\frac{10+2+12}6=4$, $y$: $\\frac{0+6-6}6=0$입니다."
    ]
   }
  ],
@@ -164,8 +169,17 @@
    ],
    "answer": 384,
    "hint": "$\\mathrm{W}(3,0)$, 상수 $9+18+15=42$, $|\\vec{\\mathrm{PW}}|\\in[1,7]$. $48+336$."
+  },
+  {
+   "h": "변형 2 · 최솟값",
+   "lead": "한 값을 묻습니다.",
+   "body": [
+    "같은 조건에서 주어진 식의 최솟값을 구하시오."
+   ],
+   "answer": 90,
+   "hint": "$6\\cdot1+84$."
   }
  ],
- "line": "가중 합은 가중 무게중심으로.",
+ "line": "가중치 무게중심으로 교차항을 없앤다.",
  "note": ""
 }
