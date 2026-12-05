@@ -161,6 +161,19 @@ ESSAY_HIGH = ('서강대학교', '성균관대학교', '한양대학교', '중�
 ESSAY_BRANCH = ('미래', '세종', 'ERICA', '글로벌', '천안')
 
 
+_EREVIEW = None
+def essay_lvl(e):
+    """난도 배지: 검토한 세트(src/essay/review.json의 ★)는 ★4 이상 최고난도 · ★3~3.5 고난도 · 그 아래 표준, 검토 전 세트는 대학·계열 기준"""
+    global _EREVIEW
+    if _EREVIEW is None:
+        p = os.path.join(ROOT, 'src/essay/review.json')
+        _EREVIEW = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    r = _EREVIEW.get(str(e['num']))
+    if r:
+        return 3 if r['stars'] >= 4 else 2 if r['stars'] >= 3 else 1
+    return essay_level(e['univ'])
+
+
 def essay_level(univ):
     if re.search(r'의예|의학|의대|의약|의[·․・]약|의치|치의|약학|의과', univ):
         return 3
@@ -535,7 +548,7 @@ def main():
     jx3 = japan_items(len(japan) + 1, extra='pick_c3.json')   # 일본관 3차 추가분(2026-11-19, ★2 100문항)
     japan += jx3
     elst = [{'num': e['num'], 'id': e['id'], 'univ': e['univ'], 'n': e['n'], 'title': e['title'], 'points': e['points'],
-             'minutes': e['minutes'], 'nsubs': len(e['subs']), 'field': e['field'], 'year': e['year'], 'lvl': essay_level(e['univ']), 'img': bool(e.get('qimg')), 'art': art_path('essay-' + str(e['num'])), 'snip': essay_snip(e)} for e in essays]
+             'minutes': e['minutes'], 'nsubs': len(e['subs']), 'field': e['field'], 'year': e['year'], 'lvl': essay_lvl(e), 'img': bool(e.get('qimg')), 'art': art_path('essay-' + str(e['num'])), 'snip': essay_snip(e)} for e in essays]
     for j in japan:
         j['art'] = art_path(j['id'])
 

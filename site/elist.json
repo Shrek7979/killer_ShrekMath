@@ -637,7 +637,7 @@
   "nsubs": 3,
   "field": "수열",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -666,7 +666,7 @@
   "nsubs": 3,
   "field": "수열",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -699,7 +699,7 @@
   "nsubs": 2,
   "field": "수열",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -720,7 +720,7 @@
   "nsubs": 2,
   "field": "수열",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -741,7 +741,7 @@
   "nsubs": 3,
   "field": "역함수",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -774,7 +774,7 @@
   "nsubs": 3,
   "field": "역함수",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -807,7 +807,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -836,7 +836,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -968,7 +968,7 @@
   "nsubs": 2,
   "field": "접선의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1034,7 +1034,7 @@
   "nsubs": 2,
   "field": "접선의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1950,7 +1950,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1971,7 +1971,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2025,7 +2025,7 @@
   "nsubs": 2,
   "field": "집합",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2046,7 +2046,7 @@
   "nsubs": 2,
   "field": "집합",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2166,7 +2166,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2199,7 +2199,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2422,7 +2422,7 @@
   "nsubs": 3,
   "field": "정적분의 치환적분법",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2455,7 +2455,7 @@
   "nsubs": 3,
   "field": "정적분의 치환적분법",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -3203,7 +3203,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3269,7 +3269,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3798,7 +3798,7 @@
   "nsubs": 2,
   "field": "벡터의 뜻",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3831,7 +3831,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3864,7 +3864,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3897,7 +3897,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3930,7 +3930,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4062,7 +4062,7 @@
   "nsubs": 2,
   "field": "미분의 부등식의 활용",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4911,7 +4911,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4965,7 +4965,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5411,7 +5411,7 @@
   "nsubs": 1,
   "field": "매개변수로 나타낸 함수의 미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5444,7 +5444,7 @@
   "nsubs": 1,
   "field": "매개변수로 나타낸 함수의 미분",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6113,7 +6113,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6146,7 +6146,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6179,7 +6179,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6328,7 +6328,7 @@
   "nsubs": 2,
   "field": "직선과 평면 사이의 위치 관계",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6555,7 +6555,7 @@
   "nsubs": 1,
   "field": "함수의 미분과 적분",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6588,7 +6588,7 @@
   "nsubs": 1,
   "field": "함수의 미분과 적분",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6621,7 +6621,7 @@
   "nsubs": 2,
   "field": "함수의 극한",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7402,7 +7402,7 @@
   "nsubs": 3,
   "field": "약수의 개수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7423,7 +7423,7 @@
   "nsubs": 4,
   "field": "약수의 개수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7456,7 +7456,7 @@
   "nsubs": 3,
   "field": "약수의 개수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7671,7 +7671,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7704,7 +7704,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7737,7 +7737,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7770,7 +7770,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7803,7 +7803,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7836,7 +7836,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -8410,7 +8410,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2023,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -8596,7 +8596,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8617,7 +8617,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8638,7 +8638,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8659,7 +8659,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -8680,7 +8680,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8701,7 +8701,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8722,7 +8722,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -8743,7 +8743,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8764,7 +8764,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8785,7 +8785,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8806,7 +8806,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8827,7 +8827,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -8848,7 +8848,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8890,7 +8890,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9431,7 +9431,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": []
@@ -9447,7 +9447,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9463,7 +9463,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": []
@@ -9479,7 +9479,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9511,7 +9511,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9527,7 +9527,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": []
@@ -9543,7 +9543,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9559,7 +9559,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9591,7 +9591,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -9691,7 +9691,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -10514,7 +10514,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2024,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10651,7 +10651,7 @@
   "nsubs": 1,
   "field": "사건의 독립",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10742,7 +10742,7 @@
   "nsubs": 1,
   "field": "삼수선의 정리",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10775,7 +10775,7 @@
   "nsubs": 1,
   "field": "삼수선의 정리",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10804,7 +10804,7 @@
   "nsubs": 1,
   "field": "원의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10837,7 +10837,7 @@
   "nsubs": 1,
   "field": "원의 방정식",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11035,7 +11035,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11089,7 +11089,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11122,7 +11122,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11143,7 +11143,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11243,7 +11243,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11434,7 +11434,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -11513,7 +11513,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -12434,7 +12434,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -12833,7 +12833,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -13034,7 +13034,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13055,7 +13055,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13580,7 +13580,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
-  "lvl": 3,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14777,7 +14777,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20930,7 +20930,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
-  "lvl": 3,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
