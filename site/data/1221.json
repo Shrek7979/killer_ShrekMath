@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 30번형",
  "rate": "",
- "wrong": "예상 오답 — $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=\\overline{\\mathrm{OQ}}^2$을 못 찾아 $a^2+b^2$를 결정하지 못한 경우",
+ "wrong": "예상 오답 **90** — $\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=(\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}})^2+2\\cdot13$으로 부호를 틀린 경우",
  "answer": 38,
  "full": true,
  "body": [
@@ -46,7 +46,7 @@
    ],
    "text": "두 초점이 $\\mathrm{F}$ , $\\mathrm{F'}$ 인 타원 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ $(a>b>0)$ 위의 점 중 제 $1$ 사분면에 있는 점 $\\mathrm{P}$ 와 제 $2$ 사분면에 있는 점 $\\mathrm{Q}$ 에 대하여, 점 $\\mathrm{P}$ 에서의 타원의 접선은 직선 $\\mathrm{OQ}$ 와 평행하다.",
    "label": "켤레 반지름",
-   "why": "$\\mathrm{P}$의 접선 $\\parallel\\mathrm{OQ}$.",
+   "why": "$\\mathrm P$의 접선이 $\\mathrm{OQ}$와 평행한 두 점입니다. 켤레 반지름입니다.",
    "uses": [
     2,
     3
@@ -60,7 +60,7 @@
    ],
    "text": "다음 조건을 만족시킨다.",
    "label": "연결",
-   "why": "다음 두 조건.",
+   "why": "조건을 소개하는 연결 문장입니다.",
    "uses": [
     3
    ]
@@ -73,7 +73,7 @@
    ],
    "text": "(가) 삼각형 $\\mathrm{OPQ}$ 의 넓이는 $6$ 이다.",
    "label": "(가)",
-   "why": "넓이 $6$ → $ab=12$.",
+   "why": "넓이 $6$입니다. $ab$를 정합니다.",
    "uses": [
     3
    ]
@@ -86,7 +86,7 @@
    ],
    "text": "(나) $\\overline{\\mathrm{OP}}^{2}=12$ , $\\overline{\\mathrm{PF}}\\times \\overline{\\mathrm{PF'}}=13$",
    "label": "(나)",
-   "why": "$\\overline{\\mathrm{OP}}^2=12$, 곱 $13$.",
+   "why": "$\\overline{\\mathrm{OP}}^2$과 초점 거리의 곱입니다.",
    "uses": [
     4,
     5
@@ -100,7 +100,7 @@
    ],
    "text": "$\\overline{\\mathrm{PF}}^{2}+\\overline{\\mathrm{PF'}}^{2}$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2$.",
+   "why": "초점 거리의 제곱합을 묻습니다.",
    "uses": [
     6
    ]
@@ -113,28 +113,34 @@
    ],
    "text": "(단, $\\mathrm{O}$ 는 원점이다.) [4점]",
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
     2
    ]
   }
  ],
  "intro": [
-  "$\\mathrm{P}(a\\cos\\theta,b\\sin\\theta)$이면 $\\mathrm{Q}(-a\\sin\\theta,b\\cos\\theta)$ — 켤레 반지름.",
-  "세 관계: 넓이 $\\frac{ab}2$, $\\overline{\\mathrm{OP}}^2+\\overline{\\mathrm{OQ}}^2=a^2+b^2$, $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=\\overline{\\mathrm{OQ}}^2$."
+  "$\\mathrm P(a\\cos\\theta,b\\sin\\theta)$의 접선 방향은 $(-a\\sin\\theta,b\\cos\\theta)$이고, 이 점 자체가 타원 위의 제2사분면 점이라 $\\mathrm Q=(-a\\sin\\theta,b\\cos\\theta)$입니다. 이렇게 짝지은 $\\mathrm{OP}$, $\\mathrm{OQ}$를 켤레 반지름이라 합니다.",
+  "켤레 반지름에는 세 불변량이 있습니다: 넓이 $\\frac{ab}2$, $\\overline{\\mathrm{OP}}^2+\\overline{\\mathrm{OQ}}^2=a^2+b^2$, $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=\\overline{\\mathrm{OQ}}^2$. 조건 세 개를 이 관계에 맞추면 $ab=12$, $a^2+b^2=25$가 나오고 마지막은 정의 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=8$로 계산합니다."
  ],
  "topic": "타원 — 접선에 평행한 반지름과 초점거리의 곱",
  "concepts": [
   {
-   "h": "매개변수 표현",
+   "h": "켤레 반지름",
    "p": [
-    "$(a\\cos\\theta,b\\sin\\theta)$."
+    "$\\mathrm P$의 매개변수 $\\theta$를 $\\frac\\pi2$ 돌리면 $\\mathrm Q$입니다. 원을 늘인 타원에서 수직인 두 반지름이 켤레가 됩니다."
    ]
   },
   {
-   "h": "초점 거리",
+   "h": "세 불변량",
    "p": [
-    "$a\\mp c\\cos\\theta$."
+    "넓이 $\\frac12|ab\\cos^2\\theta+ab\\sin^2\\theta|=\\frac{ab}2$, 제곱합 $a^2+b^2$이 일정합니다. 초점 거리 곱은 $a^2-c^2\\cos^2\\theta=\\overline{\\mathrm{OQ}}^2$입니다."
+   ]
+  },
+  {
+   "h": "정의로 마무리",
+   "p": [
+    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a=8$이고 곱이 $13$이라 제곱합은 $64-26$입니다."
    ]
   }
  ],
@@ -191,17 +197,26 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm{Q}$의 부호",
-   "cond": "C1",
+   "h": "제곱합 공식",
+   "cond": "C5",
    "text": [
-    "제$2$사분면 — $(-a\\sin\\theta,b\\cos\\theta)$."
+    "$u^2+v^2=(u+v)^2-2uv$입니다. 부호를 바꾸면 $90$입니다.",
+    "그래서 $64-26=38$입니다."
    ]
   },
   {
-   "h": "제곱의 합",
-   "cond": "C5",
+   "h": "$\\overline{\\mathrm{OQ}}^2$의 뜻",
+   "cond": "C4",
    "text": [
-    "$(\\text{합})^2-2\\times$곱 $=64-26$."
+    "$13=\\overline{\\mathrm{OQ}}^2$이고 $12+13=25=a^2+b^2$입니다. 두 조건이 서로 맞물립니다.",
+    "그래서 $a^2+b^2=25$가 바로 나옵니다."
+   ]
+  },
+  {
+   "h": "$a>b$",
+   "cond": "C4",
+   "text": [
+    "$ab=12$, $a^2+b^2=25$의 해 중 $a>b$로 $a=4$입니다. 반대로 고르면 $2a=6$이 됩니다."
    ]
   }
  ],
@@ -213,8 +228,17 @@
    ],
    "answer": 58,
    "hint": "$ab=20$, $a^2+b^2=41$ → $a=5$. $100-42$."
+  },
+  {
+   "h": "변형 2 · 차의 제곱",
+   "lead": "차를 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\left(\\overline{\\mathrm{PF}}-\\overline{\\mathrm{PF'}}\\right)^2$의 값을 구하시오."
+   ],
+   "answer": 12,
+   "hint": "$64-4\\cdot13$."
   }
  ],
- "line": "켤레 반지름 — 넓이·제곱합·초점곱이 모두 고정.",
+ "line": "켤레 반지름의 세 불변량 — 넓이, 제곱합, 초점 거리 곱.",
  "note": ""
 }

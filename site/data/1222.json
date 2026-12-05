@@ -10,7 +10,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 30번형",
  "rate": "",
- "wrong": "예상 오답 — $\\mathrm{F}$에 가장 가까운 원 위의 점에서 최소라고 보고 $10-\\sqrt{29}$를 쓴 경우",
+ "wrong": "예상 오답 **5** — 최소가 되는 점을 $\\mathrm Q(4,4)$로 잡아 $\\beta$의 부호를 틀린 경우",
  "answer": 13,
  "full": true,
  "body": [
@@ -32,7 +32,7 @@
    ],
    "text": "포물선 $y^{2}=4 x$ 의 초점을 $\\mathrm{F}$ 라 하고, 원 $C:(x+4)^{2}+(y-2)^{2}=100$ 이 있다.",
    "label": "포물선과 원",
-   "why": "$\\mathrm{F}(1,0)$, 원 $C$: 중심 $(-4,2)$, 반지름 $10$.",
+   "why": "포물선의 초점과 반지름 $10$인 원입니다.",
    "uses": [
     2,
     5
@@ -46,7 +46,7 @@
    ],
    "text": "포물선 위의 점 $\\mathrm{P}$ 와 원 $C$ 위의 점 $\\mathrm{Q}$ 에 대하여 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PF}}$ 의 최솟값을 $m$ 이라 하고, 최솟값을 갖게 하는 점 $\\mathrm{Q}$ 의 좌표를 $(\\alpha,\\,\\beta)$ 라 하자.",
    "label": "두 번의 최소",
-   "why": "$\\mathrm{P}$와 $\\mathrm{Q}$ 모두 움직인다.",
+   "why": "두 점을 모두 움직이는 최솟값과 그때의 $\\mathrm Q$입니다.",
    "uses": [
     2,
     3,
@@ -60,29 +60,35 @@
     2
    ],
    "text": "$m+\\alpha-\\beta$ 의 값을 구하시오. [4점]",
-   "label": "묻는 것",
-   "why": "$m+\\alpha-\\beta$.",
+   "label": "구하는 값",
+   "why": "$m+\\alpha-\\beta$를 묻습니다.",
    "uses": [
     6
    ]
   }
  ],
  "intro": [
-  "$\\mathrm{Q}$를 고정하면 $\\min(\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PF}})=\\max(\\overline{\\mathrm{QF}},\\,x_0+1)$.",
-  "안쪽이면 준선까지, 바깥쪽이면 초점까지 — 경계는 포물선 자신."
+  "$\\mathrm Q$를 고정하면 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PF}}$의 최솟값은 두 하한 '준선까지 거리 $x_0+1$'과 '$\\overline{\\mathrm{QF}}$' 중 큰 값입니다. $\\mathrm Q$가 포물선 안쪽이면 수평선과 만나는 점에서 앞의 등호가, 바깥이면 선분 $\\mathrm{QF}$ 위의 점에서 뒤의 등호가 성립하기 때문입니다.",
+  "그래서 $g(\\mathrm Q)=\\max(\\overline{\\mathrm{QF}},x_0+1)$을 원 위에서 최소로 만들어야 합니다. 원 위에서 $\\mathrm F$에 가장 가까운 점은 준선 거리가 커서 답이 아니고, 두 값이 같아지는 포물선 위의 점 $(4,-4)$가 원 위에 있어 $m=5$입니다."
  ],
  "topic": "포물선 — 원 위의 점과 포물선 위의 점에 대한 거리의 합의 최솟값(최댓값의 최솟값)",
  "concepts": [
   {
-   "h": "포물선의 정의",
+   "h": "준선으로 바꾸기",
    "p": [
-    "$\\overline{\\mathrm{PF}}=\\overline{\\mathrm{PH}}$ (준선까지)."
+    "$\\overline{\\mathrm{PF}}=\\overline{\\mathrm{PH}}$(준선까지)라 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PH}}\\ge x_0+1$입니다. 꺾인 경로를 곧게 펴는 생각입니다."
    ]
   },
   {
-   "h": "삼각부등식",
+   "h": "최댓값의 최솟값",
    "p": [
-    "$\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PF}}\\ge\\overline{\\mathrm{QF}}$."
+    "고정된 $\\mathrm Q$의 최솟값이 $\\max(\\overline{\\mathrm{QF}},x_0+1)$입니다. 이 값을 원 위에서 최소로 하는 두 단계 최적화입니다."
+   ]
+  },
+  {
+   "h": "두 값이 같은 곳",
+   "p": [
+    "$\\overline{\\mathrm{QF}}=x_0+1$은 $\\mathrm Q$가 포물선 위에 있다는 뜻입니다. 원과 포물선의 교점 $(4,-4)$에서 $g=5$입니다."
    ]
   }
  ],
@@ -139,16 +145,23 @@
  "traps": [
   {
    "h": "가장 가까운 점",
-   "cond": "C1",
+   "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{QF}}$ 최소인 점은 포물선 안쪽 — 값은 $x_0+1>6$."
+    "원 위에서 $\\mathrm F$에 가장 가까운 점은 $\\overline{\\mathrm{QF}}$가 작지만 $x_0+1$이 커서 $g$가 $5$보다 큽니다. 한 하한만 보면 틀립니다."
    ]
   },
   {
-   "h": "$\\mathrm{P}=\\mathrm{Q}$",
+   "h": "교점의 부호",
+   "cond": "C3",
+   "text": [
+    "$(4,-4)$는 원 $(x+4)^2+(y-2)^2=64+36=100$ 위에 있습니다. $(4,4)$는 $64+4=68$이라 원 위가 아닙니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm P=\\mathrm Q$",
    "cond": "C2",
    "text": [
-    "최소는 $\\mathrm{Q}(4,-4)$가 포물선 위에 있을 때 — $\\overline{\\mathrm{QF}}=x_0+1$."
+    "최소일 때 $\\mathrm P$와 $\\mathrm Q$가 같은 점입니다. $\\overline{\\mathrm{PQ}}=0$이라 값은 $\\overline{\\mathrm{PF}}=5$입니다."
    ]
   }
  ],
@@ -160,8 +173,17 @@
    ],
    "answer": 61,
    "hint": "$\\mathrm{Q_1}$은 안쪽($1<12$) → $3+1=4$. $\\mathrm{Q_2}$는 바깥쪽($36>16$) → $\\overline{\\mathrm{Q_2F}}=\\sqrt{45}$."
+  },
+  {
+   "h": "변형 2 · 고정된 바깥 점",
+   "lead": "$\\mathrm Q$를 고정합니다.",
+   "body": [
+    "점 $\\mathrm Q(0,5)$와 포물선 $y^2=4x$ 위의 점 $\\mathrm P$에 대하여 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{PF}}$의 최솟값을 $g$라 할 때, $g^2$의 값을 구하시오."
+   ],
+   "answer": 26,
+   "hint": "$\\mathrm Q$가 바깥이라 $g=\\max(\\sqrt{26},1)=\\sqrt{26}$."
   }
  ],
- "line": "안쪽은 준선, 바깥쪽은 초점 — 둘 중 큰 값.",
+ "line": "고정점의 최솟값은 $\\max(\\overline{\\mathrm{QF}},\\text{준선 거리})$.",
  "note": ""
 }

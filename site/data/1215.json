@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\overline{\\mathrm{AM}}\\times\\overline{\\mathrm{A'N}}=b^2$을 몰라 $\\mathrm{P}$의 좌표부터 구하려 한 경우",
+ "wrong": "예상 오답 **256** — 두 초점 쪽 삼각형이 대칭이라 보고 $\\triangle\\mathrm{MF'N}$의 넓이도 $16$으로 잡은 경우",
  "answer": 544,
  "full": true,
  "body": [
@@ -33,7 +33,7 @@
    ],
    "text": "두 초점이 $\\mathrm{F}(c,\\,0)$ , $\\mathrm{F'}(-c,\\,0)$ $(c>0)$ 인 타원 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ $(a>b>0)$ 과 두 점 $\\mathrm{A}(a,\\,0)$ , $\\mathrm{A'}(-a,\\,0)$ 이 있다.",
    "label": "타원과 $\\mathrm{A},\\mathrm{A'}$",
-   "why": "장축의 양 끝.",
+   "why": "타원과 장축의 양 끝점입니다.",
    "uses": [
     2
    ]
@@ -46,7 +46,7 @@
    ],
    "text": "타원 위의 점 중 제 $1$ 사분면에 있는 점 $\\mathrm{P}$ 에서의 접선이 두 직선 $x=a$ , $x=-a$ 와 만나는 점을 각각 $\\mathrm{M}$ , $\\mathrm{N}$ 이라 하자.",
    "label": "$\\mathrm{M},\\mathrm{N}$",
-   "why": "$\\mathrm{P}$에서의 접선과 $x=\\pm a$의 교점.",
+   "why": "제1사분면 점의 접선이 장축 끝의 수직선과 만나는 점입니다.",
    "uses": [
     2,
     3
@@ -60,7 +60,7 @@
    ],
    "text": "$\\overline{\\mathrm{AM}}=2$ , $\\overline{\\mathrm{A'N}}=8$ , $\\overline{\\mathrm{MN}}=2 \\sqrt{34}$ 일 때, 삼각형 $\\mathrm{MFN}$ 의 넓이와 삼각형 $\\mathrm{MF'N}$ 의 넓이의 곱을 구하시오. [4점]",
    "label": "수치와 묻는 것",
-   "why": "$2$, $8$, $2\\sqrt{34}$; 두 넓이의 곱.",
+   "why": "세 길이로 타원을 정하고 두 삼각형 넓이의 곱을 묻습니다.",
    "uses": [
     3,
     4,
@@ -70,21 +70,27 @@
   }
  ],
  "intro": [
-  "장축 끝의 두 접선이 자르는 길이의 곱 $=b^2$.",
-  "$\\vec{\\mathrm{FM}}\\cdot\\vec{\\mathrm{FN}}=c^2-a^2+b^2=0$ — 두 초점은 $\\mathrm{MN}$을 지름으로 하는 원 위."
+  "$\\mathrm P(x_0,y_0)$의 접선에 $x=\\pm a$를 넣으면 $\\overline{\\mathrm{AM}}=\\frac{b^2}{y_0}\\left(1-\\frac{x_0}a\\right)$, $\\overline{\\mathrm{A'N}}=\\frac{b^2}{y_0}\\left(1+\\frac{x_0}a\\right)$이고, 곱하면 $\\mathrm P$와 무관하게 $b^2$입니다. 그래서 $b^2=16$이 먼저 정해집니다.",
+  "$\\overline{\\mathrm{MN}}^2=(2a)^2+(8-2)^2$에서 $a=5$, $c=3$이고 $\\mathrm M(5,2)$, $\\mathrm N(-5,8)$입니다. 두 초점은 모두 $\\overline{\\mathrm{MN}}$을 지름으로 하는 원 위에 있어 각 초점에서 직각이지만, 두 직각삼각형의 다리 길이는 서로 다릅니다."
  ],
  "topic": "타원 — 장축 끝점의 접선과 만나는 두 점이 두 초점에서 직각을 이룸",
  "concepts": [
   {
-   "h": "타원의 접선",
+   "h": "곱이 $b^2$",
    "p": [
-    "$\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1$."
+    "$\\overline{\\mathrm{AM}}\\cdot\\overline{\\mathrm{A'N}}=\\frac{b^4}{y_0^2}\\left(1-\\frac{x_0^2}{a^2}\\right)=b^2$입니다. 타원 위의 점이라 $1-\\frac{x_0^2}{a^2}=\\frac{y_0^2}{b^2}$입니다."
    ]
   },
   {
-   "h": "지름의 원주각",
+   "h": "초점에서의 직각",
    "p": [
-    "$\\vec{\\mathrm{FM}}\\cdot\\vec{\\mathrm{FN}}=0$ ⟺ $\\mathrm{F}$가 지름 $\\mathrm{MN}$의 원 위."
+    "$\\overrightarrow{\\mathrm{FM}}\\cdot\\overrightarrow{\\mathrm{FN}}=c^2-a^2+\\overline{\\mathrm{AM}}\\cdot\\overline{\\mathrm{A'N}}=c^2-a^2+b^2=0$입니다. $\\mathrm F'$도 같습니다."
+   ]
+  },
+  {
+   "h": "넓이 계산",
+   "p": [
+    "$\\mathrm F$: 다리 $2\\sqrt2$, $8\\sqrt2$로 $16$입니다. $\\mathrm F'$: 다리 $\\sqrt{68}$, $\\sqrt{68}$로 $34$입니다."
    ]
   }
  ],
@@ -142,17 +148,24 @@
  ],
  "traps": [
   {
-   "h": "$\\overline{\\mathrm{MN}}$",
+   "h": "두 삼각형",
    "cond": "C3",
    "text": [
-    "가로 $2a$, 세로 $8-2$."
+    "두 초점 모두 직각이지만 다리 길이가 다릅니다. 하나만 계산하고 같다고 하면 틀립니다."
    ]
   },
   {
-   "h": "두 초점 모두 직각",
+   "h": "$\\overline{\\mathrm{MN}}$",
    "cond": "C3",
    "text": [
-    "$\\mathrm{F}$와 $\\mathrm{F'}$ 모두에서 직각 — 넓이는 두 변의 곱의 절반."
+    "$\\mathrm M$, $\\mathrm N$의 $x$좌표 차는 $2a$, $y$좌표 차는 $8-2$입니다. 그래서 $4a^2+36=136$입니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm N$의 위치",
+   "cond": "C2",
+   "text": [
+    "$\\mathrm P$가 제1사분면이라 접선은 오른쪽으로 내려갑니다. 그래서 $\\mathrm N$이 $\\mathrm M$보다 높습니다."
    ]
   }
  ],
@@ -164,8 +177,17 @@
    ],
    "answer": 150,
    "hint": "$b^2=36$, $4a^2+81=481$에서 $a=10$, $c=8$. 넓이 $39$, $111$."
+  },
+  {
+   "h": "변형 2 · 다리의 곱",
+   "lead": "한 초점에서의 거리 곱을 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{FM}}\\times\\overline{\\mathrm{FN}}$의 값을 구하시오."
+   ],
+   "answer": 32,
+   "hint": "$2\\sqrt2\\times8\\sqrt2$."
   }
  ],
- "line": "끝 접선의 곱 $=b^2$, 초점은 지름의 원 위.",
+ "line": "장축 끝 접선이 자르는 두 길이의 곱은 $b^2$ — 두 초점에서 직각.",
  "note": ""
 }
