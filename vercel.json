@@ -29,5 +29,16 @@
     }
    ]
   }
- ]
+ ],
+ "rewrites": [
+  {
+   "source": "/p/:path*",
+   "destination": "/api/c?f=:path*"
+  }
+ ],
+ "functions": {
+  "api/c.js": {
+   "includeFiles": "paid/**"
+  }
+ }
 }

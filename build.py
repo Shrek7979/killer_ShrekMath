@@ -443,7 +443,7 @@ def write_app_files():
                         'target': {'namespace': 'android_app', 'package_name': APP_PACKAGE, 'sha256_cert_fingerprints': fps}}], f, indent=1)
 
 
-PAID = os.path.join(ROOT, 'paid')   # 구독자만 받는 파일 (Vercel 함수 api/c.js 가 쿠키 확인 후 보내 줌). site/ 에는 없다.
+PAID = os.path.join(ROOT, 'paid')   # 회원만 받는 파일 (Vercel 함수 api/c.js 가 로그인 쿠키 확인 후 보내 줌). site/ 에는 없다.
 JMETA = ('num', 'kind', 'id', 'year', 'month', 'num0', 'stars', 'univ', 'track', 'part', 'subj', 'art')
 
 
@@ -609,9 +609,9 @@ def main():
             move_locked_images(locked)
             for f in locked: jimg_js.pop(f, None)
             if not args.imgbase: jimg_script = 'window.__JIMG__=' + json.dumps(jimg_js) + ';window.__ESSX__=' + json.dumps(ESSX_BASE) + ';'
-            pay_js = 'window.__PAY__=' + json.dumps({'sku': pw['sku'], 'play': pw['play_url']}) + ';'
+            pay_js = 'window.__PAY__=' + json.dumps({'members': pw.get('mode') == 'members', 'sku': pw['sku'], 'play': pw['play_url']}) + ';'
             jimg_script += pay_js
-            print(f'구독 잠금: 무료 킬러 {len(items)} · 논술 {len(essays)} · 일본/기출 {sum(1 for j in japan if j.get("free"))} · 잠긴 이미지 {len(locked)} → paid/')
+            print(f'회원 전용 잠금: 샘플 킬러 {len(items)} · 논술 {len(essays)} · 일본/기출 {sum(1 for j in japan if j.get("free"))} · 잠긴 이미지 {len(locked)} → paid/')
         else:
             shutil.rmtree(PAID, ignore_errors=True)
         os.makedirs(os.path.join(SITE, 'data')); os.makedirs(os.path.join(SITE, 'edata'))
