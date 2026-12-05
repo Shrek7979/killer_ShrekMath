@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 부분적분으로 $\\frac{(\\ln x)^5}{1+x^2}$의 적분에서 막힌 경우",
+ "wrong": "예상 오답 **160** — 두 식을 더한 $2I$의 값을 $I$로 착각해 $k=160$으로 답한 경우",
  "intro": [
-  "$g(x)+g\\left(\\frac1x\\right)=\\frac\\pi2$.",
-  "$x=\\frac1u$ 치환 후 더한다."
+  "$g=\\arctan$을 미분하는 부분적분을 하면 $\\frac{(\\ln x)^5}{1+x^2}$의 적분이 남아 막힙니다. 대신 $x>0$에서 $g(x)+g\\left(\\frac1x\\right)=\\frac\\pi2$라는 여각 관계를 찾는 것이 관문입니다.",
+  "$x=\\frac1u$로 치환하면 $\\frac{dx}x$와 $(\\ln x)^4$이 그대로이고 구간도 그대로라 $g(x)$ 자리에 $g\\left(\\frac1u\\right)$만 바뀝니다. 두 식을 더하면 $g$가 $\\frac\\pi2$로 사라져 $\\int\\frac{(\\ln x)^4}x$만 남습니다."
  ],
  "conds": {
   "C1": {
    "label": "역함수",
-   "why": "",
+   "why": "아크탄젠트입니다. 역수 관계가 여각 관계가 됩니다.",
    "uses": [
     2,
     3
@@ -15,31 +15,36 @@
   },
   "C2": {
    "label": "적분",
-   "why": "",
+   "why": "역수에 대칭인 구간의 적분입니다. 역수 치환을 암시합니다.",
    "uses": [
-    4,
-    5
+    4
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "",
+   "why": "상수 $k=320$을 묻습니다. $2I$와 $I$를 구별해야 합니다.",
    "uses": [
-    6
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "역수 치환",
+   "h": "여각 관계",
    "p": [
-    "$x\\to\\frac1x$."
+    "$\\tan\\left(\\frac\\pi2-\\theta\\right)=\\cot\\theta=\\frac1x$. 그래서 $g\\left(\\frac1x\\right)=\\frac\\pi2-g(x)$ ($x>0$)."
    ]
   },
   {
-   "h": "여각",
+   "h": "역수 치환",
    "p": [
-    "$\\tan\\left(\\frac\\pi2-\\theta\\right)=\\frac1{\\tan\\theta}$."
+    "$x=\\frac1u$: $\\frac{dx}x=-\\frac{du}u$, $\\ln x=-\\ln u$, 구간 $\\left[\\frac1{\\sqrt3},\\sqrt3\\right]$이 뒤집힙니다."
+   ]
+  },
+  {
+   "h": "로그 거듭제곱의 적분",
+   "p": [
+    "$\\int\\frac{(\\ln x)^4}xdx=\\frac{(\\ln x)^5}5$."
    ]
   }
  ],
@@ -67,14 +72,7 @@
   },
   {
    "title": "치환",
-   "text": "주어진 적분을 $I$ 라 하고 $x=\\frac{1}{u}$ 로 치환하면 $dx=-\\frac{1}{u^{2}}du$ , $(\\ln x)^{4}=(\\ln u)^{4}$ 이고 적분 구간의 양 끝이 서로 바뀌므로 $$I=\\int_{\\sqrt{3}}^{\\frac{1}{\\sqrt{3}}}g \\left(\\frac{1}{u}\\right)(\\ln u)^{4}u \\left(-\\frac{1}{u^{2}}\\right)du=\\int_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}\\frac{g \\left(\\frac{1}{u}\\right)(\\ln u)^{4}}{u}du$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "합",
-   "text": "이다. 두 식을 더하면 $g(x)+g \\left(\\frac{1}{x}\\right)=\\frac{\\pi}{2}$ 이므로 $$2 I=\\frac{\\pi}{2}\\int_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}\\frac{(\\ln x)^{4}}{x}dx=\\frac{\\pi}{2}\\left[\\frac{(\\ln x)^{5}}{5}\\right]_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}=\\frac{\\pi}{2}\\times \\frac{2}{5}\\times \\left(\\frac{\\ln 3}{2}\\right)^{5}=\\frac{\\pi(\\ln 3)^{5}}{160}$$",
+   "text": "주어진 적분을 $I$ 라 하고 $x=\\frac{1}{u}$ 로 치환하면 $dx=-\\frac{1}{u^{2}}du$ , $(\\ln x)^{4}=(\\ln u)^{4}$ 이고 적분 구간의 양 끝이 서로 바뀌므로 $$I=\\int_{\\sqrt{3}}^{\\frac{1}{\\sqrt{3}}}g \\left(\\frac{1}{u}\\right)(\\ln u)^{4}u \\left(-\\frac{1}{u^{2}}\\right)du=\\int_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}\\frac{g \\left(\\frac{1}{u}\\right)(\\ln u)^{4}}{u}du$$ 이다. 두 식을 더하면 $g(x)+g \\left(\\frac{1}{x}\\right)=\\frac{\\pi}{2}$ 이므로 $$2 I=\\frac{\\pi}{2}\\int_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}\\frac{(\\ln x)^{4}}{x}dx=\\frac{\\pi}{2}\\left[\\frac{(\\ln x)^{5}}{5}\\right]_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}=\\frac{\\pi}{2}\\times \\frac{2}{5}\\times \\left(\\frac{\\ln 3}{2}\\right)^{5}=\\frac{\\pi(\\ln 3)^{5}}{160}$$",
    "uses": [
     "C2"
    ]
@@ -89,17 +87,25 @@
  ],
  "traps": [
   {
-   "h": "$(\\ln x)^4$",
+   "h": "$2I$",
    "cond": "C2",
    "text": [
-    "짝수 제곱 — 부호 불변."
+    "더한 결과는 $2I=\\frac{\\pi(\\ln3)^5}{160}$입니다. $I$는 그 절반입니다."
    ]
   },
   {
-   "h": "$\\frac{\\ln3}2$",
+   "h": "짝수 거듭제곱",
    "cond": "C2",
    "text": [
-    "$\\ln\\sqrt3$."
+    "$(\\ln x)^4=(-\\ln u)^4$이라 부호가 바뀌지 않습니다. 홀수 거듭제곱이면 달라집니다.",
+    "$x$의 거듭제곱 부분 $\\frac{dx}x$도 치환 후 같은 꼴입니다."
+   ]
+  },
+  {
+   "h": "$\\left(\\frac{\\ln3}2\\right)^5$",
+   "cond": "C2",
+   "text": [
+    "$\\ln\\sqrt3=\\frac{\\ln3}2$이고 양 끝이 부호만 반대라 차는 $\\frac25\\left(\\frac{\\ln3}2\\right)^5$입니다."
    ]
   }
  ],
@@ -111,7 +117,16 @@
    ],
    "answer": 48,
    "hint": "$2I=\\frac\\pi2\\cdot\\frac23\\left(\\frac{\\ln3}2\\right)^3$."
+  },
+  {
+   "h": "변형 2 · 거듭제곱 없이",
+   "lead": "로그 거듭제곱을 없앱니다.",
+   "body": [
+    "같은 $g$에 대하여 $\\int_{\\frac1{\\sqrt3}}^{\\sqrt3}\\frac{g(x)}xdx=\\frac{\\pi\\ln3}k$일 때, $k$의 값을 구하시오."
+   ],
+   "answer": 4,
+   "hint": "$2I=\\frac\\pi2\\int\\frac{dx}x=\\frac\\pi2\\ln3$."
   }
  ],
- "line": "$g(x)+g(1/x)=\\frac\\pi2$로 소거."
+ "line": "역수 치환 + 여각 관계로 $g$를 지운다."
 }

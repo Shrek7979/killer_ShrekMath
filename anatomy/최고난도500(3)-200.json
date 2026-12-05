@@ -1,39 +1,37 @@
 {
- "wrong": "예상 오답 — $a_n$을 직접 계산하려다 막힌 경우",
+ "wrong": "예상 오답 **6** — 일반항의 지수를 하나 밀어 $a_n=\\frac\\pi{2^n}$으로 두고 합을 $\\frac{\\pi^2}6$으로 계산한 경우",
  "intro": [
-  "부분적분: $a_n=\\int\\cos^{n-1}x\\sin x\\sin nx$.",
-  "더하면 $2a_n=a_{n-1}$ → $a_n=\\frac\\pi{2^{n+1}}$."
+  "$a_n=\\int_0^{\\pi/2}\\cos^nx\\cos nx\\,dx$는 직접 계산하기 어렵습니다. $\\cos nx$를 적분하는 쪽으로 부분적분하면 경계항이 사라지고 $\\int\\cos^{n-1}x\\sin x\\sin nx$가 됩니다.",
+  "이 식을 원래 식과 더하면 $\\cos^{n-1}x(\\cos x\\cos nx+\\sin x\\sin nx)=\\cos^{n-1}x\\cos(n-1)x$로 덧셈정리가 되어 $2a_n=a_{n-1}$입니다. $a_0=\\frac\\pi2$에서 등비수열입니다."
  ],
  "conds": {
   "C1": {
    "label": "정수",
-   "why": "",
+   "why": "$0$ 이상의 정수 $n$입니다. $a_0=\\frac\\pi2$이 출발점입니다.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "$a_n$",
-   "why": "",
+   "why": "코사인 거듭제곱과 배각의 곱의 적분입니다.",
    "uses": [
-    2,
-    3,
-    4
+    2
    ]
   },
   "C3": {
-   "label": "",
-   "why": "",
+   "label": "연결",
+   "why": "$a_n$을 정의하는 연결 문장입니다.",
    "uses": [
     2
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "",
+   "why": "$\\sum a_na_{n+1}=k\\pi^2$의 $\\frac1k$을 묻습니다.",
    "uses": [
-    5,
-    6
+    3,
+    4
    ]
   }
  },
@@ -41,13 +39,22 @@
   {
    "h": "부분적분",
    "p": [
-    "$\\cos nx=\\left(\\frac{\\sin nx}n\\right)'$."
+    "$\\cos nx=\\left(\\frac{\\sin nx}n\\right)'$, $(\\cos^nx)'=-n\\cos^{n-1}x\\sin x$. $n$이 약분됩니다.",
+    "경계항은 모두 $0$입니다."
    ]
   },
   {
-   "h": "덧셈정리",
+   "h": "더해서 덧셈정리",
    "p": [
-    "$\\cos(n-1)x$."
+    "$\\cos x\\cos nx+\\sin x\\sin nx=\\cos(n-1)x$.",
+    "그래서 $2a_n=a_{n-1}$입니다."
+   ]
+  },
+  {
+   "h": "등비급수",
+   "p": [
+    "$a_na_{n+1}=\\frac{\\pi^2}{2^{2n+3}}$, 공비 $\\frac14$.",
+    "합은 $\\frac{\\pi^2}{32}\\cdot\\frac43=\\frac{\\pi^2}{24}$입니다."
    ]
   }
  ],
@@ -61,25 +68,11 @@
   },
   {
    "title": "부분적분",
-   "text": "$n \\ge 1$ 일 때 $\\cos n x=\\left(\\frac{\\sin n x}{n}\\right)'$ 로 보고 부분적분하면, 경계항 $\\left[\\cos^{n}x \\frac{\\sin n x}{n}\\right]_{0}^{\\frac{\\pi}{2}}$ 는 $0$ 이므로 $$a_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\cos^{n-1}x \\,\\sin x \\,\\sin n x \\,dx$$",
+   "text": "$n \\ge 1$ 일 때 $\\cos n x=\\left(\\frac{\\sin n x}{n}\\right)'$ 로 보고 부분적분하면, 경계항 $\\left[\\cos^{n}x \\frac{\\sin n x}{n}\\right]_{0}^{\\frac{\\pi}{2}}$ 는 $0$ 이므로 $$a_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\cos^{n-1}x \\,\\sin x \\,\\sin n x \\,dx$$ 이다. 핵심 관문은 이 식과 원래 식을 더하는 것이다. 덧셈정리 $\\cos x \\,\\cos n x+\\sin x \\,\\sin n x=\\cos(n-1)x$ 에 의하여 $$2 a_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\cos^{n-1}x \\,\\cos(n-1)x \\,dx=a_{n-1}$$ 이다. $a_{0}=\\frac{\\pi}{2}$ 이므로 $a_{n}=\\frac{\\pi}{2^{n+1}}$ 이다.",
    "uses": [
     "C1",
     "C2",
     "C3"
-   ]
-  },
-  {
-   "title": "더하기",
-   "text": "이다. 핵심 관문은 이 식과 원래 식을 더하는 것이다. 덧셈정리 $\\cos x \\,\\cos n x+\\sin x \\,\\sin n x=\\cos(n-1)x$ 에 의하여 $$2 a_{n}=\\int_{0}^{\\frac{\\pi}{2}}\\cos^{n-1}x \\,\\cos(n-1)x \\,dx=a_{n-1}$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "일반항",
-   "text": "이다. $a_{0}=\\frac{\\pi}{2}$ 이므로 $a_{n}=\\frac{\\pi}{2^{n+1}}$ 이다.",
-   "uses": [
-    "C2"
    ]
   },
   {
@@ -99,17 +92,28 @@
  ],
  "traps": [
   {
-   "h": "경계항",
-   "cond": "C2",
+   "h": "지수",
+   "cond": "C4",
    "text": [
-    "$\\cos\\frac\\pi2=0$."
+    "$a_n=\\frac{a_0}{2^n}=\\frac\\pi{2^{n+1}}$입니다. $a_0=\\frac\\pi2$을 확인합니다.",
+    "$a_1=\\frac\\pi4$입니다.",
+    "$a_na_{n+1}=\\frac\\pi{2^{n+1}}\\cdot\\frac\\pi{2^{n+2}}$입니다."
    ]
   },
   {
-   "h": "$a_0$",
+   "h": "경계항",
    "cond": "C2",
    "text": [
-    "$\\frac\\pi2$."
+    "$x=0$에서 $\\sin0=0$, $x=\\frac\\pi2$에서 $\\cos^n=0$ ($n\\ge1$).",
+    "$n=0$이면 $a_0=\\int_0^{\\pi/2}1dx$입니다."
+   ]
+  },
+  {
+   "h": "합의 시작",
+   "cond": "C4",
+   "text": [
+    "$n=1$부터라 첫 항은 $\\frac{\\pi^2}{32}$입니다.",
+    "$n=0$부터 더하면 값이 달라집니다."
    ]
   }
  ],
@@ -121,7 +125,16 @@
    ],
    "answer": 12,
    "hint": "$\\sum\\frac{\\pi^2}{4^{n+1}}=\\frac{\\pi^2}{12}$."
+  },
+  {
+   "h": "변형 2 · $\\sum a_n$",
+   "lead": "곱 대신 합을 묻습니다.",
+   "body": [
+    "같은 $a_n$에 대하여 $\\sum_{n=1}^\\infty a_n=k\\pi$일 때, $\\frac1k$의 값을 구하시오."
+   ],
+   "answer": 2,
+   "hint": "$\\sum\\frac\\pi{2^{n+1}}=\\frac\\pi2$."
   }
  ],
- "line": "부분적분 + 원래 식 = 덧셈정리."
+ "line": "부분적분한 식과 원래 식을 더하면 덧셈정리."
 }
