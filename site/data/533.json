@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2022학년도 9월 모의평가 29번 변형",
  "rate": "",
- "wrong": "예상 오답 — 정사영을 원래 삼각형 넓이 × $\\cos$로 구하려다 이면각을 잘못 잡은 경우",
+ "wrong": "예상 오답 **-56** — $\\overline{\\mathrm{BA'}}$와 $\\overline{\\mathrm{CA'}}$를 뒤바꿔 $\\overline{\\mathrm{BA'}}=\\frac{32}5$로 두어 $S_1$, $S_2$가 서로 바뀐 경우",
  "answer": 56,
  "full": true,
  "body": [
@@ -30,7 +30,7 @@
    ],
    "text": "평면 $\\alpha$ 위에 $\\angle{\\mathrm{BAC}}=\\frac{\\pi}{2}$ , $\\overline{{\\mathrm{AB}}}=6$ , $\\overline{{\\mathrm{AC}}}=8$ 인 직각삼각형 ${\\mathrm{ABC}}$ 가 있다.",
    "label": "삼각형",
-   "why": "$\\angle$A$=\\frac\\pi2$, AB$=6$, AC$=8$.",
+   "why": "평면 $\\alpha$ 위의 직각삼각형입니다.",
    "uses": [
     1
    ]
@@ -43,11 +43,10 @@
    ],
    "text": "평면 $\\alpha$ 위에 있지 않은 점 ${\\mathrm{P}}$ 에서 평면 $\\alpha$ 에 내린 수선의 발 ${\\mathrm{H}}$ 는 선분 ${\\mathrm{BC}}$ 위에 있고, 점 ${\\mathrm{P}}$ 와 직선 ${\\mathrm{AB}}$ 사이의 거리는 $4 \\sqrt{2}$ , 점 ${\\mathrm{P}}$ 와 직선 ${\\mathrm{AC}}$ 사이의 거리는 $5$ 이다.",
    "label": "점 P",
-   "why": "수선의 발 H는 BC 위, AB까지 $4\\sqrt2$, AC까지 $5$.",
+   "why": "$\\mathrm P$의 수선의 발이 $\\mathrm{BC}$ 위에 있고 두 직선까지 거리가 주어집니다.",
    "uses": [
     2,
-    3,
-    4
+    3
    ]
   },
   {
@@ -58,31 +57,38 @@
    ],
    "text": "두 삼각형 ${\\mathrm{PAB}}$ , ${\\mathrm{PAC}}$ 의 평면 ${\\mathrm{PBC}}$ 위로의 정사영의 넓이를 각각 $S_{1}$ , $S_{2}$ 라 할 때, $10(S_{2}-S_{1})$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "PAB, PAC의 평면 PBC 위 정사영 $S_1$, $S_2$; $10(S_2-S_1)$.",
+   "why": "두 삼각형의 평면 $\\mathrm{PBC}$ 위 정사영 넓이의 차를 구합니다.",
    "uses": [
+    4,
     5,
-    6,
-    7,
-    8
+    6
    ]
   }
  ],
  "intro": [
-  "삼수선: $h^2+64t^2=32$, $h^2+36(1-t)^2=25$ → $t=\\frac12$, $h=4$.",
-  "평면 PBC ⊥ $\\alpha$ → A의 정사영은 A에서 BC에 내린 수선의 발."
+  "$\\mathrm A$를 원점, $\\mathrm{AB}$를 $x$축, $\\mathrm{AC}$를 $y$축으로 두고 $\\mathrm H$를 선분 $\\mathrm{BC}$ 위의 점으로 매개화합니다. 삼수선의 정리로 $\\mathrm P$와 두 직선 사이 거리를 $h$와 $t$로 나타내면 $t=\\frac12$, $h=4$입니다.",
+  "평면 $\\mathrm{PBC}$는 $\\alpha$에 수직이므로 $\\mathrm A$의 정사영은 $\\mathrm A$에서 $\\mathrm{BC}$에 내린 수선의 발 $\\mathrm A'$입니다. $\\overline{\\mathrm{BA'}}=\\frac{36}{10}$, $\\overline{\\mathrm{CA'}}=\\frac{64}{10}$이라 $S_1=\\frac{36}5$, $S_2=\\frac{64}5$, 답은 $56$입니다."
  ],
  "topic": "공간도형과 공간좌표",
  "concepts": [
   {
-   "h": "삼수선 정리",
+   "h": "삼수선의 정리",
    "p": [
-    "PH⊥$\\alpha$, HK⊥AB ⟹ PK⊥AB."
+    "$\\mathrm{PH}\\perp\\alpha$, $\\mathrm{HK}\\perp\\mathrm{AB}$이면 $\\mathrm{PK}\\perp\\mathrm{AB}$입니다.",
+    "그래서 거리는 $\\sqrt{h^2+\\overline{\\mathrm{HK}}^2}$입니다."
    ]
   },
   {
-   "h": "수직 평면 정사영",
+   "h": "수직 평면",
    "p": [
-    "교선에 내린 수선."
+    "$\\mathrm{PH}$를 포함하는 평면 $\\mathrm{PBC}$는 $\\alpha$에 수직입니다.",
+    "그래서 $\\alpha$ 위 점의 정사영은 교선 $\\mathrm{BC}$ 위로 갑니다."
+   ]
+  },
+  {
+   "h": "직각삼각형 사영",
+   "p": [
+    "빗변 위 수선의 발로 $\\overline{\\mathrm{BA'}}=\\frac{\\overline{\\mathrm{AB}}^2}{\\overline{\\mathrm{BC}}}$입니다."
    ]
   }
  ],
@@ -105,7 +111,7 @@
   },
   {
    "n": 3,
-   "text": "$$h^{2}+64 t^{2}=32,\\,\\,\\,h^{2}+36(1-t)^{2}=25$$",
+   "text": "$$h^{2}+64 t^{2}=32,\\,\\,\\,h^{2}+36(1-t)^{2}=25$$ 에서 빼면 $28 t^{2}+72 t-43=0$ , $(2 t-1)(14 t+43)=0$ 이고 $0 \\le t \\le 1$ 이므로 $t=\\frac{1}{2}$ , $h=4$ 이다.",
    "uses": [
     "C2"
    ],
@@ -113,14 +119,6 @@
   },
   {
    "n": 4,
-   "text": "에서 빼면 $28 t^{2}+72 t-43=0$ , $(2 t-1)(14 t+43)=0$ 이고 $0 \\le t \\le 1$ 이므로 $t=\\frac{1}{2}$ , $h=4$ 이다.",
-   "uses": [
-    "C2"
-   ],
-   "title": "$t$, $h$"
-  },
-  {
-   "n": 5,
    "text": "평면 ${\\mathrm{PBC}}$ 는 평면 $\\alpha$ 에 수직인 직선 ${\\mathrm{PH}}$ 를 포함하므로 평면 $\\alpha$ 와 수직이다. 점 ${\\mathrm{A}}$ 에서 직선 ${\\mathrm{BC}}$ 에 내린 수선의 발을 ${\\mathrm{A'}}$ 이라 하면, 수직인 두 평면의 교선 ${\\mathrm{BC}}$ 에 수직인 직선 ${\\mathrm{AA'}}$ 은 평면 ${\\mathrm{PBC}}$ 에 수직이므로 점 ${\\mathrm{A}}$ 의 평면 ${\\mathrm{PBC}}$ 위로의 정사영은 ${\\mathrm{A'}}$ 이다.",
    "uses": [
     "C3"
@@ -128,7 +126,7 @@
    "title": "수직"
   },
   {
-   "n": 6,
+   "n": 5,
    "text": "따라서 삼각형 ${\\mathrm{PAB}}$ , ${\\mathrm{PAC}}$ 의 정사영은 각각 삼각형 ${\\mathrm{PA'B}}$ , ${\\mathrm{PA'C}}$ 이다. $\\overline{{\\mathrm{BA'}}}=\\frac{\\overline{{\\mathrm{AB}}}^{2}}{\\overline{{\\mathrm{BC}}}}=\\frac{18}{5}$ , $\\overline{{\\mathrm{CA'}}}=\\frac{\\overline{{\\mathrm{AC}}}^{2}}{\\overline{{\\mathrm{BC}}}}=\\frac{32}{5}$ 이고 점 ${\\mathrm{P}}$ 와 직선 ${\\mathrm{BC}}$ 사이의 거리는 $\\overline{{\\mathrm{PH}}}=4$ 이므로",
    "uses": [
     "C3"
@@ -136,35 +134,37 @@
    "title": "정사영"
   },
   {
-   "n": 7,
-   "text": "$$S_{1}=\\frac{1}{2}\\times \\frac{18}{5}\\times 4=\\frac{36}{5},\\,\\,\\,S_{2}=\\frac{1}{2}\\times \\frac{32}{5}\\times 4=\\frac{64}{5}$$",
+   "n": 6,
+   "text": "$$S_{1}=\\frac{1}{2}\\times \\frac{18}{5}\\times 4=\\frac{36}{5},\\,\\,\\,S_{2}=\\frac{1}{2}\\times \\frac{32}{5}\\times 4=\\frac{64}{5}$$ 이다. 따라서 $10(S_{2}-S_{1})=56$ 이다.",
    "uses": [
     "C3"
    ],
    "title": "넓이"
-  },
-  {
-   "n": 8,
-   "text": "이다. 따라서 $10(S_{2}-S_{1})=56$ 이다.",
-   "uses": [
-    "C3"
-   ],
-   "title": "답"
   }
  ],
  "traps": [
   {
-   "h": "$\\mathrm{BA'}=\\frac{36}{10}$",
+   "h": "사영 길이",
    "cond": "C3",
    "text": [
-    "직각삼각형 사영."
+    "$\\mathrm B$ 쪽은 $\\frac{36}{10}$, $\\mathrm C$ 쪽은 $\\frac{64}{10}$입니다.",
+    "뒤바꾸면 부호가 반대가 됩니다.",
+    "그래서 $S_1=\\frac{36}5$, $S_2=\\frac{64}5$이고 차는 $\\frac{28}5$입니다."
    ]
   },
   {
-   "h": "높이 $h=4$",
+   "h": "$t$ 범위",
+   "cond": "C2",
+   "text": [
+    "$(2t-1)(14t+43)=0$에서 $0\\le t\\le1$이라 $t=\\frac12$입니다.",
+    "$t=\\frac12$이면 $\\mathrm H$는 $\\mathrm{BC}$의 중점입니다."
+   ]
+  },
+  {
+   "h": "높이",
    "cond": "C3",
    "text": [
-    "P와 BC 거리."
+    "정사영 삼각형의 높이는 $\\overline{\\mathrm{PH}}=4$입니다."
    ]
   }
  ],
@@ -176,8 +176,17 @@
    ],
    "answer": 200,
    "hint": "$\\frac12\\times10\\times4=20$."
+  },
+  {
+   "h": "변형 2 · 넓이",
+   "lead": "다른 삼각형 넓이를 묻습니다.",
+   "body": [
+    "같은 설정에서 삼각형 $\\mathrm{PBC}$의 넓이를 구하시오."
+   ],
+   "answer": 20,
+   "hint": "$\\frac12\\cdot10\\cdot4$."
   }
  ],
- "line": "삼수선 → 수직 평면 → 정사영은 수선의 발.",
+ "line": "수직 평면 위 정사영 = 교선 위 수선의 발.",
  "note": ""
 }
