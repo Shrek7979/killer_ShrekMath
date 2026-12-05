@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 단면을 삼각형 $\\mathrm{BDM}$으로 보거나 이면각을 밑면과의 각으로 잡은 경우",
+ "wrong": "예상 오답 **324** — 단면 사다리꼴의 넓이 $18$을 그대로 답해 이면각의 코사인 $\\frac{2\\sqrt2}3$을 곱하지 않은 경우",
  "intro": [
-  "평행한 면의 교선은 평행 → 단면은 사다리꼴 $\\mathrm{BDMN}$.",
-  "두 평면의 교선 $\\mathrm{BD}$ — 그에 수직인 $\\mathrm{OK}$와 수직선의 각."
+  "밑면과 윗면이 평행하므로 단면이 윗면과 만나는 선분은 $\\mathrm{BD}$와 평행하고, 점 $\\mathrm M$을 지나므로 $\\overline{\\mathrm{FG}}$의 중점 $\\mathrm N$도 지납니다. 단면은 평행한 두 변 $4\\sqrt2$, $2\\sqrt2$인 사다리꼴 $\\mathrm{BDMN}$입니다.",
+  "단면과 평면 $\\mathrm{BFHD}$는 직선 $\\mathrm{BD}$를 공유하므로, $\\mathrm{BD}$의 중점 $\\mathrm O$에서 두 평면 안의 수직 방향을 잡으면 이면각이 나옵니다. $\\overline{\\mathrm{OK}}=3\\sqrt2$, 높이 $4$에서 $\\cos\\theta=\\frac{2\\sqrt2}3$입니다."
  ],
  "conds": {
   "C1": {
    "label": "정육면체",
-   "why": "한 모서리 $4$.",
+   "why": "모서리 $4$인 정육면체입니다.",
    "uses": [
     2,
     4
@@ -15,14 +15,14 @@
   },
   "C2": {
    "label": "점 $\\mathrm{M}$",
-   "why": "$\\mathrm{GH}$의 중점.",
+   "why": "윗면 모서리의 중점 $\\mathrm M$입니다.",
    "uses": [
     2
    ]
   },
   "C3": {
    "label": "단면과 정사영",
-   "why": "평면 $\\mathrm{BFHD}$ 위로, $S^2$.",
+   "why": "단면의 대각면 위로의 정사영 넓이를 묻습니다.",
    "uses": [
     3,
     4,
@@ -32,15 +32,21 @@
  },
  "concepts": [
   {
-   "h": "평행한 두 평면",
+   "h": "평행한 교선",
    "p": [
-    "제3의 평면과의 교선은 평행."
+    "평행한 두 평면을 한 평면이 자르면 교선이 평행합니다. 그래서 윗면의 교선은 $\\mathrm{MN}\\parallel\\mathrm{BD}$입니다."
    ]
   },
   {
-   "h": "정사영의 넓이",
+   "h": "이면각",
    "p": [
-    "$S'=S\\cos\\theta$."
+    "두 평면의 교선 $\\mathrm{BD}$에 수직인 직선을 각 평면에서 하나씩 잡습니다. $\\mathrm{OK}$와 수직선 $\\mathrm{OH}$ 방향입니다."
+   ]
+  },
+  {
+   "h": "정사영 넓이",
+   "p": [
+    "정사영 넓이 = 원래 넓이 × $\\cos\\theta$입니다. 사다리꼴 넓이 $18$에 $\\frac{2\\sqrt2}3$을 곱합니다."
    ]
   }
  ],
@@ -85,17 +91,24 @@
  ],
  "traps": [
   {
-   "h": "단면의 모양",
-   "cond": "C2",
+   "h": "$\\cos$ 누락",
+   "cond": "C3",
    "text": [
-    "윗면에서 $\\mathrm{MN}\\parallel\\mathrm{BD}$ — 사다리꼴."
+    "정사영은 원래 도형보다 작습니다. 원래 넓이 그대로면 $S^2=324$입니다."
    ]
   },
   {
-   "h": "어느 평면",
+   "h": "$\\cos\\theta$ 계산",
    "cond": "C3",
    "text": [
-    "밑면이 아니라 대각면 $\\mathrm{BFHD}$."
+    "$\\mathrm{BFHD}$는 수직 평면이라 이면각은 단면과 수직선이 이루는 각입니다. 단면의 높이선 $\\overline{\\mathrm{OK}}=3\\sqrt2$의 수직 성분 $4$를 씁니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm N$의 위치",
+   "cond": "C2",
+   "text": [
+    "$\\mathrm{MN}\\parallel\\mathrm{HF}$이고 $\\mathrm M$이 $\\overline{\\mathrm{GH}}$의 중점이라 $\\mathrm N$은 $\\overline{\\mathrm{FG}}$의 중점입니다. 그래서 $\\overline{\\mathrm{MN}}=2\\sqrt2$입니다."
    ]
   }
  ],
@@ -107,7 +120,16 @@
    ],
    "answer": 18,
    "hint": "$\\frac12$배 닮음 → 넓이 $\\frac14$: $S=3\\sqrt2$."
+  },
+  {
+   "h": "변형 2 · 단면의 넓이",
+   "lead": "정사영 전 넓이를 묻습니다.",
+   "body": [
+    "같은 정육면체를 세 점 $\\mathrm B$, $\\mathrm D$, $\\mathrm M$을 지나는 평면으로 자른 단면의 넓이를 구하시오."
+   ],
+   "answer": 18,
+   "hint": "$\\frac12(4\\sqrt2+2\\sqrt2)\\cdot3\\sqrt2$."
   }
  ],
- "line": "교선이 $\\mathrm{BD}$면 그에 수직인 두 선분의 각."
+ "line": "평행면의 교선은 평행 — 이면각은 교선의 중점에서."
 }

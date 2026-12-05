@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 경계에서 $\\mathrm{P}$가 변 $\\mathrm{AB}$ 위를 움직이는 경우를 놓쳐 최댓값을 잘못 잡은 경우",
+ "wrong": "예상 오답 **20** — 최솟값을 이웃한 꼭짓점 사이 거리 $2$로 보아 $m^2=4$로 계산한 경우",
  "intro": [
-  "$\\mathrm{A}$에서 둘레를 보는 방향은 $\\frac{2\\pi}3$ 범위 — 수직 쌍은 양 끝 $\\frac\\pi6$ 안.",
-  "$\\overline{\\mathrm{PQ}}^2=\\frac{12}{\\sin^22\\gamma}$ → $[12,16]$."
+  "꼭짓점 $\\mathrm A$에서 둘레 위의 점을 보는 방향은 내각 $\\frac{2\\pi}3$ 범위입니다. 서로 수직인 두 방향을 이 범위에서 택하려면 한 방향의 각 $\\gamma$가 $\\frac{2\\pi}3\\sim\\frac{5\\pi}6$ 사이여야 합니다.",
+  "내부 방향에서는 $\\mathrm P$, $\\mathrm Q$가 맞은편 변 위에 있어 $\\overline{\\mathrm{PQ}}^2=\\frac{12}{\\sin^22\\gamma}$이고, 경계 방향에서는 $\\mathrm P$가 변 $\\mathrm{AB}$ 위를 자유롭게 움직이고 $\\mathrm Q=\\mathrm E$입니다. 두 경우를 합쳐 $12\\le\\overline{\\mathrm{PQ}}^2\\le16$입니다."
  ],
  "conds": {
   "C1": {
    "label": "정육각형",
-   "why": "한 변 $2$.",
+   "why": "한 변 $2$인 정육각형 둘레 위의 두 점입니다.",
    "uses": [
     2,
     3
@@ -15,14 +15,14 @@
   },
   "C2": {
    "label": "(가)",
-   "why": "$\\mathrm{P},\\mathrm{Q}\\ne\\mathrm{A}$.",
+   "why": "두 점 모두 $\\mathrm A$가 아니라는 조건입니다.",
    "uses": [
     5
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "$\\vec{\\mathrm{AP}}\\perp\\vec{\\mathrm{AQ}}$.",
+   "why": "$\\mathrm A$에서 두 점을 보는 각이 직각입니다.",
    "uses": [
     2,
     3
@@ -30,7 +30,7 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$M^2+m^2$.",
+   "why": "$|\\overrightarrow{\\mathrm{PQ}}|$의 최대·최소로 $M^2+m^2$을 묻습니다.",
    "uses": [
     4,
     5,
@@ -40,15 +40,21 @@
  },
  "concepts": [
   {
-   "h": "직선까지 거리",
+   "h": "방향의 범위",
    "p": [
-    "$\\overline{\\mathrm{AP}}=\\frac{\\sqrt3}{\\sin\\gamma}$."
+    "정육각형의 내각은 $120^\\circ$라 $\\mathrm A$에서 보이는 방향이 $120^\\circ$ 폭입니다. 직각 두 방향이 들어갈 여유가 $30^\\circ$입니다."
    ]
   },
   {
-   "h": "배각",
+   "h": "거리 공식",
    "p": [
-    "$\\sin\\gamma\\cos\\gamma=\\frac12\\sin2\\gamma$."
+    "두 점이 각각 맞은편 변 위면 $\\overline{\\mathrm{AP}}=\\frac{\\sqrt3}{\\sin\\gamma}$ 꼴입니다. 피타고라스로 $\\overline{\\mathrm{PQ}}^2=\\frac{12}{\\sin^22\\gamma}$입니다."
+   ]
+  },
+  {
+   "h": "경계 경우",
+   "p": [
+    "$\\gamma=\\frac{2\\pi}3$이면 $\\mathrm P$가 변 $\\mathrm{AB}$ 위 어디든 되고 $\\mathrm Q=\\mathrm E$입니다. $\\overline{\\mathrm{PQ}}^2=\\overline{\\mathrm{AP}}^2+12$입니다."
    ]
   }
  ],
@@ -101,17 +107,24 @@
  ],
  "traps": [
   {
-   "h": "경계",
-   "cond": "C2",
+   "h": "이웃 꼭짓점",
+   "cond": "C3",
    "text": [
-    "$\\mathrm{P}$가 변 $\\mathrm{AB}$ 위면 $\\mathrm{Q}=\\mathrm{E}$ — 범위는 그대로."
+    "$\\mathrm B$와 $\\mathrm F$는 $\\mathrm A$에서 $120^\\circ$라 직각이 아닙니다. 직각을 이루는 쌍만 고려합니다."
    ]
   },
   {
-   "h": "최대",
+   "h": "최솟값",
    "cond": "C4",
    "text": [
-    "$\\mathrm{P}=\\mathrm{B}$, $\\mathrm{Q}=\\mathrm{E}$."
+    "$\\sin^22\\gamma=1$, $\\gamma=\\frac{3\\pi}4$에서 $m^2=12$입니다. 경계에서 $\\mathrm P\\to\\mathrm A$일 때도 $12$에 가깝습니다."
+   ]
+  },
+  {
+   "h": "최댓값",
+   "cond": "C4",
+   "text": [
+    "$\\mathrm P=\\mathrm B$, $\\mathrm Q=\\mathrm E$에서 $4+12=16$입니다. 내부 공식의 끝값과도 일치합니다."
    ]
   }
  ],
@@ -123,7 +136,16 @@
    ],
    "answer": 112,
    "hint": "$2$배 닮음 → $M^2=64$, $m^2=48$."
+  },
+  {
+   "h": "변형 2 · 곱",
+   "lead": "곱을 묻습니다.",
+   "body": [
+    "같은 조건에서 $M^2\\times m^2$의 값을 구하시오."
+   ],
+   "answer": 192,
+   "hint": "$16\\times12$."
   }
  ],
- "line": "한 꼭짓점에서 보는 직각 — 방향각 하나로."
+ "line": "한 꼭짓점에서 보는 직각 — 방향각으로 매개화, 경계 경우까지."
 }

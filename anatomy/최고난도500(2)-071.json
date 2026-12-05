@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 자취 원 전체를 써서 삼각형 밖의 점까지 포함한 경우",
+ "wrong": "예상 오답 **16** — 최솟값을 원 위에서 $\\mathrm M$에 가장 가까운 점($\\overline{\\mathrm{PM}}=2-\\sqrt3$)에서 잡았는데, 그 점이 삼각형 밖이라는 것을 놓친 경우",
  "intro": [
-  "정삼각형: $\\vec{\\mathrm{PD}}+\\vec{\\mathrm{PE}}+\\vec{\\mathrm{PF}}=-\\frac32\\vec{\\mathrm{GP}}$.",
-  "조건은 $\\overline{\\mathrm{GP}}=2$ — 단, 원 중 삼각형 안의 세 호만."
+  "정삼각형의 무게중심 $\\mathrm G$를 기준으로 세 변의 바깥 법선 단위벡터 $\\vec n_1,\\vec n_2,\\vec n_3$은 합이 $\\vec0$이고 $\\sum(\\vec v\\cdot\\vec n_i)\\vec n_i=\\frac32\\vec v$입니다. 그래서 세 수선의 발 벡터의 합은 $-\\frac32\\overrightarrow{\\mathrm{GP}}$이고, 조건은 $\\overline{\\mathrm{GP}}=2$인 원입니다.",
+  "이 원은 내접원(반지름 $\\sqrt3$)보다 커서 삼각형 밖으로 나가므로 $\\mathrm P$는 원의 세 호 위에만 있습니다. $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-9$에서 최댓값은 반직선 $\\mathrm{MG}$ 쪽 끝, 최솟값은 원과 변 $\\mathrm{AB}$의 교점입니다."
  ],
  "conds": {
   "C1": {
    "label": "정삼각형과 수선의 발",
-   "why": "한 변 $6$, 내부·둘레의 $\\mathrm{P}$.",
+   "why": "정삼각형 안의 점에서 세 변에 내린 수선의 발입니다.",
    "uses": [
     2,
     4
@@ -15,21 +15,21 @@
   },
   "C2": {
    "label": "단서",
-   "why": "직선 위면 수선의 발은 자신.",
+   "why": "변 위의 점이면 수선의 발이 자신이라는 단서입니다.",
    "uses": [
     3
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "$|\\vec{\\mathrm{PD}}+\\vec{\\mathrm{PE}}+\\vec{\\mathrm{PF}}|=3$.",
+   "why": "세 벡터 합의 크기 $3$입니다. 자취를 정합니다.",
    "uses": [
     3
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}$ 최대+최소.",
+   "why": "$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}$의 최대·최소의 합입니다.",
    "uses": [
     4,
     5,
@@ -38,14 +38,14 @@
   },
   "C5": {
    "label": "형태",
-   "why": "$a\\sqrt3+b$.",
+   "why": "$a^2+b^2$을 묻습니다.",
    "uses": [
     7
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "$a,b$ 정수.",
+   "why": "$a$, $b$가 정수라는 단서입니다.",
    "uses": [
     7
    ]
@@ -53,15 +53,21 @@
  },
  "concepts": [
   {
-   "h": "세 법선벡터",
+   "h": "법선 단위벡터의 합",
    "p": [
-    "$\\sum(\\vec v\\cdot\\vec n_i)\\vec n_i=\\frac32\\vec v$."
+    "정삼각형의 세 법선은 $120^\\circ$ 간격이라 합이 $\\vec0$이고, 각 방향 성분의 합은 원래 벡터의 $\\frac32$배입니다."
    ]
   },
   {
-   "h": "중선 내적",
+   "h": "수선의 발 벡터",
    "p": [
-    "$\\mathrm{PM}^2-9$."
+    "$\\overrightarrow{\\mathrm{PD}}=(\\rho-\\overrightarrow{\\mathrm{GP}}\\cdot\\vec n_1)\\vec n_1$입니다. $\\rho$ 항은 합이 $\\vec0$이라 사라집니다."
+   ]
+  },
+  {
+   "h": "영역 밖 제외",
+   "p": [
+    "원 $\\overline{\\mathrm{GP}}=2$ 중 삼각형 안의 부분만 허용됩니다. $\\mathrm M$ 쪽 가까운 부분은 변 $\\mathrm{AB}$ 바깥입니다."
    ]
   }
  ],
@@ -121,17 +127,24 @@
  ],
  "traps": [
   {
-   "h": "삼각형 밖",
+   "h": "최솟값의 위치",
    "cond": "C4",
    "text": [
-    "원이 변 $\\mathrm{AB}$ 아래로 나간 부분은 제외."
+    "원 위에서 $\\mathrm M$에 가장 가까운 점은 $\\overline{\\mathrm{GM}}=\\sqrt3<2$라 변 $\\mathrm{AB}$ 너머에 있습니다. 허용되는 점 중 가장 가까운 것은 원과 $\\mathrm{AB}$의 교점입니다."
    ]
   },
   {
-   "h": "최소는 교점",
+   "h": "교점까지 거리",
    "cond": "C4",
    "text": [
-    "원과 변 $\\mathrm{AB}$의 교점에서 $\\overline{\\mathrm{PM}}=1$."
+    "교점은 $\\mathrm M$에서 $\\sqrt{4-3}=1$ 떨어져 있습니다. 그래서 최솟값 $1-9=-8$입니다."
+   ]
+  },
+  {
+   "h": "최댓값 점",
+   "cond": "C4",
+   "text": [
+    "$\\mathrm G$에서 $\\mathrm C$ 쪽으로 $2$ 간 점은 $\\overline{\\mathrm{GC}}=2\\sqrt3$ 안이라 허용됩니다. $\\overline{\\mathrm{PM}}=2+\\sqrt3$입니다."
    ]
   }
  ],
@@ -143,7 +156,16 @@
    ],
    "answer": 12,
    "hint": "$\\overline{\\mathrm{GP}}=\\sqrt3$ — 내접원 전체. $\\overline{\\mathrm{PM}}\\in[0,2\\sqrt3]$ → $-9$부터 $3$."
+  },
+  {
+   "h": "변형 2 · 최댓값",
+   "lead": "최댓값을 묻습니다.",
+   "body": [
+    "같은 조건에서 최댓값이 $a\\sqrt3+b$일 때 $a^2+b^2$의 값을 구하시오. (단, $a$, $b$는 정수)"
+   ],
+   "answer": 20,
+   "hint": "$(2+\\sqrt3)^2-9=4\\sqrt3-2$."
   }
  ],
- "line": "정삼각형의 수선 벡터 합은 무게중심을 향한다."
+ "line": "세 수선의 발 벡터의 합은 $-\\frac32\\overrightarrow{\\mathrm{GP}}$ — 자취는 원, 영역 밖은 제외."
 }
