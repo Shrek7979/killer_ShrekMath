@@ -6,13 +6,13 @@
 //  · 구글 로그인: Vercel 환경변수 GOOGLE_CLIENT_ID 가 있을 때만 켜진다. 구글이 서명한 ID 토큰을 구글 서버에 확인받아 쓴다.
 //  · 비밀번호는 scrypt(솔트 포함)로 해시해 저장하고, 원문은 어디에도 남기지 않는다.
 //  · 로그인 토큰은 임의의 32바이트. DB에는 SHA-256 해시만 저장한다.
-//  · 수집 항목: 아이디, 비밀번호(해시), 이름, 소속, 닉네임, 학년 구분 (필수) / 이메일, 선택과목 (선택)
+//  · 수집 항목(모두 필수): 아이디, 비밀번호(해시), 이름, 소속, 닉네임, 학년 구분, 이메일, 선택과목
 //  · 로그인에 성공하면 같은 토큰을 HttpOnly 쿠키(km_s)로도 내려 준다. 회원 전용 문항 파일(api/c.js)이 이 쿠키로 회원인지 확인한다.
 const { neon } = require('@neondatabase/serverless');
 const crypto = require('crypto');
 
 const GRADES = ['고1', '고2', '고3', 'N수', '교사', '기타'];
-const ELECTIVES = ['', '미적분', '확률과 통계', '기하'];
+const ELECTIVES = ['미적분', '확률과 통계', '기하', '해당 없음'];   // 필수 (교사 등은 '해당 없음')
 const SESSION_DAYS = 180;
 let ready = false;
 const COOKIE = 'km_s';
@@ -106,11 +106,11 @@ module.exports = async (req, res) => {
       if (ns.err) return bad(ns.err);
       if (!nick) return bad('닉네임을 입력해 주세요.');
       if (!GRADES.includes(grade)) return bad('학년 구분을 골라 주세요.');
-      if (!ELECTIVES.includes(elective)) return bad('선택과목 값이 올바르지 않아요.');
-      if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return bad('이메일 형식이 올바르지 않아요.');
+      if (!ELECTIVES.includes(elective)) return bad('선택과목을 골라 주세요.');
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return bad('이메일을 올바르게 입력해 주세요.');
       if (b.agree14 !== true || b.agreePrivacy !== true) return bad('만 14세 이상 확인과 개인정보 수집·이용 동의가 필요해요.');
       const rows = await sql`INSERT INTO km_user (uid, pw, real_name, nick, grade, email, school, elective, last_login)
-        VALUES (${uid}, ${hashPw(pw)}, ${ns.name}, ${nick}, ${grade}, ${email || null}, ${ns.school}, ${elective || null}, now())
+        VALUES (${uid}, ${hashPw(pw)}, ${ns.name}, ${nick}, ${grade}, ${email}, ${ns.school}, ${elective}, now())
         ON CONFLICT (uid) DO NOTHING RETURNING *`;
       if (!rows.length) return bad('이미 쓰고 있는 아이디예요. 다른 아이디를 골라 주세요.', 409);
       res.status(200).json({ ok: true, token: await newSession(rows[0].id), user: pub(rows[0]) }); return;
@@ -134,11 +134,12 @@ module.exports = async (req, res) => {
       if (ns.err) return bad(ns.err);
       if (!nick) return bad('닉네임을 입력해 주세요.');
       if (!GRADES.includes(grade)) return bad('학년 구분을 골라 주세요.');
-      if (!ELECTIVES.includes(elective)) return bad('선택과목 값이 올바르지 않아요.');
+      if (!ELECTIVES.includes(elective)) return bad('선택과목을 골라 주세요.');
+      if (!g.email) return bad('이 구글 계정은 이메일이 확인되지 않아요. 아이디로 가입해 주세요.');
       if (b.agree14 !== true || b.agreePrivacy !== true) return bad('만 14세 이상 확인과 개인정보 수집·이용 동의가 필요해요.');
       const uid = 'g_' + sha(g.sub).slice(0, 14);
       const rows = await sql`INSERT INTO km_user (uid, pw, real_name, nick, grade, email, school, elective, google_sub, last_login)
-        VALUES (${uid}, ${null}, ${ns.name}, ${nick}, ${grade}, ${g.email || null}, ${ns.school}, ${elective || null}, ${g.sub}, now())
+        VALUES (${uid}, ${null}, ${ns.name}, ${nick}, ${grade}, ${g.email}, ${ns.school}, ${elective}, ${g.sub}, now())
         ON CONFLICT DO NOTHING RETURNING *`;
       if (!rows.length) return bad('가입을 처리하지 못했어요. 다시 시도해 주세요.', 409);
       res.status(200).json({ ok: true, token: await newSession(rows[0].id), user: pub(rows[0]) }); return;
@@ -205,11 +206,18 @@ module.exports = async (req, res) => {
       if (!u) { setCookie(res, null); res.status(401).json({ error: 'not signed in', msg: '로그인이 만료되었어요. 다시 로그인해 주세요.' }); return; }
       if (action === 'me') { setCookie(res, b.token); res.status(200).json({ ok: true, user: pub(u) }); return; }
       if (action === 'logout') { await sql`DELETE FROM km_session WHERE tok = ${sha(b.token)}`; setCookie(res, null); res.status(200).json({ ok: true }); return; }
-      // 이름·소속 채우기 (이 항목이 생기기 전에 가입한 회원용)
+      // 필수 정보 채우기 (이름·소속·이메일·선택과목이 필수가 되기 전에 가입한 회원용)
       if (action === 'profile') {
         const ns = nameSchool(b);
         if (ns.err) return bad(ns.err);
-        const r = await sql`UPDATE km_user SET real_name = ${ns.name}, school = ${ns.school} WHERE id = ${u.id} RETURNING *`;
+        const elective = String(b.elective || '');
+        if (!ELECTIVES.includes(elective)) return bad('선택과목을 골라 주세요.');
+        let email = u.email || '';
+        if (!u.google_sub) {
+          email = clean(b.email, 100);
+          if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return bad('이메일을 올바르게 입력해 주세요.');
+        }
+        const r = await sql`UPDATE km_user SET real_name = ${ns.name}, school = ${ns.school}, elective = ${elective}, email = ${email || null} WHERE id = ${u.id} RETURNING *`;
         res.status(200).json({ ok: true, user: pub(r[0]) }); return;
       }
       // 비밀번호 바꾸기: 현재 비밀번호를 확인한다. 다른 기기의 로그인은 풀고, 지금 기기는 그대로 둔다

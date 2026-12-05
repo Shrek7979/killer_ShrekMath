@@ -795,9 +795,9 @@ body:has(#auth:not([hidden]):not([data-closable="1"]))>:not(#auth){visibility:hi
       <label>학년<select name="grade" required><option value="">선택</option><option>고1</option><option>고2</option><option>고3</option><option>N수</option><option>교사</option><option>기타</option></select></label>
     </div>
     <div class="two">
-      <label>선택과목 <span class="opt">선택</span><select name="elective"><option value="">–</option><option>미적분</option><option>확률과 통계</option><option>기하</option></select></label>
+      <label>선택과목 <span class="opt">교사 등은 '해당 없음'</span><select name="elective" required><option value="">선택</option><option>미적분</option><option>확률과 통계</option><option>기하</option><option>해당 없음</option></select></label>
     </div>
-    <label>이메일 <span class="opt">선택 · 비밀번호를 잊었을 때 본인 확인용</span><input type="email" name="email" maxlength="100" autocomplete="email"></label>
+    <label>이메일 <span class="opt">비밀번호를 잊었을 때 본인 확인용</span><input type="email" name="email" maxlength="100" autocomplete="email" required></label>
     <label class="chk"><input type="checkbox" name="agree14" required><span>만 14세 이상입니다.</span></label>
     <label class="chk"><input type="checkbox" name="agreePrivacy" required><span><a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a>을 읽었고, 위 정보의 수집·이용에 동의합니다.</span></label>
     <button class="abtn" type="submit">가입하고 시작하기</button>
@@ -814,7 +814,7 @@ body:has(#auth:not([hidden]):not([data-closable="1"]))>:not(#auth){visibility:hi
       <label>학년<select name="grade" required><option value="">선택</option><option>고1</option><option>고2</option><option>고3</option><option>N수</option><option>교사</option><option>기타</option></select></label>
     </div>
     <div class="two">
-      <label>선택과목 <span class="opt">선택</span><select name="elective"><option value="">–</option><option>미적분</option><option>확률과 통계</option><option>기하</option></select></label>
+      <label>선택과목 <span class="opt">교사 등은 '해당 없음'</span><select name="elective" required><option value="">선택</option><option>미적분</option><option>확률과 통계</option><option>기하</option><option>해당 없음</option></select></label>
     </div>
     <label class="chk"><input type="checkbox" name="agree14" required><span>만 14세 이상입니다.</span></label>
     <label class="chk"><input type="checkbox" name="agreePrivacy" required><span><a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a>을 읽었고, 위 정보와 구글 계정 이메일의 수집·이용에 동의합니다.</span></label>
@@ -822,10 +822,14 @@ body:has(#auth:not([hidden]):not([data-closable="1"]))>:not(#auth){visibility:hi
     <button class="abtn ghost" type="button" id="gCancel">취소</button>
   </form>
   <form id="fProfile" hidden>
-    <div class="anote" style="font-size:.86rem;color:#ccc">회원 정보에 이름과 소속이 새로 생겼어요. 한 번만 채워 주세요.</div>
+    <div class="anote" style="font-size:.86rem;color:#ccc">회원 정보 항목이 바뀌었어요. 빈 칸을 한 번만 채워 주세요.</div>
     <div class="two">
       <label>이름<input type="text" name="name" maxlength="20" required></label>
       <label>소속 <span class="opt">학교·기관</span><input type="text" name="school" maxlength="40" required></label>
+    </div>
+    <div class="two">
+      <label>선택과목 <span class="opt">교사 등은 '해당 없음'</span><select name="elective" required><option value="">선택</option><option>미적분</option><option>확률과 통계</option><option>기하</option><option>해당 없음</option></select></label>
+      <label id="pfEmail">이메일<input type="email" name="email" maxlength="100" autocomplete="email"></label>
     </div>
     <button class="abtn" type="submit">저장하기</button>
   </form>
@@ -1686,11 +1690,11 @@ function showAcct(){const e=$('#acct');if(!e)return;if(!authOn()){e.hidden=true;
 function authView(v,closable){const a=$('#auth');$('#authErr').textContent='';$('#fLogin').hidden=v!=='login';$('#fSignup').hidden=v!=='signup';$('#fAcct').hidden=v!=='acct';$('#fGoogle').hidden=v!=='google';$('#fProfile').hidden=v!=='profile';$('#authTabs').hidden=v==='acct'||v==='google'||v==='profile';
   const gw=GID&&(v==='login'||v==='signup');$('#gWrap').hidden=!gw;if(gw)gsiReady();
   document.querySelectorAll('#authTabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===v));
-  $('#authSub').textContent=v==='acct'?'내 정보':v==='google'?'구글 계정으로 가입':v==='profile'?'이름과 소속을 알려 주세요':SITE.login==='required'?'로그인하고 이용해 주세요':(PAY&&PAY.members)?'회원가입(무료)하면 모든 문항을 볼 수 있어요':'로그인하면 닉네임으로 기록을 남길 수 있어요';
+  $('#authSub').textContent=v==='acct'?'내 정보':v==='google'?'구글 계정으로 가입':v==='profile'?'회원 정보를 채워 주세요':SITE.login==='required'?'로그인하고 이용해 주세요':(PAY&&PAY.members)?'회원가입(무료)하면 모든 문항을 볼 수 있어요':'로그인하면 닉네임으로 기록을 남길 수 있어요';
   if(v==='acct'&&AUTH){const u=AUTH.user;$('#acctPw').hidden=!!u.google;$('#acctAdmin').hidden=!u.admin;{const c=$('#acctChg'),f=$('#fAcct');c.hidden=!!u.google;c.open=false;f.pwOld.value=f.pwNew.value=f.pwNew2.value=''}$('#acctInfo').innerHTML=[['아이디',u.google?'Google 계정으로 로그인':u.uid],['이름',u.name||'–'],['소속',u.school||'–'],['닉네임',u.nick],['학년',u.grade],['선택과목',u.elective||'–'],['이메일',u.email||'–']].map(([k,x])=>`<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}
   a.dataset.closable=(closable||v==='acct')?'1':'';a.hidden=false;a.scrollTop=0;
   const f=v==='login'?$('#fLogin'):v==='signup'?$('#fSignup'):null;if(f&&window.innerWidth>900)setTimeout(()=>f.querySelector('input').focus(),50)}
-function authDone(j,hello){setAuth({token:j.token,user:j.user});if(!S.name){S.name=j.user.nick;save()}$('#auth').hidden=true;if(!j.user.name||!j.user.school){needProfile(j.user);return}const pb=$('#payBox');if(pb)pb.hidden=true;toast(`${j.user.nick}님, ${hello}`);if(PEND){const h=PEND;PEND='';if(location.hash===h)route();else location.hash=h;return}if(!$('#home').hidden)home();else route()}
+function authDone(j,hello){setAuth({token:j.token,user:j.user});if(!S.name){S.name=j.user.nick;save()}$('#auth').hidden=true;if(!profileOk(j.user)){needProfile(j.user);return}const pb=$('#payBox');if(pb)pb.hidden=true;toast(`${j.user.nick}님, ${hello}`);if(PEND){const h=PEND;PEND='';if(location.hash===h)route();else location.hash=h;return}if(!$('#home').hidden)home();else route()}
 async function authSubmit(form,body,hello){const btn=form.querySelector('button[type=submit]');const err=$('#authErr');err.textContent='';btn.disabled=true;
   const r=await authCall(body);btn.disabled=false;
   if(r.down){if(body.action==='delete'||SITE.login==='required'){err.textContent=DOWN_MSG;return null}guestPass('지금은 서버에 연결할 수 없어 로그인 없이 이용합니다');return null}
@@ -1754,15 +1758,16 @@ async function onGoogle(resp){GCRED=(resp&&resp.credential)||'';if(!GCRED)return
   if(r.j.need==='profile'){authView('google',$('#auth').dataset.closable==='1');const f=$('#fGoogle');if(!f.nick.value)f.nick.value=r.j.suggest||'';if(!f.name.value)f.name.value=r.j.suggestName||'';return}
   if(r.j.ok)authDone(r.j,'다시 오셨네요');else err.textContent=r.j.msg||'구글 로그인을 처리하지 못했어요.'}
 $('#fGoogle').onsubmit=e=>{e.preventDefault();const f=e.target;authSubmit(f,{action:'google',credential:GCRED,name:f.name.value,nick:f.nick.value,grade:f.grade.value,elective:f.elective.value,school:f.school.value,agree14:f.agree14.checked,agreePrivacy:f.agreePrivacy.checked},'환영합니다')};
-function needProfile(u){authView('profile');const f=$('#fProfile');f.name.value=u.name||'';f.school.value=u.school||''}   // 이름·소속이 없는 기존 회원: 채우기 전에는 닫을 수 없다
-$('#fProfile').onsubmit=async e=>{e.preventDefault();const f=e.target;const j=await authSubmit(f,{action:'profile',token:AUTH&&AUTH.token,name:f.name.value,school:f.school.value});
+const profileOk=u=>!!(u.name&&u.school&&u.elective&&(u.google||u.email));
+function needProfile(u){authView('profile');const f=$('#fProfile');f.name.value=u.name||'';f.school.value=u.school||'';f.elective.value=u.elective||'';f.email.value=u.email||'';$('#pfEmail').hidden=!!u.google;f.email.required=!u.google}   // 이름·소속이 없는 기존 회원: 채우기 전에는 닫을 수 없다
+$('#fProfile').onsubmit=async e=>{e.preventDefault();const f=e.target;const j=await authSubmit(f,{action:'profile',token:AUTH&&AUTH.token,name:f.name.value,school:f.school.value,elective:f.elective.value,email:f.email.value});
   if(j&&j.user){setAuth({token:AUTH.token,user:j.user});$('#auth').hidden=true;toast('저장했어요. 고맙습니다');if(PEND){const h=PEND;PEND='';location.hash=h}else if(!$('#home').hidden)home()}};
 $('#gCancel').onclick=()=>authView('login',$('#auth').dataset.closable==='1');
 async function initAuth(){if(!authOn())return;showAcct();
   if(SITE.login==='required'&&!(AUTH&&AUTH.token))authView('login');   // 서버 확인 전에 먼저 잠근다
   const cfg=await authCall({action:'config'});GID=(cfg.j&&cfg.j.googleClientId)||'';if(GID&&!$('#auth').hidden&&($('#fLogin').hidden===false||$('#fSignup').hidden===false)){$('#gWrap').hidden=false;gsiReady()}
   if(AUTH&&AUTH.token){const r=await authCall({action:'me',token:AUTH.token});   // 저장된 로그인은 바로 통과시키고, 뒤에서 확인만 한다(오프라인에서도 이용 가능)
-    if(r.s===401){setAuth(null);if(SITE.login==='required')authView('login')}else if(r.j.ok&&r.j.user){setAuth({token:AUTH.token,user:r.j.user});if(!r.j.user.name||!r.j.user.school)needProfile(r.j.user)}return}
+    if(r.s===401){setAuth(null);if(SITE.login==='required')authView('login')}else if(r.j.ok&&r.j.user){setAuth({token:AUTH.token,user:r.j.user});if(!profileOk(r.j.user))needProfile(r.j.user)}return}
   if(SITE.login!=='required'||isGuest())return;
   if($('#auth').hidden)authView('login');
   if(cfg.down)$('#authErr').textContent=DOWN_MSG}   // 서버가 꺼져 있어도 열어 주지 않는다
