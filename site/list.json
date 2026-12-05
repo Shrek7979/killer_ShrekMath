@@ -15386,7 +15386,7 @@
   "rate": "",
   "full": true,
   "nconds": 6,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
@@ -15409,7 +15409,7 @@
   "rate": "",
   "full": true,
   "nconds": 9,
-  "nsteps": 12,
+  "nsteps": 9,
   "art": "",
   "snip": [
    {
@@ -15436,7 +15436,7 @@
   "rate": "",
   "full": true,
   "nconds": 5,
-  "nsteps": 6,
+  "nsteps": 4,
   "art": "",
   "snip": [
    {
@@ -15459,7 +15459,7 @@
   "rate": "",
   "full": true,
   "nconds": 2,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
