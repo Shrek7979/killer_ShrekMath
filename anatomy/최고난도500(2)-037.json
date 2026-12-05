@@ -1,27 +1,27 @@
 {
- "wrong": "예상 오답 — $\\mathrm{R}$, $\\mathrm{S}$가 수선의 발임을 못 보고 직선의 교점을 직접 계산하다 막힌 경우",
+ "wrong": "예상 오답 **100** — $\\overline{\\mathrm{PQ}}$를 $\\overline{\\mathrm{PF}}=10$으로만 잡아 $\\overline{\\mathrm{QF}}$를 더하지 않은 경우",
  "intro": [
-  "초점현의 끝점과 꼭짓점을 잇는 직선은 다른 끝점의 준선 위 수선의 발을 지난다.",
-  "$\\overline{\\mathrm{RS}}=2p\\left(t_1+\\frac1{t_1}\\right)$, 높이 $\\overline{\\mathrm{PS}}=\\overline{\\mathrm{PF}}$."
+  "점 $(pt^2,2pt)$로 두면 초점현의 두 끝은 $t_1t_2=-1$입니다. 직선 $\\mathrm{OP}$($y=\\frac2{t_1}x$)는 준선과 $(-p,2pt_2)$에서 만나므로, $\\mathrm R$은 다른 끝점 $\\mathrm Q$에서 준선에 내린 수선의 발이 됩니다.",
+  "같은 이유로 $\\mathrm S$는 $\\mathrm P$의 수선의 발이라 $\\overline{\\mathrm{RS}}=2p(t_1-t_2)$, 삼각형 $\\mathrm{PRS}$의 높이는 $\\overline{\\mathrm{PS}}=\\overline{\\mathrm{PF}}$입니다. 두 조건을 나누면 $t_1=2$, $p=2$가 나오고 현의 길이는 두 초점 거리의 합입니다."
  ],
  "conds": {
   "C1": {
    "label": "초점현",
-   "why": "$t_1t_2=-1$.",
+   "why": "$\\mathrm P$, $\\mathrm F$, $\\mathrm Q$가 순서대로 한 직선 위에 있는 초점현입니다.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "$\\mathrm{R},\\mathrm{S}$",
-   "why": "$\\mathrm{OP}$, $\\mathrm{OQ}$와 준선의 교점.",
+   "why": "꼭짓점과 끝점을 잇는 직선이 준선과 만나는 점입니다.",
    "uses": [
     3
    ]
   },
   "C3": {
    "label": "수치와 묻는 것",
-   "why": "$10$, $50$; $\\overline{\\mathrm{PQ}}\\times\\overline{\\mathrm{RS}}$.",
+   "why": "$\\overline{\\mathrm{RS}}$와 넓이로 $\\overline{\\mathrm{PQ}}\\times\\overline{\\mathrm{RS}}$를 묻습니다.",
    "uses": [
     4,
     5,
@@ -30,7 +30,7 @@
   },
   "C4": {
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
     3
    ]
@@ -38,15 +38,21 @@
  },
  "concepts": [
   {
-   "h": "포물선의 정의",
+   "h": "초점현의 매개변수",
    "p": [
-    "$\\overline{\\mathrm{PF}}=$ 준선까지 거리."
+    "$\\mathrm{PQ}$의 기울기 $\\frac2{t_1+t_2}$와 $\\mathrm{PF}$의 기울기가 같으면 $t_1t_2=-1$입니다."
    ]
   },
   {
-   "h": "초점현",
+   "h": "숨은 수선의 발",
    "p": [
-    "$t_1t_2=-1$."
+    "$\\mathrm{OP}$와 준선의 교점의 $y$좌표 $-\\frac{2p}{t_1}=2pt_2$는 $\\mathrm Q$의 $y$좌표입니다. 그래서 $\\mathrm R$은 $\\mathrm Q$의 수선의 발입니다."
+   ]
+  },
+  {
+   "h": "높이 = 초점 거리",
+   "p": [
+    "$\\overline{\\mathrm{PS}}$는 $\\mathrm P$에서 준선까지 거리라 정의로 $\\overline{\\mathrm{PF}}=p(t_1^2+1)$입니다."
    ]
   }
  ],
@@ -97,17 +103,24 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm{R}$의 짝",
-   "cond": "C2",
+   "h": "현의 길이",
+   "cond": "C3",
    "text": [
-    "$\\mathrm{OP}$ 위의 $\\mathrm{R}$은 $\\mathrm{Q}$의 수선의 발."
+    "$\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}+\\overline{\\mathrm{FQ}}=10+\\frac52$입니다. 한쪽만 쓰면 $100$입니다."
    ]
   },
   {
-   "h": "나눗셈",
+   "h": "$\\mathrm R$의 위치",
+   "cond": "C2",
+   "text": [
+    "$\\mathrm R$은 $\\mathrm P$가 아니라 $\\mathrm Q$의 수선의 발입니다. 엇갈려 대응합니다."
+   ]
+  },
+  {
+   "h": "나누어 풀기",
    "cond": "C3",
    "text": [
-    "두 식을 나누면 $t_1$이 바로."
+    "$p(t_1^2+1)=10$을 $p\\left(t_1+\\frac1{t_1}\\right)=5$로 나누면 $t_1=2$입니다. $p$가 지워집니다."
    ]
   }
  ],
@@ -119,7 +132,16 @@
    ],
    "answer": 150,
    "hint": "$p\\left(t_1+\\frac1{t_1}\\right)=6$, $p(t_1^2+1)=8$ → $t_1=\\frac43$, $p=\\frac{72}{25}$. $\\overline{\\mathrm{PF}}=8$, $\\overline{\\mathrm{QF}}=\\frac92$."
+  },
+  {
+   "h": "변형 2 · 초점 거리의 곱",
+   "lead": "두 초점 거리를 곱합니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{PF}}\\times\\overline{\\mathrm{QF}}$의 값을 구하시오."
+   ],
+   "answer": 25,
+   "hint": "$10\\times\\frac52$."
   }
  ],
- "line": "꼭짓점을 지나는 직선은 수선의 발로 간다."
+ "line": "꼭짓점과 초점현 끝을 잇는 직선은 다른 끝의 수선의 발을 지난다."
 }

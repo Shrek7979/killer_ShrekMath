@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 세 접점과 초점이 직사각형을 이룸을 못 보고 $\\mathrm{U},\\mathrm{V},\\mathrm{W}$를 따로 구하다 막힌 경우",
+ "wrong": "예상 오답 **91** — 초점현의 길이를 $x_1+x_2+p$로 써서 $\\overline{\\mathrm{AB}}=\\frac{82}3+3$으로 계산한 경우",
  "intro": [
-  "$\\mathrm{AF}$ 지름의 원은 $y$축에, $\\mathrm{AB}$ 지름의 원은 준선에 접한다.",
-  "$\\vec{\\mathrm{FU}}\\perp\\vec{\\mathrm{FV}}$, $\\vec{\\mathrm{FU}}+\\vec{\\mathrm{FV}}=\\vec{\\mathrm{FW}}$ — 직사각형."
+  "$\\overline{\\mathrm{AF}}$를 지름으로 하는 원의 반지름 $\\frac{x_1+p}2$은 중심의 $x$좌표와 같아 원이 $y$축에 접하고, $\\overline{\\mathrm{AB}}$를 지름으로 하는 원은 중점과 준선 사이 거리가 반지름이라 준선에 접합니다. 세 교점은 모두 접점 하나씩입니다.",
+  "초점현이라 $y_1y_2=-4p^2$이고, 그러면 $\\overrightarrow{\\mathrm{FU}}\\cdot\\overrightarrow{\\mathrm{FV}}=0$, $\\overrightarrow{\\mathrm{FU}}+\\overrightarrow{\\mathrm{FV}}=\\overrightarrow{\\mathrm{FW}}$로 $\\mathrm F$, $\\mathrm U$, $\\mathrm W$, $\\mathrm V$가 직사각형을 이룹니다. 넓이 조건이 $\\overline{\\mathrm{FU}}\\cdot\\overline{\\mathrm{FV}}=30$이 되어 $p$와 현의 길이를 정합니다."
  ],
  "conds": {
   "C1": {
    "label": "초점현",
-   "why": "$\\mathrm{A}$, $\\mathrm{B}$, $y_1y_2=-4p^2$.",
+   "why": "초점을 지나는 직선과 포물선의 두 교점입니다.",
    "uses": [
     2,
     3
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "세 원의 접점",
-   "why": "$\\mathrm{U},\\mathrm{V}$ ($y$축), $\\mathrm{W}$ (준선).",
+   "why": "세 원이 $y$축, $y$축, 준선과 만나는 점입니다. 모두 접점입니다.",
    "uses": [
     2,
     4
@@ -23,7 +23,7 @@
   },
   "C3": {
    "label": "수치와 묻는 것",
-   "why": "$\\overline{\\mathrm{FW}}=10$, 넓이 $15$; $3\\overline{\\mathrm{AB}}$.",
+   "why": "$\\overline{\\mathrm{FW}}$와 넓이로 $3\\overline{\\mathrm{AB}}$를 묻습니다.",
    "uses": [
     4,
     5,
@@ -33,15 +33,21 @@
  },
  "concepts": [
   {
-   "h": "포물선의 정의",
+   "h": "$y$축에 접하는 원",
    "p": [
-    "$\\overline{\\mathrm{AF}}=x_1+p$."
+    "중심 $\\left(\\frac{x_1+p}2,\\frac{y_1}2\\right)$, 반지름 $\\frac{x_1+p}2$입니다. 중심의 $x$좌표 = 반지름이라 $y$축에 접하고 접점은 $\\left(0,\\frac{y_1}2\\right)$입니다."
    ]
   },
   {
-   "h": "초점현",
+   "h": "준선에 접하는 원",
    "p": [
-    "$y_1y_2=-4p^2$."
+    "초점현을 지름으로 하는 원은 준선에 접합니다. 중점에서 준선까지 거리가 $\\frac{\\overline{\\mathrm{AF}}+\\overline{\\mathrm{BF}}}2$이기 때문입니다."
+   ]
+  },
+  {
+   "h": "숨은 직사각형",
+   "p": [
+    "$p^2+\\frac{y_1y_2}4=0$이라 $\\mathrm{FU}\\perp\\mathrm{FV}$입니다. 대각선 $\\overline{\\mathrm{FW}}$로 $\\overline{\\mathrm{FU}}^2+\\overline{\\mathrm{FV}}^2=100$입니다."
    ]
   }
  ],
@@ -98,17 +104,24 @@
  ],
  "traps": [
   {
-   "h": "교점이 하나",
-   "cond": "C2",
+   "h": "초점현 길이",
+   "cond": "C3",
    "text": [
-    "세 원 모두 접한다 — 접점이 곧 교점."
+    "$\\overline{\\mathrm{AB}}=(x_1+p)+(x_2+p)$입니다. $p$를 한 번만 더하면 $\\frac{91}3$입니다."
    ]
   },
   {
-   "h": "넓이",
+   "h": "삼각형 $\\mathrm{FUW}$",
    "cond": "C3",
    "text": [
-    "$\\frac12\\overline{\\mathrm{FU}}\\cdot\\overline{\\mathrm{FV}}$."
+    "직사각형의 절반이라 넓이는 $\\frac12\\overline{\\mathrm{FU}}\\cdot\\overline{\\mathrm{FV}}$입니다. 그래서 곱이 $30$입니다."
+   ]
+  },
+  {
+   "h": "$p$ 결정",
+   "cond": "C3",
+   "text": [
+    "$\\overline{\\mathrm{FU}}^2\\overline{\\mathrm{FV}}^2=(p^2+\\frac{y_1^2}4)(p^2+\\frac{y_2^2}4)$를 $y_1y_2=-4p^2$로 정리해 $p=3$을 얻습니다."
    ]
   }
  ],
@@ -120,7 +133,16 @@
    ],
    "answer": 25,
    "hint": "$\\overline{\\mathrm{FU}}\\cdot\\overline{\\mathrm{FV}}=40=10p$ → $p=4$. $\\frac{y_1^2+y_2^2}4=100-32=68$, $\\overline{\\mathrm{AB}}=\\frac{68}4+8$."
+  },
+  {
+   "h": "변형 2 · $y$좌표의 곱",
+   "lead": "초점현의 성질을 묻습니다.",
+   "body": [
+    "같은 조건에서 두 점 $\\mathrm A$, $\\mathrm B$의 $y$좌표의 곱의 절댓값을 구하시오."
+   ],
+   "answer": 36,
+   "hint": "$|y_1y_2|=4p^2=36$."
   }
  ],
- "line": "세 접점과 초점 — 숨은 직사각형."
+ "line": "세 원의 접점과 초점이 직사각형 — 초점현 $y_1y_2=-4p^2$."
 }
