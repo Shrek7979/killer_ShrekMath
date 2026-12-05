@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $\\overline{\\mathrm{OT}}\\times\\overline{\\mathrm{ON}}=c^2$을 못 찾고 미지수 $a,b,x_0$를 한꺼번에 풀다 막힌 경우",
+ "wrong": "예상 오답 **875** — $\\overline{\\mathrm{TN}}$을 $8+2=10$으로 잡아 $\\mathrm N$을 원점 반대쪽에 둔 경우",
  "answer": 315,
  "full": true,
  "body": [
@@ -35,7 +35,7 @@
    ],
    "text": "두 초점이 $\\mathrm{F}(c,\\,0)$ , $\\mathrm{F'}(-c,\\,0)$ $(c>0)$ 인 타원 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ $(a>b>0)$ 위의 점 중 제 $1$ 사분면에 있는 점 $\\mathrm{P}$ 가 있다.",
    "label": "타원과 점 $\\mathrm{P}$",
-   "why": "제$1$사분면 위의 점 $(x_0,y_0)$.",
+   "why": "초점 $(\\pm c,0)$인 타원 위 제1사분면의 점입니다.",
    "uses": [
     2,
     3
@@ -49,7 +49,7 @@
    ],
    "text": "점 $\\mathrm{P}$ 에서의 타원의 접선이 $x$ 축과 만나는 점을 $\\mathrm{T}$ , 점 $\\mathrm{P}$ 를 지나고 이 접선에 수직인 직선이 $x$ 축과 만나는 점을 $\\mathrm{N}$ 이라 하자.",
    "label": "$\\mathrm{T},\\mathrm{N}$",
-   "why": "접선과 그 수직선의 $x$절편.",
+   "why": "접선과 법선의 $x$절편 $\\mathrm T$, $\\mathrm N$입니다.",
    "uses": [
     2
    ]
@@ -62,7 +62,7 @@
    ],
    "text": "$\\overline{\\mathrm{ON}}=2$ , $\\overline{\\mathrm{OT}}=8$ , $\\overline{\\mathrm{PF}}=3$ 일 때, 삼각형 $\\mathrm{PTN}$ 의 넓이를 $S$ 라 하자.",
    "label": "수치",
-   "why": "$\\overline{\\mathrm{ON}}=2$, $\\overline{\\mathrm{OT}}=8$, $\\overline{\\mathrm{PF}}=3$.",
+   "why": "두 절편과 초점 거리가 주어집니다.",
    "uses": [
     2,
     3,
@@ -77,7 +77,7 @@
    ],
    "text": "$4 S^{2}$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$4S^2$.",
+   "why": "$4S^2$을 묻습니다. $S$에 근호가 있습니다.",
    "uses": [
     4
    ]
@@ -90,28 +90,34 @@
    ],
    "text": "(단, $\\mathrm{O}$ 는 원점이다.) [4점]",
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
     2
    ]
   }
  ],
  "intro": [
-  "접선의 $x$절편 $\\frac{a^2}{x_0}$, 수직선의 $x$절편 $\\frac{c^2}{a^2}x_0$ — 곱이 $c^2$으로 일정.",
-  "$c=4$를 먼저 잡고, 초점 거리 $a-\\frac cax_0$로 $a$를 정한다."
+  "점 $\\mathrm P(x_0,y_0)$에서의 접선의 $x$절편은 $\\frac{a^2}{x_0}$, 접선에 수직인 직선(법선)의 $x$절편은 $\\frac{c^2}{a^2}x_0$입니다. 두 값의 곱이 $c^2$으로 $\\mathrm P$와 무관하게 일정하다는 숨은 관계에서 $c^2=16$이 먼저 나옵니다.",
+  "$\\overline{\\mathrm{ON}}=2$에서 $x_0=\\frac{a^2}8$, 초점 거리 $\\overline{\\mathrm{PF}}=a-\\frac cax_0=\\frac a2=3$에서 $a=6$입니다. $\\mathrm T$, $\\mathrm N$이 모두 원점 오른쪽에 있으므로 밑변 $\\overline{\\mathrm{TN}}=6$, 높이 $y_0$으로 넓이를 구합니다."
  ],
  "topic": "타원 — 접선과 그에 수직인 직선의 x절편의 곱",
  "concepts": [
   {
-   "h": "타원의 접선",
+   "h": "절편의 곱",
    "p": [
-    "$\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1$."
+    "$\\overline{\\mathrm{OT}}\\cdot\\overline{\\mathrm{ON}}=\\frac{a^2}{x_0}\\cdot\\frac{c^2x_0}{a^2}=c^2$입니다. 그래서 $c^2=16$이 $\\mathrm P$를 몰라도 정해집니다."
    ]
   },
   {
    "h": "초점 거리",
    "p": [
-    "$\\overline{\\mathrm{PF}}=a-\\frac cax_0$."
+    "타원 위 점에서 $\\overline{\\mathrm{PF}}=a-ex=a-\\frac cax$입니다. 완전제곱 $(x-c)^2+y^2=\\left(a-\\frac cax\\right)^2$에서 나옵니다."
+   ]
+  },
+  {
+   "h": "넓이",
+   "p": [
+    "$\\mathrm T$, $\\mathrm N$이 $x$축 위라 밑변 $\\overline{\\mathrm{TN}}$, 높이 $y_0$입니다. $y_0^2=20\\left(1-\\frac{81}{144}\\right)=\\frac{35}4$입니다."
    ]
   }
  ],
@@ -161,17 +167,24 @@
  ],
  "traps": [
   {
-   "h": "숨은 상수",
+   "h": "$\\mathrm N$의 위치",
    "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{OT}}\\cdot\\overline{\\mathrm{ON}}=c^2$ — $\\mathrm{P}$와 무관."
+    "$\\frac{c^2}{a^2}x_0>0$이라 $\\mathrm N$은 원점 오른쪽입니다. $\\overline{\\mathrm{TN}}=8-2=6$입니다."
    ]
   },
   {
-   "h": "밑변",
-   "cond": "C4",
+   "h": "법선의 절편",
+   "cond": "C2",
    "text": [
-    "밑변 $\\overline{\\mathrm{TN}}=8-2$, 높이는 $y_0$."
+    "법선 방향은 접선의 법선벡터 $\\left(\\frac{x_0}{a^2},\\frac{y_0}{b^2}\\right)$입니다. 이 방향으로 $y=0$까지 가면 $x_0-\\frac{b^2}{a^2}x_0$입니다."
+   ]
+  },
+  {
+   "h": "$b^2$",
+   "cond": "C3",
+   "text": [
+    "$b^2=a^2-c^2=36-16=20$입니다. $c^2$을 먼저 구해야 $b^2$이 정해집니다."
    ]
   }
  ],
@@ -183,8 +196,17 @@
    ],
    "answer": 396,
    "hint": "$c^2=36$, $x_0=\\frac{a^2}{12}$, $\\overline{\\mathrm{PF}}=\\frac a2=5$에서 $a=10$, $b^2=64$. $x_0=\\frac{25}3$, $y_0^2=\\frac{176}{9}$, $S=\\frac12\\cdot9\\cdot y_0$."
+  },
+  {
+   "h": "변형 2 · 초점 거리의 곱",
+   "lead": "넓이 대신 거리의 곱을 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{PF}}\\times\\overline{\\mathrm{PF'}}$의 값을 구하시오."
+   ],
+   "answer": 27,
+   "hint": "$\\overline{\\mathrm{PF'}}=2a-3=9$."
   }
  ],
- "line": "두 $x$절편의 곱 $=c^2$ — 초점이 먼저.",
+ "line": "접선·법선의 $x$절편의 곱은 $c^2$.",
  "note": ""
 }

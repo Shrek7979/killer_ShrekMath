@@ -12,7 +12,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — $b^2+n^2$을 $a^2-m^2$으로 바꾸지 못하고 네 미지수를 따로 구하려 한 경우",
+ "wrong": "예상 오답 **425** — $a^2-m^2=\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=425$를 구한 뒤 이를 $a^2+m^2$으로 착각한 경우",
  "answer": 457,
  "full": true,
  "body": [
@@ -35,7 +35,7 @@
    ],
    "text": "두 점 $\\mathrm{F}(6,\\,0)$ , $\\mathrm{F'}(-6,\\,0)$ 을 초점으로 하는 타원 $E$ 와 쌍곡선 $H$ 가 제 $1$ 사분면 위의 점 $\\mathrm{P}$ 에서 만난다.",
    "label": "공초점",
-   "why": "$a^2-b^2=m^2+n^2=36$.",
+   "why": "초점 $(\\pm6,0)$을 공유하는 타원과 쌍곡선의 제1사분면 교점입니다.",
    "uses": [
     2
    ]
@@ -48,7 +48,7 @@
    ],
    "text": "점 $\\mathrm{P}$ 에서의 타원 $E$ 의 접선과 쌍곡선 $H$ 의 접선이 $y$ 축과 만나는 점을 각각 $\\mathrm{Q}$ , $\\mathrm{R}$ 라 하자.",
    "label": "$\\mathrm{Q},\\mathrm{R}$",
-   "why": "두 접선의 $y$절편.",
+   "why": "교점에서 두 곡선의 접선이 $y$축과 만나는 점입니다.",
    "uses": [
     3
    ]
@@ -61,7 +61,7 @@
    ],
    "text": "$\\overline{\\mathrm{QR}}=\\frac{85}{3}$ 이고 삼각형 $\\mathrm{PF'F}$ 의 넓이가 $90$ 일 때, 타원 $E$ 의 장축의 길이를 $2 a$ , 쌍곡선 $H$ 의 주축의 길이를 $2 m$ 이라 하자.",
    "label": "수치",
-   "why": "$\\overline{\\mathrm{QR}}=\\frac{85}3$, 넓이 $90$.",
+   "why": "$\\overline{\\mathrm{QR}}$과 삼각형 넓이로 $\\mathrm P$를 정합니다.",
    "uses": [
     2,
     4,
@@ -76,28 +76,34 @@
    ],
    "text": "$a^{2}+m^{2}$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "$a^2+m^2$.",
+   "why": "$a^2+m^2$을 묻습니다. 합입니다.",
    "uses": [
     6
    ]
   }
  ],
  "intro": [
-  "두 접선의 $y$절편: $\\frac{b^2}{y_0}$, $-\\frac{n^2}{y_0}$ → $\\overline{\\mathrm{QR}}=\\frac{b^2+n^2}{y_0}$.",
-  "$b^2+n^2=a^2-m^2=\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}$ — 정의 두 개의 곱."
+  "공초점 타원과 쌍곡선의 교점 $\\mathrm P(x_0,y_0)$에서 두 접선의 $y$절편은 $\\frac{b^2}{y_0}$, $-\\frac{n^2}{y_0}$이라 $\\overline{\\mathrm{QR}}=\\frac{b^2+n^2}{y_0}$입니다. 삼각형 넓이 $90$에서 $y_0=15$가 바로 나옵니다.",
+  "$b^2+n^2=(a^2-36)+(36-m^2)=a^2-m^2$이고, 두 정의 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$, $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2m$을 곱하면 $a^2-m^2=\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}$입니다. 이 연결로 거리의 곱이 $425$가 되고, $x_0=14$에서 두 거리 $17$, $25$를 얻습니다."
  ],
  "topic": "초점을 공유하는 타원과 쌍곡선 — 교점에서의 두 접선의 y절편",
  "concepts": [
   {
-   "h": "타원·쌍곡선의 정의",
+   "h": "접선의 $y$절편",
    "p": [
-    "합 $2a$, 차 $2m$ → 곱 $=a^2-m^2$."
+    "타원 접선 $\\frac{x_0x}{a^2}+\\frac{y_0y}{b^2}=1$의 $y$절편은 $\\frac{b^2}{y_0}$, 쌍곡선 접선은 $-\\frac{n^2}{y_0}$입니다. 부호가 반대라 거리가 합이 됩니다."
    ]
   },
   {
-   "h": "접선의 $y$절편",
+   "h": "공초점 관계",
    "p": [
-    "타원 $\\frac{b^2}{y_0}$, 쌍곡선 $-\\frac{n^2}{y_0}$."
+    "$a^2-b^2=36=m^2+n^2$입니다. 그래서 $b^2+n^2=a^2-m^2$으로 두 곡선의 주축만 남습니다."
+   ]
+  },
+  {
+   "h": "정의의 곱",
+   "p": [
+    "두 정의에서 $a=\\frac{\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}}}2$, $m=\\frac{\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}}2$입니다. 그래서 $a^2-m^2=\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}$로 거리의 곱이 됩니다."
    ]
   }
  ],
@@ -154,17 +160,24 @@
  ],
  "traps": [
   {
-   "h": "부호",
-   "cond": "C2",
+   "h": "합과 차",
+   "cond": "C4",
    "text": [
-    "쌍곡선 접선의 $y$절편은 음수 — 차가 아니라 합."
+    "거리의 곱은 $a^2-m^2$입니다. 묻는 것은 $a^2+m^2$이라 $a=21$, $m=4$를 구해야 합니다."
    ]
   },
   {
-   "h": "$X=x_0^2$",
+   "h": "$x_0$ 방정식",
    "cond": "C3",
    "text": [
-    "이차방정식의 양수 근 하나만."
+    "$\\overline{\\mathrm{PF}}^2\\overline{\\mathrm{PF'}}^2=425^2$을 $X=x_0^2$의 이차방정식으로 풉니다. $X=196$만 양수입니다."
+   ]
+  },
+  {
+   "h": "넓이의 밑변",
+   "cond": "C3",
+   "text": [
+    "삼각형 $\\mathrm{PF'F}$의 밑변은 $\\overline{\\mathrm{FF'}}=12$입니다. 그래서 $6y_0=90$입니다."
    ]
   }
  ],
@@ -176,8 +189,17 @@
    ],
    "answer": 153,
    "hint": "$y_0=9$, $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=135$에서 $x_0=6$, 거리 $9,15$. $a=12$, $m=3$."
+  },
+  {
+   "h": "변형 2 · 켤레축",
+   "lead": "쌍곡선의 켤레축을 묻습니다.",
+   "body": [
+    "같은 조건에서 쌍곡선 $H$의 켤레축의 길이를 $2n$이라 할 때, $(2n)^2$의 값을 구하시오."
+   ],
+   "answer": 80,
+   "hint": "$n^2=36-m^2=20$."
   }
  ],
- "line": "절편의 합 = 정의 두 개의 곱.",
+ "line": "공초점 교점에서 $a^2-m^2=\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}$.",
  "note": ""
 }

@@ -10,7 +10,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — 장축의 끝점을 $2$개씩 세거나 $|d|=16$을 빠뜨린 경우",
+ "wrong": "예상 오답 **230** — 장축의 끝점 $d=\\pm16$에서도 점이 $2$개씩 있다고 세어 $n=14$, $s=216$으로 계산한 경우",
  "answer": 188,
  "full": true,
  "body": [
@@ -31,7 +31,7 @@
    ],
    "text": "두 초점이 $\\mathrm{F}(16,\\,0)$ , $\\mathrm{F'}(-16,\\,0)$ 이고 장축의 길이가 $40$ 인 타원 위의 점 $\\mathrm{P}$ 중 $\\overline{\\mathrm{PF}}$ 와 $\\overline{\\mathrm{OP}}$ 가 모두 자연수인 점의 개수를 $n$ , 이러한 모든 점 $\\mathrm{P}$ 에 대한 $\\overline{\\mathrm{OP}}$ 의 값의 합을 $s$ 라 할 때, $n+s$ 의 값을 구하시오.",
    "label": "타원과 셈",
-   "why": "$c=16$, $a=20$, $b=12$. 두 거리가 모두 자연수인 점.",
+   "why": "장축 $40$, 초점 $(\\pm16,0)$인 타원에서 두 거리가 자연수인 점을 셉니다.",
    "uses": [
     2,
     3,
@@ -47,28 +47,34 @@
    ],
    "text": "(단, $\\mathrm{O}$ 는 원점이다.) [4점]",
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다. $\\overline{\\mathrm{OP}}$의 기준입니다.",
    "uses": [
     2
    ]
   }
  ],
  "intro": [
-  "$\\overline{\\mathrm{PF}}=20-\\frac45x$, $\\overline{\\mathrm{OP}}^2=144+\\left(\\frac45x\\right)^2$.",
-  "$d=20-\\overline{\\mathrm{PF}}$로 두면 $\\overline{\\mathrm{OP}}^2=144+d^2$ — 피타고라스 수 찾기."
+  "초점 거리 공식으로 $\\overline{\\mathrm{PF}}=20-\\frac45x$이고, $\\overline{\\mathrm{OP}}^2=x^2+144\\left(1-\\frac{x^2}{400}\\right)=144+\\left(\\frac45x\\right)^2$입니다. $d=\\frac45x=20-\\overline{\\mathrm{PF}}$로 두면 $\\overline{\\mathrm{OP}}^2=144+d^2$이라는 숨은 관계가 드러납니다.",
+  "$\\overline{\\mathrm{PF}}$가 자연수이면 $d$는 $-16\\le d\\le16$인 정수이고, $144+d^2$이 제곱수여야 하므로 $(\\overline{\\mathrm{OP}}-|d|)(\\overline{\\mathrm{OP}}+|d|)=144$의 인수분해로 후보를 찾습니다. 장축 끝점은 점이 하나뿐이라는 점에 주의해 셉니다."
  ],
  "topic": "타원 — 초점까지의 거리와 중심까지의 거리가 모두 자연수인 점",
  "concepts": [
   {
    "h": "초점 거리",
    "p": [
-    "$\\overline{\\mathrm{PF}}=a-ex$."
+    "$\\overline{\\mathrm{PF}}=a-ex=20-\\frac45x$입니다. $x\\in[-20,20]$이라 $\\overline{\\mathrm{PF}}\\in[4,36]$입니다."
    ]
   },
   {
-   "h": "인수분해로 세기",
+   "h": "숨은 피타고라스",
    "p": [
-    "$(\\overline{\\mathrm{OP}}-|d|)(\\overline{\\mathrm{OP}}+|d|)=144$."
+    "$\\overline{\\mathrm{OP}}^2=b^2+d^2=144+d^2$입니다. 자연수 조건이 피타고라스 수 $(12,d,\\overline{\\mathrm{OP}})$ 찾기가 됩니다."
+   ]
+  },
+  {
+   "h": "인수분해 탐색",
+   "p": [
+    "$144=(\\overline{\\mathrm{OP}}-|d|)(\\overline{\\mathrm{OP}}+|d|)$에서 두 인수의 기우가 같아야 합니다. $|d|=0,5,9,16,35$이고 범위에서 $35$는 빠집니다."
    ]
   }
  ],
@@ -125,17 +131,25 @@
  ],
  "traps": [
   {
-   "h": "꼭짓점",
+   "h": "끝점 개수",
    "cond": "C1",
    "text": [
-    "$d=\\pm16$은 장축의 끝 — 점이 하나뿐."
+    "$d=\\pm16$이면 $x=\\pm20$인 장축 끝점이라 $y=0$, 점이 하나뿐입니다. 그 외에는 $y=\\pm$로 두 점씩입니다."
    ]
   },
   {
-   "h": "범위",
+   "h": "$d$의 범위",
    "cond": "C1",
    "text": [
-    "$|d|\\le16$ — $|d|=35$는 제외."
+    "$|d|\\le16$이라 $|d|=35$는 타원 밖입니다. 인수분해로 나온 모든 해를 쓰면 안 됩니다."
+   ]
+  },
+  {
+   "h": "$d=0$",
+   "cond": "C1",
+   "text": [
+    "$d=0$은 $x=0$인 단축 끝점 두 개로 $\\overline{\\mathrm{OP}}=12$입니다. 양수만 세면 놓칩니다.",
+    "이때 $\\overline{\\mathrm{PF}}=20$으로 자연수입니다."
    ]
   }
  ],
@@ -147,8 +161,17 @@
    ],
    "answer": 76,
    "hint": "$\\overline{\\mathrm{OP}}^2=256+d^2$, $|d|\\le12$ → $d=0$($16$, $2$개), $d=\\pm12$($20$, $1$개씩)."
+  },
+  {
+   "h": "변형 2 · 제1사분면",
+   "lead": "점을 제1사분면으로 제한합니다.",
+   "body": [
+    "같은 타원 위의 점 $\\mathrm P$ 중 제$1$사분면에 있고 $\\overline{\\mathrm{PF}}$와 $\\overline{\\mathrm{OP}}$가 모두 자연수인 점의 개수를 $n$, $\\overline{\\mathrm{OP}}$의 합을 $s$라 할 때, $n+s$의 값을 구하시오."
+   ],
+   "answer": 30,
+   "hint": "$d=5$, $9$인 점 하나씩: $n=2$, $s=13+15$."
   }
  ],
- "line": "초점 거리 하나가 피타고라스 수로 바뀐다.",
+ "line": "$\\overline{\\mathrm{OP}}^2=b^2+(a-\\overline{\\mathrm{PF}})^2$ — 피타고라스 수 탐색.",
  "note": ""
 }
