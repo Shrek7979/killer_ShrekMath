@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 두 넓이를 각각 근사해 $\\theta^3$ 차수의 차를 잃은 경우",
+ "wrong": "예상 오답 **6** — 닮음비의 제곱을 놓쳐 $f-g=f(1-\\cos3\\theta)$로 계산한 경우",
  "intro": [
-  "원주각 → △PQR ∼ △BAR, 닮음비 $\\cos3\\theta$.",
-  "$f-g=f\\sin^23\\theta$, $f\\sim\\frac{4\\theta}3$."
+  "$\\angle\\mathrm{APB}=\\angle\\mathrm{AQB}=\\frac\\pi2$이고 원주각으로 $\\angle\\mathrm{RPQ}=2\\theta$, $\\angle\\mathrm{RQP}=\\theta$이므로 삼각형 PQR과 BAR이 닮음입니다. 닮음비는 $\\overline{\\mathrm{PQ}}:\\overline{\\mathrm{AB}}=\\cos3\\theta$입니다.",
+  "그래서 $g=f\\cos^23\\theta$, $f-g=f\\sin^23\\theta$이고 $f=\\frac{2\\sin2\\theta\\sin\\theta}{\\sin3\\theta}$이므로 $\\frac{f-g}{\\theta^3}\\to2\\cdot2\\cdot1\\cdot3=12$입니다."
  ],
  "conds": {
   "C1": {
    "label": "도형",
-   "why": "지름 AB$=2$, $\\angle$PAB$=\\theta$, $\\angle$QBA$=2\\theta$, R=AP∩BQ.",
+   "why": "지름 AB 위 반원에 각 조건으로 P, Q를 잡습니다.",
    "uses": [
     1,
     2
@@ -15,23 +15,27 @@
   },
   "C2": {
    "label": "함수",
-   "why": "$f$=△ABR, $g$=△PQR.",
+   "why": "두 삼각형의 넓이 $f$, $g$입니다.",
    "uses": [
-    3,
-    4,
-    5
+    2,
+    3
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$\\lim\\frac{f-g}{\\theta^3}$.",
+   "why": "넓이 차를 $\\theta^3$으로 나눈 극한입니다.",
    "uses": [
-    6
+    4
    ]
   },
   "C5": {
    "label": "단서",
-   "why": "$0<\\theta<\\frac\\pi6$.",
+   "why": "$\\theta$의 범위 단서입니다.",
+   "uses": []
+  },
+  "C4": {
+   "label": "연결",
+   "why": "값을 구한다는 연결 문장입니다.",
    "uses": []
   }
  },
@@ -39,13 +43,23 @@
   {
    "h": "원주각",
    "p": [
-    "같은 호의 원주각."
+    "같은 호에 대한 원주각은 같습니다.",
+    "$\\angle\\mathrm{APQ}=\\angle\\mathrm{ABQ}=2\\theta$입니다."
    ]
   },
   {
-   "h": "닮음",
+   "h": "닮음 넓이",
    "p": [
-    "넓이비 = 닮음비²."
+    "닮음비가 $k$이면 넓이비는 $k^2$입니다.",
+    "그래서 $f-g=f(1-\\cos^23\\theta)$입니다."
+   ]
+  },
+  {
+   "h": "사인법칙",
+   "p": [
+    "삼각형 ABR에서 $\\overline{\\mathrm{AR}}=\\frac{2\\sin2\\theta}{\\sin3\\theta}$입니다.",
+    "$f=\\frac12\\cdot2\\cdot\\overline{\\mathrm{AR}}\\sin\\theta$입니다.",
+    "$\\angle\\mathrm{ARB}=\\pi-3\\theta$입니다."
    ]
   }
  ],
@@ -59,28 +73,15 @@
   },
   {
    "title": "각",
-   "text": "$$\\angle{\\mathrm{RPQ}}=\\angle{\\mathrm{APQ}}=\\angle{\\mathrm{ABQ}}=2 \\theta,\\,\\,\\,\\angle{\\mathrm{RQP}}=\\angle{\\mathrm{BQP}}=\\angle{\\mathrm{BAP}}=\\theta$$",
+   "text": "$$\\angle{\\mathrm{RPQ}}=\\angle{\\mathrm{APQ}}=\\angle{\\mathrm{ABQ}}=2 \\theta,\\,\\,\\,\\angle{\\mathrm{RQP}}=\\angle{\\mathrm{BQP}}=\\angle{\\mathrm{BAP}}=\\theta$$ 이므로 삼각형 ${\\mathrm{PQR}}$ 와 삼각형 ${\\mathrm{BAR}}$ 는 닮음이고 닮음비는 $\\overline{{\\mathrm{PQ}}}:\\overline{{\\mathrm{AB}}}$ 이다. $\\angle{\\mathrm{QAB}}=\\frac{\\pi}{2}-2 \\theta$ 이므로 $\\angle{\\mathrm{PAQ}}=\\frac{\\pi}{2}-3 \\theta$ 이고, 현 ${\\mathrm{PQ}}$ 의 길이는 $\\overline{{\\mathrm{PQ}}}=2 \\sin \\left(\\frac{\\pi}{2}-3 \\theta \\right)=2 \\cos 3 \\theta$ 이다. 따라서",
    "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "닮음비",
-   "text": "이므로 삼각형 ${\\mathrm{PQR}}$ 와 삼각형 ${\\mathrm{BAR}}$ 는 닮음이고 닮음비는 $\\overline{{\\mathrm{PQ}}}:\\overline{{\\mathrm{AB}}}$ 이다. $\\angle{\\mathrm{QAB}}=\\frac{\\pi}{2}-2 \\theta$ 이므로 $\\angle{\\mathrm{PAQ}}=\\frac{\\pi}{2}-3 \\theta$ 이고, 현 ${\\mathrm{PQ}}$ 의 길이는 $\\overline{{\\mathrm{PQ}}}=2 \\sin \\left(\\frac{\\pi}{2}-3 \\theta \\right)=2 \\cos 3 \\theta$ 이다. 따라서",
-   "uses": [
+    "C1",
     "C2"
    ]
   },
   {
    "title": "차",
-   "text": "$$g(\\theta)=f(\\theta)\\cos^{2}3 \\theta,\\,\\,\\,f(\\theta)-g(\\theta)=f(\\theta)\\sin^{2}3 \\theta$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "$f$",
-   "text": "이다. 삼각형 ${\\mathrm{ABR}}$ 에서 $\\angle{\\mathrm{ARB}}=\\pi-3 \\theta$ 이므로 사인법칙에서 $\\overline{{\\mathrm{AR}}}=\\frac{2 \\sin 2 \\theta}{\\sin 3 \\theta}$ 이고 $f(\\theta)=\\frac{1}{2}\\times 2 \\times \\overline{{\\mathrm{AR}}}\\times \\sin \\theta=\\frac{2 \\sin 2 \\theta \\sin \\theta}{\\sin 3 \\theta}$ 이다.",
+   "text": "$$g(\\theta)=f(\\theta)\\cos^{2}3 \\theta,\\,\\,\\,f(\\theta)-g(\\theta)=f(\\theta)\\sin^{2}3 \\theta$$ 이다. 삼각형 ${\\mathrm{ABR}}$ 에서 $\\angle{\\mathrm{ARB}}=\\pi-3 \\theta$ 이므로 사인법칙에서 $\\overline{{\\mathrm{AR}}}=\\frac{2 \\sin 2 \\theta}{\\sin 3 \\theta}$ 이고 $f(\\theta)=\\frac{1}{2}\\times 2 \\times \\overline{{\\mathrm{AR}}}\\times \\sin \\theta=\\frac{2 \\sin 2 \\theta \\sin \\theta}{\\sin 3 \\theta}$ 이다.",
    "uses": [
     "C2"
    ]
@@ -95,17 +96,28 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm{PQ}=2\\cos3\\theta$",
+   "h": "제곱",
    "cond": "C2",
    "text": [
-    "$\\angle$PAQ$=\\frac\\pi2-3\\theta$."
+    "$g=f\\cos^23\\theta$입니다.",
+    "제곱을 빼면 $\\frac92\\theta^2$이 됩니다."
    ]
   },
   {
-   "h": "정확한 상쇄",
+   "h": "$\\overline{\\mathrm{PQ}}$",
+   "cond": "C2",
+   "text": [
+    "$\\overline{\\mathrm{PQ}}=2\\sin\\angle\\mathrm{PAQ}=2\\cos3\\theta$입니다.",
+    "$\\angle\\mathrm{PAQ}=\\frac\\pi2-3\\theta$입니다."
+   ]
+  },
+  {
+   "h": "차수",
    "cond": "C3",
    "text": [
-    "근사 없이 $\\sin^2$."
+    "$f\\sim\\frac43\\theta$, $\\sin^23\\theta\\sim9\\theta^2$입니다.",
+    "곱하면 $12\\theta^3$입니다.",
+    "$2\\times2\\times1\\times3=12$입니다."
    ]
   }
  ],
@@ -117,7 +129,16 @@
    ],
    "answer": 24,
    "hint": "닮음비 $\\cos4\\theta$: $\\frac{6\\theta}4\\cdot16\\theta^2$."
+  },
+  {
+   "h": "변형 2 · $f$의 극한",
+   "lead": "다른 극한을 묻습니다.",
+   "body": [
+    "같은 상황에서 $3\\lim_{\\theta\\to0+}\\frac{f(\\theta)}\\theta$의 값을 구하시오."
+   ],
+   "answer": 4,
+   "hint": "$f\\sim\\frac{2\\cdot2\\theta\\cdot\\theta}{3\\theta}$."
   }
  ],
- "line": "원주각 닮음 → 차를 정확히."
+ "line": "원주각 → 닮음 → 넓이비는 제곱."
 }
