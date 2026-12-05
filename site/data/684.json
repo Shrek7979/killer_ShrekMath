@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2022학년도 대학수학능력시험 29번 변형",
  "rate": "",
- "wrong": "예상 오답 — 원 전체에서 최대·최소를 구해 삼각형 영역을 무시한 경우",
+ "wrong": "예상 오답 **84** — 조건 (가)를 무시하고 원 전체에서 $6+12\\cos$의 범위를 잡아 $M=18$, $m=-6$으로 계산한 경우",
  "answer": 192,
  "full": true,
  "body": [
@@ -46,7 +46,7 @@
    ],
    "text": "$\\overline{{\\mathrm{OA}}}=6$ , $\\overline{{\\mathrm{OB}}}=4$ , $\\angle{\\mathrm{AOB}}=\\frac{\\pi}{3}$ 인 삼각형 ${\\mathrm{OAB}}$ 에 대하여 점 ${\\mathrm{P}}$ 가 다음 조건을 만족시킨다.",
    "label": "삼각형",
-   "why": "OA$=6$, OB$=4$, $\\angle$O$=\\frac\\pi3$.",
+   "why": "두 변과 끼인각이 주어진 삼각형입니다.",
    "uses": []
   },
   {
@@ -57,7 +57,7 @@
    ],
    "text": "(가) $\\vec{{\\mathrm{OP}}}=s \\vec{{\\mathrm{OA}}}+t \\vec{{\\mathrm{OB}}}$ $(s \\ge 0,\\,t \\ge 0,\\,s+t \\le 1)$",
    "label": "(가)",
-   "why": "P는 삼각형 내부 또는 둘레.",
+   "why": "P가 삼각형 내부 또는 둘레 위에 있습니다.",
    "uses": [
     1,
     2
@@ -71,7 +71,7 @@
    ],
    "text": "(나) $\\angle{\\mathrm{OPA}}=\\frac{\\pi}{2}$",
    "label": "(나)",
-   "why": "$\\angle$OPA$=\\frac\\pi2$.",
+   "why": "P에서 OA를 보는 각이 직각입니다.",
    "uses": [
     1
    ]
@@ -84,31 +84,36 @@
    ],
    "text": "$\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OB}}}$ 의 최댓값을 $M$ , 최솟값을 $m$ 이라 할 때, $7(M+m)$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OB}}$의 최대 $M$, 최소 $m$; $7(M+m)$.",
+   "why": "내적의 최댓값과 최솟값의 합을 구합니다.",
    "uses": [
     3,
-    4,
-    5,
-    6
+    4
    ]
   }
  ],
  "intro": [
-  "P는 OA 지름 원 위, 삼각형 안의 호 H$_1$~H$_2$.",
-  "$\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OB}}=6+12\\cos(\\varphi-\\frac\\pi3)$, 호 끝점에서."
+  "(가)는 P가 삼각형 OAB의 내부 또는 둘레 위에 있다는 뜻이고, (나)는 P가 OA를 지름으로 하는 원 위에 있다는 뜻입니다. 두 조건을 함께 만족하는 P는 O에서 AB에 내린 수선의 발 $\\mathrm H_1$부터 A에서 OB에 내린 수선의 발 $\\mathrm H_2$까지의 호입니다.",
+  "원의 중심 M$(3,0)$을 이용하면 $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OB}}=6+12\\cos(\\varphi-\\frac\\pi3)$이고 호에서 감소하므로 $M=\\frac{108}7$, $m=12$, $7(M+m)=192$입니다."
  ],
  "topic": "평면벡터",
  "concepts": [
   {
-   "h": "원주각",
+   "h": "영역 해석",
    "p": [
-    "지름 → 직각."
+    "$s,t\\ge0$, $s+t\\le1$은 삼각형 영역입니다."
+   ]
+  },
+  {
+   "h": "지름의 원",
+   "p": [
+    "$\\angle\\mathrm{OPA}=\\frac\\pi2$이면 P는 OA를 지름으로 하는 원 위에 있습니다."
    ]
   },
   {
    "h": "중심 분해",
    "p": [
-    "$\\vec{\\mathrm{OP}}=\\vec{\\mathrm{OM}}+\\vec{\\mathrm{MP}}$."
+    "$\\vec{\\mathrm{OP}}=\\vec{\\mathrm{OM}}+\\vec{\\mathrm{MP}}$로 고정 부분과 변하는 부분을 나눕니다.",
+    "$\\vec{\\mathrm{OM}}\\cdot\\vec{\\mathrm{OB}}=6$입니다."
    ]
   }
  ],
@@ -132,7 +137,7 @@
   },
   {
    "n": 3,
-   "text": "$$\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OB}}}=\\vec{{\\mathrm{OM}}}\\cdot \\vec{{\\mathrm{OB}}}+\\vec{{\\mathrm{MP}}}\\cdot \\vec{{\\mathrm{OB}}}=6+12 \\cos \\left(\\varphi-\\frac{\\pi}{3}\\right)$$",
+   "text": "$$\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OB}}}=\\vec{{\\mathrm{OM}}}\\cdot \\vec{{\\mathrm{OB}}}+\\vec{{\\mathrm{MP}}}\\cdot \\vec{{\\mathrm{OB}}}=6+12 \\cos \\left(\\varphi-\\frac{\\pi}{3}\\right)$$ 이다. $\\varphi_{1}\\le \\varphi \\le \\frac{2}{3}\\pi$ 에서 $\\varphi-\\frac{\\pi}{3}$ 는 $0$ 과 $\\pi$ 사이의 값이므로 $\\cos \\left(\\varphi-\\frac{\\pi}{3}\\right)$ 는 $\\varphi$ 가 커질수록 감소한다. $\\cos \\left(\\varphi_{1}-\\frac{\\pi}{3}\\right)=-\\frac{1}{14}+\\frac{12}{14}=\\frac{11}{14}$ 이므로",
    "uses": [
     "C4"
    ],
@@ -140,42 +145,36 @@
   },
   {
    "n": 4,
-   "text": "이다. $\\varphi_{1}\\le \\varphi \\le \\frac{2}{3}\\pi$ 에서 $\\varphi-\\frac{\\pi}{3}$ 는 $0$ 과 $\\pi$ 사이의 값이므로 $\\cos \\left(\\varphi-\\frac{\\pi}{3}\\right)$ 는 $\\varphi$ 가 커질수록 감소한다. $\\cos \\left(\\varphi_{1}-\\frac{\\pi}{3}\\right)=-\\frac{1}{14}+\\frac{12}{14}=\\frac{11}{14}$ 이므로",
-   "uses": [
-    "C4"
-   ],
-   "title": "단조"
-  },
-  {
-   "n": 5,
-   "text": "$$M=6+\\frac{66}{7}=\\frac{108}{7},\\,\\,\\,m=6+12 \\times \\frac{1}{2}=12$$",
+   "text": "$$M=6+\\frac{66}{7}=\\frac{108}{7},\\,\\,\\,m=6+12 \\times \\frac{1}{2}=12$$ 이다. 따라서 $7(M+m)=108+84=192$ 이다.",
    "uses": [
     "C4"
    ],
    "title": "값"
-  },
-  {
-   "n": 6,
-   "text": "이다. 따라서 $7(M+m)=108+84=192$ 이다.",
-   "uses": [
-    "C4"
-   ],
-   "title": "답"
   }
  ],
  "traps": [
   {
-   "h": "끝점",
+   "h": "호의 범위",
    "cond": "C2",
    "text": [
-    "두 수선의 발."
+    "원 중 삼각형 안에 있는 호만 사용합니다.",
+    "원 전체를 쓰면 범위가 너무 넓어집니다."
    ]
   },
   {
-   "h": "$\\frac{11}{14}$",
-   "cond": "C4",
+   "h": "끝점",
+   "cond": "C3",
    "text": [
-    "H$_1$의 각."
+    "$\\mathrm H_2$는 $\\varphi=\\frac{2\\pi}3$이라 $\\cos\\frac\\pi3=\\frac12$로 $m=12$입니다.",
+    "$\\varphi$가 커질수록 값이 줄어듭니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm H_1$",
+   "cond": "C3",
+   "text": [
+    "O에서 AB에 내린 수선의 발에서 최댓값이 나옵니다.",
+    "$12\\cos(\\varphi_1-\\frac\\pi3)=\\frac{66}7$입니다."
    ]
   }
  ],
@@ -187,8 +186,17 @@
    ],
    "answer": 24,
    "hint": "$108-84$."
+  },
+  {
+   "h": "변형 2 · $7M$",
+   "lead": "식을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $7M$의 값을 구하시오."
+   ],
+   "answer": 108,
+   "hint": "$M=\\frac{108}7$."
   }
  ],
- "line": "원 위 자취 ∩ 영역 → 호 끝점.",
+ "line": "영역 + 원 = 호 — 중심 분해로 내적.",
  "note": ""
 }
