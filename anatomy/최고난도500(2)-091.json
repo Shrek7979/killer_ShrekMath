@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 이면각을 구해 넓이에 곱하려다 계산이 꼬인 경우",
+ "wrong": "예상 오답 **171** — 정사영하지 않고 삼각형 $\\mathrm{PCD}$ 자체의 넓이 $3\\sqrt{19}$를 계산한 경우",
  "intro": [
-  "$\\mathrm{B}$의 그림자는 무게중심 $\\mathrm{G}$, $\\mathrm{A}$는 제자리.",
-  "내분비 보존 → $\\mathrm{P'}$은 $\\mathrm{AG}$를 $1:2$로 내분."
+  "이면각을 구하는 대신 꼭짓점의 정사영을 직접 찾습니다. $\\mathrm B$에서 평면 $\\mathrm{ACD}$에 내린 수선의 발은 무게중심 $\\mathrm G$이고 $\\mathrm A$는 평면 위에 있으므로, $\\overline{\\mathrm{AB}}$를 $1:2$로 내분하는 $\\mathrm P$의 정사영 $\\mathrm{P}'$은 $\\overline{\\mathrm{AG}}$를 $1:2$로 내분합니다.",
+  "정사영 삼각형은 $\\mathrm{P'CD}$이고, $\\mathrm A$, $\\mathrm G$, $\\mathrm N$($\\overline{\\mathrm{CD}}$의 중점)이 한 직선이라 $\\mathrm{P'N}\\perp\\mathrm{CD}$입니다. 높이 $\\overline{\\mathrm{P'N}}=\\frac{7\\sqrt3}3$으로 넓이를 바로 구합니다."
  ],
  "conds": {
   "C1": {
    "label": "정사면체와 $\\mathrm{P}$",
-   "why": "모서리 $6$, $\\mathrm{AB}$를 $1:2$.",
+   "why": "모서리 $6$인 정사면체와 모서리 위 내분점입니다.",
    "uses": [
     2,
     3
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$S^2$.",
+   "why": "삼각형 $\\mathrm{PCD}$의 평면 $\\mathrm{ACD}$ 위로의 정사영 넓이의 제곱을 묻습니다.",
    "uses": [
     4,
     5
@@ -24,15 +24,21 @@
  },
  "concepts": [
   {
-   "h": "정사면체의 수선",
+   "h": "내분비 보존",
    "p": [
-    "꼭짓점에서 맞은편 면의 무게중심으로."
+    "정사영은 선분의 내분비를 보존합니다. $\\mathrm A\\to\\mathrm A$, $\\mathrm B\\to\\mathrm G$라 $\\mathrm P\\to\\mathrm{AG}$의 $1:2$ 내분점입니다."
    ]
   },
   {
-   "h": "정사영과 내분",
+   "h": "정사면체의 수선의 발",
    "p": [
-    "평행한 투사선은 비를 보존."
+    "꼭짓점에서 맞은편 면에 내린 수선의 발은 그 면의 무게중심입니다."
+   ]
+  },
+  {
+   "h": "높이 계산",
+   "p": [
+    "$\\overline{\\mathrm{AN}}=3\\sqrt3$, $\\overline{\\mathrm{GN}}=\\sqrt3$입니다. $\\overline{\\mathrm{P'N}}=\\frac23\\overline{\\mathrm{AN}}+\\frac13\\overline{\\mathrm{GN}}$입니다."
    ]
   }
  ],
@@ -75,17 +81,24 @@
  ],
  "traps": [
   {
-   "h": "방향",
-   "cond": "C1",
+   "h": "정사영 생략",
+   "cond": "C2",
    "text": [
-    "$\\mathrm{A}$에서 $1$, $\\mathrm{G}$ 쪽으로."
+    "삼각형 $\\mathrm{PCD}$ 자체는 평면 $\\mathrm{ACD}$와 기울어 있습니다. 정사영이 더 작습니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{P'N}}$",
+   "h": "내분 방향",
+   "cond": "C1",
+   "text": [
+    "$1:2$는 $\\mathrm A$에 가깝습니다. 반대로 쓰면 $\\mathrm{P}'$이 $\\mathrm G$ 쪽이 됩니다."
+   ]
+  },
+  {
+   "h": "$\\mathrm{P'N}\\perp\\mathrm{CD}$",
    "cond": "C2",
    "text": [
-    "$\\frac23\\overline{\\mathrm{AN}}+\\frac13\\overline{\\mathrm{GN}}$."
+    "$\\mathrm{P}'$이 중선 $\\mathrm{AN}$ 위라 $\\mathrm{CD}$에 수직입니다. 그래서 높이로 바로 씁니다."
    ]
   }
  ],
@@ -97,7 +110,16 @@
    ],
    "answer": 75,
    "hint": "$\\overline{\\mathrm{P'N}}=\\frac13\\cdot3\\sqrt3+\\frac23\\cdot\\sqrt3=\\frac{5\\sqrt3}3$, $S=5\\sqrt3$."
+  },
+  {
+   "h": "변형 2 · 높이",
+   "lead": "정사영의 높이를 묻습니다.",
+   "body": [
+    "같은 조건에서 $3\\overline{\\mathrm{P'N}}^2$의 값을 구하시오."
+   ],
+   "answer": 49,
+   "hint": "$\\left(\\frac{7\\sqrt3}3\\right)^2=\\frac{49}3$."
   }
  ],
- "line": "그림자는 꼭짓점의 그림자를 이은 것."
+ "line": "이면각 대신 꼭짓점의 정사영 — 내분비는 보존된다."
 }

@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 점 $\\mathrm{B}$의 정사영을 $\\mathrm{C}$로 보거나 이면각을 따로 구하려 한 경우",
+ "wrong": "예상 오답 **150** — 점 $\\mathrm B$의 정사영을 $\\mathrm C$로 보아 정사영을 삼각형 $\\mathrm{ACD}$ 전체로 잡은 경우",
  "intro": [
-  "삼수선: $\\mathrm{AC}\\perp\\mathrm{CD}$ → $\\mathrm{CD}\\perp$ 평면 $\\mathrm{ABC}$.",
-  "$\\mathrm{B}$의 그림자는 $\\mathrm{AC}$ 위의 수선의 발 $\\mathrm{H}$."
+  "$\\mathrm{AB}\\perp$ 평면 $\\mathrm{BCD}$, $\\mathrm{BC}\\perp\\mathrm{CD}$이므로 삼수선의 정리로 $\\mathrm{AC}\\perp\\mathrm{CD}$입니다. 그래서 $\\mathrm{CD}$는 평면 $\\mathrm{ABC}$에 수직이고, 평면 $\\mathrm{ABC}$와 평면 $\\mathrm{ACD}$는 서로 수직입니다.",
+  "두 평면이 수직이면 $\\mathrm B$의 정사영은 교선 $\\mathrm{AC}$ 위, 곧 $\\mathrm B$에서 $\\mathrm{AC}$에 내린 수선의 발 $\\mathrm H$입니다. 정사영 삼각형 $\\mathrm{AHD}$는 $\\triangle\\mathrm{ACD}$의 $\\frac{\\overline{\\mathrm{AH}}}{\\overline{\\mathrm{AC}}}=\\frac{16}{25}$배입니다."
  ],
  "conds": {
   "C1": {
    "label": "사면체",
-   "why": "$\\mathrm{AB}\\perp$ 평면, 직각, $4,3,12$.",
+   "why": "한 모서리가 밑면에 수직이고 밑면이 직각삼각형인 사면체입니다.",
    "uses": [
     2,
     3,
@@ -16,7 +16,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$5S$.",
+   "why": "삼각형 $\\mathrm{ABD}$의 평면 $\\mathrm{ACD}$ 위로의 정사영 넓이를 묻습니다.",
    "uses": [
     4,
     5
@@ -27,13 +27,19 @@
   {
    "h": "삼수선의 정리",
    "p": [
-    "$\\mathrm{AB}\\perp\\alpha$, $\\mathrm{BC}\\perp\\mathrm{CD}$ → $\\mathrm{AC}\\perp\\mathrm{CD}$."
+    "평면의 수선 $\\mathrm{AB}$와 평면 위 수선 $\\mathrm{BC}\\perp\\mathrm{CD}$에서 $\\mathrm{AC}\\perp\\mathrm{CD}$입니다."
    ]
   },
   {
-   "h": "직각삼각형의 닮음",
+   "h": "수직인 두 평면",
    "p": [
-    "$\\overline{\\mathrm{AH}}=\\frac{\\mathrm{AB}^2}{\\mathrm{AC}}$."
+    "두 평면이 수직이면 한 평면 위의 점의 정사영은 교선 위로 떨어집니다. 교선에 내린 수선의 발입니다."
+   ]
+  },
+  {
+   "h": "넓이비",
+   "p": [
+    "$\\mathrm{AHD}$와 $\\mathrm{ACD}$는 높이(점 $\\mathrm D$에서 $\\mathrm{AC}$까지)가 같습니다. 밑변비 $\\frac{16}5:5$입니다."
    ]
   }
  ],
@@ -76,17 +82,24 @@
  ],
  "traps": [
   {
-   "h": "그림자 위치",
-   "cond": "C1",
+   "h": "$\\mathrm B$의 정사영",
+   "cond": "C2",
    "text": [
-    "교선 $\\mathrm{AC}$ 위의 수선의 발."
+    "$\\mathrm{BC}$는 평면 $\\mathrm{ACD}$에 수직이 아닙니다. 수선의 발은 $\\mathrm C$가 아니라 $\\mathrm H$입니다."
    ]
   },
   {
-   "h": "넓이 비",
+   "h": "$\\overline{\\mathrm{AH}}$",
    "cond": "C2",
    "text": [
-    "$\\frac{\\overline{\\mathrm{AH}}}{\\overline{\\mathrm{AC}}}=\\frac{16}{25}$."
+    "직각삼각형에서 $\\overline{\\mathrm{AB}}^2=\\overline{\\mathrm{AH}}\\cdot\\overline{\\mathrm{AC}}$입니다. $\\frac{16}5$입니다."
+   ]
+  },
+  {
+   "h": "네 면이 직각",
+   "cond": "C1",
+   "text": [
+    "$\\triangle\\mathrm{ABC}$, $\\mathrm{ABD}$, $\\mathrm{BCD}$, $\\mathrm{ACD}$가 모두 직각삼각형입니다. 계산이 쉬운 구조입니다."
    ]
   }
  ],
@@ -98,7 +111,16 @@
    ],
    "answer": 27,
    "hint": "$\\overline{\\mathrm{AC}}=10$, $\\overline{\\mathrm{AH}}=\\frac{36}{10}$. $75\\times\\frac9{25}$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{AH}}$",
+   "lead": "수선의 발 위치를 묻습니다.",
+   "body": [
+    "같은 조건에서 점 $\\mathrm B$에서 직선 $\\mathrm{AC}$에 내린 수선의 발을 $\\mathrm H$라 할 때, $5\\overline{\\mathrm{AH}}$의 값을 구하시오."
+   ],
+   "answer": 16,
+   "hint": "$\\frac{4^2}5$."
   }
  ],
- "line": "삼수선 → 수직 평면 → 그림자는 교선 위."
+ "line": "삼수선으로 수직 평면 — 정사영은 교선 위의 수선의 발."
 }
