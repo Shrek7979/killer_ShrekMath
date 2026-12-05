@@ -1,25 +1,25 @@
 {
- "wrong": "예상 오답 — 최댓값을 $\\vec{\\mathrm{OR}}$이 $\\vec{\\mathrm{OA}}$ 방향일 때로 잡은 경우",
+ "wrong": "예상 오답 **244** — 조건 (다)를 무시해 $\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OR}}$의 범위를 $[-4\\sqrt5,4\\sqrt5]$로 두고 $(18+4\\sqrt5)(18-4\\sqrt5)$를 계산한 경우",
  "intro": [
-  "(나)로 $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}=-2$, $\\vec{\\mathrm{OP}}+\\vec{\\mathrm{OQ}}=-\\vec{\\mathrm{OR}}$ → $\\vec{\\mathrm{AP}}\\cdot\\vec{\\mathrm{AQ}}=18+\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OR}}$.",
-  "R은 $y\\ge1$인 호 위. OA의 방향이 호 밖이라 최대·최소는 끝점."
+  "(가), (나)에서 $\\mathrm P$, $\\mathrm Q$, $\\mathrm R$는 반지름 $2$인 원에 내접하는 정삼각형이고, $|\\vec{\\mathrm{OP}}+\\vec{\\mathrm{OQ}}|^2=4$에서 $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}=-2$입니다. 그래서 $\\vec{\\mathrm{AP}}\\cdot\\vec{\\mathrm{AQ}}=18+\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OR}}$입니다.",
+  "(다)로 $\\mathrm R(2\\cos\\varphi,2\\sin\\varphi)$에서 $\\frac\\pi6\\le\\varphi\\le\\frac{5\\pi}6$이고, $8\\cos\\varphi+4\\sin\\varphi$의 범위는 끝점과 내부 최대로 $[2-4\\sqrt3,2+4\\sqrt3]$입니다. $M\\times m=(20+4\\sqrt3)(20-4\\sqrt3)=352$입니다."
  ],
  "conds": {
   "C1": {
    "label": "점",
-   "why": "A$(4,2)$, P, Q, R.",
+   "why": "점 $\\mathrm A$와 세 점을 둡니다.",
    "uses": []
   },
   "C2": {
    "label": "(가)",
-   "why": "세 점 모두 반지름 $2$인 원 위.",
+   "why": "세 점이 원점에서 거리 $2$입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "합벡터 $\\vec0$ → 정삼각형.",
+   "why": "세 벡터의 합이 영벡터입니다. 정삼각형입니다.",
    "uses": [
     1,
     2
@@ -27,32 +27,44 @@
   },
   "C4": {
    "label": "(다)",
-   "why": "R의 $y\\ge1$.",
+   "why": "$\\mathrm R$의 $y$좌표가 $1$ 이상입니다.",
    "uses": [
-    3,
-    4
+    2,
+    3
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{AP}}\\cdot\\vec{\\mathrm{AQ}}$의 $Mm$.",
+   "why": "$\\vec{\\mathrm{AP}}\\cdot\\vec{\\mathrm{AQ}}$의 최댓값과 최솟값의 곱을 구합니다.",
    "uses": [
-    5,
-    6
+    4,
+    5
    ]
+  },
+  "C6": {
+   "label": "단서",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "합벡터 0",
+   "h": "정삼각형",
    "p": [
-    "$|\\vec a+\\vec b|=|\\vec c|$로 내적 계산."
+    "크기가 같은 세 벡터의 합이 $\\vec0$이면 $120^\\circ$씩 떨어져 있습니다."
    ]
   },
   {
-   "h": "내적의 호 위 최대·최소",
+   "h": "전개",
    "p": [
-    "방향이 호 안이면 그 점, 아니면 끝점."
+    "$\\vec{\\mathrm{AP}}\\cdot\\vec{\\mathrm{AQ}}=\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}-\\vec{\\mathrm{OA}}\\cdot(\\vec{\\mathrm{OP}}+\\vec{\\mathrm{OQ}})+|\\vec{\\mathrm{OA}}|^2$입니다.",
+    "$\\vec{\\mathrm{OP}}+\\vec{\\mathrm{OQ}}=-\\vec{\\mathrm{OR}}$입니다."
+   ]
+  },
+  {
+   "h": "삼각함수 범위",
+   "p": [
+    "$8\\cos\\varphi+4\\sin\\varphi$를 구간 $\\left[\\frac\\pi6,\\frac{5\\pi}6\\right]$에서 봅니다."
    ]
   }
  ],
@@ -67,15 +79,9 @@
   },
   {
    "title": "변형",
-   "text": "$$\\vec{{\\mathrm{AP}}}\\cdot \\vec{{\\mathrm{AQ}}}=(\\vec{{\\mathrm{OP}}}-\\vec{{\\mathrm{OA}}})\\cdot(\\vec{{\\mathrm{OQ}}}-\\vec{{\\mathrm{OA}}})=\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OQ}}}-\\vec{{\\mathrm{OA}}}\\cdot(\\vec{{\\mathrm{OP}}}+\\vec{{\\mathrm{OQ}}})+|\\vec{{\\mathrm{OA}}}|^{2}=18+\\vec{{\\mathrm{OA}}}\\cdot \\vec{{\\mathrm{OR}}}$$",
+   "text": "$$\\vec{{\\mathrm{AP}}}\\cdot \\vec{{\\mathrm{AQ}}}=(\\vec{{\\mathrm{OP}}}-\\vec{{\\mathrm{OA}}})\\cdot(\\vec{{\\mathrm{OQ}}}-\\vec{{\\mathrm{OA}}})=\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OQ}}}-\\vec{{\\mathrm{OA}}}\\cdot(\\vec{{\\mathrm{OP}}}+\\vec{{\\mathrm{OQ}}})+|\\vec{{\\mathrm{OA}}}|^{2}=18+\\vec{{\\mathrm{OA}}}\\cdot \\vec{{\\mathrm{OR}}}$$ 이다. 거꾸로 원 $x^{2}+y^{2}=4$ 위의 점 ${\\mathrm{R}}$ 를 정하면 ${\\mathrm{P}}$ , ${\\mathrm{Q}}$ 는 ${\\mathrm{R}}$ 와 함께 정삼각형을 이루는 두 점으로 정해지므로, 점 ${\\mathrm{R}}$ 는 이 원 위에서 $y$ 좌표가 $1$ 이상인 호 전체를 움직인다.",
    "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "R의 범위",
-   "text": "이다. 거꾸로 원 $x^{2}+y^{2}=4$ 위의 점 ${\\mathrm{R}}$ 를 정하면 ${\\mathrm{P}}$ , ${\\mathrm{Q}}$ 는 ${\\mathrm{R}}$ 와 함께 정삼각형을 이루는 두 점으로 정해지므로, 점 ${\\mathrm{R}}$ 는 이 원 위에서 $y$ 좌표가 $1$ 이상인 호 전체를 움직인다.",
-   "uses": [
+    "C3",
     "C4"
    ]
   },
@@ -103,17 +109,28 @@
  ],
  "traps": [
   {
-   "h": "OA 방향",
+   "h": "(다) 반영",
    "cond": "C4",
    "text": [
-    "$\\tan\\varphi=\\frac12$ → $\\varphi<\\frac\\pi6$, 호 밖."
+    "$\\sin\\varphi\\ge\\frac12$로 범위가 제한됩니다.",
+    "그 경우 $244$가 됩니다."
    ]
   },
   {
-   "h": "역으로",
-   "cond": "C3",
+   "h": "끝점값",
+   "cond": "C5",
    "text": [
-    "R을 정하면 P, Q가 정해짐 — 호 전체가 가능."
+    "$\\varphi=\\frac\\pi6$에서 $4\\sqrt3+2$, $\\frac{5\\pi}6$에서 $-4\\sqrt3+2$입니다.",
+    "내부 최대 $4\\sqrt5$는 $\\tan\\varphi=\\frac12$일 때라 범위 밖입니다.",
+    "그래서 끝점에서 최댓값과 최솟값이 나옵니다."
+   ]
+  },
+  {
+   "h": "상수항",
+   "cond": "C5",
+   "text": [
+    "$-2+20=18$입니다.",
+    "$(20+4\\sqrt3)(20-4\\sqrt3)=400-48$입니다."
    ]
   }
  ],
@@ -125,7 +142,16 @@
    ],
    "answer": 396,
    "hint": "$14+8\\sin\\varphi$: $M=22$, $m=18$."
+  },
+  {
+   "h": "변형 2 · 내적",
+   "lead": "내적을 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}$의 값을 구하시오."
+   ],
+   "answer": -2,
+   "hint": "$\\frac{4-8}2$."
   }
  ],
- "line": "합벡터 $\\vec0$ → 두 점의 내적을 남은 한 점으로."
+ "line": "합이 $\\vec0$인 같은 크기 세 벡터 = 정삼각형."
 }
