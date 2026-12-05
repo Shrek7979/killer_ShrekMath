@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — $\\lim2^n\\sin\\theta_n$을 $\\frac\\pi6$으로 잡아 $L$을 두 배로 계산한 경우",
+ "wrong": "예상 오답 **28** — $\\lim2^n\\sin\\frac\\pi{3\\cdot2^n}$을 $\\frac\\pi6$으로 잘못 계산해 $\\pi^2L^2=27$을 얻은 경우",
  "intro": [
-  "$a_n=\\prod\\cos\\theta_k$, $\\theta_{k-1}=2\\theta_k$ → $\\sin2\\theta=2\\sin\\theta\\cos\\theta$로 망원곱.",
-  "$a_n=\\frac{\\sin\\frac\\pi3}{2^n\\sin\\theta_n}$, $2^n\\sin\\frac\\pi{3\\cdot2^n}\\to\\frac\\pi3$."
+  "$\\theta_n=\\frac\\pi{3\\cdot2^n}$이라 하면 $a_n=\\cos\\theta_1\\cdots\\cos\\theta_n$이고 $\\theta_{n-1}=2\\theta_n$이므로 배각공식으로 $a_n\\sin\\theta_n=\\frac1{2^n}\\sin\\frac\\pi3$입니다.",
+  "$a_n=\\frac{\\sqrt3}2\\cdot\\frac1{2^n\\sin\\theta_n}$이고 $2^n\\sin\\theta_n\\to\\frac\\pi3$이므로 $L=\\frac{3\\sqrt3}{2\\pi}$, $\\pi^2L^2=\\frac{27}4$, 답은 $31$입니다."
  ],
  "conds": {
   "C1": {
    "label": "첫째항",
-   "why": "$a_1=\\cos\\frac\\pi6$.",
+   "why": "$a_1=\\cos\\frac\\pi6$입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "점화식",
-   "why": "$a_{n+1}=a_n\\cos\\frac\\pi{3\\cdot2^{n+1}}$.",
+   "why": "매번 각이 절반인 코사인을 곱합니다.",
    "uses": [
     1,
     2
@@ -22,37 +22,51 @@
   },
   "C4": {
    "label": "극한",
-   "why": "$L$, $\\pi^2L^2=\\frac qp$.",
+   "why": "수열의 극한이 $L$입니다.",
    "uses": [
     3
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$p+q$.",
+   "why": "$\\pi^2L^2$의 기약분수에서 $p+q$를 구합니다.",
    "uses": [
     4
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "서로소.",
+   "why": "$p$, $q$는 서로소인 자연수입니다.",
    "uses": [
     4
    ]
+  },
+  "C3": {
+   "label": "범위",
+   "why": "위 점화식이 모든 $n$에서 성립합니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "배각 망원곱",
+   "h": "코사인 곱",
    "p": [
-    "$\\sin\\theta\\prod\\cos=\\frac{\\sin(2^n\\theta)}{2^n}$."
+    "$a_n$은 각이 절반씩 줄어드는 코사인의 곱입니다.",
+    "$\\theta_1=\\frac\\pi6$입니다."
    ]
   },
   {
-   "h": "$\\frac{\\sin x}x\\to1$",
+   "h": "배각 망원",
    "p": [
-    "$2^n\\sin\\frac c{2^n}\\to c$."
+    "$\\sin2\\theta=2\\sin\\theta\\cos\\theta$로 곱이 줄어듭니다.",
+    "$a_n\\sin\\theta_n=\\frac12a_{n-1}\\sin\\theta_{n-1}$입니다."
+   ]
+  },
+  {
+   "h": "사인 극한",
+   "p": [
+    "$\\lim_{x\\to0}\\frac{\\sin x}x=1$입니다.",
+    "$2^n\\sin\\frac\\pi{3\\cdot2^n}\\to\\frac\\pi3$입니다."
    ]
   }
  ],
@@ -90,17 +104,27 @@
  ],
  "traps": [
   {
-   "h": "$\\theta_1=\\frac\\pi6$",
-   "cond": "C1",
+   "h": "극한값",
+   "cond": "C4",
    "text": [
-    "$2\\theta_1=\\frac\\pi3$."
+    "$2^n\\cdot\\frac\\pi{3\\cdot2^n}=\\frac\\pi3$입니다.",
+    "$\\frac\\pi6$으로 두면 $28$이 됩니다."
    ]
   },
   {
-   "h": "곱의 시작",
-   "cond": "C2",
+   "h": "$\\sin\\frac\\pi3$",
+   "cond": "C1",
    "text": [
-    "$a_1$부터 포함."
+    "$a_1\\sin\\theta_1=\\cos\\frac\\pi6\\sin\\frac\\pi6=\\frac12\\sin\\frac\\pi3$입니다.",
+    "그래서 $\\frac1{2^n}\\sin\\frac\\pi3$입니다."
+   ]
+  },
+  {
+   "h": "제곱",
+   "cond": "C5",
+   "text": [
+    "$L^2=\\frac{27}{4\\pi^2}$입니다.",
+    "$\\pi^2$을 곱해 $\\frac{27}4$입니다."
    ]
   }
  ],
@@ -112,7 +136,16 @@
    ],
    "answer": 43,
    "hint": "$L=\\frac{\\sin\\frac{2\\pi}3}{\\frac{2\\pi}3}$ → $\\frac{27}{16}$."
+  },
+  {
+   "h": "변형 2 · $\\frac\\pi4$",
+   "lead": "첫째항을 바꿉니다.",
+   "body": [
+    "$a_1=\\cos\\frac\\pi4$, $a_{n+1}=a_n\\cos\\frac\\pi{2^{n+2}}$일 때 $\\pi^2L^2=\\frac qp$의 $p+q$를 구하시오."
+   ],
+   "answer": 5,
+   "hint": "$L=\\frac2\\pi$, $\\pi^2L^2=4$."
   }
  ],
- "line": "코사인 곱 → 배각 공식 망원."
+ "line": "코사인 곱 = 배각공식 망원."
 }
