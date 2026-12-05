@@ -1,0 +1,371 @@
+[
+{
+"n": 823,
+"wrong": "예상 오답 **36** — (다)를 쓰지 않고 $y_{\\mathrm R}$가 $-6$부터 $6$까지 변한다고 보아 범위를 $[-12,48]$로 계산한 경우",
+"intro": [
+"(나)에서 $|\\overrightarrow{\\mathrm{OP}}+\\overrightarrow{\\mathrm{OQ}}|=6$이므로 $\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{OQ}}=\\frac{36-50}2=-7$이고, $\\overrightarrow{\\mathrm{AP}}\\cdot\\overrightarrow{\\mathrm{AQ}}=-7+\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OR}}+25=18-5y_{\\mathrm R}$입니다.",
+"PQ의 중점은 $-\\frac12\\overrightarrow{\\mathrm{OR}}$이고 P, Q는 그로부터 수직 방향으로 $4$만큼 떨어져 있어, (다)는 $\\sin\\le-\\frac45$, 즉 $-6\\le y_{\\mathrm R}\\le-\\frac{24}5$이므로 $M+m=48+42=90$입니다."
+],
+"why": {
+"C2": "P, Q는 반지름 $5$, R은 반지름 $6$인 원 위에 있습니다.",
+"C3": "세 위치벡터의 합이 영벡터입니다.",
+"C4": "P, Q의 $y$좌표가 모두 $0$ 이상입니다.",
+"C5": "A$(0,-5)$에 대한 내적의 최댓값과 최솟값의 합을 구합니다.",
+"C6": "O는 원점으로 위치벡터의 기준점입니다.",
+"C1": "좌표평면 위의 세 점이 아래 조건을 만족시킨다는 안내입니다."
+},
+"label": {
+"C1": "설정"
+},
+"concepts": [
+[
+"합 벡터의 크기",
+[
+"$|\\mathbf p+\\mathbf q|^2=|\\mathbf p|^2+|\\mathbf q|^2+2\\mathbf p\\cdot\\mathbf q$입니다."
+]
+],
+[
+"내적 전개",
+[
+"$\\overrightarrow{\\mathrm{AP}}\\cdot\\overrightarrow{\\mathrm{AQ}}=(\\mathbf p-\\mathbf a)\\cdot(\\mathbf q-\\mathbf a)$를 전개합니다."
+]
+],
+[
+"현의 중점",
+[
+"중점까지 $3$, 반현 $4$로 $3^2+4^2=5^2$입니다."
+]
+]
+],
+"traps": [
+[
+"(다)",
+"C4",
+[
+"P, Q가 모두 위쪽이려면 R은 아래쪽 좁은 범위에 있어야 합니다.",
+"그래서 범위는 $[42,48]$입니다."
+]
+],
+[
+"$\\overrightarrow{\\mathrm{OA}}\\cdot\\overrightarrow{\\mathrm{OR}}$",
+"C5",
+[
+"$(0,-5)\\cdot(x_{\\mathrm R},y_{\\mathrm R})=-5y_{\\mathrm R}$입니다.",
+"예: $y_{\\mathrm R}=-6$이면 $18+30=48$입니다."
+]
+],
+[
+"$s$의 범위",
+"C4",
+[
+"$-3s\\ge4|c|$에서 $s\\le-\\frac45$입니다.",
+"그래서 $-6\\le y_{\\mathrm R}\\le-\\frac{24}5$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · A$(0,-10)$",
+"점 A를 바꿉니다.",
+"A$(0,-10)$일 때 $M+m$의 값을 구하시오.",
+294,
+"$93-10y_{\\mathrm R}\\in[141,153]$."
+],
+"line": "합 영벡터 → 내적을 R 하나로."
+},
+{
+"n": 824,
+"wrong": "예상 오답 **82** — X가 원 $x^2+y^2=16$ 전체를 움직인다고 보고 최댓값 $9$, 최솟값 $1$로 계산한 경우",
+"intro": [
+"$\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{OQ}}=\\frac{25+9-52}2=-9$이므로 $|\\overrightarrow{\\mathrm{OX}}|^2=16$이고 $\\overrightarrow{\\mathrm{OX}}\\perp\\overrightarrow{\\mathrm{OQ}}$입니다.",
+"(나)를 따지면 X는 반지름 $4$인 원 중 $y\\ge\\frac{12}5$인 호 위를 움직이고, $|\\overrightarrow{\\mathrm{AX}}|^2=41+2(3u+4v)$는 $20$과 $0$ 사이이므로 $M^2+m^2=81+41=122$입니다."
+],
+"why": {
+"C1": "P는 반지름 $5$, Q는 반지름 $3$인 원 위에 있습니다.",
+"C2": "$|\\overrightarrow{\\mathrm{PQ}}|=2\\sqrt{13}$입니다.",
+"C3": "P, Q의 $y$좌표가 모두 $0$ 이상입니다.",
+"C4": "X$=$P$+$Q와 A$(-3,-4)$ 사이 거리의 최댓값 $M$, 최솟값 $m$으로 $M^2+m^2$을 구합니다.",
+"C5": "O는 원점으로 위치벡터의 기준점입니다."
+},
+"concepts": [
+[
+"내적 구하기",
+[
+"$|\\mathbf p-\\mathbf q|^2$에서 $\\mathbf p\\cdot\\mathbf q$를 얻습니다.",
+"그래서 $|\\overrightarrow{\\mathrm{OX}}|^2=25+9-18=16$입니다."
+]
+],
+[
+"수직 관계",
+[
+"$\\overrightarrow{\\mathrm{OX}}\\cdot\\overrightarrow{\\mathrm{OQ}}=\\mathbf p\\cdot\\mathbf q+9=0$입니다.",
+"그래서 Q는 X를 $90^\\circ$ 돌린 방향으로 길이 $3$입니다."
+]
+],
+[
+"호 위의 최대·최소",
+[
+"선형식 $3u+4v$의 최대·최소를 호 위에서 찾습니다.",
+"$(3,4)$ 방향 점 $\\left(\\frac{12}5,\\frac{16}5\\right)$이 호 위에 있습니다."
+]
+]
+],
+"traps": [
+[
+"호 범위",
+"C3",
+[
+"(나) 때문에 X는 원 전체가 아니라 위쪽 호만 움직입니다.",
+"그래서 $|\\overrightarrow{\\mathrm{AX}}|^2$은 $81$과 $41$ 사이입니다."
+]
+],
+[
+"$\\varepsilon$",
+"C3",
+[
+"Q의 방향 두 가지 중 P, Q가 모두 위쪽인 경우를 택합니다.",
+"P의 $y$좌표 조건으로 $v\\ge\\frac{12}5$를 얻습니다."
+]
+],
+[
+"끝점",
+"C4",
+[
+"$3u+4v$의 최소는 호의 끝 $\\left(-\\frac{16}5,\\frac{12}5\\right)$에서 $0$입니다.",
+"그래서 $M^2=81$, $m^2=41$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · A$(3,4)$",
+"점 A를 바꿉니다.",
+"A$(3,4)$일 때 $M^2+m^2$의 값을 구하시오.",
+42,
+"$|\\overrightarrow{\\mathrm{AX}}|^2=41-2(3u+4v)\\in[1,41]$."
+],
+"line": "합 벡터 → 원 위의 호."
+},
+{
+"n": 825,
+"wrong": "예상 오답 **9** — 이차함수의 최솟값을 끝점이 아니라 $x=4$에서 잡아 $m=8$로 계산한 경우",
+"intro": [
+"$\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$이고 원 위의 점 Y에 대해 $2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$이므로 조건은 $|\\overrightarrow{\\mathrm{PQ}}|=|\\overrightarrow{\\mathrm{PB}}|$, 즉 Q는 B를 직선 OP에 대해 대칭이동한 점입니다.",
+"$\\overrightarrow{\\mathrm{AQ}}=\\frac{2x}5\\overrightarrow{\\mathrm{OP}}$이므로 내적은 $-2\\left(x-\\frac52\\right)^2+\\frac{25}2$이고, $-4\\le x\\le4$에서 $M=\\frac{25}2$, $m=-72$, 답은 $169$입니다."
+],
+"why": {
+"C1": "A$(-5,0)$, B$(5,0)$과 원 위의 두 점 P, Q입니다.",
+"C2": "벡터 합의 내적이 $2|\\overrightarrow{\\mathrm{PQ}}|^2$입니다.",
+"C4": "P의 $y$좌표가 $3$ 이상일 때 $\\overrightarrow{\\mathrm{AQ}}\\cdot\\overrightarrow{\\mathrm{BP}}$의 최댓값 $M$, 최솟값 $m$입니다.",
+"C5": "$2(M-m)$을 구합니다.",
+"C6": "Q는 B와 다른 점이라 자명한 경우를 제외합니다.",
+"C3": "위 등식을 만족시키는 P, Q라는 뜻입니다."
+},
+"label": {
+"C3": "성립"
+},
+"concepts": [
+[
+"중점 벡터",
+[
+"O가 AB의 중점이라 $\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$입니다."
+]
+],
+[
+"원 위의 내적",
+[
+"원 위의 P, Y에 대해 $2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$입니다."
+]
+],
+[
+"대칭과 투영",
+[
+"Q$=2\\cdot$(B의 OP 위 투영)$-$B입니다."
+]
+]
+],
+"traps": [
+[
+"끝점 최소",
+"C4",
+[
+"위로 볼록한 이차함수는 꼭짓점에서 먼 끝 $x=-4$에서 최소입니다.",
+"그래서 $m=\\frac{2(-4)}5(25+20)=-72$입니다.",
+"$x=4$에서는 $8$로 최솟값이 아닙니다."
+]
+],
+[
+"Q$\\ne$B",
+"C6",
+[
+"Q$=$B이면 조건이 자명하게 성립하므로 제외합니다.",
+"그래서 Q는 B의 대칭점으로만 정합니다."
+]
+],
+[
+"$x$ 범위",
+"C4",
+[
+"$y\\ge3$이면 $x^2\\le16$입니다.",
+"$x=-4$와 $x=4$ 중 꼭짓점 $\\frac52$에서 먼 쪽입니다.",
+"그래서 $-4\\le x\\le4$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · $2(M+m)$",
+"묻는 것을 바꿉니다.",
+"같은 조건에서 $2(M+m)$의 값을 구하시오.",
+-119,
+"$25-144$."
+],
+"line": "원 위 내적 = 길이 조건 → 대칭점."
+},
+{
+"n": 826,
+"wrong": "예상 오답 **130** — 삼각형 안쪽에서 세 변까지 거리가 모두 $2$보다 큰 작은 삼각형을 빼지 않아 $54+72+4\\pi$로 계산한 경우",
+"intro": [
+"$\\overrightarrow{\\mathrm{OX}}=\\overrightarrow{\\mathrm{OP}}+\\overrightarrow{\\mathrm{OQ}}$는 $|\\overrightarrow{\\mathrm{PX}}|=2$와 같으므로 X는 삼각형 둘레의 어떤 점과 거리가 $2$인 점, 즉 둘레로부터 거리 $2$ 이내의 띠입니다.",
+"바깥은 직사각형 $36\\times2$와 부채꼴 합 $4\\pi$, 안쪽은 넓이 $54$에서 내접원 반지름 $3$을 이용한 닮음비 $\\frac13$의 삼각형 $6$을 뺀 $48$이므로 $120+4\\pi$, 답은 $124$입니다."
+],
+"why": {
+"C1": "삼각형 OAB의 변 위를 움직이는 점 P와 원 $x^2+y^2=4$ 위의 점 Q입니다.",
+"C2": "X는 P를 Q만큼 평행이동한 점입니다.",
+"C3": "X가 나타내는 영역의 넓이 $a+b\\pi$에서 $a+b$를 구합니다.",
+"C4": "$a$, $b$는 유리수입니다."
+},
+"concepts": [
+[
+"민코프스키 합",
+[
+"둘레 위의 점에 반지름 $2$인 원을 더하면 거리 $2$ 이내의 띠가 됩니다.",
+"그래서 X의 영역은 둘레로부터 거리 $2$ 이하인 점 전체입니다."
+]
+],
+[
+"내접원",
+[
+"넓이 $=\\frac12\\times$둘레$\\times r$이므로 $r=3$입니다.",
+"둘레 $12+9+15=36$입니다."
+]
+],
+[
+"닮음",
+[
+"변까지 거리가 모두 $2$보다 큰 점은 내접원 반지름 $1$인 닮은 삼각형입니다.",
+"작은 삼각형 넓이는 $54\\times\\frac19=6$입니다."
+]
+]
+],
+"traps": [
+[
+"안쪽 구멍",
+"C3",
+[
+"띠는 삼각형 안쪽을 모두 덮지 않습니다.",
+"그래서 $54-6=48$만 덮습니다.",
+"빼지 않으면 $126+4\\pi$가 됩니다."
+]
+],
+[
+"부채꼴",
+"C3",
+[
+"세 꼭짓점의 바깥 부채꼴 중심각 합은 $2\\pi$입니다.",
+"그래서 부채꼴 넓이 합은 $\\frac12\\cdot4\\cdot2\\pi=4\\pi$입니다.",
+"꼭짓점 안쪽에는 부채꼴이 생기지 않습니다."
+]
+],
+[
+"닮음비",
+"C3",
+[
+"넓이는 닮음비의 제곱 $\\frac19$배입니다.",
+"바깥 직사각형 넓이는 $36\\times2=72$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · A$(6,0)$, B$(0,8)$",
+"삼각형을 바꿉니다.",
+"A$(6,0)$, B$(0,8)$, 반지름 $2$일 때 $a+b$의 값을 구하시오.",
+76,
+"내접원 반지름 $2$라 안쪽은 모두 덮여 $24+48+4\\pi$."
+],
+"line": "원을 더한 영역 = 둘레의 띠."
+},
+{
+"n": 827,
+"wrong": "예상 오답 **1029** — 평면 ACD, BCD의 이면각 $\\frac\\pi3$을 ABC, ABD 사이의 각으로 착각해 $S=\\sqrt{21}$로 계산한 경우",
+"intro": [
+"CD의 중점 N에서 $\\overline{\\mathrm{AN}}=\\overline{\\mathrm{BN}}=4$이고 $\\angle\\mathrm{ANB}=\\frac\\pi3$이므로 $\\overline{\\mathrm{AB}}=4$입니다. AB의 중점 M에서 $\\overline{\\mathrm{CM}}=\\overline{\\mathrm{DM}}=\\sqrt{21}$입니다.",
+"두 평면 ABC, ABD의 각 $\\varphi$는 $\\cos\\varphi=\\cos\\angle\\mathrm{CMD}=\\frac17$이고 삼각형 ABC의 넓이는 $2\\sqrt{21}$이므로 $S=\\frac{2\\sqrt{21}}7$, $49S^2=84$입니다."
+],
+"why": {
+"C1": "네 꼭짓점 A, B, C, D로 이루어진 사면체입니다.",
+"C2": "네 모서리가 $5$, CD$=6$, AB$<$CD입니다.",
+"C3": "평면 ACD와 BCD가 이루는 각이 $\\frac\\pi3$입니다.",
+"C4": "삼각형 ABC의 평면 ABD 위로의 정사영 넓이 $S$로 $49S^2$을 구합니다."
+},
+"concepts": [
+[
+"이등변 삼각형의 중선",
+[
+"AC$=$AD이면 AN$\\perp$CD입니다.",
+"그래서 BN$\\perp$CD이고 $\\angle\\mathrm{ANB}$가 이면각입니다.",
+"그래서 N은 A, B에서 CD에 내린 수선의 발입니다."
+]
+],
+[
+"이면각",
+[
+"교선에 수직인 두 직선의 각이 두 평면의 각입니다.",
+"같은 이유로 $\\angle\\mathrm{CMD}$가 평면 ABC, ABD의 각입니다.",
+"$\\angle\\mathrm{ANB}=\\frac\\pi3$이면 삼각형 ANB는 정삼각형입니다."
+]
+],
+[
+"정사영 넓이",
+[
+"$S'=S\\cos\\varphi$입니다.",
+"$S=2\\sqrt{21}\\times\\frac17$입니다."
+]
+]
+],
+"traps": [
+[
+"다른 평면 쌍",
+"C3",
+[
+"주어진 각은 CD를 교선으로 하는 평면 사이의 각입니다.",
+"그래서 $\\cos\\angle\\mathrm{CMD}$를 따로 구해야 합니다."
+]
+],
+[
+"AB 길이",
+"C2",
+[
+"$\\overline{\\mathrm{AB}}^2=32-32\\cos\\frac\\pi3=16$입니다.",
+"AB$<$CD 조건으로 $\\angle\\mathrm{ANB}=\\frac\\pi3$을 택합니다."
+]
+],
+[
+"$\\overline{\\mathrm{CM}}$",
+"C4",
+[
+"$\\overline{\\mathrm{CM}}^2=25-4=21$입니다.",
+"$\\cos\\angle\\mathrm{CMD}=\\frac{21+21-36}{42}=\\frac17$입니다."
+]
+]
+],
+"v2": [
+"변형 2 · 이면각 $\\frac\\pi2$",
+"각을 바꿉니다.",
+"두 평면 ACD, BCD가 이루는 각이 $\\frac\\pi2$일 때 $289S^2$의 값을 구하시오.",
+136,
+"$\\overline{\\mathrm{AB}}=4\\sqrt2$, $\\overline{\\mathrm{CM}}=\\sqrt{17}$, $|\\cos\\varphi|=\\frac1{17}$."
+],
+"line": "교선이 바뀌면 이면각도 바뀐다.",
+"label": {
+"C2": "길이"
+}
+}
+]

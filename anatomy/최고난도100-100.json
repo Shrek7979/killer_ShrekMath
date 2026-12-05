@@ -1,41 +1,39 @@
 {
- "wrong": "예상 오답 — 내적 조건을 무시하고 거리 최댓값 $3$을 써서 $50$으로 계산한 경우",
+ "wrong": "예상 오답 **120** — 사면체의 부피를 $\\frac13$ 없이 (밑넓이)$\\times$(높이)로 계산한 경우",
  "intro": [
-  "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=\\mathrm{PM}^2-25$ → $\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OM}}=40$ → OM에 수직인 평면 위 원(반지름 $3$).",
-  "원의 평면 ⊥ 평면 OAB. $\\vec{\\mathrm{OQ}}\\cdot\\vec{\\mathrm{OA}}=40+15\\cos t\\ge49$ → $|\\sin t|\\le\\frac45$."
+  "AB의 중점 M$(6,0,8)$에서 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-25=20$이고, 구 위의 P이므로 $\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{OM}}=40$입니다. $C$는 중심 K$=\\frac25$M, 반지름 $3$인 원입니다.",
+  "Q$=$K$+3(\\cos t\\,\\mathbf e_1+\\sin t\\,\\mathbf e_2)$라 하면 $\\overrightarrow{\\mathrm{OQ}}\\cdot\\overrightarrow{\\mathrm{OA}}=40+15\\cos t\\ge49$에서 $|\\sin t|\\le\\frac45$이고, 평면 OAB까지 거리 최대 $\\frac{12}5$, 넓이 $50$이므로 부피 최대 $40$입니다."
  ],
  "conds": {
   "C1": {
    "label": "구와 점",
-   "why": "$x^2+y^2+z^2=25$, A$(6,5,8)$, B$(6,-5,8)$.",
+   "why": "구 $x^2+y^2+z^2=25$와 두 점 A, B입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "$C$",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=20$인 구 위 점.",
+   "why": "구 위에서 $\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=20$인 점의 집합 $C$입니다.",
    "uses": [
-    2,
-    3
+    2
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "$\\vec{\\mathrm{OQ}}\\cdot\\vec{\\mathrm{OA}}\\ge49$, 사면체 OABQ의 부피 최댓값.",
+   "why": "$\\overrightarrow{\\mathrm{OQ}}\\cdot\\overrightarrow{\\mathrm{OA}}\\ge49$인 Q로 사면체 OABQ의 부피 최댓값을 구합니다.",
    "uses": [
+    3,
     4,
     5,
-    6,
-    7,
-    8
+    6
    ]
   },
   "C4": {
    "label": "단서",
-   "why": "O는 원점.",
+   "why": "O는 원점으로 사면체의 한 꼭짓점입니다.",
    "uses": [
-    8
+    6
    ]
   }
  },
@@ -43,13 +41,19 @@
   {
    "h": "중점 내적",
    "p": [
-    "$\\vec{\\mathrm{QA}}\\cdot\\vec{\\mathrm{QB}}=|\\mathrm{QM}|^2-|\\mathrm{MA}|^2$."
+    "$\\overrightarrow{\\mathrm{PA}}\\cdot\\overrightarrow{\\mathrm{PB}}=\\overline{\\mathrm{PM}}^2-\\overline{\\mathrm{MA}}^2$입니다."
    ]
   },
   {
-   "h": "수직인 두 평면",
+   "h": "구와 평면의 교원",
    "p": [
-    "한 평면 위 점에서 다른 평면까지 거리 = 교선까지 거리."
+    "$\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{OM}}=40$은 OM에 수직인 평면입니다."
+   ]
+  },
+  {
+   "h": "원의 매개화",
+   "p": [
+    "원 위의 점을 각 $t$로 나타내 조건을 $\\cos t$로 바꿉니다."
    ]
   }
  ],
@@ -63,14 +67,7 @@
   },
   {
    "title": "식",
-   "text": "$$\\vec{{\\mathrm{PA}}}\\cdot \\vec{{\\mathrm{PB}}}=\\overline{{\\mathrm{PM}}}^{2}-\\overline{{\\mathrm{MA}}}^{2}=\\overline{{\\mathrm{PM}}}^{2}-25=20$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "원",
-   "text": "에서 $\\overline{{\\mathrm{PM}}}^{2}=45$ 이다. 점 ${\\mathrm{P}}$ 가 구 $S$ 위에 있으므로 $\\overline{{\\mathrm{PM}}}^{2}=25-2 \\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OM}}}+100$ 에서 $\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OM}}}=40$ 이다. 즉 $\\vec{{\\mathrm{OP}}}$ 의 $\\vec{{\\mathrm{OM}}}$ 방향 성분이 $4$ 로 일정하므로 $C$ 는 직선 ${\\mathrm{OM}}$ 에 수직인 평면 $\\gamma$ 위의 원이고, 중심은 선분 ${\\mathrm{OM}}$ 위의 $\\overline{{\\mathrm{OK}}}=4$ 인 점 ${\\mathrm{K}}$ , 반지름의 길이는 $\\sqrt{25-16}=3$ 이다.",
+   "text": "$$\\vec{{\\mathrm{PA}}}\\cdot \\vec{{\\mathrm{PB}}}=\\overline{{\\mathrm{PM}}}^{2}-\\overline{{\\mathrm{MA}}}^{2}=\\overline{{\\mathrm{PM}}}^{2}-25=20$$ 에서 $\\overline{{\\mathrm{PM}}}^{2}=45$ 이다. 점 ${\\mathrm{P}}$ 가 구 $S$ 위에 있으므로 $\\overline{{\\mathrm{PM}}}^{2}=25-2 \\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OM}}}+100$ 에서 $\\vec{{\\mathrm{OP}}}\\cdot \\vec{{\\mathrm{OM}}}=40$ 이다. 즉 $\\vec{{\\mathrm{OP}}}$ 의 $\\vec{{\\mathrm{OM}}}$ 방향 성분이 $4$ 로 일정하므로 $C$ 는 직선 ${\\mathrm{OM}}$ 에 수직인 평면 $\\gamma$ 위의 원이고, 중심은 선분 ${\\mathrm{OM}}$ 위의 $\\overline{{\\mathrm{OK}}}=4$ 인 점 ${\\mathrm{K}}$ , 반지름의 길이는 $\\sqrt{25-16}=3$ 이다.",
    "uses": [
     "C2"
    ]
@@ -91,14 +88,7 @@
   },
   {
    "title": "내적",
-   "text": "$$\\vec{{\\mathrm{OQ}}}\\cdot \\vec{{\\mathrm{OA}}}=\\vec{{\\mathrm{OK}}}\\cdot(\\vec{{\\mathrm{OM}}}+\\vec{{\\mathrm{MA}}})+\\vec{{\\mathrm{KQ}}}\\cdot(\\vec{{\\mathrm{OM}}}+\\vec{{\\mathrm{MA}}})=40+\\vec{{\\mathrm{KQ}}}\\cdot \\vec{{\\mathrm{MA}}}=40+15 \\cos t$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "범위",
-   "text": "이다. 조건 $40+15 \\cos t \\ge 49$ 는 $\\cos t \\ge \\frac{3}{5}$ 이므로 $|\\sin t|\\le \\frac{4}{5}$ 이고, $\\cos t=\\frac{3}{5}$ 일 때 등호가 성립한다. 따라서 점 ${\\mathrm{Q}}$ 와 평면 ${\\mathrm{OAB}}$ 사이의 거리의 최댓값은 $\\frac{12}{5}$ 이다.",
+   "text": "$$\\vec{{\\mathrm{OQ}}}\\cdot \\vec{{\\mathrm{OA}}}=\\vec{{\\mathrm{OK}}}\\cdot(\\vec{{\\mathrm{OM}}}+\\vec{{\\mathrm{MA}}})+\\vec{{\\mathrm{KQ}}}\\cdot(\\vec{{\\mathrm{OM}}}+\\vec{{\\mathrm{MA}}})=40+\\vec{{\\mathrm{KQ}}}\\cdot \\vec{{\\mathrm{MA}}}=40+15 \\cos t$$ 이다. 조건 $40+15 \\cos t \\ge 49$ 는 $\\cos t \\ge \\frac{3}{5}$ 이므로 $|\\sin t|\\le \\frac{4}{5}$ 이고, $\\cos t=\\frac{3}{5}$ 일 때 등호가 성립한다. 따라서 점 ${\\mathrm{Q}}$ 와 평면 ${\\mathrm{OAB}}$ 사이의 거리의 최댓값은 $\\frac{12}{5}$ 이다.",
    "uses": [
     "C3"
    ]
@@ -114,17 +104,27 @@
  ],
  "traps": [
   {
-   "h": "끝점",
+   "h": "$\\frac13$",
    "cond": "C3",
    "text": [
-    "가장 먼 점($\\sin t=\\pm1$)이 잘려 나감."
+    "사면체 부피는 $\\frac13\\times$밑넓이$\\times$높이입니다.",
+    "빠뜨리면 $50\\times\\frac{12}5=120$이 됩니다."
    ]
   },
   {
-   "h": "OAB 넓이",
+   "h": "조건 경계",
    "cond": "C3",
    "text": [
-    "$\\frac12\\cdot10\\cdot10$."
+    "$\\cos t=\\frac35$에서 등호가 성립해 $\\sin t=\\frac45$가 가능합니다.",
+    "$15\\cos t\\ge9$에서 $\\cos t\\ge\\frac35$입니다."
+   ]
+  },
+  {
+   "h": "반지름",
+   "cond": "C2",
+   "text": [
+    "$|\\overrightarrow{\\mathrm{OK}}|=4$이므로 반지름은 $3$입니다.",
+    "$\\sqrt{25-16}=3$입니다."
    ]
   }
  ],
@@ -136,7 +136,16 @@
    ],
    "answer": 30,
    "hint": "$\\cos t\\ge\\frac45$ → 거리 $\\frac95$."
+  },
+  {
+   "h": "변형 2 · $\\ge31$",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "조건을 $\\overrightarrow{\\mathrm{OQ}}\\cdot\\overrightarrow{\\mathrm{OA}}\\ge31$로 바꿀 때 부피의 최댓값을 구하시오."
+   ],
+   "answer": 50,
+   "hint": "$\\cos t\\ge-\\frac35$이므로 $\\sin t=1$ 가능, $\\frac13\\cdot50\\cdot3$."
   }
  ],
- "line": "구 위 내적 조건 → 평면으로 자른 원 → 각의 범위."
+ "line": "내적 조건 → 원 위 각 범위."
 }

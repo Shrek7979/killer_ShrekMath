@@ -1,59 +1,67 @@
 {
- "wrong": "예상 오답 — Q의 방향을 한 가지로만 잡아 X의 호를 절반으로 계산한 경우",
+ "wrong": "예상 오답 **82** — X가 원 $x^2+y^2=16$ 전체를 움직인다고 보고 최댓값 $9$, 최솟값 $1$로 계산한 경우",
  "intro": [
-  "$\\vec{\\mathrm{OP}}\\cdot\\vec{\\mathrm{OQ}}=-9$ → $|\\mathrm{OX}|=4$, $\\vec{\\mathrm{OX}}\\perp\\vec{\\mathrm{OQ}}$.",
-  "Q는 X에 수직인 두 방향 — 고를 수 있으니 조건은 $v\\ge\\frac34|u|$."
+  "$\\overrightarrow{\\mathrm{OP}}\\cdot\\overrightarrow{\\mathrm{OQ}}=\\frac{25+9-52}2=-9$이므로 $|\\overrightarrow{\\mathrm{OX}}|^2=16$이고 $\\overrightarrow{\\mathrm{OX}}\\perp\\overrightarrow{\\mathrm{OQ}}$입니다.",
+  "(나)를 따지면 X는 반지름 $4$인 원 중 $y\\ge\\frac{12}5$인 호 위를 움직이고, $|\\overrightarrow{\\mathrm{AX}}|^2=41+2(3u+4v)$는 $20$과 $0$ 사이이므로 $M^2+m^2=81+41=122$입니다."
  ],
  "conds": {
   "C1": {
    "label": "원",
-   "why": "P: 반지름 $5$, Q: 반지름 $3$.",
+   "why": "P는 반지름 $5$, Q는 반지름 $3$인 원 위에 있습니다.",
    "uses": [
-    2,
-    3
+    2
    ]
   },
   "C2": {
    "label": "(가)",
-   "why": "$|\\mathrm{PQ}|=2\\sqrt{13}$.",
+   "why": "$|\\overrightarrow{\\mathrm{PQ}}|=2\\sqrt{13}$입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "P, Q의 $y\\ge0$.",
+   "why": "P, Q의 $y$좌표가 모두 $0$ 이상입니다.",
    "uses": [
-    4,
-    5
+    3,
+    4
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$\\vec{\\mathrm{OX}}=\\vec{\\mathrm{OP}}+\\vec{\\mathrm{OQ}}$, A$(-3,-4)$, $|\\mathrm{AX}|$의 $M^2+m^2$.",
+   "why": "X$=$P$+$Q와 A$(-3,-4)$ 사이 거리의 최댓값 $M$, 최솟값 $m$으로 $M^2+m^2$을 구합니다.",
    "uses": [
+    5,
     6,
-    7,
-    8
+    7
    ]
   },
   "C5": {
    "label": "단서",
-   "why": "O는 원점.",
+   "why": "O는 원점으로 위치벡터의 기준점입니다.",
    "uses": []
   }
  },
  "concepts": [
   {
-   "h": "거리 → 내적",
+   "h": "내적 구하기",
    "p": [
-    "$|\\vec p-\\vec q|^2$."
+    "$|\\mathbf p-\\mathbf q|^2$에서 $\\mathbf p\\cdot\\mathbf q$를 얻습니다.",
+    "그래서 $|\\overrightarrow{\\mathrm{OX}}|^2=25+9-18=16$입니다."
+   ]
+  },
+  {
+   "h": "수직 관계",
+   "p": [
+    "$\\overrightarrow{\\mathrm{OX}}\\cdot\\overrightarrow{\\mathrm{OQ}}=\\mathbf p\\cdot\\mathbf q+9=0$입니다.",
+    "그래서 Q는 X를 $90^\\circ$ 돌린 방향으로 길이 $3$입니다."
    ]
   },
   {
    "h": "호 위의 최대·최소",
    "p": [
-    "방향이 호 안이면 극값, 아니면 끝점."
+    "선형식 $3u+4v$의 최대·최소를 호 위에서 찾습니다.",
+    "$(3,4)$ 방향 점 $\\left(\\frac{12}5,\\frac{16}5\\right)$이 호 위에 있습니다."
    ]
   }
  ],
@@ -67,14 +75,7 @@
   },
   {
    "title": "수직",
-   "text": "$$|\\vec{{\\mathrm{OX}}}|^{2}=25+9-18=16,\\,\\,\\,\\vec{{\\mathrm{OX}}}\\cdot \\vec{{\\mathrm{OQ}}}=-9+9=0$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "정리",
-   "text": "이다. 즉 점 ${\\mathrm{X}}$ 는 원 $x^{2}+y^{2}=16$ 위에 있고 $\\vec{{\\mathrm{OQ}}}\\cdot \\vec{{\\mathrm{OX}}}=0$ , $\\vec{{\\mathrm{OP}}}=\\vec{{\\mathrm{OX}}}-\\vec{{\\mathrm{OQ}}}$ 이다.",
+   "text": "$$|\\vec{{\\mathrm{OX}}}|^{2}=25+9-18=16,\\,\\,\\,\\vec{{\\mathrm{OX}}}\\cdot \\vec{{\\mathrm{OQ}}}=-9+9=0$$ 이다. 즉 점 ${\\mathrm{X}}$ 는 원 $x^{2}+y^{2}=16$ 위에 있고 $\\vec{{\\mathrm{OQ}}}\\cdot \\vec{{\\mathrm{OX}}}=0$ , $\\vec{{\\mathrm{OP}}}=\\vec{{\\mathrm{OX}}}-\\vec{{\\mathrm{OQ}}}$ 이다.",
    "uses": [
     "C1"
    ]
@@ -117,17 +118,27 @@
  ],
  "traps": [
   {
-   "h": "$\\varepsilon$ 선택",
+   "h": "호 범위",
    "cond": "C3",
    "text": [
-    "$\\varepsilon u\\ge0$이 되게 항상 가능."
+    "(나) 때문에 X는 원 전체가 아니라 위쪽 호만 움직입니다.",
+    "그래서 $|\\overrightarrow{\\mathrm{AX}}|^2$은 $81$과 $41$ 사이입니다."
+   ]
+  },
+  {
+   "h": "$\\varepsilon$",
+   "cond": "C3",
+   "text": [
+    "Q의 방향 두 가지 중 P, Q가 모두 위쪽인 경우를 택합니다.",
+    "P의 $y$좌표 조건으로 $v\\ge\\frac{12}5$를 얻습니다."
    ]
   },
   {
    "h": "끝점",
    "cond": "C4",
    "text": [
-    "$\\left(-\\frac{16}5,\\frac{12}5\\right)$에서 $0$."
+    "$3u+4v$의 최소는 호의 끝 $\\left(-\\frac{16}5,\\frac{12}5\\right)$에서 $0$입니다.",
+    "그래서 $M^2=81$, $m^2=41$입니다."
    ]
   }
  ],
@@ -139,7 +150,16 @@
    ],
    "answer": 146,
    "hint": "$41+10v$, $v\\in\\left[\\frac{12}5,4\\right]$."
+  },
+  {
+   "h": "변형 2 · A$(3,4)$",
+   "lead": "점 A를 바꿉니다.",
+   "body": [
+    "A$(3,4)$일 때 $M^2+m^2$의 값을 구하시오."
+   ],
+   "answer": 42,
+   "hint": "$|\\overrightarrow{\\mathrm{AX}}|^2=41-2(3u+4v)\\in[1,41]$."
   }
  ],
- "line": "합 벡터의 크기·수직 → 원의 호."
+ "line": "합 벡터 → 원 위의 호."
 }

@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — Q를 B 자신으로 두어 $\\vec{\\mathrm{AQ}}=\\vec{\\mathrm{AB}}$로 계산한 경우",
+ "wrong": "예상 오답 **9** — 이차함수의 최솟값을 끝점이 아니라 $x=4$에서 잡아 $m=8$로 계산한 경우",
  "intro": [
-  "$\\vec{\\mathrm{PA}}+\\vec{\\mathrm{PB}}=2\\vec{\\mathrm{PO}}$, 원 위 Y에 대해 $\\vec{\\mathrm{PO}}\\cdot\\vec{\\mathrm{PY}}=\\frac12|\\mathrm{PY}|^2$ → $|\\mathrm{PQ}|=|\\mathrm{PB}|$.",
-  "Q = B의 직선 OP 대칭점 → $\\vec{\\mathrm{AQ}}=\\frac{2x}5\\vec{\\mathrm{OP}}$."
+  "$\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$이고 원 위의 점 Y에 대해 $2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$이므로 조건은 $|\\overrightarrow{\\mathrm{PQ}}|=|\\overrightarrow{\\mathrm{PB}}|$, 즉 Q는 B를 직선 OP에 대해 대칭이동한 점입니다.",
+  "$\\overrightarrow{\\mathrm{AQ}}=\\frac{2x}5\\overrightarrow{\\mathrm{OP}}$이므로 내적은 $-2\\left(x-\\frac52\\right)^2+\\frac{25}2$이고, $-4\\le x\\le4$에서 $M=\\frac{25}2$, $m=-72$, 답은 $169$입니다."
  ],
  "conds": {
   "C1": {
    "label": "점",
-   "why": "A$(-5,0)$, B$(5,0)$, 원 $x^2+y^2=25$ 위 P, Q.",
+   "why": "A$(-5,0)$, B$(5,0)$과 원 위의 두 점 P, Q입니다.",
    "uses": [
-    4
+    3
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "$(\\vec{\\mathrm{PA}}+\\vec{\\mathrm{PB}})\\cdot(\\vec{\\mathrm{PQ}}+\\vec{\\mathrm{PB}})=2|\\mathrm{PQ}|^2$.",
+   "why": "벡터 합의 내적이 $2|\\overrightarrow{\\mathrm{PQ}}|^2$입니다.",
    "uses": [
     1,
     2
@@ -22,38 +22,49 @@
   },
   "C4": {
    "label": "범위",
-   "why": "P의 $y\\ge3$; $\\vec{\\mathrm{AQ}}\\cdot\\vec{\\mathrm{BP}}$의 $M$, $m$.",
+   "why": "P의 $y$좌표가 $3$ 이상일 때 $\\overrightarrow{\\mathrm{AQ}}\\cdot\\overrightarrow{\\mathrm{BP}}$의 최댓값 $M$, 최솟값 $m$입니다.",
    "uses": [
-    5,
-    6
+    4,
+    5
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$2(M-m)$.",
+   "why": "$2(M-m)$을 구합니다.",
    "uses": [
-    6
+    5
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "Q ≠ B.",
+   "why": "Q는 B와 다른 점이라 자명한 경우를 제외합니다.",
    "uses": [
-    3
+    2
    ]
+  },
+  "C3": {
+   "label": "성립",
+   "why": "위 등식을 만족시키는 P, Q라는 뜻입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "원 위 두 점",
+   "h": "중점 벡터",
    "p": [
-    "$\\vec{\\mathrm{PO}}\\cdot\\vec{\\mathrm{PY}}=\\frac12|\\mathrm{PY}|^2$."
+    "O가 AB의 중점이라 $\\overrightarrow{\\mathrm{PA}}+\\overrightarrow{\\mathrm{PB}}=2\\overrightarrow{\\mathrm{PO}}$입니다."
    ]
   },
   {
-   "h": "대칭점",
+   "h": "원 위의 내적",
    "p": [
-    "$\\vec{\\mathrm{OQ}}=2\\,\\mathrm{proj}-\\vec{\\mathrm{OB}}$."
+    "원 위의 P, Y에 대해 $2\\overrightarrow{\\mathrm{PO}}\\cdot\\overrightarrow{\\mathrm{PY}}=|\\overrightarrow{\\mathrm{PY}}|^2$입니다."
+   ]
+  },
+  {
+   "h": "대칭과 투영",
+   "p": [
+    "Q$=2\\cdot$(B의 OP 위 투영)$-$B입니다."
    ]
   }
  ],
@@ -67,15 +78,9 @@
   },
   {
    "title": "조건",
-   "text": "$$|\\vec{{\\mathrm{PQ}}}|^{2}+|\\vec{{\\mathrm{PB}}}|^{2}=2|\\vec{{\\mathrm{PQ}}}|^{2},\\,\\,\\,|\\vec{{\\mathrm{PQ}}}|=|\\vec{{\\mathrm{PB}}}|$$",
+   "text": "$$|\\vec{{\\mathrm{PQ}}}|^{2}+|\\vec{{\\mathrm{PB}}}|^{2}=2|\\vec{{\\mathrm{PQ}}}|^{2},\\,\\,\\,|\\vec{{\\mathrm{PQ}}}|=|\\vec{{\\mathrm{PB}}}|$$ 와 같다. 두 점 ${\\mathrm{Q}}$ , ${\\mathrm{B}}$ 는 중심이 ${\\mathrm{P}}$ 인 원과 중심이 ${\\mathrm{O}}$ 인 원의 교점이므로 직선 ${\\mathrm{OP}}$ 에 대하여 대칭이고, ${\\mathrm{Q}}\\ne{\\mathrm{B}}$ 이므로 ${\\mathrm{Q}}$ 는 직선 ${\\mathrm{OP}}$ 에 대한 ${\\mathrm{B}}$ 의 대칭점이다.",
    "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "대칭",
-   "text": "와 같다. 두 점 ${\\mathrm{Q}}$ , ${\\mathrm{B}}$ 는 중심이 ${\\mathrm{P}}$ 인 원과 중심이 ${\\mathrm{O}}$ 인 원의 교점이므로 직선 ${\\mathrm{OP}}$ 에 대하여 대칭이고, ${\\mathrm{Q}}\\ne{\\mathrm{B}}$ 이므로 ${\\mathrm{Q}}$ 는 직선 ${\\mathrm{OP}}$ 에 대한 ${\\mathrm{B}}$ 의 대칭점이다.",
-   "uses": [
+    "C2",
     "C6"
    ]
   },
@@ -104,17 +109,29 @@
  ],
  "traps": [
   {
-   "h": "Q ≠ B",
+   "h": "끝점 최소",
+   "cond": "C4",
+   "text": [
+    "위로 볼록한 이차함수는 꼭짓점에서 먼 끝 $x=-4$에서 최소입니다.",
+    "그래서 $m=\\frac{2(-4)}5(25+20)=-72$입니다.",
+    "$x=4$에서는 $8$로 최솟값이 아닙니다."
+   ]
+  },
+  {
+   "h": "Q$\\ne$B",
    "cond": "C6",
    "text": [
-    "두 원의 교점 중 다른 하나."
+    "Q$=$B이면 조건이 자명하게 성립하므로 제외합니다.",
+    "그래서 Q는 B의 대칭점으로만 정합니다."
    ]
   },
   {
    "h": "$x$ 범위",
    "cond": "C4",
    "text": [
-    "$y\\ge3$ → $|x|\\le4$."
+    "$y\\ge3$이면 $x^2\\le16$입니다.",
+    "$x=-4$와 $x=4$ 중 꼭짓점 $\\frac52$에서 먼 쪽입니다.",
+    "그래서 $-4\\le x\\le4$입니다."
    ]
   }
  ],
@@ -126,7 +143,16 @@
    ],
    "answer": 121,
    "hint": "$x\\in[-3,3]$: $M=\\frac{25}2$, $m=-48$."
+  },
+  {
+   "h": "변형 2 · $2(M+m)$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $2(M+m)$의 값을 구하시오."
+   ],
+   "answer": -119,
+   "hint": "$25-144$."
   }
  ],
- "line": "원 위 두 점의 내적 → 거리 조건 → 대칭."
+ "line": "원 위 내적 = 길이 조건 → 대칭점."
 }

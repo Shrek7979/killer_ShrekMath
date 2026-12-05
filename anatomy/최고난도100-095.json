@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 이면각 $\\frac\\pi3$에서 $\\angle\\mathrm{ANB}=\\frac{2\\pi}3$인 경우를 고른 경우",
+ "wrong": "예상 오답 **1029** — 평면 ACD, BCD의 이면각 $\\frac\\pi3$을 ABC, ABD 사이의 각으로 착각해 $S=\\sqrt{21}$로 계산한 경우",
  "intro": [
-  "AN$=$BN$=4$, $\\angle$ANB$=\\frac\\pi3$ ($\\mathrm{AB}<\\mathrm{CD}$) → AB$=4$.",
-  "AB 중점 M: CM$=$DM$=\\sqrt{21}$ → $\\cos\\angle\\mathrm{CMD}=\\frac17$."
+  "CD의 중점 N에서 $\\overline{\\mathrm{AN}}=\\overline{\\mathrm{BN}}=4$이고 $\\angle\\mathrm{ANB}=\\frac\\pi3$이므로 $\\overline{\\mathrm{AB}}=4$입니다. AB의 중점 M에서 $\\overline{\\mathrm{CM}}=\\overline{\\mathrm{DM}}=\\sqrt{21}$입니다.",
+  "두 평면 ABC, ABD의 각 $\\varphi$는 $\\cos\\varphi=\\cos\\angle\\mathrm{CMD}=\\frac17$이고 삼각형 ABC의 넓이는 $2\\sqrt{21}$이므로 $S=\\frac{2\\sqrt{21}}7$, $49S^2=84$입니다."
  ],
  "conds": {
   "C1": {
    "label": "사면체",
-   "why": "AC$=$AD$=$BC$=$BD$=5$, CD$=6$, AB$<$CD.",
+   "why": "네 꼭짓점 A, B, C, D로 이루어진 사면체입니다.",
    "uses": [
     1,
     2
@@ -15,33 +15,47 @@
   },
   "C3": {
    "label": "각",
-   "why": "평면 ACD, BCD의 각 $\\frac\\pi3$.",
+   "why": "평면 ACD와 BCD가 이루는 각이 $\\frac\\pi3$입니다.",
    "uses": [
     1
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "△ABC의 평면 ABD 위 정사영 $S$, $49S^2$.",
+   "why": "삼각형 ABC의 평면 ABD 위로의 정사영 넓이 $S$로 $49S^2$을 구합니다.",
    "uses": [
     3,
-    4,
-    5,
-    6
+    4
    ]
+  },
+  "C2": {
+   "label": "길이",
+   "why": "네 모서리가 $5$, CD$=6$, AB$<$CD입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "이면각",
+   "h": "이등변 삼각형의 중선",
    "p": [
-    "교선에 수직인 두 선분의 각."
+    "AC$=$AD이면 AN$\\perp$CD입니다.",
+    "그래서 BN$\\perp$CD이고 $\\angle\\mathrm{ANB}$가 이면각입니다.",
+    "그래서 N은 A, B에서 CD에 내린 수선의 발입니다."
    ]
   },
   {
-   "h": "정사영",
+   "h": "이면각",
    "p": [
-    "$S\\cos\\varphi$."
+    "교선에 수직인 두 직선의 각이 두 평면의 각입니다.",
+    "같은 이유로 $\\angle\\mathrm{CMD}$가 평면 ABC, ABD의 각입니다.",
+    "$\\angle\\mathrm{ANB}=\\frac\\pi3$이면 삼각형 ANB는 정삼각형입니다."
+   ]
+  },
+  {
+   "h": "정사영 넓이",
+   "p": [
+    "$S'=S\\cos\\varphi$입니다.",
+    "$S=2\\sqrt{21}\\times\\frac17$입니다."
    ]
   }
  ],
@@ -63,28 +77,14 @@
   },
   {
    "title": "코사인",
-   "text": "$$\\cos(\\angle{\\mathrm{CMD}})=\\frac{21+21-36}{2 \\times 21}=\\frac{1}{7}$$",
-   "uses": [
-    "C4"
-   ]
-  },
-  {
-   "title": "이면각",
-   "text": "이므로 두 평면 ${\\mathrm{ABC}}$ , ${\\mathrm{ABD}}$ 가 이루는 각 $\\varphi$ 에 대하여 $\\cos \\varphi=\\frac{1}{7}$ 이다. 삼각형 ${\\mathrm{ABC}}$ 의 넓이는 $\\frac{1}{2}\\times 4 \\times \\sqrt{21}=2 \\sqrt{21}$ 이므로",
+   "text": "$$\\cos(\\angle{\\mathrm{CMD}})=\\frac{21+21-36}{2 \\times 21}=\\frac{1}{7}$$ 이므로 두 평면 ${\\mathrm{ABC}}$ , ${\\mathrm{ABD}}$ 가 이루는 각 $\\varphi$ 에 대하여 $\\cos \\varphi=\\frac{1}{7}$ 이다. 삼각형 ${\\mathrm{ABC}}$ 의 넓이는 $\\frac{1}{2}\\times 4 \\times \\sqrt{21}=2 \\sqrt{21}$ 이므로",
    "uses": [
     "C4"
    ]
   },
   {
    "title": "넓이",
-   "text": "$$S=2 \\sqrt{21}\\times \\frac{1}{7},\\,\\,\\,49 S^{2}=84$$",
-   "uses": [
-    "C4"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이다.",
+   "text": "$$S=2 \\sqrt{21}\\times \\frac{1}{7},\\,\\,\\,49 S^{2}=84$$ 이다.",
    "uses": [
     "C4"
    ]
@@ -92,17 +92,27 @@
  ],
  "traps": [
   {
-   "h": "$\\frac{2\\pi}3$이면",
-   "cond": "C1",
+   "h": "다른 평면 쌍",
+   "cond": "C3",
    "text": [
-    "AB$=4\\sqrt3>6$."
+    "주어진 각은 CD를 교선으로 하는 평면 사이의 각입니다.",
+    "그래서 $\\cos\\angle\\mathrm{CMD}$를 따로 구해야 합니다."
    ]
   },
   {
-   "h": "$\\frac17$",
+   "h": "AB 길이",
+   "cond": "C2",
+   "text": [
+    "$\\overline{\\mathrm{AB}}^2=32-32\\cos\\frac\\pi3=16$입니다.",
+    "AB$<$CD 조건으로 $\\angle\\mathrm{ANB}=\\frac\\pi3$을 택합니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{CM}}$",
    "cond": "C4",
    "text": [
-    "$\\frac{42-36}{42}$."
+    "$\\overline{\\mathrm{CM}}^2=25-4=21$입니다.",
+    "$\\cos\\angle\\mathrm{CMD}=\\frac{21+21-36}{42}=\\frac17$입니다."
    ]
   }
  ],
@@ -114,7 +124,16 @@
    ],
    "answer": 10,
    "hint": "$\\cos\\varphi=\\frac17$."
+  },
+  {
+   "h": "변형 2 · 이면각 $\\frac\\pi2$",
+   "lead": "각을 바꿉니다.",
+   "body": [
+    "두 평면 ACD, BCD가 이루는 각이 $\\frac\\pi2$일 때 $289S^2$의 값을 구하시오."
+   ],
+   "answer": 136,
+   "hint": "$\\overline{\\mathrm{AB}}=4\\sqrt2$, $\\overline{\\mathrm{CM}}=\\sqrt{17}$, $|\\cos\\varphi|=\\frac1{17}$."
   }
  ],
- "line": "등거리 → 수직 단면 → 이면각 → 정사영."
+ "line": "교선이 바뀌면 이면각도 바뀐다."
 }

@@ -1,58 +1,66 @@
 {
- "wrong": "예상 오답 — 두 최솟값이 같은 Q에서 생긴다고 보아 연립한 경우",
+ "wrong": "예상 오답 **20** — $\\tan\\theta$가 최소인 위치와 최대인 위치를 바꾸어 $\\overline{\\mathrm{HK}}=5+a$에서의 값 $\\frac12$을 $M$으로 둔 경우",
  "intro": [
-  "$f$는 HK$=5-a$에서, $\\tan\\theta$는 HK$=5+a$에서 최소.",
-  "연립 → $a=1$, $h=3$; 최대 $\\frac h{5-a}$."
+  "$\\overline{\\mathrm{OH}}=a$, $\\overline{\\mathrm{PH}}=h$, H에서 접선에 내린 수선의 발을 K라 하면 삼수선 정리로 $f=\\sqrt{h^2+\\overline{\\mathrm{HK}}^2}$, $\\tan\\theta=\\frac h{\\overline{\\mathrm{HK}}}$이고 $\\overline{\\mathrm{HK}}=5-a\\cos\\varphi\\in[5-a,5+a]$입니다.",
+  "$f$의 최소는 $\\overline{\\mathrm{HK}}=5-a$, $\\tan\\theta$의 최소는 $\\overline{\\mathrm{HK}}=5+a$에서이므로 $h^2+(5-a)^2=25$, $h=\\frac{5+a}2$에서 $a=1$, $h=3$이고 $M=\\frac34$, $40M=30$입니다."
  ],
  "conds": {
   "C1": {
    "label": "원",
-   "why": "평면 $\\alpha$ 위, 반지름 $5$.",
+   "why": "평면 $\\alpha$ 위 중심 O, 반지름 $5$인 원 $C$입니다.",
    "uses": []
   },
   "C2": {
    "label": "점 P",
-   "why": "수선의 발 H는 원 내부.",
+   "why": "P의 수선의 발 H가 원의 내부에 있습니다.",
    "uses": [
     1,
-    6
+    4
    ]
   },
   "C3": {
    "label": "정의",
-   "why": "$f$: P–접선 거리, $\\theta$: P와 접선을 품은 평면의 각.",
+   "why": "Q에서의 접선 $l$과 P 사이의 거리 $f$, P와 $l$을 포함하는 평면과 $\\alpha$의 각 $\\theta$입니다.",
    "uses": [
-    2,
-    3
+    2
    ]
   },
   "C4": {
    "label": "조건",
-   "why": "$f$ 최소 $5$, $\\tan\\theta$ 최소 $\\frac12$.",
+   "why": "$f$의 최솟값 $5$, $\\tan\\theta$의 최솟값 $\\frac12$입니다.",
    "uses": [
-    4,
-    5
+    3,
+    4
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$\\tan\\theta$ 최대 $M$, $40M$.",
+   "why": "$\\tan\\theta$의 최댓값 $M$으로 $40M$을 구합니다.",
    "uses": [
-    7
+    5
    ]
   }
  },
  "concepts": [
   {
-   "h": "삼수선",
+   "h": "삼수선 정리",
    "p": [
-    "$\\tan\\theta=\\frac h{\\mathrm{HK}}$."
+    "PH$\\perp\\alpha$, HK$\\perp l$이면 PK$\\perp l$입니다.",
+    "그래서 $f^2=h^2+\\overline{\\mathrm{HK}}^2$입니다."
    ]
   },
   {
-   "h": "접선 거리",
+   "h": "이면각",
    "p": [
-    "$5-a\\cos\\varphi$."
+    "$\\theta$는 $\\angle\\mathrm{PKH}$이므로 $\\tan\\theta=\\frac h{\\overline{\\mathrm{HK}}}$입니다.",
+    "$\\overline{\\mathrm{HK}}$가 커질수록 $\\theta$는 작아집니다."
+   ]
+  },
+  {
+   "h": "거리의 범위",
+   "p": [
+    "H와 접선 사이 거리는 $5-a\\cos\\varphi$입니다.",
+    "$\\varphi=0$이면 $5-a$, $\\varphi=\\pi$이면 $5+a$입니다."
    ]
   }
  ],
@@ -66,14 +74,7 @@
   },
   {
    "title": "식",
-   "text": "$$f({\\mathrm{Q}})=\\sqrt{h^{2}+\\overline{{\\mathrm{HK}}}^{2}},\\,\\,\\,\\tan \\theta({\\mathrm{Q}})=\\frac{h}{\\overline{{\\mathrm{HK}}}}$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "범위",
-   "text": "이다. 직선 $l$ 은 ${\\mathrm{OQ}}$ 에 수직이고 ${\\mathrm{O}}$ 에서 거리가 $5$ 이므로 $\\angle{\\mathrm{HOQ}}=\\varphi$ 라 하면 $\\overline{{\\mathrm{HK}}}=5-a \\cos \\varphi$ 이고, ${\\mathrm{Q}}$ 가 움직일 때 $\\overline{{\\mathrm{HK}}}$ 의 범위는 $5-a \\le \\overline{{\\mathrm{HK}}}\\le 5+a$ 이다.",
+   "text": "$$f({\\mathrm{Q}})=\\sqrt{h^{2}+\\overline{{\\mathrm{HK}}}^{2}},\\,\\,\\,\\tan \\theta({\\mathrm{Q}})=\\frac{h}{\\overline{{\\mathrm{HK}}}}$$ 이다. 직선 $l$ 은 ${\\mathrm{OQ}}$ 에 수직이고 ${\\mathrm{O}}$ 에서 거리가 $5$ 이므로 $\\angle{\\mathrm{HOQ}}=\\varphi$ 라 하면 $\\overline{{\\mathrm{HK}}}=5-a \\cos \\varphi$ 이고, ${\\mathrm{Q}}$ 가 움직일 때 $\\overline{{\\mathrm{HK}}}$ 의 범위는 $5-a \\le \\overline{{\\mathrm{HK}}}\\le 5+a$ 이다.",
    "uses": [
     "C3"
    ]
@@ -87,16 +88,10 @@
   },
   {
    "title": "연립",
-   "text": "$$h^{2}+(5-a)^{2}=25,\\,\\,\\,h=\\frac{5+a}{2}$$",
+   "text": "$$h^{2}+(5-a)^{2}=25,\\,\\,\\,h=\\frac{5+a}{2}$$ 이다. 대입하면 $a^{2}-6 a+5=0$ , $a=1$ 또는 $a=5$ 이고, 점 ${\\mathrm{H}}$ 가 원의 내부에 있으므로 $a=1$ , $h=3$ 이다.",
    "uses": [
+    "C2",
     "C4"
-   ]
-  },
-  {
-   "title": "해",
-   "text": "이다. 대입하면 $a^{2}-6 a+5=0$ , $a=1$ 또는 $a=5$ 이고, 점 ${\\mathrm{H}}$ 가 원의 내부에 있으므로 $a=1$ , $h=3$ 이다.",
-   "uses": [
-    "C2"
    ]
   },
   {
@@ -109,17 +104,29 @@
  ],
  "traps": [
   {
-   "h": "$a=5$ 제외",
-   "cond": "C2",
+   "h": "최소 위치",
+   "cond": "C4",
    "text": [
-    "내부."
+    "$f$는 HK가 작을수록, $\\tan\\theta$는 HK가 클수록 작습니다.",
+    "그래서 두 최소는 서로 반대쪽 접선에서 생깁니다.",
+    "예: $a=1$이면 HK는 $4$부터 $6$까지 변합니다."
    ]
   },
   {
-   "h": "반대 위치",
-   "cond": "C4",
+   "h": "$a=5$",
+   "cond": "C2",
    "text": [
-    "$f$와 $\\tan$은 반대 끝."
+    "H가 원의 내부이므로 $a<5$입니다.",
+    "$a^2-6a+5=0$의 근 $a=5$는 제외합니다."
+   ]
+  },
+  {
+   "h": "최댓값",
+   "cond": "C5",
+   "text": [
+    "$\\tan\\theta$의 최대는 HK가 최소인 $5-a$에서입니다.",
+    "$M=\\frac3{5-1}=\\frac34$입니다.",
+    "최솟값 $\\frac12$을 답하면 $20$이 됩니다."
    ]
   }
  ],
@@ -131,7 +138,16 @@
    ],
    "answer": 80,
    "hint": "$a=3$, $h=4$ (중근) → $M=\\frac42$."
+  },
+  {
+   "h": "변형 2 · $\\sqrt{10}$, $\\frac13$",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "$f$의 최솟값이 $\\sqrt{10}$이고 $\\tan\\theta$의 최솟값이 $\\frac13$일 때 $40M$의 값을 구하시오."
+   ],
+   "answer": 120,
+   "hint": "$a=4$, $h=3$, $M=3$."
   }
  ],
- "line": "삼수선 → 거리와 각의 극값 위치."
+ "line": "삼수선 → 거리와 각을 HK 하나로."
 }
