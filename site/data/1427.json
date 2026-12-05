@@ -11,7 +11,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 29번형",
  "rate": "",
- "wrong": "예상 오답 — 평지에서처럼 $\\alpha=\\frac\\pi4$에서 최대라고 본 경우",
+ "wrong": "예상 오답 **70** — 곱을 합으로 바꿀 때 $-\\frac12$ 항을 빠뜨려 최댓값을 $60\\times\\frac12=30$으로 계산한 경우",
  "answer": 55,
  "full": true,
  "body": [
@@ -33,7 +33,7 @@
    ],
    "text": "좌표평면에서 원점에 있는 공을 $x$ 축의 양의 방향과 이루는 각의 크기가 $\\alpha$ $\\left(\\frac{\\pi}{6}<\\alpha<\\frac{\\pi}{2}\\right)$ 인 방향으로 던지면 시각 $t$ 에서 공의 위치는 $(15 t \\cos \\alpha,\\,15 t \\sin \\alpha-5 t^{2})$ 이다.",
    "label": "공의 위치",
-   "why": "",
+   "why": "속력 $15$, 중력 가속도 $10$의 포물선 운동입니다. 발사각은 경사보다 커야 합니다.",
    "uses": [
     2,
     3
@@ -47,7 +47,7 @@
    ],
    "text": "원점을 지나는 비탈면 $y=\\frac{x}{\\sqrt{3}}$ $(x \\ge 0)$ 위에 공이 떨어지는 점과 원점 사이의 거리를 $R(\\alpha)$ 라 하자.",
    "label": "비탈면",
-   "why": "",
+   "why": "경사각 $\\frac\\pi6$인 비탈면입니다. 착지점까지 거리 $R(\\alpha)$를 봅니다.",
    "uses": [
     2,
     3
@@ -61,7 +61,7 @@
    ],
    "text": "$R(\\alpha)$ 의 최댓값을 $M$ , 그때의 $\\alpha$ 의 값을 $\\theta$ 라 할 때, $M+\\frac{120 \\theta}{\\pi}$ 의 값을 구하시오. [4점]",
    "label": "묻는 것",
-   "why": "",
+   "why": "최대 거리 $M$과 그때의 발사각으로 만든 값을 묻습니다.",
    "uses": [
     4,
     5
@@ -69,21 +69,27 @@
   }
  ],
  "intro": [
-  "$R(\\alpha)=60\\cos\\alpha\\sin\\left(\\alpha-\\frac\\pi6\\right)$.",
-  "곱을 합으로 → $\\alpha=\\frac\\pi4+\\frac\\beta2$."
+  "공이 비탈면에 떨어지는 시각은 공의 높이와 비탈면의 높이가 같아지는 양의 근입니다. 정리하면 $t=\\frac{3\\sin(\\alpha-\\beta)}{\\cos\\beta}$로, 발사각과 경사각의 차가 들어갑니다.",
+  "도달 거리 $R(\\alpha)=60\\cos\\alpha\\sin\\left(\\alpha-\\frac\\pi6\\right)$은 곱을 합으로 바꾸면 $30\\left\\{\\sin\\left(2\\alpha-\\frac\\pi6\\right)-\\frac12\\right\\}$이 되어, 사인이 $1$일 때 최대입니다. 최적 발사각은 $\\frac\\pi4+\\frac\\beta2=\\frac\\pi3$입니다."
  ],
  "topic": "실생활 — 비탈면 위로 던진 공의 최대 도달 거리",
  "concepts": [
   {
-   "h": "곱을 합으로",
+   "h": "착지 시각",
    "p": [
-    "$\\cos A\\sin B$."
+    "$15t\\sin\\alpha-5t^2=\\frac{15t\\cos\\alpha}{\\sqrt3}$의 양의 근. 정리하면 $3\\cdot\\frac{\\sin(\\alpha-\\beta)}{\\cos\\beta}$."
    ]
   },
   {
-   "h": "삼각함수 최대",
+   "h": "곱을 합으로",
    "p": [
-    "$\\sin=1$."
+    "$\\cos\\alpha\\sin(\\alpha-\\beta)=\\frac12\\{\\sin(2\\alpha-\\beta)-\\sin\\beta\\}$. 상수항이 생깁니다."
+   ]
+  },
+  {
+   "h": "최적 발사각",
+   "p": [
+    "$2\\alpha-\\beta=\\frac\\pi2$, 곧 $\\alpha=\\frac\\pi4+\\frac\\beta2$. 평지($\\beta=0$)면 $\\frac\\pi4$."
    ]
   }
  ],
@@ -133,17 +139,26 @@
  ],
  "traps": [
   {
-   "h": "거리",
-   "cond": "C2",
+   "h": "상수항",
+   "cond": "C3",
    "text": [
-    "$x$좌표 ÷ $\\cos\\beta$."
+    "$\\sin\\beta=\\frac12$에서 $-\\frac12$이 남습니다. 빠뜨리면 최댓값이 $30$이 됩니다."
    ]
   },
   {
-   "h": "$\\alpha$ 범위",
-   "cond": "C1",
+   "h": "평지의 $\\frac\\pi4$",
+   "cond": "C3",
    "text": [
-    "$\\frac\\pi6<\\alpha$."
+    "비탈면에서는 최적 각이 $\\frac\\pi4$보다 $\\frac\\beta2$만큼 큽니다. 평지 결과를 그대로 쓰면 안 됩니다.",
+    "$\\beta=\\frac\\pi6$이면 최적각은 $\\frac\\pi3$입니다."
+   ]
+  },
+  {
+   "h": "거리",
+   "cond": "C2",
+   "text": [
+    "착지점의 $x$좌표를 $\\cos\\beta$로 나눠야 비탈면을 따른 거리입니다.",
+    "$R=\\frac{15t\\cos\\alpha}{\\cos\\beta}$입니다."
    ]
   }
  ],
@@ -155,8 +170,17 @@
    ],
    "answer": 100,
    "hint": "$R=240\\cos\\alpha\\sin\\left(\\alpha-\\frac\\pi6\\right)$, $M=60$, $\\theta=\\frac\\pi3$."
+  },
+  {
+   "h": "변형 2 · 평지",
+   "lead": "비탈면을 수평 지면으로 바꿉니다.",
+   "body": [
+    "같은 공을 수평 지면 $y=0$ 위로 던질 때 떨어지는 점까지의 거리의 최댓값을 $M$, 그때의 발사각을 $\\theta$라 하면 $M+\\frac{120\\theta}\\pi$의 값을 구하시오. (단, $0<\\alpha<\\frac\\pi2$)"
+   ],
+   "answer": 75,
+   "hint": "$R=45\\sin2\\alpha$, $\\alpha=\\frac\\pi4$에서 $45$: $45+30$."
   }
  ],
- "line": "비탈면 최대 도달각 $\\frac\\pi4+\\frac\\beta2$.",
+ "line": "곱을 합으로 — 최적각 $\\frac\\pi4+\\frac\\beta2$.",
  "note": ""
 }
