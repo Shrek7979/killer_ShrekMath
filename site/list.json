@@ -36792,7 +36792,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -37000,7 +37000,7 @@
   "rate": "",
   "full": true,
   "nconds": 4,
-  "nsteps": 6,
+  "nsteps": 4,
   "art": "",
   "snip": [
    {
