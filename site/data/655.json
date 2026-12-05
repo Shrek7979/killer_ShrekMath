@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2022학년도 6월 모의평가 30번 변형",
  "rate": "",
- "wrong": "예상 오답 — 내접원 반지름 공식을 $\\frac{a+b+c}2$로 써서 $\\rho$를 틀린 경우",
+ "wrong": "예상 오답 **64** — 넓이를 $\\overline{\\mathrm{OA}}\\times\\overline{\\mathrm{OB}}$로 보아 $\\frac12$을 빠뜨려 $M=32$로 계산한 경우",
  "answer": 48,
  "full": true,
  "body": [
@@ -39,8 +39,8 @@
     0
    ],
    "text": "매개변수 $t$ $\\left(0<t<\\frac{\\pi}{2}\\right)$ 로 나타낸 곡선",
-   "label": "",
-   "why": "",
+   "label": "범위",
+   "why": "매개변수 $t$의 범위입니다.",
    "uses": []
   },
   {
@@ -51,7 +51,7 @@
    ],
    "text": "$x=8 \\cos^{3}t,\\,\\,\\,y=8 \\sin^{3}t$",
    "label": "곡선",
-   "why": "$x=8\\cos^3t$, $y=8\\sin^3t$.",
+   "why": "아스트로이드 곡선의 매개변수 식입니다.",
    "uses": [
     1
    ]
@@ -64,10 +64,9 @@
    ],
    "text": "위의 점 ${\\mathrm{P}}$ 에서의 접선이 $x$ 축, $y$ 축과 만나는 점을 각각 ${\\mathrm{A}}$ , ${\\mathrm{B}}$ 라 하자.",
    "label": "접선",
-   "why": "P에서의 접선이 축과 A, B에서 만남.",
+   "why": "접선과 두 축의 교점 A, B입니다.",
    "uses": [
-    2,
-    3
+    2
    ]
   },
   {
@@ -78,11 +77,11 @@
    ],
    "text": "삼각형 ${\\mathrm{OAB}}$ 의 넓이의 최댓값을 $M$ , 삼각형 ${\\mathrm{OAB}}$ 에 내접하는 원의 반지름의 길이의 최댓값을 $\\rho$ 라 할 때, $M+(\\rho+4)^{2}$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "넓이 최대 $M$, 내접원 반지름 최대 $\\rho$; $M+(\\rho+4)^2$.",
+   "why": "넓이와 내접원 반지름의 최댓값으로 식을 계산합니다.",
    "uses": [
+    3,
     4,
-    5,
-    6
+    5
    ]
   },
   {
@@ -93,26 +92,36 @@
    ],
    "text": "(단, ${\\mathrm{O}}$ 는 원점이다.) [4점]",
    "label": "단서",
-   "why": "O는 원점.",
+   "why": "O가 원점이라는 단서입니다.",
    "uses": []
   }
  ],
  "intro": [
-  "아스트로이드의 접선 기울기 $-\\tan t$ → 접선의 절편 $8\\cos t$, $8\\sin t$, 선분 AB$=8$ 일정.",
-  "넓이 $16\\sin2t$, 내접원 반지름 $\\frac{a+b-c}2=4(\\sin t+\\cos t-1)$."
+  "$\\frac{dy}{dx}=-\\tan t$이므로 접선의 $x$절편은 $8\\cos t$, $y$절편은 $8\\sin t$이고, 선분 AB의 길이는 항상 $8$입니다. 아스트로이드의 접선이 두 축 사이에서 일정한 길이를 갖는 성질입니다.",
+  "넓이 $16\\sin2t$의 최댓값 $M=16$이고, 내접원 반지름 $4(\\sin t+\\cos t-1)$의 최댓값 $\\rho=4\\sqrt2-4$이므로 $M+(\\rho+4)^2=16+32=48$입니다."
  ],
  "topic": "여러 가지 미분법",
  "concepts": [
   {
    "h": "매개변수 미분",
    "p": [
-    "$\\frac{dy}{dx}=\\frac{24\\sin^2t\\cos t}{-24\\cos^2t\\sin t}$."
+    "$\\frac{dy}{dx}=\\frac{24\\sin^2t\\cos t}{-24\\cos^2t\\sin t}=-\\tan t$입니다.",
+    "$t$가 $0$과 $\\frac\\pi2$ 사이라 $\\tan t$가 정의됩니다."
+   ]
+  },
+  {
+   "h": "절편",
+   "p": [
+    "$y=0$이면 $x=8\\cos^3t+8\\sin^2t\\cos t=8\\cos t$입니다.",
+    "따라서 $\\overline{\\mathrm{AB}}=\\sqrt{64\\cos^2t+64\\sin^2t}=8$입니다."
    ]
   },
   {
    "h": "직각삼각형 내접원",
    "p": [
-    "$r=\\frac{a+b-c}2$."
+    "$r=\\frac{a+b-c}2$입니다.",
+    "$\\sin t+\\cos t$의 최댓값은 $\\sqrt2$입니다.",
+    "그래서 $\\rho=4(\\sqrt2-1)$입니다."
    ]
   }
  ],
@@ -127,7 +136,7 @@
   },
   {
    "n": 2,
-   "text": "$$y-8 \\sin^{3}t=-\\tan t \\left(x-8 \\cos^{3}t \\right)$$",
+   "text": "$$y-8 \\sin^{3}t=-\\tan t \\left(x-8 \\cos^{3}t \\right)$$ 이고, $y=0$ 에서 $x=8 \\cos^{3}t+8 \\sin^{2}t \\cos t=8 \\cos t$ , $x=0$ 에서 $y=8 \\sin t$ 이다. 즉 $\\overline{{\\mathrm{OA}}}=8 \\cos t$ , $\\overline{{\\mathrm{OB}}}=8 \\sin t$ , $\\overline{{\\mathrm{AB}}}=8$ 이다.",
    "uses": [
     "C3"
    ],
@@ -135,14 +144,6 @@
   },
   {
    "n": 3,
-   "text": "이고, $y=0$ 에서 $x=8 \\cos^{3}t+8 \\sin^{2}t \\cos t=8 \\cos t$ , $x=0$ 에서 $y=8 \\sin t$ 이다. 즉 $\\overline{{\\mathrm{OA}}}=8 \\cos t$ , $\\overline{{\\mathrm{OB}}}=8 \\sin t$ , $\\overline{{\\mathrm{AB}}}=8$ 이다.",
-   "uses": [
-    "C3"
-   ],
-   "title": "절편"
-  },
-  {
-   "n": 4,
    "text": "넓이는 $32 \\sin t \\cos t=16 \\sin 2 t$ 이므로 $M=16$ 이다.",
    "uses": [
     "C4"
@@ -150,7 +151,7 @@
    "title": "넓이"
   },
   {
-   "n": 5,
+   "n": 4,
    "text": "직각삼각형의 내접원의 반지름의 길이는 $\\frac{\\overline{{\\mathrm{OA}}}+\\overline{{\\mathrm{OB}}}-\\overline{{\\mathrm{AB}}}}{2}=4(\\sin t+\\cos t-1)=4 \\left\\{\\sqrt{2}\\sin \\left(t+\\frac{\\pi}{4}\\right)-1 \\right\\}$ 이므로 $\\rho=4 \\sqrt{2}-4$ 이다.",
    "uses": [
     "C4"
@@ -158,7 +159,7 @@
    "title": "내접원"
   },
   {
-   "n": 6,
+   "n": 5,
    "text": "따라서 $M+(\\rho+4)^{2}=16+32=48$ 이다.",
    "uses": [
     "C4"
@@ -168,17 +169,28 @@
  ],
  "traps": [
   {
-   "h": "일정한 길이",
-   "cond": "C3",
+   "h": "$\\frac12$",
+   "cond": "C4",
    "text": [
-    "$\\overline{\\mathrm{AB}}=8$ — 사다리 모양."
+    "삼각형 넓이는 $\\frac12\\cdot8\\cos t\\cdot8\\sin t=32\\sin t\\cos t$입니다.",
+    "$16\\sin2t\\le16$입니다."
    ]
   },
   {
-   "h": "합성",
+   "h": "$\\rho+4$",
    "cond": "C4",
    "text": [
-    "$\\sin t+\\cos t\\le\\sqrt2$."
+    "$\\rho+4=4\\sqrt2$이므로 제곱은 $32$입니다.",
+    "$16+32=48$입니다."
+   ]
+  },
+  {
+   "h": "최대 시각",
+   "cond": "C1",
+   "text": [
+    "두 최댓값 모두 $t=\\frac\\pi4$에서 생깁니다.",
+    "범위 $0<t<\\frac\\pi2$ 안입니다.",
+    "그때 $\\sin t+\\cos t=\\sqrt2$, $\\sin2t=1$입니다."
    ]
   }
  ],
@@ -190,8 +202,17 @@
    ],
    "answer": 12,
    "hint": "$M=4$, $\\rho+2=2\\sqrt2$."
+  },
+  {
+   "h": "변형 2 · 계수 $2$",
+   "lead": "곡선 크기를 바꿉니다.",
+   "body": [
+    "곡선 $x=2\\cos^3t$, $y=2\\sin^3t$에 대하여 같은 방법으로 $M$, $\\rho$를 정할 때 $M+(\\rho+1)^2$의 값을 구하시오."
+   ],
+   "answer": 3,
+   "hint": "$M=1$, $\\rho=\\sqrt2-1$."
   }
  ],
- "line": "아스트로이드 접선 → 축 사이 길이 일정.",
+ "line": "아스트로이드 접선 — 축 사이 길이 일정.",
  "note": ""
 }
