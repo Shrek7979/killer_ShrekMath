@@ -1,41 +1,41 @@
 {
- "wrong": "예상 오답 — 넓이가 일정함을 쓰지 않고 특정 점으로만 $a,b$를 정하려 한 경우",
+ "wrong": "예상 오답 **297** — 거리의 곱을 $\\frac{25}9x^2+9$로 써서 $\\overline{\\mathrm{PF}}=\\frac53x-3$, $\\overline{\\mathrm{PF'}}=\\frac53x+3$의 곱의 부호를 틀린 경우",
  "intro": [
-  "$\\mathrm{P}=s(a,b)+t(a,-b)$로 점근선 방향 분해 → 쌍곡선 위 ⟺ $4st=1$.",
-  "넓이 $2abst=\\frac{ab}2$ 일정, 꼭짓점에서 둘레 $2c$."
+  "점근선 방향 벡터로 $\\mathrm A=s(a,b)$, $\\mathrm B=t(a,-b)$라 두면 $\\mathrm{OAPB}$가 평행사변형이라 $\\mathrm P=(a(s+t),b(s-t))$이고, 쌍곡선에 대입하면 $4st=1$입니다. 넓이는 $2abst=\\frac{ab}2$로 $\\mathrm P$와 무관하게 일정합니다.",
+  "(가)에서 $ab=12$, (나)에서 꼭짓점일 때 네 변이 모두 $\\frac c2$라 $c=5$, 그래서 $a=3$, $b=4$입니다. $\\overline{\\mathrm{OA}}=2\\overline{\\mathrm{OB}}$는 $s=2t$이고, $\\mathrm P$의 $x$좌표를 구한 뒤 초점 거리 공식으로 곱을 계산합니다."
  ],
  "conds": {
   "C1": {
    "label": "쌍곡선과 $\\mathrm{A},\\mathrm{B}$",
-   "why": "점근선에 평행한 두 직선.",
+   "why": "점근선에 평행한 두 직선으로 평행사변형 $\\mathrm{OAPB}$를 만듭니다.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "연결",
-   "why": "다음 두 조건.",
+   "why": "조건을 소개하는 연결 문장입니다.",
    "uses": [
     3
    ]
   },
   "C3": {
    "label": "(가)",
-   "why": "넓이 항상 $6$ → $ab=12$.",
+   "why": "넓이가 늘 $6$입니다. $ab$를 정합니다.",
    "uses": [
     3
    ]
   },
   "C4": {
    "label": "(나)",
-   "why": "꼭짓점일 때 둘레 $10$ → $c=5$.",
+   "why": "꼭짓점에서 둘레 $10$입니다. $c$를 정합니다.",
    "uses": [
     4
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$\\overline{\\mathrm{OA}}=2\\overline{\\mathrm{OB}}$일 때 $8\\,\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}$.",
+   "why": "변의 비로 $\\mathrm P$를 정하고 거리의 곱을 묻습니다.",
    "uses": [
     5,
     6
@@ -43,7 +43,7 @@
   },
   "C6": {
    "label": "단서",
-   "why": "$\\mathrm{O}$는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": [
     2
    ]
@@ -53,13 +53,19 @@
   {
    "h": "점근선 좌표",
    "p": [
-    "$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=\\left(\\frac xa-\\frac yb\\right)\\left(\\frac xa+\\frac yb\\right)$."
+    "점근선 방향으로 분해하면 쌍곡선이 $4st=1$이라는 단순한 곱 관계가 됩니다. 반비례 그래프를 비스듬히 본 것과 같습니다."
    ]
   },
   {
-   "h": "초점 거리",
+   "h": "일정한 넓이",
    "p": [
-    "$\\overline{\\mathrm{PF}}=ex-a$, $\\overline{\\mathrm{PF'}}=ex+a$."
+    "평행사변형 넓이 $|\\det(\\mathrm A,\\mathrm B)|=2abst=\\frac{ab}2$입니다. $st$가 일정해 넓이도 일정합니다."
+   ]
+  },
+  {
+   "h": "초점 거리 공식",
+   "p": [
+    "$(x-5)^2+\\frac{16}9x^2-16=\\left(\\frac53x-3\\right)^2$입니다. 오른쪽 부분에서 $\\overline{\\mathrm{PF}}=\\frac53x-3$, $\\overline{\\mathrm{PF'}}=\\frac53x+3$입니다."
    ]
   }
  ],
@@ -109,17 +115,24 @@
  ],
  "traps": [
   {
-   "h": "$a<b$",
-   "cond": "C1",
+   "h": "곱의 전개",
+   "cond": "C5",
    "text": [
-    "$ab=12$, $a^2+b^2=25$의 해 $(3,4)$와 $(4,3)$ 중 $a<b$."
+    "$\\left(\\frac53x-3\\right)\\left(\\frac53x+3\\right)=\\frac{25}9x^2-9$입니다. 합의 제곱처럼 $+9$로 쓰면 틀립니다."
    ]
   },
   {
-   "h": "길이",
+   "h": "$a<b$",
+   "cond": "C4",
+   "text": [
+    "$ab=12$, $a^2+b^2=25$의 해는 $(3,4)$, $(4,3)$입니다. 조건 $a<b$로 $a=3$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{OA}}$",
    "cond": "C5",
    "text": [
-    "$\\overline{\\mathrm{OA}}=s\\sqrt{a^2+b^2}=5s$."
+    "$\\overline{\\mathrm{OA}}=s\\sqrt{a^2+b^2}=5s$입니다. 비만 쓰므로 $s=2t$이고 $4st=1$에서 $t=\\frac1{2\\sqrt2}$입니다."
    ]
   }
  ],
@@ -131,7 +144,16 @@
    ],
    "answer": 73,
    "hint": "$s=3t$, $4st=1$ → $x=3(s+t)=2\\sqrt3$. $\\frac{25}9x^2-9=\\frac{73}3$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{OA}}=\\overline{\\mathrm{OB}}$",
+   "lead": "비를 $1$로 바꿉니다.",
+   "body": [
+    "같은 쌍곡선에서 $\\overline{\\mathrm{OA}}=\\overline{\\mathrm{OB}}$이고 $\\mathrm P$의 $x$좌표가 양수일 때, $8\\times\\overline{\\mathrm{PF}}\\times\\overline{\\mathrm{PF'}}$의 값을 구하시오."
+   ],
+   "answer": 128,
+   "hint": "$s=t=\\frac12$, $\\mathrm P(3,0)$: $2\\times8=16$."
   }
  ],
- "line": "점근선 방향으로 쪼개면 $4st=1$."
+ "line": "점근선 좌표로 보면 $4st=1$ — 넓이 $\\frac{ab}2$ 일정."
 }
