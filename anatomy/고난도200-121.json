@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 **196** — Q와 직선 AB의 거리를 $\\overline{\\mathrm{MK}}=7$로만 보아 $M=14$로 계산한 경우",
+ "wrong": "예상 오답 **196** — 점 $\\mathrm Q$와 직선 $\\mathrm{AB}$ 사이 거리를 $\\overline{\\mathrm{MK}}=7$로만 보고 $\\vec e_2$ 방향 성분을 빠뜨려 $M=14$로 계산한 경우",
  "intro": [
-  "중점 M으로 $\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\mathrm{PM}|^2-4$ → 두 구의 교선(원). 중심 K($\\overline{\\mathrm{OK}}=3$), 반지름 $4$.",
-  "AB는 $x$축 방향 — Q와의 거리는 $\\vec{\\mathrm{MQ}}$에서 $x$성분을 뺀 크기 $\\sqrt{49+16\\sin^2\\varphi}$."
+  "$\\overline{\\mathrm{AB}}$의 중점 $\\mathrm M(0,6,8)$에 대해 $\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\vec{\\mathrm{PM}}|^2-4=61$이라 $\\mathrm P$는 구 $|\\mathrm{PM}|^2=65$ 위에 있고, 두 구의 교선이 원입니다. $\\overline{\\mathrm{OK}}=3$, 반지름 $4$인 원이고 중심 $\\mathrm K$는 $\\mathrm M$에서 $7$ 떨어져 있습니다.",
+  "$\\mathrm{AB}$는 $x$축 방향이라 $\\mathrm Q$와 직선 $\\mathrm{AB}$의 거리는 $\\vec{\\mathrm{MQ}}$에서 $x$성분을 뺀 크기 $\\sqrt{49+16\\sin^2\\varphi}$이고 최대 $\\sqrt{65}$입니다. $M=\\frac12\\cdot4\\cdot\\sqrt{65}$라 $M^2=260$입니다."
  ],
  "conds": {
   "C1": {
    "label": "구와 점",
-   "why": "$S:x^2+y^2+z^2=25$, A$(2,6,8)$, B$(-2,6,8)$.",
+   "why": "구 $S$와 두 점 $\\mathrm A$, $\\mathrm B$입니다.",
    "uses": [
     3
    ]
   },
   "C2": {
    "label": "원",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=61$인 P의 집합.",
+   "why": "구 위에서 내적 조건을 만족하는 점들이 원을 이룹니다.",
    "uses": [
     1,
     2,
@@ -24,25 +24,33 @@
   },
   "C3": {
    "label": "묻는 것",
-   "why": "원 위 Q에 대해 $\\triangle\\mathrm{QAB}$ 넓이의 최댓값 $M$, $M^2$.",
+   "why": "원 위 점과 $\\mathrm A$, $\\mathrm B$로 만든 삼각형 넓이의 최댓값 $M$의 제곱을 구합니다.",
    "uses": [
     6,
-    7,
-    8
+    7
    ]
   }
  },
  "concepts": [
   {
-   "h": "중점으로 내적 모으기",
+   "h": "중점 내적",
    "p": [
-    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\vec{\\mathrm{PM}}|^2-|\\vec{\\mathrm{MA}}|^2$."
+    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\mathrm{PM}|^2-|\\mathrm{MA}|^2$입니다.",
+    "조건이 구가 됩니다.",
+    "$|\\mathrm{MA}|=2$라 $|\\mathrm{PM}|^2=65$입니다."
    ]
   },
   {
    "h": "두 구의 교선",
    "p": [
-    "두 중심을 잇는 직선에 수직인 평면 위의 원."
+    "$25-x^2=65-(10-x)^2$에서 $x=3$이라 원의 반지름은 $4$입니다."
+   ]
+  },
+  {
+   "h": "직선까지 거리",
+   "p": [
+    "$x$축 방향 성분을 제거한 벡터의 크기가 직선까지 거리입니다.",
+    "$\\vec{\\mathrm{MK}}$는 $\\vec{\\mathrm{OM}}$ 방향이라 $x$성분이 없습니다."
    ]
   }
  ],
@@ -91,14 +99,7 @@
   },
   {
    "title": "식",
-   "text": "$$({거 리})^{2}=|\\vec{{\\mathrm{MK}}}+4 \\sin \\varphi \\vec{e}_{2}|^{2}=49+16 \\sin^{2}\\varphi \\le 65$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이다. 최대 거리는 $\\sqrt{65}$ 이므로 $M=\\frac{1}{2}\\times 4 \\times \\sqrt{65}=2 \\sqrt{65}$ , $M^{2}=260$ 이다.",
+   "text": "$$({거 리})^{2}=|\\vec{{\\mathrm{MK}}}+4 \\sin \\varphi \\vec{e}_{2}|^{2}=49+16 \\sin^{2}\\varphi \\le 65$$ 이다. 최대 거리는 $\\sqrt{65}$ 이므로 $M=\\frac{1}{2}\\times 4 \\times \\sqrt{65}=2 \\sqrt{65}$ , $M^{2}=260$ 이다.",
    "uses": [
     "C3"
    ]
@@ -106,17 +107,26 @@
  ],
  "traps": [
   {
-   "h": "$x$성분 제거",
+   "h": "$\\vec e_2$ 성분",
    "cond": "C3",
    "text": [
-    "점과 직선의 거리 = 방향 성분을 뺀 나머지."
+    "$\\vec e_2=(0,\\frac45,-\\frac35)$는 $x$성분이 없어 거리에 더해집니다.",
+    "$\\sin\\varphi=\\pm1$에서 최대 $\\sqrt{65}$입니다.",
+    "그 경우 $M^2=196$이 됩니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{OK}}=3$",
+   "h": "밑변",
+   "cond": "C3",
+   "text": [
+    "$\\overline{\\mathrm{AB}}=4$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{MK}}$",
    "cond": "C2",
    "text": [
-    "$25-x^2=65-(10-x)^2$."
+    "$\\overline{\\mathrm{OM}}=10$, $\\overline{\\mathrm{OK}}=3$이라 $7$입니다."
    ]
   }
  ],
@@ -128,7 +138,16 @@
    ],
    "answer": 340,
    "hint": "$|\\mathrm{PM}|^2=85$ → $\\overline{\\mathrm{OK}}=2$, 반지름 $\\sqrt{21}$, $\\overline{\\mathrm{MK}}=8$ → 거리 최대 $\\sqrt{85}$."
+  },
+  {
+   "h": "변형 2 · 반지름",
+   "lead": "원의 크기를 묻습니다.",
+   "body": [
+    "같은 설정에서 이 원의 반지름의 제곱을 구하시오."
+   ],
+   "answer": 16,
+   "hint": "$25-3^2$."
   }
  ],
- "line": "내적 일정 → 구. 두 구의 교선 → 원. 점과 직선 거리는 방향 성분 제거."
+ "line": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=k$ ⇒ 중점 중심의 구."
 }
