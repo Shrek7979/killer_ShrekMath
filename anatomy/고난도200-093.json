@@ -1,21 +1,20 @@
 {
- "wrong": "예상 오답 — 방접원의 접선 길이 관계를 쓰지 못하고 $a$를 결정하지 못한 경우",
+ "wrong": "예상 오답 **48** — 삼각형의 밑변을 $\\overline{\\mathrm{F'F}}=6$ 대신 $\\overline{\\mathrm{F'G}}=8$로 두어 $S=\\frac12\\cdot8\\cdot\\frac{12}5$로 계산한 경우",
  "intro": [
-  "방접원: $2\\overline{\\mathrm{F'G}}=$ 둘레 $=2a+6$ → $a=5$.",
-  "중심 $(5,\\frac43)$에서 직선 F'P까지 거리 → 기울기 $\\frac{12}{35}$."
+  "원 $C$는 각 $\\mathrm F'$ 쪽 방접원이므로 접선 길이 성질로 $2\\overline{\\mathrm{F'G}}$가 삼각형 $\\mathrm{PF'F}$의 둘레가 되어 $\\overline{\\mathrm{F'G}}=a+c$입니다. $\\mathrm G(5,0)$에서 $8=a+3$, $a=5$입니다.",
+  "중심 $\\mathrm I\\left(5,\\frac43\\right)$과 직선 $\\mathrm{F'P}:y=k(x+3)$의 거리가 $\\frac43$이라 $k=\\frac{12}{35}$이고, 타원의 정의로 $\\overline{\\mathrm{PF'}}=\\frac{37}5$, $\\mathrm P\\left(4,\\frac{12}5\\right)$입니다. $S=\\frac12\\cdot6\\cdot\\frac{12}5$라 $5S=36$입니다."
  ],
  "conds": {
   "C1": {
    "label": "타원",
-   "why": "초점 $(\\pm3,0)$, P 제1사분면.",
+   "why": "초점이 $(\\pm3,0)$인 타원 위 제1사분면 점 $\\mathrm P$입니다.",
    "uses": [
-    7,
-    8
+    5
    ]
   },
   "C2": {
    "label": "원 $C$",
-   "why": "△ 외부, PF·직선 F'F·직선 F'P에 접함.",
+   "why": "삼각형 바깥에서 세 직선에 접하는 원 $C$입니다. 방접원입니다.",
    "uses": [
     1,
     2
@@ -23,27 +22,41 @@
   },
   "C3": {
    "label": "조건",
-   "why": "$C$가 $(5,0)$에서 $x$축에 접함, 반지름 $\\frac43$; $5S$.",
+   "why": "접점 $(5,0)$과 반지름 $\\frac43$이 주어집니다.",
    "uses": [
+    2,
     3,
     4,
-    5,
-    6,
-    9
+    6
    ]
+  },
+  "C4": {
+   "label": "묻는 것",
+   "why": "$5S$를 구합니다. $S$는 삼각형 넓이입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "방접원",
+   "h": "방접원 접선 길이",
    "p": [
-    "꼭짓점에서 접점까지 거리 = 반둘레."
+    "꼭짓점에서 방접원까지 두 접선 길이는 같습니다.",
+    "$\\overline{\\mathrm{F'E}}+\\overline{\\mathrm{F'G}}$가 둘레가 됩니다.",
+    "$\\mathrm{FD}=\\mathrm{FG}$, $\\mathrm{PD}=\\mathrm{PE}$입니다."
    ]
   },
   {
-   "h": "점과 직선의 거리",
+   "h": "$a$ 결정",
    "p": [
-    "$\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$."
+    "둘레 $=2a+2c$이므로 $\\overline{\\mathrm{F'G}}=a+c$입니다."
+   ]
+  },
+  {
+   "h": "접선 조건",
+   "p": [
+    "원의 중심과 직선 사이 거리가 반지름입니다.",
+    "$k=0$은 $x$축이라 제외합니다.",
+    "$(8k-\\frac43)^2=\\frac{16}9(1+k^2)$을 풉니다."
    ]
   }
  ],
@@ -57,15 +70,9 @@
   },
   {
    "title": "반둘레",
-   "text": "$$2 \\overline{{\\mathrm{F'G}}}=\\overline{{\\mathrm{F'E}}}+\\overline{{\\mathrm{F'G}}}=(\\overline{{\\mathrm{F'P}}}+\\overline{{\\mathrm{PD}}})+(\\overline{{\\mathrm{F'F}}}+\\overline{{\\mathrm{FD}}})=\\overline{{\\mathrm{F'P}}}+\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{F'F}}}=2 a+6$$",
+   "text": "$$2 \\overline{{\\mathrm{F'G}}}=\\overline{{\\mathrm{F'E}}}+\\overline{{\\mathrm{F'G}}}=(\\overline{{\\mathrm{F'P}}}+\\overline{{\\mathrm{PD}}})+(\\overline{{\\mathrm{F'F}}}+\\overline{{\\mathrm{FD}}})=\\overline{{\\mathrm{F'P}}}+\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{F'F}}}=2 a+6$$ 이다. ${\\mathrm{G}}(5,\\,0)$ 이므로 $\\overline{{\\mathrm{F'G}}}=8$ 이고 $a=5$ 이다. 즉 타원의 정의에 의하여 $\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{PF'}}}=10$ 이다.",
    "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "$a$",
-   "text": "이다. ${\\mathrm{G}}(5,\\,0)$ 이므로 $\\overline{{\\mathrm{F'G}}}=8$ 이고 $a=5$ 이다. 즉 타원의 정의에 의하여 $\\overline{{\\mathrm{PF}}}+\\overline{{\\mathrm{PF'}}}=10$ 이다.",
-   "uses": [
+    "C2",
     "C3"
    ]
   },
@@ -78,28 +85,14 @@
   },
   {
    "title": "기울기",
-   "text": "$$\\frac{\\left|8 k-\\frac{4}{3}\\right|}{\\sqrt{1+k^{2}}}=\\frac{4}{3},\\,\\,\\,\\left(8 k-\\frac{4}{3}\\right)^{2}=\\frac{16}{9}(1+k^{2}),\\,\\,\\,k \\left(\\frac{560}{9}k-\\frac{64}{3}\\right)=0$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "P 매개",
-   "text": "에서 $k=\\frac{12}{35}$ 이다. 이 직선의 방향의 단위벡터는 $\\left(\\frac{35}{37},\\,\\frac{12}{37}\\right)$ 이므로 $\\overline{{\\mathrm{PF'}}}=d$ 라 하면 ${\\mathrm{P}}\\left(-3+\\frac{35}{37}d,\\,\\frac{12}{37}d \\right)$ 이고 $\\overline{{\\mathrm{PF}}}=10-d$ 이다.",
+   "text": "$$\\frac{\\left|8 k-\\frac{4}{3}\\right|}{\\sqrt{1+k^{2}}}=\\frac{4}{3},\\,\\,\\,\\left(8 k-\\frac{4}{3}\\right)^{2}=\\frac{16}{9}(1+k^{2}),\\,\\,\\,k \\left(\\frac{560}{9}k-\\frac{64}{3}\\right)=0$$ 에서 $k=\\frac{12}{35}$ 이다. 이 직선의 방향의 단위벡터는 $\\left(\\frac{35}{37},\\,\\frac{12}{37}\\right)$ 이므로 $\\overline{{\\mathrm{PF'}}}=d$ 라 하면 ${\\mathrm{P}}\\left(-3+\\frac{35}{37}d,\\,\\frac{12}{37}d \\right)$ 이고 $\\overline{{\\mathrm{PF}}}=10-d$ 이다.",
    "uses": [
     "C3"
    ]
   },
   {
    "title": "정의",
-   "text": "$$\\overline{{\\mathrm{PF}}}^{2}=\\left(\\frac{35}{37}d-6 \\right)^{2}+\\left(\\frac{12}{37}d \\right)^{2}=d^{2}-\\frac{420}{37}d+36=(10-d)^{2}$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "P",
-   "text": "에서 $\\left(20-\\frac{420}{37}\\right)d=64$ , $d=\\frac{37}{5}$ 이다. 따라서 ${\\mathrm{P}}\\left(4,\\,\\frac{12}{5}\\right)$ 이다. (실제로 $\\frac{16}{25}+\\frac{144}{25 \\times 16}=1$ 이므로 점 ${\\mathrm{P}}$ 는 타원 $\\frac{x^{2}}{25}+\\frac{y^{2}}{16}=1$ 위에 있다.)",
+   "text": "$$\\overline{{\\mathrm{PF}}}^{2}=\\left(\\frac{35}{37}d-6 \\right)^{2}+\\left(\\frac{12}{37}d \\right)^{2}=d^{2}-\\frac{420}{37}d+36=(10-d)^{2}$$ 에서 $\\left(20-\\frac{420}{37}\\right)d=64$ , $d=\\frac{37}{5}$ 이다. 따라서 ${\\mathrm{P}}\\left(4,\\,\\frac{12}{5}\\right)$ 이다. (실제로 $\\frac{16}{25}+\\frac{144}{25 \\times 16}=1$ 이므로 점 ${\\mathrm{P}}$ 는 타원 $\\frac{x^{2}}{25}+\\frac{y^{2}}{16}=1$ 위에 있다.)",
    "uses": [
     "C1"
    ]
@@ -114,17 +107,27 @@
  ],
  "traps": [
   {
-   "h": "$k\\ne0$",
-   "cond": "C3",
+   "h": "밑변",
+   "cond": "C4",
    "text": [
-    "직선 F'F 자체 제외."
+    "삼각형 $\\mathrm{PF'F}$의 밑변은 두 초점 사이 거리 $6$입니다.",
+    "그 경우 $5S=48$이 됩니다."
    ]
   },
   {
-   "h": "검산",
+   "h": "$k$ 선택",
+   "cond": "C3",
+   "text": [
+    "$k=0$은 직선 $\\mathrm{F'F}$ 자체입니다.",
+    "$k=\\frac{12}{35}$이 $\\mathrm{F'P}$입니다.",
+    "그래서 직선 기울기는 양수입니다."
+   ]
+  },
+  {
+   "h": "확인",
    "cond": "C1",
    "text": [
-    "$\\frac{16}{25}+\\frac{9}{25}=1$."
+    "$\\frac{16}{25}+\\frac{144}{400}=1$로 $\\mathrm P$가 타원 위에 있습니다."
    ]
   }
  ],
@@ -136,7 +139,16 @@
    ],
    "answer": 481,
    "hint": "$\\overline{\\mathrm{PF'}}=\\frac{37}5$, $\\overline{\\mathrm{PF}}=\\frac{13}5$."
+  },
+  {
+   "h": "변형 2 · 단축",
+   "lead": "타원 계수를 묻습니다.",
+   "body": [
+    "같은 조건에서 타원의 $b^2$의 값을 구하시오."
+   ],
+   "answer": 16,
+   "hint": "$25-9$."
   }
  ],
- "line": "방접원 → 반둘레 = $a+c$."
+ "line": "방접원 접점까지 거리 = 반둘레."
 }

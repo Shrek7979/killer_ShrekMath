@@ -1,52 +1,58 @@
 {
- "wrong": "예상 오답 — 최소일 때의 접점을 $u=v=\\frac12$로 잡은 경우",
+ "wrong": "예상 오답 **56.25** — 등호 조건을 $\\frac vu=\\frac ab$로 뒤집어 $u=\\frac49$로 두고 $\\overline{\\mathrm{OA}}^2=\\frac{a^2}u=\\frac{225}4$로 계산한 경우",
  "intro": [
-  "$\\overline{\\mathrm{AB}}^2=\\left(\\frac{a^2}u+\\frac{b^2}v\\right)(u+v)\\ge(a+b)^2$.",
-  "넓이 $\\frac{ab}{2\\sqrt{uv}}\\ge ab$ → $a+b=9$, $ab=20$."
+  "$\\mathrm P(x_1,y_1)$의 접선은 $\\mathrm A\\left(\\frac{a^2}{x_1},0\\right)$, $\\mathrm B\\left(0,\\frac{b^2}{y_1}\\right)$을 지나고, $u=\\frac{x_1^2}{a^2}$, $v=\\frac{y_1^2}{b^2}$($u+v=1$)로 두면 $\\overline{\\mathrm{AB}}^2=\\left(\\frac{a^2}u+\\frac{b^2}v\\right)(u+v)\\ge(a+b)^2$입니다. 넓이도 $\\frac{ab}{2\\sqrt{uv}}\\ge ab$입니다.",
+  "최솟값 조건으로 $a+b=9$, $ab=20$이라 $a=5$, $b=4$입니다. $\\overline{\\mathrm{AB}}$가 최소일 때 $\\frac vu=\\frac ba=\\frac45$이므로 $u=\\frac59$, $\\overline{\\mathrm{OA}}^2=\\frac{25}{5/9}=45$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "타원 위 P(제1사분면)의 접선의 절편 A, B.",
+   "why": "타원 위 $\\mathrm P$의 접선이 두 축과 만나는 점이 $\\mathrm A$, $\\mathrm B$입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "조건",
-   "why": "$\\overline{\\mathrm{AB}}$ 최솟값 $9$, △OAB 최솟값 $20$.",
+   "why": "$\\overline{\\mathrm{AB}}$의 최솟값 $9$, 넓이의 최솟값 $20$이 주어집니다.",
    "uses": [
     2,
     3,
-    4,
-    5
+    4
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$\\overline{\\mathrm{AB}}$ 최소일 때 $\\overline{\\mathrm{OA}}^2$.",
+   "why": "$\\overline{\\mathrm{AB}}$가 최소일 때 $\\overline{\\mathrm{OA}}^2$을 구합니다.",
    "uses": [
-    6,
-    7
+    5
    ]
   },
   "C4": {
    "label": "단서",
-   "why": "O는 원점.",
+   "why": "$\\mathrm O$가 원점이라는 단서입니다.",
    "uses": []
   }
  },
  "concepts": [
   {
-   "h": "코시-슈바르츠·산술기하",
+   "h": "치환",
    "p": [
-    "$\\left(\\frac{a^2}u+\\frac{b^2}v\\right)(u+v)\\ge(a+b)^2$."
+    "$u+v=1$이라 $\\frac{a^4}{x_1^2}=\\frac{a^2}u$로 정리됩니다.",
+    "두 양을 $u$, $v$의 식으로 씁니다."
    ]
   },
   {
-   "h": "절편",
+   "h": "코시-슈바르츠",
    "p": [
-    "$\\frac{a^2}{x_1}$, $\\frac{b^2}{y_1}$."
+    "$\\left(\\frac{a^2}u+\\frac{b^2}v\\right)(u+v)\\ge(a+b)^2$입니다.",
+    "등호는 $\\frac{a}{u}=\\frac bv$ 꼴, 즉 $\\frac vu=\\frac ba$입니다."
+   ]
+  },
+  {
+   "h": "넓이 최소",
+   "p": [
+    "$\\sqrt{uv}\\le\\frac12$라 넓이 $\\ge ab$입니다."
    ]
   }
  ],
@@ -60,14 +66,7 @@
   },
   {
    "title": "길이",
-   "text": "$$\\overline{{\\mathrm{AB}}}^{2}=\\frac{a^{4}}{x_{1}^{2}}+\\frac{b^{4}}{y_{1}^{2}}=\\left(\\frac{a^{2}}{u}+\\frac{b^{2}}{v}\\right)(u+v)=a^{2}+b^{2}+\\frac{a^{2}v}{u}+\\frac{b^{2}u}{v}\\ge a^{2}+b^{2}+2 a b=(a+b)^{2}$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "등호",
-   "text": "이고 등호는 $\\frac{a^{2}v}{u}=\\frac{b^{2}u}{v}$ , 즉 $\\frac{v}{u}=\\frac{b}{a}$ 일 때 성립한다. 따라서 $\\overline{{\\mathrm{AB}}}$ 의 최솟값은 $a+b=9$ 이다.",
+   "text": "$$\\overline{{\\mathrm{AB}}}^{2}=\\frac{a^{4}}{x_{1}^{2}}+\\frac{b^{4}}{y_{1}^{2}}=\\left(\\frac{a^{2}}{u}+\\frac{b^{2}}{v}\\right)(u+v)=a^{2}+b^{2}+\\frac{a^{2}v}{u}+\\frac{b^{2}u}{v}\\ge a^{2}+b^{2}+2 a b=(a+b)^{2}$$ 이고 등호는 $\\frac{a^{2}v}{u}=\\frac{b^{2}u}{v}$ , 즉 $\\frac{v}{u}=\\frac{b}{a}$ 일 때 성립한다. 따라서 $\\overline{{\\mathrm{AB}}}$ 의 최솟값은 $a+b=9$ 이다.",
    "uses": [
     "C2"
    ]
@@ -88,14 +87,7 @@
   },
   {
    "title": "$u$",
-   "text": "$$\\overline{{\\mathrm{OA}}}^{2}=\\frac{a^{4}}{x_{1}^{2}}=\\frac{a^{2}}{u}=25 \\times \\frac{9}{5}=45$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "답",
-   "text": "이다.",
+   "text": "$$\\overline{{\\mathrm{OA}}}^{2}=\\frac{a^{4}}{x_{1}^{2}}=\\frac{a^{2}}{u}=25 \\times \\frac{9}{5}=45$$ 이다.",
    "uses": [
     "C3"
    ]
@@ -103,17 +95,27 @@
  ],
  "traps": [
   {
-   "h": "등호 조건",
+   "h": "등호 비",
    "cond": "C3",
    "text": [
-    "$\\frac vu=\\frac ba$."
+    "$\\frac{a^2v}u=\\frac{b^2u}v$에서 $\\frac{v^2}{u^2}=\\frac{b^2}{a^2}$입니다.",
+    "뒤집으면 $u$가 달라집니다.",
+    "올바른 비는 $\\frac vu=\\frac45$이라 $u=\\frac59$입니다."
    ]
   },
   {
-   "h": "넓이 등호",
+   "h": "$a>b$",
    "cond": "C2",
    "text": [
-    "$u=v$ — 다른 점."
+    "$a+b=9$, $ab=20$의 근 $5$, $4$ 중 큰 쪽이 $a$입니다."
+   ]
+  },
+  {
+   "h": "$\\overline{\\mathrm{OA}}^2$",
+   "cond": "C3",
+   "text": [
+    "$\\frac{a^2}u=25\\cdot\\frac95=45$입니다.",
+    "$\\overline{\\mathrm{OB}}^2=36$과 더하면 $81=9^2$으로 확인됩니다."
    ]
   }
  ],
@@ -125,7 +127,16 @@
    ],
    "answer": 28,
    "hint": "$a=4$, $b=3$, $u=\\frac47$ → $\\frac{16}{4/7}$."
+  },
+  {
+   "h": "변형 2 · 다른 축",
+   "lead": "다른 길이를 묻습니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{AB}}$가 최소일 때 $\\overline{\\mathrm{OB}}^2$의 값을 구하시오."
+   ],
+   "answer": 36,
+   "hint": "$\\frac{b^2}v=16\\cdot\\frac94$."
   }
  ],
- "line": "절편 길이 → 부등식 최소 → 등호 위치."
+ "line": "접선 절편 길이 최소 $=a+b$, 넓이 최소 $=ab$."
 }
