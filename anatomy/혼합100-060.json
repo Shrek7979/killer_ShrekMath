@@ -1,20 +1,20 @@
 {
- "wrong": "예상 오답 — H를 BC 위 임의의 점으로 두고 KH⊥BD를 쓰지 않은 경우",
+ "wrong": "예상 오답 **252** — 직각삼각형 ACD의 넓이에서 $\\frac12$을 빠뜨려 $S=\\overline{\\mathrm{AC}}\\times\\overline{\\mathrm{CD}}$로 계산한 경우",
  "intro": [
-  "AK⊥BD → (삼수선) HK⊥BD → BH$=\\frac{\\mathrm{BK}}{\\cos\\angle\\mathrm{DBC}}$.",
-  "AC⊥CD (삼수선) → $S=\\frac12\\cdot3\\cdot\\sqrt7$."
+  "접기 전 A에서 BD에 내린 수선의 발 K에 대해 $\\overline{\\mathrm{AK}}=\\frac{12}5$, $\\overline{\\mathrm{BK}}=\\frac95$입니다. 접은 뒤 A의 수선의 발 H는 삼수선 정리로 K를 지나는 BD의 수직선 위에 있고, BC 위에 있으므로 $\\overline{\\mathrm{BH}}=\\frac94$, $\\overline{\\mathrm{KH}}=\\frac{27}{20}$입니다.",
+  "$\\overline{\\mathrm{AH}}^2=\\frac{63}{16}$, $\\overline{\\mathrm{HC}}=\\frac74$로 $\\overline{\\mathrm{AC}}^2=7$이고, 삼수선 정리로 AC$\\perp$CD이므로 $S=\\frac12\\cdot\\sqrt7\\cdot3$, $4S^2=63$입니다."
  ],
  "conds": {
   "C1": {
    "label": "종이",
-   "why": "직사각형 AB$=3$, BC$=4$.",
+   "why": "$3\\times4$ 직사각형 종이입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "접기",
-   "why": "BD로 접음, A의 수선의 발이 BC 위.",
+   "why": "BD를 접는 선으로 삼각형 ABD를 접어 올립니다.",
    "uses": [
     2,
     3,
@@ -23,29 +23,37 @@
   },
   "C3": {
    "label": "묻는 것",
-   "why": "△ACD 넓이 $S$, $4S^2$.",
+   "why": "삼각형 ACD의 넓이 $S$에 대해 $4S^2$을 구합니다.",
    "uses": [
-    5,
-    6
+    4,
+    5
    ]
   },
   "C4": {
    "label": "단서",
-   "why": "두께 무시.",
+   "why": "종이의 두께는 생각하지 않는다는 단서입니다.",
    "uses": []
   }
  },
  "concepts": [
   {
-   "h": "삼수선 정리",
+   "h": "접힘 불변량",
    "p": [
-    "두 번 사용."
+    "접어도 $\\overline{\\mathrm{AK}}$, $\\overline{\\mathrm{BK}}$는 그대로입니다.",
+    "$\\overline{\\mathrm{BD}}=5$이므로 $\\overline{\\mathrm{AK}}=\\frac{3\\cdot4}5$입니다."
    ]
   },
   {
-   "h": "직각삼각형",
+   "h": "삼수선 정리",
    "p": [
-    "높이·사영."
+    "AH가 평면에 수직, AK가 BD에 수직이면 HK도 BD에 수직입니다."
+   ]
+  },
+  {
+   "h": "직각 판정",
+   "p": [
+    "AH$\\perp$평면, HC$\\perp$CD이면 AC$\\perp$CD입니다.",
+    "그래서 삼각형 ACD는 C에서 직각입니다."
    ]
   }
  ],
@@ -73,15 +81,9 @@
   },
   {
    "title": "AH",
-   "text": "$$\\overline{{\\mathrm{AH}}}^{2}=\\overline{{\\mathrm{AK}}}^{2}-\\overline{{\\mathrm{KH}}}^{2}=\\frac{144}{25}-\\frac{729}{400}=\\frac{63}{16},\\,\\,\\,\\overline{{\\mathrm{HC}}}=4-\\frac{9}{4}=\\frac{7}{4}$$",
+   "text": "$$\\overline{{\\mathrm{AH}}}^{2}=\\overline{{\\mathrm{AK}}}^{2}-\\overline{{\\mathrm{KH}}}^{2}=\\frac{144}{25}-\\frac{729}{400}=\\frac{63}{16},\\,\\,\\,\\overline{{\\mathrm{HC}}}=4-\\frac{9}{4}=\\frac{7}{4}$$ 이고 $\\overline{{\\mathrm{AC}}}^{2}=\\frac{63}{16}+\\frac{49}{16}=7$ 이다.",
    "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "AC",
-   "text": "이고 $\\overline{{\\mathrm{AC}}}^{2}=\\frac{63}{16}+\\frac{49}{16}=7$ 이다.",
-   "uses": [
+    "C2",
     "C3"
    ]
   },
@@ -95,17 +97,25 @@
  ],
  "traps": [
   {
-   "h": "HC⊥CD",
+   "h": "$\\frac12$",
    "cond": "C3",
    "text": [
-    "직사각형."
+    "직각삼각형 넓이는 두 직각변 곱의 절반입니다."
    ]
   },
   {
-   "h": "$\\frac{63}{16}$",
+   "h": "BH",
    "cond": "C2",
    "text": [
-    "$\\frac{144}{25}-\\frac{729}{400}$."
+    "$\\overline{\\mathrm{BH}}=\\frac{\\overline{\\mathrm{BK}}}{\\cos\\angle\\mathrm{DBC}}=\\frac{9/5}{4/5}$입니다."
+   ]
+  },
+  {
+   "h": "AH",
+   "cond": "C2",
+   "text": [
+    "$\\overline{\\mathrm{AH}}^2=\\frac{144}{25}-\\frac{729}{400}=\\frac{63}{16}$입니다.",
+    "통분에 주의합니다."
    ]
   }
  ],
@@ -117,7 +127,16 @@
    ],
    "answer": 1008,
    "hint": "닮음 $2$배: $S=6\\sqrt7$."
+  },
+  {
+   "h": "변형 2 · $16\\overline{\\mathrm{BH}}^2$",
+   "lead": "길이를 묻습니다.",
+   "body": [
+    "같은 조건에서 $16\\overline{\\mathrm{BH}}^2$의 값을 구하시오."
+   ],
+   "answer": 81,
+   "hint": "$\\overline{\\mathrm{BH}}=\\frac94$."
   }
  ],
- "line": "삼수선 두 번 → 숨은 직각."
+ "line": "접기 — 수선의 발은 삼수선으로 위치 결정."
 }

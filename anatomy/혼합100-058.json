@@ -1,27 +1,27 @@
 {
- "wrong": "예상 오답 — $|\\vec{\\mathrm{OP}}|$의 최솟값을 원과 평행사변형의 교점이 아닌 꼭짓점 O에서 $0$으로 잡은 경우",
+ "wrong": "예상 오답 **85** — 최솟값을 $2|\\vec{\\mathrm{OP}}|-1$이 아니라 $2|\\vec{\\mathrm{OP}}|+1$로 잡아 $m=5$로 계산한 경우",
  "intro": [
-  "B$(4,6)$ — (나)는 AB를 지름으로 하는 원(중심 N$(4,3)$, 반지름 $3$)의 내부.",
-  "ON$=5$ → $|\\mathrm{OP}|\\in[2,8]$. 단위벡터를 빼면 $\\pm1$."
+  "$\\vec{\\mathrm{OA}}=(4,0)$, $\\vec{\\mathrm{OB}}=(4,6)$이고 (가)는 P가 평행사변형 OACB의 내부 또는 둘레 위에 있다는 뜻입니다. (나)는 AB의 중점 N$(4,3)$에 대해 $|\\vec{\\mathrm{PN}}|\\le3$이므로 P는 반지름 $3$인 원판 안에 있습니다.",
+  "$\\overline{\\mathrm{ON}}=5$이므로 $|\\vec{\\mathrm{OP}}|$의 범위는 $[2,8]$이고 양 끝점이 모두 평행사변형 안에 있습니다. $|2\\vec{\\mathrm{OP}}-\\vec{\\mathrm{OX}}|$는 $2|\\vec{\\mathrm{OP}}|\\pm1$ 사이이므로 $M=17$, $m=3$, $Mm=51$입니다."
  ],
  "conds": {
   "C1": {
    "label": "평행사변형",
-   "why": "$|\\mathrm{OA}|=4$, $|\\mathrm{OB}|=2\\sqrt{13}$, $\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OB}}=16$.",
+   "why": "두 변과 내적이 주어진 평행사변형입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "(가)",
-   "why": "P는 평행사변형 OACB 위(내부).",
+   "why": "P가 평행사변형 영역 안에 있습니다.",
    "uses": [
     3
    ]
   },
   "C3": {
    "label": "(나)",
-   "why": "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}\\le0$.",
+   "why": "P에서 A, B를 보는 내적이 $0$ 이하입니다.",
    "uses": [
     2,
     3
@@ -29,7 +29,7 @@
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$|\\mathrm{OX}|=1$, $|2\\vec{\\mathrm{OP}}-\\vec{\\mathrm{OX}}|$의 $M\\times m$.",
+   "why": "단위벡터 X와의 차의 크기의 최댓값·최솟값입니다.",
    "uses": [
     4
    ]
@@ -37,15 +37,21 @@
  },
  "concepts": [
   {
-   "h": "내적 $\\le0$",
+   "h": "좌표 복원",
    "p": [
-    "AB를 지름으로 하는 원의 내부."
+    "$\\vec{\\mathrm{OA}}\\cdot\\vec{\\mathrm{OB}}=16$에서 B의 $x$좌표가 $4$입니다."
    ]
   },
   {
-   "h": "벡터 차의 크기",
+   "h": "원판",
    "p": [
-    "$\\big||\\vec a|-|\\vec b|\\big|\\le|\\vec a-\\vec b|\\le|\\vec a|+|\\vec b|$."
+    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\vec{\\mathrm{PN}}|^2-9\\le0$입니다."
+   ]
+  },
+  {
+   "h": "크기 범위",
+   "p": [
+    "$|\\vec u-\\vec v|$는 $||\\vec u|-|\\vec v||$부터 $|\\vec u|+|\\vec v|$까지입니다."
    ]
   }
  ],
@@ -82,17 +88,26 @@
  ],
  "traps": [
   {
-   "h": "영역 안",
-   "cond": "C2",
+   "h": "최솟값",
+   "cond": "C4",
    "text": [
-    "$\\left(\\frac85,\\frac65\\right)$, $\\left(\\frac{32}5,\\frac{24}5\\right)$ 모두 평행사변형 안."
+    "$2|\\vec{\\mathrm{OP}}|=4$이고 X가 같은 방향이면 $4-1=3$입니다."
    ]
   },
   {
-   "h": "$2|\\mathrm{OP}|-1$",
-   "cond": "C4",
+   "h": "원판 전체",
+   "cond": "C3",
    "text": [
-    "$2\\cdot2-1=3$."
+    "P는 원 위가 아니라 원판 안 어디든 됩니다.",
+    "그래서 $|\\vec{\\mathrm{OP}}|$가 $2$부터 $8$까지 연속적으로 변합니다."
+   ]
+  },
+  {
+   "h": "끝점 포함",
+   "cond": "C2",
+   "text": [
+    "$(\\frac{32}5,\\frac{24}5)$는 $s=t=0.8$로 평행사변형 안입니다.",
+    "$(\\frac85,\\frac65)$도 안에 있습니다."
    ]
   }
  ],
@@ -104,7 +119,16 @@
    ],
    "answer": 125,
    "hint": "$25\\times5$."
+  },
+  {
+   "h": "변형 2 · $|\\vec{\\mathrm{OP}}-\\vec{\\mathrm{OX}}|$",
+   "lead": "계수를 바꿉니다.",
+   "body": [
+    "같은 P, X에 대하여 $|\\vec{\\mathrm{OP}}-\\vec{\\mathrm{OX}}|$의 최댓값 $M$, 최솟값 $m$에 대하여 $Mm$의 값을 구하시오."
+   ],
+   "answer": 9,
+   "hint": "$|\\vec{\\mathrm{OP}}|\\in[2,8]$에서 $9\\times1$."
   }
  ],
- "line": "내적 $\\le0$ → 지름원. 거리 범위 ± 단위벡터."
+ "line": "내적 ≤ 0 = 중점 원판."
 }
