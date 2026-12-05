@@ -12,7 +12,7 @@
  ],
  "source": "ShrekMath 창작 · 수능 30번형",
  "rate": "",
- "wrong": "예상 오답 — $\\theta(x)=\\arccos x$를 직접 적분하려다 막힌 경우",
+ "wrong": "예상 오답 **35** — $\\int_0^{\\pi/2}\\theta^2\\sin\\theta\\,d\\theta$에서 부분적분의 계수 $2$를 빠뜨려 $\\frac\\pi2-1$로 계산한 경우",
  "answer": 80,
  "full": true,
  "body": [
@@ -46,7 +46,7 @@
    ],
    "text": "좌표평면에서 원점 $\\mathrm{O}$ 를 중심으로 하고 반지름의 길이가 $1$ 인 원의 제1사분면 위의 호 위에 점 $\\mathrm{A}(1,\\,0)$ 이 있다.",
    "label": "원",
-   "why": "",
+   "why": "단위원의 제1사분면 호입니다.",
    "uses": [
     2
    ]
@@ -59,7 +59,7 @@
    ],
    "text": "자연수 $n$ 과 $n$ 이하의 자연수 $k$ 에 대하여 직선 $x=\\frac{k}{n}$ 이 이 원과 만나는 점 중 $y$ 좌표가 $0$ 이상인 점을 $\\mathrm{P}_{k}$ , 점 $\\left(\\frac{k}{n},\\,0 \\right)$ 를 $\\mathrm{Q}_{k}$ 라 하자.",
    "label": "점",
-   "why": "",
+   "why": "$x=\\frac kn$에서 원과 $x$축 위의 두 점입니다.",
    "uses": [
     2
    ]
@@ -72,7 +72,7 @@
    ],
    "text": "$\\angle \\mathrm{AOP}_{k}=\\theta_{k}$ 라 하고, 호 $\\mathrm{AP}_{k}$ 와 두 선분 $\\mathrm{P}_{k}\\mathrm{Q}_{k}$ , $\\mathrm{Q}_{k}\\mathrm{A}$ 로 둘러싸인 부분의 넓이를 $S_{k}$ 라 하자.",
    "label": "$\\theta_k$, $S_k$",
-   "why": "",
+   "why": "각과 활꼴 넓이입니다. 둘 다 $x$의 함수입니다.",
    "uses": [
     2
    ]
@@ -84,8 +84,8 @@
     3
    ],
    "text": "(단, $\\mathrm{P}_{n}=\\mathrm{A}$ 일 때 $\\theta_{n}=0$ , $S_{n}=0$ 이다.)",
-   "label": "",
-   "why": "",
+   "label": "단서",
+   "why": "$\\mathrm P_n=\\mathrm A$일 때 각과 넓이를 $0$으로 정합니다.",
    "uses": [
     2
    ]
@@ -98,7 +98,7 @@
    ],
    "text": "$\\lim_{n \\to \\infty}\\frac{1}{n}\\sum_{k=1}^{n}\\left(S_{k}+\\theta_{k}^{2}\\right)=p \\pi+q$",
    "label": "극한",
-   "why": "",
+   "why": "평균의 극한을 $p\\pi+q$로 씁니다.",
    "uses": [
     2,
     3,
@@ -113,7 +113,7 @@
    ],
    "text": "일 때, $30(p-q)$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "",
+   "why": "$30(p-q)$를 묻습니다.",
    "uses": [
     5
    ]
@@ -126,28 +126,34 @@
    ],
    "text": "(단, $p$ , $q$ 는 유리수이다.) [4점]",
    "label": "단서",
-   "why": "",
+   "why": "$p$, $q$가 유리수라는 단서입니다.",
    "uses": [
     5
    ]
   }
  ],
  "intro": [
-  "$\\int_0^1S=\\int_0^1x\\sqrt{1-x^2}$ — 부분적분.",
-  "$\\int\\theta^2dx$는 $x=\\cos\\theta$ 치환."
+  "$S_k$와 $\\theta_k$는 모두 $x=\\frac kn$에서의 함숫값이라, 평균의 극한은 두 함수 $S(x)$, $\\theta(x)$의 $[0,1]$ 적분의 합입니다. 각 함수는 식으로 다루기 까다로워 서로 다른 요령이 필요합니다.",
+  "활꼴 넓이 $S(x)=\\int_x^1\\sqrt{1-t^2}dt$는 미분하는 쪽에 두는 부분적분으로, 각 $\\theta(x)=\\arccos x$는 $x=\\cos\\theta$ 치환으로 처리합니다. 둘 다 원래의 어려운 식을 피하는 방법입니다."
  ],
  "topic": "정적분과 급수 — 사분원을 자르는 직선과 활꼴의 넓이",
  "concepts": [
   {
    "h": "구분구적",
    "p": [
-    "$\\frac1n\\sum f\\left(\\frac kn\\right)$."
+    "$\\frac1n\\sum g\\left(\\frac kn\\right)\\to\\int_0^1g$. 연속함수면 성립합니다."
    ]
   },
   {
-   "h": "부분적분",
+   "h": "적분함수의 부분적분",
    "p": [
-    "넓이 함수."
+    "$\\int_0^1S=[xS]_0^1-\\int_0^1xS'=\\int_0^1x\\sqrt{1-x^2}dx=\\frac13$."
+   ]
+  },
+  {
+   "h": "역코사인의 치환",
+   "p": [
+    "$x=\\cos\\theta$: $\\int_0^1\\theta^2dx=\\int_0^{\\pi/2}\\theta^2\\sin\\theta\\,d\\theta=\\pi-2$."
    ]
   }
  ],
@@ -199,17 +205,24 @@
  ],
  "traps": [
   {
-   "h": "$[xS]_0^1=0$",
+   "h": "계수 2",
    "cond": "C5",
    "text": [
-    "$S(1)=0$."
+    "$\\int\\theta^2\\sin\\theta=-\\theta^2\\cos\\theta+2\\int\\theta\\cos\\theta$입니다. $2$를 빠뜨리면 값이 절반입니다."
    ]
   },
   {
-   "h": "방향",
-   "cond": "C5",
+   "h": "$S$를 직접",
+   "cond": "C3",
    "text": [
-    "$\\theta$는 $\\frac\\pi2$에서 $0$."
+    "$\\int\\sqrt{1-t^2}$를 구해 다시 적분하면 길어집니다. 부분적분으로 한 단계에 끝냅니다."
+   ]
+  },
+  {
+   "h": "구간 방향",
+   "cond": "C3",
+   "text": [
+    "$x:0\\to1$이면 $\\theta:\\frac\\pi2\\to0$이고 $dx=-\\sin\\theta\\,d\\theta$라 부호가 상쇄됩니다."
    ]
   }
  ],
@@ -221,8 +234,17 @@
    ],
    "answer": 70,
    "hint": "$\\frac23+\\pi-2=\\pi-\\frac43$."
+  },
+  {
+   "h": "변형 2 · $\\theta_k$만",
+   "lead": "각의 평균만 묻습니다.",
+   "body": [
+    "같은 $\\theta_k$에 대하여 $\\lim_{n\\to\\infty}\\frac{10}n\\sum_{k=1}^n\\theta_k$의 값을 구하시오."
+   ],
+   "answer": 10,
+   "hint": "$\\int_0^{\\pi/2}\\theta\\sin\\theta\\,d\\theta=1$."
   }
  ],
- "line": "모르는 함수는 치환과 부분적분으로.",
+ "line": "넓이 함수는 부분적분, 각 함수는 $x=\\cos\\theta$.",
  "note": ""
 }
