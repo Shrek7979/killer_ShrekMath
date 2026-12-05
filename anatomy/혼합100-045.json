@@ -1,27 +1,27 @@
 {
- "wrong": "예상 오답 — T가 원 위에 있음을 놓쳐 S를 따로 구하려 한 경우",
+ "wrong": "예상 오답 **48** — 넓이 조건에서 $p^2=3$을 구하고도 $\\overline{\\mathrm{PT}}^2=48p^2$에 대입하지 않아 $48$로 답한 경우",
  "intro": [
-  "T$(-x_1,0)$, FT$=$FP → T도 원 위, TS는 지름.",
-  "$\\tan\\frac\\pi6=\\frac{2p}{y_1}$ → $r=4p$."
+  "접선의 $x$절편이 $-x_1$이므로 T$(-x_1,0)$이고 $\\overline{\\mathrm{FT}}=x_1+p=\\overline{\\mathrm{FP}}$라 T도 원 위에 있습니다. 즉 TS가 원의 지름이고 $\\angle\\mathrm{TPS}=\\frac\\pi2$입니다.",
+  "접선 기울기 $\\tan\\frac\\pi6$에서 $y_1=2\\sqrt3p$, $x_1=3p$, $r=4p$이고, 넓이 $\\frac{\\sqrt3}2r^2=24\\sqrt3$에서 $p^2=3$이므로 $\\overline{\\mathrm{PT}}^2=3r^2=144$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "$y^2=4px$, P의 접선 $x$절편 T.",
+   "why": "포물선 위의 점 P에서의 접선과 $x$축의 교점 T입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "원",
-   "why": "중심 F, P 지남, $x$축과 S($\\ne$T).",
+   "why": "F 중심, P를 지나는 원과 $x$축의 다른 교점 S입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "$\\angle$PTS$=\\frac\\pi6$, △PTS$=24\\sqrt3$; $\\overline{\\mathrm{PT}}^2$.",
+   "why": "각 $\\frac\\pi6$과 넓이 $24\\sqrt3$ 조건입니다.",
    "uses": [
     2,
     3,
@@ -31,15 +31,24 @@
  },
  "concepts": [
   {
-   "h": "포물선 정의",
+   "h": "접선 절편",
    "p": [
-    "FP$=x_1+p$."
+    "$y^2=4px$의 접선은 $x$축과 $(-x_1,0)$에서 만납니다."
    ]
   },
   {
-   "h": "원주각",
+   "h": "지름",
    "p": [
-    "지름 → 직각."
+    "$\\overline{\\mathrm{FT}}=\\overline{\\mathrm{FP}}$이므로 T, S가 지름의 양 끝입니다.",
+    "그래서 삼각형 PTS는 직각삼각형입니다.",
+    "이를 이용하면 P, T, S 사이 길이가 각으로 바로 나옵니다."
+   ]
+  },
+  {
+   "h": "넓이",
+   "p": [
+    "$\\overline{\\mathrm{PT}}=\\sqrt3r$, $\\overline{\\mathrm{PS}}=r$입니다.",
+    "넓이 $\\frac12\\cdot\\sqrt3r\\cdot r$입니다."
    ]
   }
  ],
@@ -76,17 +85,27 @@
  ],
  "traps": [
   {
-   "h": "$\\angle\\mathrm{TPS}=\\frac\\pi2$",
+   "h": "$p$ 대입",
    "cond": "C3",
    "text": [
-    "지름 TS."
+    "$\\overline{\\mathrm{PT}}^2=48p^2=48\\times3$입니다.",
+    "$p$를 구한 뒤 반드시 대입해야 합니다."
    ]
   },
   {
-   "h": "$x_1=3p$",
+   "h": "기울기",
    "cond": "C3",
    "text": [
-    "$\\frac{12p^2}{4p}$."
+    "$\\angle\\mathrm{PTS}=\\frac\\pi6$이 접선의 기울기각입니다.",
+    "$\\frac{2p}{y_1}=\\frac1{\\sqrt3}$입니다."
+   ]
+  },
+  {
+   "h": "$r$",
+   "cond": "C2",
+   "text": [
+    "$r=\\overline{\\mathrm{FP}}=x_1+p=4p$입니다.",
+    "포물선 정의로 초점 거리는 준선 거리와 같습니다."
    ]
   }
  ],
@@ -98,7 +117,16 @@
    ],
    "answer": 36,
    "hint": "$p^2=\\frac34$ → $48p^2$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{ST}}^2$",
+   "lead": "길이를 바꿉니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{ST}}^2$의 값을 구하시오."
+   ],
+   "answer": 192,
+   "hint": "$(2r)^2=64p^2$."
   }
  ],
- "line": "접선 절편도 원 위 → 지름 원주각."
+ "line": "포물선 접선의 $x$절편 = 초점 원 위의 점."
 }
