@@ -1,46 +1,61 @@
 {
- "wrong": "예상 오답 — 치환에서 $dy=(1+\\cos t)dt$를 빠뜨려 $\\frac1\\pi\\int_0^\\pi t\\sin t=1$로 계산한 경우",
+ "wrong": "예상 오답 **100** — $y=\\varphi(t)$ 치환에서 $dy=(1+\\cos t)dt$를 빠뜨려 $\\frac1\\pi\\int_0^\\pi t\\sin t\\,dt=1$로 계산한 경우",
  "intro": [
-  "$\\varphi=x+\\sin x$ 증가, $x_k=g\\left(\\frac{k\\pi}n\\right)$ — 역함수 값의 리만 합.",
-  "$y=\\varphi(t)$ 치환: $\\frac1\\pi\\int t\\sin t(1+\\cos t)dt$, 배각으로 정리."
+  "$\\varphi(x)=x+\\sin x$는 증가하고 $\\varphi(0)=0$, $\\varphi(\\pi)=\\pi$이므로 $x_k=g(\\frac{k\\pi}n)$ ($g=\\varphi^{-1}$)입니다. 극한은 $\\frac1\\pi\\int_0^\\pi g(y)\\sin g(y)dy$입니다.",
+  "$y=\\varphi(t)$로 치환하면 $\\frac1\\pi\\int_0^\\pi t\\sin t(1+\\cos t)dt=\\frac1\\pi(\\pi-\\frac\\pi4)=\\frac34$이므로 $100L=75$입니다."
  ],
  "conds": {
   "C1": {
-   "label": "범위",
-   "why": "$1\\le k\\le n$.",
+   "label": "연결",
+   "why": "$k$의 범위를 정하는 연결 문장입니다.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "방정식",
-   "why": "$x+\\sin x=\\frac{k\\pi}n$의 근 $x_k$.",
+   "why": "$x+\\sin x=\\frac{k\\pi}n$입니다.",
    "uses": [
     1
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "$\\lim\\frac1n\\sum x_k\\sin x_k=L$, $100L$.",
+   "why": "$x_k\\sin x_k$ 평균의 극한입니다.",
    "uses": [
     2,
     3,
     4,
     5
    ]
+  },
+  "C3": {
+   "label": "연결",
+   "why": "그 실근을 $x_k$로 둔다는 연결 문장입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "정적분과 급수",
+   "h": "역함수",
    "p": [
-    "$\\lim\\frac1n\\sum_{k=1}^nf\\left(\\frac kn\\right)=\\int_0^1f(x)dx$."
+    "$\\varphi'=1+\\cos x\\ge0$이라 증가합니다.",
+    "$\\varphi'=0$인 점은 고립되어 있습니다."
    ]
   },
   {
-   "h": "역함수 적분의 치환",
+   "h": "구분구적",
    "p": [
-    "$\\int h(g(y))dy=\\int h(t)\\varphi'(t)dt$."
+    "$\\frac1n\\sum F(\\frac{k\\pi}n)\\to\\frac1\\pi\\int_0^\\pi F$입니다.",
+    "그래서 $x_k=g(\\frac{k\\pi}n)$입니다."
+   ]
+  },
+  {
+   "h": "배각",
+   "p": [
+    "$\\sin t\\cos t=\\frac12\\sin2t$입니다.",
+    "$\\int_0^\\pi t\\sin2t\\,dt=-\\frac\\pi2$입니다.",
+    "$\\frac12\\int_0^\\pi t\\sin2t=-\\frac\\pi4$입니다."
    ]
   }
  ],
@@ -84,17 +99,28 @@
  ],
  "traps": [
   {
-   "h": "구간 길이",
+   "h": "야코비안",
    "cond": "C4",
    "text": [
-    "$\\frac{\\pi}{n}$ 간격 → $\\frac1\\pi$ 보정."
+    "$dy=\\varphi'(t)dt=(1+\\cos t)dt$를 곱합니다.",
+    "$1+\\cos t$를 빠뜨리면 $L=1$입니다."
    ]
   },
   {
-   "h": "배각",
+   "h": "$\\frac1\\pi$",
    "cond": "C4",
    "text": [
-    "$\\sin t\\cos t=\\frac12\\sin2t$."
+    "구간 길이가 $\\pi$라 $\\frac1n=\\frac1\\pi\\cdot\\frac\\pi n$입니다.",
+    "$\\frac1\\pi\\cdot\\frac{3\\pi}4=\\frac34$입니다."
+   ]
+  },
+  {
+   "h": "부분적분",
+   "cond": "C4",
+   "text": [
+    "$\\int_0^\\pi t\\sin t=\\pi$입니다.",
+    "$\\pi+\\frac12(-\\frac\\pi2)=\\frac{3\\pi}4$입니다.",
+    "$[-t\\cos t]_0^\\pi=\\pi$입니다."
    ]
   }
  ],
@@ -106,7 +132,16 @@
    ],
    "answer": 50,
    "hint": "$\\frac1\\pi\\int_0^\\pi\\cos t(1+\\cos t)dt=\\frac12$."
+  },
+  {
+   "h": "변형 2 · $\\sin x_k$",
+   "lead": "극한을 바꿉니다.",
+   "body": [
+    "같은 $x_k$에 대하여 $\\pi\\times\\lim\\frac1n\\sum\\sin x_k$의 값을 구하시오."
+   ],
+   "answer": 2,
+   "hint": "$\\int_0^\\pi\\sin t(1+\\cos t)dt=2$."
   }
  ],
- "line": "풀 수 없는 근의 합 → 역함수의 리만 합 → 치환."
+ "line": "근의 평균 = 역함수 적분 → 치환."
 }
