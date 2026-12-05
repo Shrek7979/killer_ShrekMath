@@ -37,7 +37,7 @@
    ],
    "answer": [
     "<제시문1>로부터 다음을 알 수 있다. (단, $k$ 는 정수)",
-    "$\\cos \\left(x+\\frac{n \\pi}{2}\\right)={\\begin{cases}\\cos x&n=4 k 일 때 \\\\\\cos \\left(x+\\frac{\\pi}{2}\\right)=-\\sin x&n=4 k+1 일 때 \\\\\\cos(x+\\pi)=-\\cos x&n=4 k+2 일 때 \\\\\\cos \\left(x+\\frac{3 \\pi}{2}\\right)=\\sin x&n=4 k+3 일 때\\end{cases}}$",
+    "$\\cos \\left(x+\\frac{n \\pi}{2}\\right)={\\begin{cases}\\cos x&n=4 k\\text{ 일때 }\\\\\\cos \\left(x+\\frac{\\pi}{2}\\right)=-\\sin x&n=4 k+1\\text{ 일때 }\\\\\\cos(x+\\pi)=-\\cos x&n=4 k+2\\text{ 일때 }\\\\\\cos \\left(x+\\frac{3 \\pi}{2}\\right)=\\sin x&n=4 k+3\\text{ 일때 }\\end{cases}}$",
     "또한",
     "$0<x<\\frac{\\pi}{4}$ 일 때 $\\frac{\\sqrt{2}}{2}<\\cos x<1,-\\frac{\\sqrt{2}}{2}<-\\sin x<0,-1<-\\cos x<\\frac{\\sqrt{2}}{2},0<\\sin x<\\frac{\\sqrt{2}}{2}$ (*)",
     "이고 $\\frac{\\sqrt{2}}{2}=0.707 \\cdots$ 이므로 주어진 식 $\\cos \\left(x+\\frac{n \\pi}{2}\\right)=\\frac{1}{4}$ 이 $0<x<\\frac{\\pi}{4}$ 에서 해를 가지려면",

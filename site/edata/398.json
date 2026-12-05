@@ -68,8 +68,7 @@
    "label": "[2-4]",
    "points": null,
    "text": [
-    "극한값 $\\lim_{n \\to \\infty}\\frac{a_{n}^{2}-n}{\\ln n}$ 을 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "극한값 $\\lim_{n \\to \\infty}\\frac{a_{n}^{2}-n}{\\ln n}$ 을 구하시오."
    ],
    "answer": [
     "$c_{k}=\\frac{1+\\ln k}{4}$ 라 하면 문제 2-2에서 $a_{k}^{2}\\le k+c_{k}$ 이므로",

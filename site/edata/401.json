@@ -80,8 +80,7 @@
    "label": "[2-4]",
    "points": null,
    "text": [
-    "두 극한값 $\\lim_{n \\to \\infty}\\frac{S_{n}}{n \\ln n}$ 과 $\\lim_{n \\to \\infty}\\frac{T_{n}}{n^{2}\\ln n}$ 을 각각 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "두 극한값 $\\lim_{n \\to \\infty}\\frac{S_{n}}{n \\ln n}$ 과 $\\lim_{n \\to \\infty}\\frac{T_{n}}{n^{2}\\ln n}$ 을 각각 구하시오."
    ],
    "answer": [
     "$H_{n}=\\sum_{k=1}^{n}\\frac{1}{k}$ 이라 하자. 함수 $\\frac{1}{x}$ 이 $x>0$ 에서 감소하므로 자연수 $k$ 에 대하여 $\\int_{k}^{k+1}\\frac{1}{x}dx<\\frac{1}{k}$ 이고, $k \\ge 2$ 일 때 $\\frac{1}{k}<\\int_{k-1}^{k}\\frac{1}{x}dx$ 이다. 이 부등식을 각각 더하면",

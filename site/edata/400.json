@@ -12,9 +12,7 @@
   "concepts": "",
   "time": "15분"
  },
- "pre": [
-  "※ 제시문을 읽고 문제에 답하시오."
- ],
+ "pre": [],
  "passage": [
   "$x>0$ 에서 정의된 함수 $f(x)=(\\ln x)^{2}$ 에 대하여 곡선 $y=f(x)$ 를 $C$ 라고 하자.",
   "양수 $m$ 에 대하여 직선 $y=m x$ 와 곡선 $C$ 가 서로 다른 세 점에서 만날 때, 세 교점의 $x$ 좌표를 작은 것부터 차례로 $\\alpha$ , $\\beta$ , $\\gamma$ 라고 하자.",
@@ -82,8 +80,7 @@
    "label": "[1-4]",
    "points": null,
    "text": [
-    "두 극한값 $\\lim_{m \\to 0+}\\frac{\\beta-\\alpha}{\\sqrt{m}}$ 와 $\\lim_{m \\to 0+}\\frac{\\ln(\\alpha \\beta)}{m}$ 를 각각 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "두 극한값 $\\lim_{m \\to 0+}\\frac{\\beta-\\alpha}{\\sqrt{m}}$ 와 $\\lim_{m \\to 0+}\\frac{\\ln(\\alpha \\beta)}{m}$ 를 각각 구하시오."
    ],
    "answer": [
     "먼저 $m \\to 0+$ 일 때 $\\alpha \\to 1$ , $\\beta \\to 1$ 임을 보인다. $0<a<1$ 인 임의의 실수 $a$ 에 대하여 $m<h(a)$ 이면 $h(\\alpha)=m<h(a)$ 이고 $h(x)$ 는 $0<x \\le 1$ 에서 감소하므로 $a<\\alpha<1$ 이다. 마찬가지로 $1<b<e^{2}$ 인 임의의 실수 $b$ 에 대하여 $m<h(b)$ 이면 $h(x)$ 가 $1 \\le x \\le e^{2}$ 에서 증가하므로 $1<\\beta<b$ 이다. 따라서 $m \\to 0+$ 일 때 $\\alpha \\to 1$ , $\\beta \\to 1$ 이다.",

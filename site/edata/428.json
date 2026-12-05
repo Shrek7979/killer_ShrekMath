@@ -76,8 +76,7 @@
    "label": "[8-4]",
    "points": null,
    "text": [
-    "극한값 $\\lim_{n \\to \\infty}n^{3}\\left|\\frac{\\pi}{4}-e_{n}\\right|$ 을 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "극한값 $\\lim_{n \\to \\infty}n^{3}\\left|\\frac{\\pi}{4}-e_{n}\\right|$ 을 구하시오."
    ],
    "answer": [
     "문제 8-3에 의하여",

@@ -75,7 +75,7 @@
     "$\\left(a+b+\\frac{4}{2},a+b+\\frac{1}{2}\\right)=\\left(a+3 b+\\frac{5}{4},3 a+b+\\frac{5}{4}\\right)$",
     "그러므로 $b-a=3$ 이다. 선분 $\\mathrm{AB}$ 의 길이는",
     "$\\overline{\\mathrm{AB}}=\\sqrt{\\left(a-b \\right)^2+\\left(b-a \\right)^2}=\\left|b-a \\right|\\times \\sqrt{2}=3 \\sqrt{2}$ 이고, 두 직선 $\\mathrm{AB}$ 와 $\\mathrm{CD}$ 사이의 거리는",
-    "$\\left|\\left(직 선 \\,\\mathrm{AB}의 \\,y 절 편 \\right)-\\left(직 선 \\,\\mathrm{CD}의 \\,y 절 편 \\right)\\right|\\times \\frac{\\sqrt{2}}{2}=5 \\times \\frac{\\sqrt{2}}{2}=\\frac{5}{2}\\sqrt{2}$",
+    "$\\left|\\left(\\text{ 직선 }\\,\\mathrm{AB}\\text{ 의 }\\,y\\text{ 절편 }\\right)-\\left(\\text{ 직선 }\\,\\mathrm{CD}\\text{ 의 }\\,y\\text{ 절편 }\\right)\\right|\\times \\frac{\\sqrt{2}}{2}=5 \\times \\frac{\\sqrt{2}}{2}=\\frac{5}{2}\\sqrt{2}$",
     "이므로, 사각형 $\\mathrm{ABCD}$ 의 넓이는 $3 \\sqrt{2}\\times \\frac{5}{2}\\sqrt{2}=15$ 이다.",
     "(참고) 주어진 조건을 만족하는 사각형 $\\mathrm{ABCD}$ 는 두 가지가 있고, 두 경우 모두 넓이는 $15$ 이다.",
     "[그림]"

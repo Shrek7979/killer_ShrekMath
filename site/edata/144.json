@@ -57,7 +57,7 @@
    "label": "[3-3]",
    "points": null,
    "text": [
-    "극한값 $\\lim_{n \\to \\infty}\\sum_k=1^n \\frac{1}{n^8}\\left\\{\\ln A_k-2 \\ln \\left(1+e^\\pi \\right)\\right\\}^7$ 을 구하시오.",
+    "극한값 $\\lim_{n \\to \\infty}\\sum_{k=1}^n \\frac{1}{n^8}\\left\\{\\ln A_k-2 \\ln \\left(1+e^\\pi \\right)\\right\\}^7$ 을 구하시오.",
     "풀어보기",
     "문제1. 상수 $a$ ( $a>1$ )에 대하여 곡선 $y=a^x-1$ 과 곡선 $y=\\log_a(x+1)$ 이 원점 $\\ O$ 를 포함한 서로 다른 두 점에서 만난다. 이 두 점 중 $\\ O$ 가 아닌 점을 $\\ P$ 라 하고, 점 $\\ P$ 에서 $x$ 축에 내린 수선의 발을 $\\ H$ 라 하자. 삼각형 $\\ O H P$ 의 넓이가 $2$ 일 때, $a$ 의 값은?",
     "(2023년 4월 전국연합)",
@@ -69,7 +69,7 @@
     "① $8$ ② $10$ ③ $12$ ④ $14$ ⑤ $16$",
     "<증명>",
     "(ⅰ) $n=2$ 일 때(좌변) $=\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)=\\frac{9}{4}$ ,(우변) $=3-\\frac{1}{2}=\\frac{5}{2}$ 이므로 ㉠이 성립한다.",
-    "(ⅱ) $n=k(k \\ge 2)$ 일 때 ㉠이 성립한다고 가정하면 $\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)\\left(1+\\frac{1}{3^3}\\right)\\cdots \\left(1+\\frac{1}{k^3}\\right)<3-\\frac{1}{k}$ $\\cdots$ ㉡㉡의 양변에 $b o x{(가)}$ 를 곱하면 $\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)\\left(1+\\frac{1}{3^3}\\right)\\cdots \\left(1+\\frac{1}{k^3}\\right)\\left(b o x{(가)}\\right)$ $<\\left(3-\\frac{1}{k}\\right)\\left(b o x{(가)}\\right)$ $\\cdots$ ㉢㉢의 우변을 정리하면(우변) $=3-\\frac{\\left(b o x{(나)}\\right)}{k(k+1)^3}$ 이때, $\\frac{\\left(b o x{(나)}\\right)}{k(k+1)^3}-\\frac{1}{k}+1 \\left(b o x{(다)}\\right)0$ 따라서 $n=k+1$ 일 때도 ㉠이 성립한다.",
+    "(ⅱ) $n=k(k \\ge 2)$ 일 때 ㉠이 성립한다고 가정하면 $\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)\\left(1+\\frac{1}{3^3}\\right)\\cdots \\left(1+\\frac{1}{k^3}\\right)<3-\\frac{1}{k}$ $\\cdots$ ㉡㉡의 양변에 $b o x{(\\text{ 가 })}$ 를 곱하면 $\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)\\left(1+\\frac{1}{3^3}\\right)\\cdots \\left(1+\\frac{1}{k^3}\\right)\\left(b o x{(\\text{ 가 })}\\right)$ $<\\left(3-\\frac{1}{k}\\right)\\left(b o x{(\\text{ 가 })}\\right)$ $\\cdots$ ㉢㉢의 우변을 정리하면(우변) $=3-\\frac{\\left(b o x{(\\text{ 나 })}\\right)}{k(k+1)^3}$ 이때, $\\frac{\\left(b o x{(\\text{ 나 })}\\right)}{k(k+1)^3}-\\frac{1}{k}+1 \\left(b o x{(\\text{ 다 })}\\right)0$ 따라서 $n=k+1$ 일 때도 ㉠이 성립한다.",
     "그러므로 (ⅰ), (ⅱ)에 의하여 $n \\ge 2$ 인 모든 자연수 $n$ 에 대하여 주어진 부등식은 성립한다.",
     "문제3. 다음은 $n \\ge 2$ 인 모든 자연수 $n$ 에 대하여 $\\left(1+\\frac{1}{1^3}\\right)\\left(1+\\frac{1}{2^3}\\right)\\left(1+\\frac{1}{3^3}\\right)\\cdots \\left(1+\\frac{1}{n^3}\\right)<3-\\frac{1}{n}$ $\\cdots$ ㉠이 성립함을 수학적귀납법으로 증명하는 과정이다.위의 증명 과정에서 (가), (나), (다)에 알맞은 것은? (2008년 7월 전국연합)",
     "(가)",
@@ -98,7 +98,7 @@
    ],
    "answer": [
     "문항 [3-2]로부터 $\\ln A_k-2 \\ln \\left(1+e^\\pi \\right)$ $=\\ln \\frac{A_k}{\\left(1+e^\\pi \\right)^2}$ $=2 k \\pi$ 이므로(…5점)",
-    "$\\lim_{n \\to \\infty}\\sum_k=1^n \\frac{1}{n^8}\\left\\{\\ln A_k-2 \\ln \\left(1+e^\\pi \\right)\\right\\}^7$ $=\\left(2 \\pi \\right)^7 \\lim_{n \\to \\infty}\\sum_k=1^n \\left(\\frac{k}{n}\\right)^7 \\frac{1}{n}$",
+    "$\\lim_{n \\to \\infty}\\sum_{k=1}^n \\frac{1}{n^8}\\left\\{\\ln A_k-2 \\ln \\left(1+e^\\pi \\right)\\right\\}^7$ $=\\left(2 \\pi \\right)^7 \\lim_{n \\to \\infty}\\sum_{k=1}^n \\left(\\frac{k}{n}\\right)^7 \\frac{1}{n}$",
     "이 성립한다. 정적분과 급수의 합 사이의 관계에 의하여, 구하는 극한값은",
     "$\\left(2 \\pi \\right)^7 \\int_0^1 x^7 dx=16 \\pi^7$ 이다.(…10점)",
     "서울시립대학교 홈페이지"

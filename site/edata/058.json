@@ -52,8 +52,8 @@
    "answer": [
     "선분 $\\mathrm{OQ}$ 와 정육각형 $\\mathrm{ABCDEF}$ 가 만나는 점을 $\\mathrm{Q'}$ 라고 하면 점 $\\mathrm{Q'}$ 은 꼭짓점 $\\mathrm{A}$ 를 출발하여 반시계 방향으로 정육각형 $\\mathrm{ABCDEF}$ 위를 움직인다. 그리고 출발 후 $t$ 분 동안 이동한 거리는 $s_{\\mathrm{Q'}}\\left(t \\right)=\\frac{2}{k}t^{2}+\\frac{1}{k}t$ 가 된다.",
     "두 선분 $\\mathrm{OP}$ 와 $\\mathrm{OQ}$ 의 사잇각과 두 선분 $\\mathrm{OP}$ 와 $\\mathrm{OQ}'$ 의 사잇각이 같으므로, 두 선분 $\\mathrm{OP}$ 와 $\\mathrm{OQ}'$ 의 사잇각이 $\\frac{\\pi}{3}$ 일 경우는 $s_{\\mathrm{P}}\\left(t \\right)-s_{\\mathrm{Q'}}\\left(t \\right)=\\left(1-\\frac{2}{k}\\right)t^{2}+\\left(2-\\frac{1}{k}\\right)t$ 가 어떤 정수 $m$ 에 대하여 $6 m+1$ 또는 $6 m+5$ 가 될 때만 가능하다. $k \\ge 125$ 인 경우 $s_{\\mathrm{P}}\\left(t \\right)-s_{\\mathrm{Q}'}\\left(t \\right)$ 는 $0 \\le t \\le 10$ 에서 증가하므로 $s_{\\mathrm{P}}\\left(0 \\right)-s_{\\mathrm{Q}'}\\left(0 \\right)=0$ 이상 $s_{\\mathrm{P}}\\left(10 \\right)-s_{\\mathrm{Q}'}\\left(10 \\right)=120-\\frac{210}{k}$ 이하의 수 중 $6$ 으로 나누었을 때 나머지가 $1$ 또는 $5$ 가 되는 자연수의 개수가 $a_{k}$ 가 된다. 우선 $k>120$ 인 경우 $0$ 부터 $119$ 까지의 자연수를 고려하므로",
-    "$1,7,13,\\cdots,115 \\,\\rightarrow \\,20 개$",
-    "$5,11,17,\\cdots,119 \\,\\rightarrow \\,20 개$",
+    "$1,7,13,\\cdots,115 \\,\\rightarrow \\,20\\text{ 개 }$",
+    "$5,11,17,\\cdots,119 \\,\\rightarrow \\,20\\text{ 개 }$",
     "가 되어 $a_{k}=40$ 이다. $k=125$ 인 경우는 $0$ 부터 $118$ 까지의 자연수를 고려하므로 $a_{5^{3}}=39$ 이다. 따라서 $\\sum_{j=3}^{10}a_{5^{j}}=319$ 이다."
    ],
    "rubric": [

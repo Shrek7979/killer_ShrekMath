@@ -172,6 +172,39 @@ def essay_level(univ):
     return 1
 
 
+_ELAB = re.compile(r'\$[^$]{1,8}\$|[A-Za-z]')
+def essay_clean(lines):
+    """논술 원문 정리: 그림 라벨·표 칸 조각(짧은 수식 한 줄이 3줄 이상 이어짐)은 한 줄로 모으고 '※ 제시문을 읽고…' 안내문은 뺀다"""
+    out, run = [], []
+    for t in lines + [None]:
+        if t is not None and _ELAB.fullmatch(t.strip()):
+            run.append(t); continue
+        if len(run) < 3:
+            out += run
+        else:   # 그림 라벨·표 칸이 한 줄씩 흩어진 것: 한 줄로 모은다 (표 값은 남기고 세로로 늘어지지 않게)
+            core = {re.sub(r'[\s`$]|rm|\\mathrm|[{}]', '', x) for x in run}
+            out.append('[그림]' if {'x', 'y'} <= core and core & {'O', 'o'} else ' '.join(x.strip() for x in run))   # 좌표축 라벨(O, x, y)이 있으면 그래프 그림
+        run = []
+        if t is None:
+            break
+        if re.fullmatch(r'\s*※\s*제시문을 읽고 (문제|물음)에 답하시오\.?\s*', t):
+            continue
+        out.append(t)
+    return out
+
+
+def essay_rubric(ans):
+    """예시답안 끝에 붙은 채점표 행(‘…할 수 있다.’ 다음 줄에 배점 숫자)을 채점 기준으로 옮긴다"""
+    pairs = [k for k in range(1, len(ans)) if re.fullmatch(r'\s*\d{1,2}\s*', ans[k]) and re.search(r'(있다|한다|된다|이다)\.\s*$', ans[k - 1])]
+    if len(pairs) < 2:
+        return ans, []
+    drop = set(pairs) | {k - 1 for k in pairs}
+    k = min(pairs) - 2
+    while k >= 0 and re.fullmatch(r'\s*(하위|문항|하위 문항|채점 (기준|요소)|배점|평가 (요소|내용))\s*', ans[k]):
+        drop.add(k); k -= 1
+    return [t for k, t in enumerate(ans) if k not in drop], [f"{ans[k - 1].strip()} ({ans[k].strip()}점)" for k in pairs]
+
+
 def essay_items():
     """src/essay/items_*.json (parse_essay.py 결과) → 사이트용 논술 문항"""
     out = []
@@ -184,9 +217,10 @@ def essay_items():
                 ct = convert_text
                 subs = []
                 for sub in it['subs']:
+                    ans, rub = essay_rubric(essay_clean(sub['answer']))
                     subs.append({'k': sub['k'], 'label': sub['label'], 'points': sub['points'],
-                                 'text': [ct(t) for t in sub['text']],
-                                 'answer': [ct(t) for t in sub['answer']], 'rubric': [ct(t) for t in joinlines(sub['rubric'])]})
+                                 'text': [ct(t) for t in essay_clean(sub['text'])],
+                                 'answer': [ct(t) for t in ans], 'rubric': [ct(t) for t in joinlines(sub['rubric']) + rub if not re.fullmatch(r'\s*(하위|문항|하위 문항|배점|채점 기준)\s*', t)]})
                 head = re.sub(r'^\[[^\]]*\]\s*', '', it['head'] or '')
                 passage = [t for t in it['passage'] if t.strip() != head.strip()]
                 topic = (it['info'] or {}).get('concepts', '')
@@ -196,7 +230,7 @@ def essay_items():
                     'num': len(out) + 1, 'id': it['id'], 'univ': it['univ'], 'n': it['n'], 'year': it.get('year') or 2008 + season,
                     'title': it.get('title') or (f"문제 {it['n']}" + (f" · {it['points']}점" if it['points'] else '')),
                     'head': ct(head), 'points': it['points'], 'minutes': it['minutes'], 'info': it['info'],
-                    'pre': [ct(t) for t in it['pre']], 'passage': [ct(t) for t in passage],
+                    'pre': [ct(t) for t in essay_clean(it['pre'])], 'passage': [ct(t) for t in essay_clean(passage)],
                     'subs': subs, 'answer': [ct(t) for t in it['answer']], 'rubric': [ct(t) for t in joinlines(it['rubric'])],
                     'field': (topic.split(',')[0].strip() if topic else ''),
                 })

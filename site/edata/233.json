@@ -35,12 +35,12 @@
    "answer": [
     "자연수 $k$ 에 대해 닫힌구간 $\\left[k,k+1 \\right]$ 을 생각하자. $y=f \\left(x \\right)$ 를 곡선 $y=\\frac{1}{x}$ 위의 점 $\\left(k+1,\\frac{1}{k+1}\\right)$ 에서의 접선이라 하고, $y=g \\left(x \\right)$ 를 곡선 $y=\\frac{1}{x}$ 위의 두 점 $\\left(k,\\frac{1}{k}\\right)$ 과 $\\left(k+1,\\frac{1}{k+1}\\right)$ 을 지나는 직선이라 하자. 그러면",
     "$f \\left(x \\right)=-\\frac{1}{\\left(k+1 \\right)^{2}}\\left\\{x-\\left(k+1 \\right)\\right\\}+\\frac{1}{k+1}$ , $g \\left(x \\right)=-\\frac{1}{k \\left(k+1 \\right)}\\left(x-k \\right)+\\frac{1}{k}$",
-    "이다. 이때 닫힌구간 $\\left[k,k+1 \\right]\\right.$ 에서 $\\frac{1}{x}-f \\left(x \\right)=\\frac{\\left(x-k-1 \\right)^{2}}{x \\left(k+1 \\right)^{2}}\\ge 0$ 이고",
+    "이다. 이때 닫힌구간 $\\left[k,k+1 \\right]$ 에서 $\\frac{1}{x}-f \\left(x \\right)=\\frac{\\left(x-k-1 \\right)^{2}}{x \\left(k+1 \\right)^{2}}\\ge 0$ 이고",
     "$g \\left(x \\right)-\\frac{1}{x}=-\\frac{\\left(x-k \\right)\\left(x-k-1 \\right)}{x k \\left(k+1 \\right)}\\ge 0$ 이다.",
     "즉, 닫힌구간 $\\left[k,k+1 \\right]$ 에서 $f \\left(x \\right)\\le \\frac{1}{x}\\le g \\left(x \\right)$ 이므로",
     "$\\int_{k}^{k+1}{f \\left(x \\right)dx \\le \\int_{k}^{k+1}{\\frac{1}{x}dx \\le \\int_{k}^{k+1}{g \\left(x \\right)dx}}}$",
     "이다. 이때",
-    "$\\int_{k}^{k+1}{f \\left(x \\right)dx=\\int_{k}^{k+1}{\\left.\\left[-\\frac{1}{\\left(k+1 \\right)^{2}}\\left\\{x-\\left(k+1 \\right)\\right\\}+\\frac{1}{k+1}\\right]dx=\\frac{1}{k+1}+\\frac{1}{2 \\left(k+1 \\right)^{2}}}}$",
+    "$\\int_{k}^{k+1}{f \\left(x \\right)dx=\\int_{k}^{k+1}{\\left[-\\frac{1}{\\left(k+1 \\right)^{2}}\\left\\{x-\\left(k+1 \\right)\\right\\}+\\frac{1}{k+1}\\right]dx=\\frac{1}{k+1}+\\frac{1}{2 \\left(k+1 \\right)^{2}}}}$",
     "$\\int_{k}^{k+1}{g \\left(x \\right)dx=\\int_{k}^{k+1}{\\left\\{-\\frac{1}{k \\left(k+1 \\right)}\\left(x-k \\right)+\\frac{1}{k}\\right\\} dx=\\frac{1}{2}\\left(\\frac{1}{k}+\\frac{1}{k+1}\\right)}}$",
     "$\\int_{k}^{k+1}{\\frac{1}{x}dx=\\ln \\left(k+1 \\right)-\\ln k}$",
     "이므로",
@@ -48,16 +48,11 @@
     "이다. 위의 부등식에 의하여",
     "$\\sum_{k=1}^{n}\\left\\{\\frac{1}{k+1}+\\frac{1}{2 \\left(k+1 \\right)^{2}}\\right\\} \\le \\ln \\left(n+1 \\right)\\le \\sum_{k=1}^{n}\\frac{1}{2}\\left(\\frac{1}{k}+\\frac{1}{k+1}\\right)$",
     "이 성립한다.",
-    "$y$",
-    "$x$",
-    "$\\mathrm{O}$",
+    "[그림]",
     "$y=\\frac{1}{x}$",
     "$\\left(k,\\frac{1}{k}\\right)$",
     "$\\left(k+1,\\frac{1}{k}+1 \\right)$",
-    "$y=g(x)$",
-    "$y=f(x)$",
-    "$k$",
-    "$k+1$"
+    "$y=g(x)$ $y=f(x)$ $k$ $k+1$"
    ],
    "rubric": []
   }

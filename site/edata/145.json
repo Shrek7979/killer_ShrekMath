@@ -27,7 +27,7 @@
    "points": 85,
    "text": [],
    "answer": [
-    "$\\left|\\cos 3 x$ 와 $\\left|\\sin \\frac{x}{2}$ 는 주기가 각각 $\\frac{\\pi}{3},2 \\pi$ 이므로 문제의 조건을 여러 번 적용하면",
+    "$|\\cos 3 x$ 와 $|\\sin \\frac{x}{2}$ 는 주기가 각각 $\\frac{\\pi}{3},2 \\pi$ 이므로 문제의 조건을 여러 번 적용하면",
     "$f(x+2 k \\pi)=f(x)+k \\left(\\left|\\cos 3 x \\right|+\\left|\\sin \\frac{x}{2}\\right|\\right)$ (단, $k$ 는 자연수) (---20점)",
     "이다. 이제 $A=\\int_{0}^{2 \\pi}{f(x)dx}$ 라 두자.",
     "$\\int_{0}^{2 \\pi}{\\left(\\left|\\cos 3 x \\right|+\\left|\\sin \\frac{x}{2}\\right|\\right)}dx=8$ (---20점)",

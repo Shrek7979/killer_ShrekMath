@@ -76,8 +76,7 @@
    "text": [
     "다음 세 극한값을 각각 구하시오.",
     "$\\lim_{x \\to \\infty}\\frac{g(x)}{\\ln x},\\,\\lim_{x \\to \\infty}\\left\\{g(x)-\\ln x+\\ln(\\ln x)\\right\\}$",
-    "$\\lim_{x \\to \\infty}\\frac{\\ln x}{\\ln(\\ln x)}\\left\\{g(x)-\\ln x+\\ln(\\ln x)\\right\\}$",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "$\\lim_{x \\to \\infty}\\frac{\\ln x}{\\ln(\\ln x)}\\left\\{g(x)-\\ln x+\\ln(\\ln x)\\right\\}$"
    ],
    "answer": [
     "$t=g(x)$ 라 하면 $x=t e^{t}$ 이고, $g(x)$ 는 증가하며 모든 양수를 함숫값으로 가지므로 $x \\to \\infty$ 일 때 $t \\to \\infty$ 이다. $x=t e^{t}$ 의 양변에 자연로그를 취하면",

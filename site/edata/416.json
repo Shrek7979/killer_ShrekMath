@@ -76,8 +76,7 @@
    "points": null,
    "text": [
     "다음 극한값을 구하시오.",
-    "$\\lim_{x \\to \\infty}\\frac{\\ln x}{\\ln(\\ln x)}\\left\\{g(x)-\\ln x+\\ln(\\ln x)\\right\\}$",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "$\\lim_{x \\to \\infty}\\frac{\\ln x}{\\ln(\\ln x)}\\left\\{g(x)-\\ln x+\\ln(\\ln x)\\right\\}$"
    ],
    "answer": [
     "$y=g(x)$ 라 하면 $\\ln x=y+\\ln y$ 이다. $x$ 가 충분히 크면 $y>1$ 이고, $c=\\frac{\\ln y}{y}$ 라 하면 $c>0$ 이며 문제 2-3에서 $x \\to \\infty$ 일 때 $c \\to 0$ 이다. 이때",

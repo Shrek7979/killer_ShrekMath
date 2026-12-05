@@ -54,8 +54,8 @@
     "두 곡선 $y=a \\sin x$ 와 $y=\\cos x$ 및 $x=0$ 과 $x=\\frac{\\pi}{2}$ 로 둘러싸인 도형에서 $a \\sin x \\ge \\cos x$ 인 부분의 넓이가 $0$ 보다 크거나 같고 $10$ 보다 작거나 같을 때, 자연수 $a$ 를 모두 구하시오. (단, $a \\ge 1$ )"
    ],
    "answer": [
-    "구간 $\\left(0,\\frac{\\pi}{2}\\right)$ 에서 $a \\sin x$ 와 $\\cos x$ 가 만나는 $x$ 축의 값은 $\\tan^-1 \\frac{1}{a}$ . 그러므로 면적은",
-    "$\\int_{\\tan^-1 \\frac{1}{a}}^{\\frac{\\pi}{2}}{\\left(a \\sin x-\\cos x \\right)}dx=a \\cos \\left(\\tan^-1 \\frac{1}{a}\\right)-\\left(1-\\sin \\left(\\tan^-1 \\frac{1}{a}\\right)\\right)$ .",
+    "구간 $\\left(0,\\frac{\\pi}{2}\\right)$ 에서 $a \\sin x$ 와 $\\cos x$ 가 만나는 $x$ 축의 값은 $\\tan^{-1}\\frac{1}{a}$ . 그러므로 면적은",
+    "$\\int_{\\tan^{-1}\\frac{1}{a}}^{\\frac{\\pi}{2}}{\\left(a \\sin x-\\cos x \\right)}dx=a \\cos \\left(\\tan^{-1}\\frac{1}{a}\\right)-\\left(1-\\sin \\left(\\tan^{-1}\\frac{1}{a}\\right)\\right)$ .",
     "$\\tan \\theta_{a}=\\frac{1}{a}$ 라 두면, $\\sin \\theta_{a}=\\frac{1}{\\sqrt{a^{2}+1}}$ , $\\cos \\theta_{a}=\\frac{a}{\\sqrt{a^{2}+1}}$ 이므로",
     "적분값은 $\\frac{a^2}{\\sqrt{a^2+1}}+\\frac{1}{\\sqrt{a^2+1}}-1$ 이다.",
     "그런데 이 값은 폐구간 $[0,10]$ 안에 있어야 하므로 $1 \\le{\\sqrt{a^2+1}}\\le 11$ $\\left(1 \\le a^2+1 \\le 121 \\right)$ .",

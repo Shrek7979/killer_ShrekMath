@@ -871,7 +871,11 @@ function rankOf(n){RANKS[RANKS.length-1][0]=LIST.length||RANKS[RANKS.length-1][0
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1800)}
 
 /* ───────── 수식 ───────── */
-function tex(root,ign){ if(window.renderMathInElement) renderMathInElement(root,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,strict:false,ignoredClasses:ign||[]}) }
+function texSafe(){ /* 원문 변환에서 \left·\right 짝이 어긋난 수식: 오류 표시 대신 \left·\right를 빼고 한 번 더 그린다 */
+  if(!window.katex||katex._km) return; const r=katex.render; katex._km=1;
+  katex.render=function(t,el,o){ const o2=Object.assign({},o,{throwOnError:true});
+    try{ return r(t,el,o2) }catch(e){ try{ return r(t.replace(/\\left\s*\./g,'').replace(/\\right\s*\./g,'').replace(/\\(left|right)\s*/g,''),el,o2) }catch(e2){ return r(t,el,o) } } } }
+function tex(root,ign){ texSafe(); if(window.renderMathInElement) renderMathInElement(root,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,strict:false,ignoredClasses:ign||[]}) }
 /* 카드 썸네일 수식은 화면 가까이 올 때만 그린다 (모바일에서 관 전환이 몇 초씩 걸리던 원인) */
 const _tio=('IntersectionObserver' in window)?new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){_tio.unobserve(e.target);tex(e.target)}}},{rootMargin:'300px'}):null;
 function lazyTex(el){if(_tio)_tio.observe(el);else tex(el)}

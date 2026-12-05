@@ -77,8 +77,7 @@
    "label": "[10-4]",
    "points": null,
    "text": [
-    "두 곡선과 $y$ 축으로 둘러싸인 도형의 넓이를 $S_{n}$ 이라 할 때, 극한값 $\\lim_{n \\to \\infty}S_{n}$ 과 $\\lim_{n \\to \\infty}n \\left(S_{n}-1+\\frac{1}{e}\\right)$ 을 각각 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "두 곡선과 $y$ 축으로 둘러싸인 도형의 넓이를 $S_{n}$ 이라 할 때, 극한값 $\\lim_{n \\to \\infty}S_{n}$ 과 $\\lim_{n \\to \\infty}n \\left(S_{n}-1+\\frac{1}{e}\\right)$ 을 각각 구하시오."
    ],
    "answer": [
     "$x^{n}e^{x}$ 은 $x>0$ 에서 증가하고 $x=x_{n}$ 일 때 $1$ 이므로 $0<x<x_{n}$ 에서 $x^{n}<e^{-x}$ 이다. 따라서",

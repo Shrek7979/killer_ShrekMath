@@ -27,17 +27,7 @@
     "${\\vec{\\mathrm{PQ}}}B U L \\le T{\\vec{\\mathrm{PA}}}=\\left({\\vec{\\mathrm{OQ}}}-{\\vec{\\mathrm{OP}}}\\right)B U L \\le T \\left({\\vec{\\mathrm{OA}}}-{\\vec{\\mathrm{OP}}}\\right)=(a+1,-a^{2}+a+2)B U L \\le T(1,-1)=a^{2}-1$",
     "이다. 따라서 $0<{\\vec{\\mathrm{PQ}}}B U L \\le T{\\vec{\\mathrm{PA}}}<3$ 이고 구하는 정수 $k$ 는 $0,1,2$ 중 하나이다.",
     "$f(\\sqrt{2})=2 \\sqrt{2}-3=\\sqrt{8}-\\sqrt{9}<0$ 이고 $f(\\sqrt{3})=3 \\sqrt{3}-4=\\sqrt{27}-\\sqrt{16}>0$ 이므로 사잇값 정리에 의해 $\\sqrt{2}<a<\\sqrt{3}$ 이다. 따라서 $1 \\le{\\vec{\\mathrm{PQ}}}B U L \\le T{\\vec{\\mathrm{PA}}}<2$ 이고 $k=1$ 이다.",
-    "$\\mathrm{O}$",
-    "$y$",
-    "$\\mathrm{P}$",
-    "$1$",
-    "$x$",
-    "$2$",
-    "$\\mathrm{Q}$",
-    "$-1$",
-    "$a$",
-    "$1$",
-    "$2$"
+    "[그림]"
    ],
    "rubric": []
   }

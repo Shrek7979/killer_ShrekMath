@@ -51,11 +51,11 @@
    "points": 15,
    "text": [
     "주기가 $2 \\pi$ 인 함수 $f \\left(x \\right)$ 가 모든 실수 $x$ 에 대하여",
-    "$f \\left(x \\right)+2 f \\left(x+\\frac{\\pi}{2}\\right)=15 \\times \\frac{v e r t \\sin x v e r t}{2+\\cos x}$",
+    "$f \\left(x \\right)+2 f \\left(x+\\frac{\\pi}{2}\\right)=15 \\times \\frac{\\vert \\sin x \\vert}{2+\\cos x}$",
     "을 만족할 때, 정적분 $\\int_{0}^{\\pi}{f \\left(x \\right)}dx$ 의 값을 구하시오. [15점]"
    ],
    "answer": [
-    "편의상 $g \\left(x \\right)=15 \\times \\frac{v e r t \\sin x v e r t}{2+\\cos x}$ 라 하자. 주어진 식 $f \\left(x \\right)=g \\left(x \\right)-2 f \\left(x+\\frac{\\pi}{2}\\right)$ 를 반복해서 적용하면",
+    "편의상 $g \\left(x \\right)=15 \\times \\frac{\\vert \\sin x \\vert}{2+\\cos x}$ 라 하자. 주어진 식 $f \\left(x \\right)=g \\left(x \\right)-2 f \\left(x+\\frac{\\pi}{2}\\right)$ 를 반복해서 적용하면",
     "$f \\left(x \\right)=g \\left(x \\right)-2 f \\left(x+\\frac{\\pi}{2}\\right)=g \\left(x \\right)-2 g \\left(x+\\frac{\\pi}{2}\\right)+4 f \\left(x+\\pi \\right)$",
     "$=g \\left(x \\right)-2 g \\left(x+\\frac{\\pi}{2}\\right)+4 g \\left(x+\\pi \\right)-8 f \\left(x+\\frac{3 \\pi}{2}\\right)$",
     "$=g \\left(x \\right)-2 g \\left(x+\\frac{\\pi}{2}\\right)+4 g \\left(x+\\pi \\right)-8 g \\left(x+\\frac{3 \\pi}{2}\\right)+16 f \\left(x+2 \\pi \\right)$",

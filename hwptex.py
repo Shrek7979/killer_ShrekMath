@@ -32,7 +32,7 @@ WORDS = {
     'rarrow': r'\rightarrow', 'larrow': r'\leftarrow', 'rightarrow': r'\rightarrow', 'leftarrow': r'\leftarrow',
     'lrarrow': r'\leftrightarrow', 'uparrow': r'\uparrow', 'downarrow': r'\downarrow',
     'circ': r'\circ', 'ast': r'\ast', 'star': r'\star', 'oplus': r'\oplus', 'otimes': r'\otimes',
-    'binom': r'\binom', 'choose': r'\binom',
+    'binom': r'\binom', 'choose': r'\binom', 'vert': r'\vert',
     'varepsilon': r'\varepsilon', 'varphi': r'\varphi', 'eta': r'\eta', 'psi': r'\psi', 'kappa': r'\kappa',
     'zeta': r'\zeta', 'chi': r'\chi', 'omicron': r'o', 'mapsto': r'\mapsto',
 }
@@ -48,6 +48,7 @@ TOK = re.compile(r"""
 
 def _pre(s):
     s = s.replace('`', ' ')                       # 한글 수식의 작은 공백
+    s = re.sub(r'([_^])\s*((?:[A-Za-z]=)?-?\d{2,}|[A-Za-z]=-?\d+|-\d+)(?=[\s$#&)}^_\\{]|$)', r'\1{\2}', s)   # sum_n=1 ^126, x_46, int_-2 : 중괄호 없는 여러 글자 첨자
     s = re.sub(r'"([^"]*)"', lambda m: ' ' + ' '.join(m.group(1)) + ' ', s)   # rm "OF" 처럼 따옴표 문자열: 글자 사이를 띄워 키워드(of, in …)로 오인하지 않게 (\mathrm 안 공백은 무시됨)
     s = s.replace('×', ' times ').replace('÷', ' div ').replace('·', ' cdot ').replace('≤', ' le ').replace('≥', ' ge ').replace('≠', ' ne ').replace('∞', ' inf ').replace('π', ' pi ').replace('°', ' deg ').replace('√', ' sqrt ')
     s = re.sub(r'[_^]\{\s*\}', ' ', s)                       # ^{} _{} 빈 첨자
@@ -330,6 +331,7 @@ def hwp2tex(s):
     def _keep(m):
         texts.append(m.group(1).strip()); return ' ' + chr(0xE000 + len(texts) - 1) + ' '
     s = re.sub(r'(?:\{\s*rm\s*)?"([^"]*[가-힣][^"]*)"(?:\s*it\s*\})?', _keep, s)
+    s = re.sub(r'[가-힣]+(?:[\s`~]+[가-힣]+)*', lambda m: _keep(type('M', (), {'group': lambda self, i: re.sub(r'[`~]', ' ', m.group(0))})()), s)   # 따옴표 없는 한글(… 인 경우)도 \text{}
     s = _wrap_lr_over(s)
     s = _pre(s)
     nodes, _ = _parse(_tokens(s))
@@ -343,6 +345,8 @@ def hwp2tex(s):
     out = re.sub(r'\\left\\lbrace\s*', r'\\left\\{', out).replace(r'\right\rbrace', r'\right\}')
     out = re.sub(r'[_^]\{\}', '', out).replace('{}', '')  # 한글 수식의 빈 그룹
     out = re.sub(r'([A-Za-z])_\{([a-z]) ?\1\}_\{', r'\1_{\2}\1_{', out)  # a_{na}_{n+1} 오타 → a_{n}a_{n+1}
+    out = re.sub(r'\\ ([CPH])(?=_)', r'\\mathrm{\1}', out)   # 원문 \C_r (역슬래시 대문자) → 조합 기호
+    out = re.sub(r'_(\w) ?(?=\\mathrm\{[CPH]\})', r'_{\1}', out)
     out = re.sub(r'_\{([^{}]+)\}(?=\{?\\mathrm\{[CPH]\})', r'{}_{\1}', out)  # 조합·순열 앞첨자 ₙCᵣ: \sum·\times 뒤에서도 깨지지 않게
     for k, txt in enumerate(texts):
         txt = re.sub(r'\(\s+', '(', re.sub(r'\s+\)', ')', re.sub(r'\s+', ' ', txt)))
@@ -350,7 +354,40 @@ def hwp2tex(s):
         out = out.replace(chr(0xE000 + k), r'\text{' + pad + txt + pad + '}')
     if top_break:
         out = r'\begin{aligned}' + out + r'\end{aligned}'
-    return out
+    return _fix_tex(out)
+
+
+_LR = re.compile(r'\\(left|right)\s*(\\\{|\\\}|\\[a-zA-Z]+|[()\[\]|.])')
+def _fix_tex(t):
+    """KaTeX에서 깨지는 흔한 꼴을 고친다: 짝이 맞지 않는 \\left·\\right, \\intf, a^b^c, e^-\\frac{}{}, )^'"""
+    t = re.sub(r'\\int(?=[a-z])', r'\\int ', t)
+    t = re.sub(r'\^-(\\frac\{[^{}]*\}\{[^{}]*\})', r'^{-\1}', t)
+    t = re.sub(r'\^(\w)\^(\{[^{}]*\}|\w)', r'^{\1^\2}', t)
+    t = re.sub(r"\^'", "'", t)
+    t = re.sub(r'(\^\{[^{}]*\}|\^\w)_\{', r'\1{}_{', t)                       # \sum_{k=0}^{n}_{n}C_k : 앞첨자 앞 빈 그룹
+    t = re.sub(r'(?<!\w)_(\d+) ?([a-z])\{\\mathrm\{([CPH])\}\}', r'{}_{\1\2}\\mathrm{\3}', t)
+    t = re.sub(r'\^\{(\w) (\w)\}\^', r'^{\1}\2^', t)                               # p^{n q}^{n-1} → p^{n}q^{n-1}   # _2 n{\mathrm{C}} → {}_{2n}C
+    t = re.sub(r'\^([a-z])_(\d)', r'^{\1_\2}', t)                                 # \int_0^t_0 → ^{t_0}
+    t = re.sub(r'\^\\ln ?(\d)', r'^{\\ln \1}', t)                                 # ^\ln 2 → ^{\ln 2}
+    t = t.replace('&^', '^')
+    ms = list(_LR.finditer(t))
+    stack, bad = [], set()
+    for k, m in enumerate(ms):
+        if m.group(1) == 'left':
+            stack.append(k)
+        elif stack:
+            stack.pop()
+        else:
+            bad.add(k)
+    bad |= set(stack)
+    if bad:
+        out, pos = [], 0
+        for k, m in enumerate(ms):
+            if k in bad:
+                d = m.group(2)
+                out.append(t[pos:m.start()]); out.append('' if d == '.' else d); pos = m.end()
+        out.append(t[pos:]); t = ''.join(out)
+    return t
 
 
 def convert_text(text):

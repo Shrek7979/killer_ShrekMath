@@ -20,7 +20,7 @@
   "함수",
   "$f \\left(x \\right)={\\begin{cases}x^{2}-x+2&\\left(x \\le 1 \\right)\\\\ x+1&\\left(1<x \\le \\frac{3}{2}\\right)\\\\-x+4&\\left(\\frac{3}{2}<x \\le 2 \\right)\\\\-x^{2}+3 x&\\left(x>2 \\right)\\end{cases}}$",
   "에 대하여 집합 $D_{1}$ 과 $D_{2}$ 는 각각 다음과 같이 정의된다.",
-  "$D_{1}=\\left\\{x v e r t f \\left(f \\left(x \\right)\\right)\\le f \\left(x \\right)+1 \\right\\}$ 이고 $D_{2}=\\left\\{x v e r t f \\left(f \\left(x \\right)\\right)\\le f \\left(x \\right)\\right\\}$ 이다.",
+  "$D_{1}=\\left\\{x \\vert f \\left(f \\left(x \\right)\\right)\\le f \\left(x \\right)+1 \\right\\}$ 이고 $D_{2}=\\left\\{x \\vert f \\left(f \\left(x \\right)\\right)\\le f \\left(x \\right)\\right\\}$ 이다.",
   "<제시문 2>",
   "좌표평면 위에 놓여있는 원 $C$ 는 원점이 중심이고 반지름이 $1$ 이다. <제시문 1>의 함수 $f \\left(x \\right)$ 에 대하여 곡선 $y=f \\left(x \\right)$ 위의 임의의 점 $\\mathrm{P}$ 와 점 $\\mathrm{N}\\left(0,1 \\right)$ 을 지나는 직선이 원 $C$ 와 만나는 점 중 $\\mathrm{N}$ 이 아닌 점을 $\\mathrm{R}$ 이라고 한다. 또한 점 $\\mathrm{P}$ 에서 원 $C$ 에 그은 두 접선과 원의 교점 $\\mathrm{Q}$ 중에서 세 점 $\\mathrm{N}$ , $\\mathrm{Q}$ , $\\mathrm{R}$ 이 시계 방향으로 놓이도록 점 $\\mathrm{Q}$ 를 잡는다. 만약 직선 $\\mathrm{NP}$ 가 원에 접하는 경우에는 점 $\\mathrm{R}$ 과 점 $\\mathrm{Q}$ 를 모두 점 $\\mathrm{N}$ 으로 정의한다.",
   "<제시문 3>",
@@ -32,7 +32,7 @@
    "label": "[문제 3-ⅰ]",
    "points": null,
    "text": [
-    "<제시문 1>에서 집합 $D_{1}=\\left(-\\infty,a \\right]\\right.$ 이고 집합 $D_{2}=\\left(-\\infty,b \\right]\\cup \\left[c,d \\right]$ 일 때, $a$ , $b$ , $c$ , $d$ 의 값을 모두 구하고 그 이유를 논하시오."
+    "<제시문 1>에서 집합 $D_{1}=\\left(-\\infty,a \\right]$ 이고 집합 $D_{2}=\\left(-\\infty,b \\right]\\cup \\left[c,d \\right]$ 일 때, $a$ , $b$ , $c$ , $d$ 의 값을 모두 구하고 그 이유를 논하시오."
    ],
    "answer": [
     "[그림] $y=f \\left(x \\right)$ 의 그래프는 오른쪽 그림과 같다.",
@@ -53,7 +53,7 @@
    ],
    "answer": [
     "[그림] 문제에 주어진 상황을 그림으로 나타내면 오른쪽 그림과 같다. 점 $\\mathrm{N}$ 과 점 $\\mathrm{P}$ 를 지나는 직선의 기울기를 $m$ 이라고 하자. 먼저 점 $\\left(0,1 \\right)$ 을 지나고 $y=x^{2}-x+2$ 에 접하는 직선을 찾아보자. 접점을 $\\left(t,t^{2}-t+2 \\right)$ 라 하고 접선의 방정식을 구해보면, $y=\\left(2 t-1 \\right)\\left(x-t \\right)+t^{2}-t+2$ 가 되는데, 이 접선이 점 $\\left(0,1 \\right)$ 을 지나므로, $t=\\pm 1$ 을 얻는다. 이로부터 접선의 기울기는 $-3$ 또는 $1$ 이 된다. 따라서 점 $\\mathrm{P}$ 의 $x$ 좌표가 $0$ 이 아니고, $1$ 이하인 경우에, 직선 $y=m x+1$ 과 곡선 $y=f \\left(x \\right)$ 의 교점이 생기도록 하는 $m$ 의 범위는 $m \\ge 1$ 또는 $m \\le-3$ 임을 알 수 있다. 한편 점 $\\mathrm{P}$ 가 $\\left(0,2 \\right)$ 인 경우에 점 $\\mathrm{R}$ 은 $\\left(0,-1 \\right)$ 이 된다.",
-    "곡선 $y=f \\left(x \\right)$ 의 그래프를 관찰해보면, 점 $\\mathrm{P}$ 의 $x$ 좌표가 $\\left(1,2 \\right]\\right.$ 에 속한 경우에는 직선 $\\mathrm{NP}$ 의 기울기 $m$ 이 $\\frac{1}{2}\\le m \\le 1$ 을 만족하게 된다. 또한 $2<x \\le a$ (여기서 $a=\\frac{3+\\sqrt{5}}{2}$ )일 때, 직선 $y=m x+1$ 과 곡선 $y=-x^{2}+3 x$ 의 교점이 생기도록하는 $m$ 의 범위는 $0 \\le m \\le \\frac{1}{2}$ 임을 알 수 있다.",
+    "곡선 $y=f \\left(x \\right)$ 의 그래프를 관찰해보면, 점 $\\mathrm{P}$ 의 $x$ 좌표가 $\\left(1,2 \\right]$ 에 속한 경우에는 직선 $\\mathrm{NP}$ 의 기울기 $m$ 이 $\\frac{1}{2}\\le m \\le 1$ 을 만족하게 된다. 또한 $2<x \\le a$ (여기서 $a=\\frac{3+\\sqrt{5}}{2}$ )일 때, 직선 $y=m x+1$ 과 곡선 $y=-x^{2}+3 x$ 의 교점이 생기도록하는 $m$ 의 범위는 $0 \\le m \\le \\frac{1}{2}$ 임을 알 수 있다.",
     "따라서 점 $\\mathrm{P}$ 는 $\\left(0,2 \\right)$ 가 아니고 점 $\\mathrm{P}$ 의 $x$ 좌표가 집합 $D_{1}$ 에 속하는 경우, 직선 $\\mathrm{NP}$ 의 기울기 $m$ 은 $m \\le-3$ 또는 $m \\ge 0$ 임을 알 수 있다. 두 점 $\\mathrm{R}_{0}$ 과 $\\mathrm{R}_{1}$ 을 $\\mathrm{R}_{0}\\left(-1,0 \\right)$ , $\\mathrm{R}_{1}\\left(0,-1 \\right)$ 로 놓고, $\\mathrm{R}_{2}$ 를 $m=-3$ 일 때, 대응하는 점이라 하자. $m \\ge 0$ 일 때, 점 $\\mathrm{R}$ 은 $\\mathrm{N}$ 과 $\\mathrm{R}_{0}$ , $\\mathrm{R}_{1}$ 을 시계 반대 방향으로 연결하는 호 위를 움직이고, $m \\le-3$ 일 때, 점 $\\mathrm{R}$ 은 $\\mathrm{N}$ 과 $\\mathrm{R}_{1}$ , $\\mathrm{R}_{2}$ 를 시계 반대 방향으로 연결하는 호 위를 움직인다. 따라서 문제에서 요구하는 $\\theta$ 는 $\\mathrm{N}$ 과 $\\mathrm{R}_{2}$ 를 연결하는 더 긴 쪽의 호의 길이와 같게 되므로 $\\pi+{a r c h{\\mathrm{R}_{1}R_{2}}}$ 이 된다.",
     "따라서 $\\tan \\left(\\frac{\\theta}{2}\\right)=\\tan \\left(\\frac{\\pi}{2}+\\frac{{a r c h{\\mathrm{R}_{1}R_{2}}}}{2}\\right)=\\tan \\left(\\frac{\\pi}{2}+\\angle \\mathrm{ONR}_{2}\\right)$ 이고 $\\frac{\\pi}{2}+\\angle \\mathrm{ONR}_{2}$ 은 $x$ 축의 양의 방향과 직선 $y=-3 x+1$ 이 이루는 각의 크기와 같으므로 $\\tan \\left(\\frac{\\pi}{2}+\\angle \\mathrm{ONR}_{2}\\right)=-3$ 임을 알 수 있다."
    ],

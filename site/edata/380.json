@@ -19,7 +19,7 @@
   "(가) $x=f \\left(t \\right)$ , $y=g \\left(t \\right)$ 가 $t$ 에 대하여 미분가능하고, $f' \\left(t \\right)\\ne 0$ 이면 $\\frac{dy}{d x}=\\frac{\\frac{dy}{dt}}{\\frac{dx}{dt}}=\\frac{g' \\left(t \\right)}{f' \\left(t \\right)}$ 이다.",
   "(나) 좌표평면 위를 움직이는 점 $\\mathrm{P}$ 의 시각 $t$ 에서의 위치 $\\left(x,y \\right)$ 가 $x=f \\left(t \\right)$ , $y=g \\left(t \\right)$ 일 때, 시각 $t=a$ 에서 $t=b$ 까지 점 $\\mathrm{P}$ 가 움직인 거리 $s$ 는",
   "$s=\\int_{a}^{b}{\\sqrt{\\left(\\frac{dx}{d t}\\right)^2+\\left(\\frac{dy}{d t}\\right)^2}}dt=\\int_{a}^{b}{\\sqrt{\\left\\{f' \\left(t \\right)\\right\\}^2+\\left\\{g' \\left(t \\right)\\right\\}^2}}dt$",
-  "(다) 두 사건 $A$ , $B$ 에 대하여 $\\mathrm{P}\\left(A \\cap B \\right)=\\mathrm{P}\\left(A \\right)\\mathrm{P}\\left(B \\right|A \\right)=\\mathrm{P}\\left(B \\right)\\mathrm{P}\\left(A \\right|B \\right)$ 이다.(단, $\\mathrm{P}\\left(A \\right)>0$ , $\\mathrm{P}\\left(B \\right)>0$ )",
+  "(다) 두 사건 $A$ , $B$ 에 대하여 $\\mathrm{P}\\left(A \\cap B \\right)=\\mathrm{P}\\left(A \\right)\\mathrm{P}\\left(B \\right|A )=\\mathrm{P}\\left(B \\right)\\mathrm{P}\\left(A \\right|B )$ 이다.(단, $\\mathrm{P}\\left(A \\right)>0$ , $\\mathrm{P}\\left(B \\right)>0$ )",
   "(라) 함수 $f \\left(x \\right)$ 가 $x=a$ 에서 미분가능할 때, 곡선 $y=f \\left(x \\right)$ 위의 점 $\\mathrm{P}\\left(a,f \\left(a \\right)\\right)$ 에서의접선의 방정식은",
   "$y-f \\left(a \\right)=f' \\left(a \\right)\\left(x-a \\right)$",
   "(마) 함수 $f \\left(x \\right)$ 가 어떤 열린구간에서 미분가능할 때, 그 열린구간에 속하는 모든 $x$ 에 대하여",

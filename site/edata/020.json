@@ -70,7 +70,7 @@
    "answer": [
     "$y=x^{2}$ 과 $y=b_{n}x+1$ 의 교점의 $x$ 좌표를 $\\alpha_{n},\\beta_{n}$ 이라고 하자. (단, $\\alpha_{n}<\\beta_{n}$ )",
     "그러면 $\\alpha_{n},\\beta_{n}$ 은 $x^{2}-b_{n}x-1=0$ 의 두 근이 되므로 근과 계수와의 관계에 의해",
-    "$\\alpha_{n}+\\beta_{n}=a_{n},\\alpha_{n}\\beta_{n}=-1$ 을 얻는다. 또한, (나)의 조건으로부터 $\\left(\\beta_{n}-\\alpha_{n}\\right)^{2}+\\left(\\beta_{n}^{2}-\\alpha_{n}^{2}\\right)^{2}=n^{2}$ 이므로, 인수분해 공식을 활용하여 $(\\beta_{n}-\\alpha_{n})^{2}\\left\\{1+(\\beta_{n}+\\alpha_{n})^{2}\\right\\}=n^{2}$ 을 얻는다. 이제, $\\alpha_{n}+\\beta_{n}=a_{n},\\alpha_{n}\\beta_{n}=-1$ 을 대입하면, $(b_{n}^{2}+4)(b_{n}^{2}+1)=n^{2}$ 를 얻을 수 있다.",
+    "$\\alpha_{n}+\\beta_{n}=b_{n},\\alpha_{n}\\beta_{n}=-1$ 을 얻는다. 또한, (나)의 조건으로부터 $\\left(\\beta_{n}-\\alpha_{n}\\right)^{2}+\\left(\\beta_{n}^{2}-\\alpha_{n}^{2}\\right)^{2}=n^{2}$ 이므로, 인수분해 공식을 활용하여 $(\\beta_{n}-\\alpha_{n})^{2}\\left\\{1+(\\beta_{n}+\\alpha_{n})^{2}\\right\\}=n^{2}$ 을 얻는다. 이제, $\\alpha_{n}+\\beta_{n}=b_{n},\\alpha_{n}\\beta_{n}=-1$ 을 대입하면, $(b_{n}^{2}+4)(b_{n}^{2}+1)=n^{2}$ 를 얻을 수 있다.",
     "따라서 $\\lim_{n \\to \\infty}\\frac{b_{n}^{2}}{n}=1$ 이다."
    ],
    "rubric": [

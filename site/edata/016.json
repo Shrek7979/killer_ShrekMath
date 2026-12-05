@@ -20,7 +20,7 @@
   "$m:n(m>0,n>0)$ 으로 내분하는 점 P의 좌표는",
   "$\\mathrm{P}\\left(\\frac{m x_{2}+n x_{1}}{m+n},\\frac{m y_{2}+n y_{1}}{m+n}\\right)$",
   "(나) 삼각형 $\\mathrm{ABC}$ 와 변 $\\mathrm{BC}$ 위의 점 $\\mathrm{D}$ 에 대하여 $\\frac{{\\overline{\\mathrm{BD}}}}{{\\overline{\\mathrm{CD}}}}=\\frac{m}{n}(m>0,n>0)$ 이면",
-  "$\\frac{삼 각 형 \\,\\mathrm{ABC}의 \\,넓 이}{삼 각 형 \\,\\mathrm{ACD}의 \\,넓 이}=\\frac{m}{n}$ 이다.",
+  "$\\frac{\\text{ 삼각형 }\\,\\mathrm{ABC}\\text{ 의 넓이 }}{\\text{ 삼각형 }\\,\\mathrm{ACD}\\text{ 의 넓이 }}=\\frac{m}{n}$ 이다.",
   "[그림]",
   "※ 모든 문항에서 풀이 과정을 반드시 기술하시오.",
   "좌표평면 위의 세 점 $\\mathrm{P},Q,R$ 에 대하여 세 점 $\\mathrm{P},Q,R$ 을 꼭짓점 으로 하는 삼각형의 넓이를 $S_{\\mathrm{PQR}}$ 이라고 하자. (단, 세 점이 한 직선 위에 있는 경우 $S_{\\mathrm{PQR}}=0$ 으로 정의한다.)",
@@ -54,7 +54,7 @@
     " 따라서 $\\frac{m}{n}\\le 2$ 일 때 $\\mathrm{F}$ 가 선분 $\\mathrm{CQ}$ 위에 있으면 (단, $\\mathrm{F}\\ne C$ ) $b \\le 2 a$ 이고, 반대로 $\\frac{m}{n}>2$ 일 때 점 $\\mathrm{F}$ 가 선분 $\\mathrm{CQ}$ 위에 있으면 (단, $\\mathrm{F}\\ne C$ ) $b>2 a$ 이다. 마찬가지로, $\\frac{k}{l}\\le 2$ 일 때 점 $\\mathrm{F}$ 가 선분 $\\mathrm{BR}$ 위에 있으면 (단, $\\mathrm{F}\\ne B$ ) $c \\le 2 a$ 이고, 반대로 $\\frac{k}{l}>2$ 일 때 점 $\\mathrm{F}$ 가 선분 $\\mathrm{BR}$ 위에 있으면 (단, $\\mathrm{F}\\ne B$ ) $c>2 a$ 이다.",
     "$m:n=2:1$ 일 때의 점 $\\mathrm{Q}$ 와 $k:l=2:1$ 일 때의 점 $\\mathrm{R}$ 에 대하여, 선분 $\\mathrm{CQ}$ 와 선분 $\\mathrm{BR}$ 의 교점을 $\\mathrm{V}$ 라 하자. 점 $\\mathrm{V}$ 는 두 선분 $\\mathrm{CQ}$ 와 $\\mathrm{BR}$ 의 교점이므로, 점 $\\mathrm{F}$ 가 $\\mathrm{V}$ 일 때 $2 a=b=c$ 이고, $a+b+c=1$ 이므로, 이때, $a=\\frac{1}{5}$ 이다.",
     "점 $\\mathrm{F}$ 가 사각형 $\\mathrm{AQVR}$ 내부에 있으면 $b \\le 2 a$ 이고, $c \\le 2 a$ 다. 이제 점 $\\mathrm{F}$ 가 사각형 $\\mathrm{AQVR}$ 외부에 있다고 하자. $a=0$ 이면 $b>2 a$ 또는 $c>2 a$ 임이 자명하고, $a>0$ 이면 $b>2 a$ 또는 $c>2 a$ 이다. 따라서 사각형 $\\mathrm{AQVR}$ 이 사각형 $\\mathrm{AJKL}$ 일 때의 사각형 $\\mathrm{AJKL}$ 의 넓이가 최대 넓이이다. 이때 $\\mathrm{Q}=J,R=L,V=K$ 라 하자.",
-    "$\\frac{\\triangle \\mathrm{BCK}의 \\,넓 이}{\\triangle \\mathrm{ABC}의 \\,넓 이}=\\frac{1}{5},\\frac{\\triangle \\mathrm{AJK}의 \\,넓 이}{\\triangle \\mathrm{ABK}의 \\,넓 이}=\\frac{2}{3},\\frac{\\triangle \\mathrm{ALK}의 \\,넓 이}{\\triangle \\mathrm{ACK}의 \\,넓 이}=\\frac{2}{3}$ 이므로 $\\frac{사 각 형 \\,A J K L 의 \\,넓 이}{\\triangle \\mathrm{ABC}의 \\,넓 이}=\\frac{\\triangle A J K 의 \\,넓 이+\\triangle A L K 의 \\,넓 이}{\\triangle \\mathrm{ABC}의 \\,넓 이}=\\left(1-\\frac{1}{5}\\right)\\times \\frac{2}{3}=\\frac{8}{15}$ 이다.",
+    "$\\frac{\\triangle \\mathrm{BCK}\\text{ 의 넓이 }}{\\triangle \\mathrm{ABC}\\text{ 의 넓이 }}=\\frac{1}{5},\\frac{\\triangle \\mathrm{AJK}\\text{ 의 넓이 }}{\\triangle \\mathrm{ABK}\\text{ 의 넓이 }}=\\frac{2}{3},\\frac{\\triangle \\mathrm{ALK}\\text{ 의 넓이 }}{\\triangle \\mathrm{ACK}\\text{ 의 넓이 }}=\\frac{2}{3}$ 이므로 $\\frac{\\text{ 사각형 }\\,A J K L\\text{ 의 넓이 }}{\\triangle \\mathrm{ABC}\\text{ 의 넓이 }}=\\frac{\\triangle A J K\\text{ 의 넓이 }+\\triangle A L K\\text{ 의 넓이 }}{\\triangle \\mathrm{ABC}\\text{ 의 넓이 }}=\\left(1-\\frac{1}{5}\\right)\\times \\frac{2}{3}=\\frac{8}{15}$ 이다.",
     "배점 넓이가 최대인 경우의 사각형을 구했으면,",
     "30 이 때 넓이가 삼각형 $\\mathrm{ABC}$ 의 넓이가 $\\frac{8}{15}$ 임을 맞게 구했으면",
     "20"

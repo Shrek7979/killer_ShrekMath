@@ -47,7 +47,7 @@
    "label": "[2-2]",
    "points": null,
    "text": [
-    "$\\sin \\alpha=\\frac{\\sqrt{2}}{4}$ 일 때, $\\int_2 \\alpha^{\\frac{2 \\pi}{3}}f(t)dt$ 의 값을 구하시오. $\\left(단,0<\\alpha<\\frac{\\pi}{2}\\right)$"
+    "$\\sin \\alpha=\\frac{\\sqrt{2}}{4}$ 일 때, $\\int_2 \\alpha^{\\frac{2 \\pi}{3}}f(t)dt$ 의 값을 구하시오. $\\left(\\text{ 단 },0<\\alpha<\\frac{\\pi}{2}\\right)$"
    ],
    "answer": [
     "문항 [2-1]의 풀이로부터 $f(t)=\\frac{\\sin t}{3(1+\\cos t)}$ 이다. $\\int_2 \\alpha^{\\frac{2 \\pi}{3}}f(t)dt$ 에서 $1+\\cos t=s$ 라 놓으면 $\\frac{ds}{d t}=-\\sin t$ 이고, $t=2 \\alpha$ 일 때 $s=1+\\cos 2 \\alpha$ , $t=\\frac{2 \\pi}{3}$ 일 때 $s=\\frac{1}{2}$ 이므로",
@@ -91,17 +91,9 @@
     "$h(x)=f(x)-\\frac{x}{3}$ 라 하자. 그러면 곡선 $y=f(x)\\left(0<x<\\frac{2 \\pi}{3}\\right)$ 와 직선 $y=\\frac{1}{3}x+k$ 의 교점의 개수는 곡선 $y=h(x)\\left(0<x<\\frac{2 \\pi}{3}\\right)$ 와 직선 $y=k$ 의 교점의 개수와 같다. 함수 $h(x)$ 의 도함수는",
     "$h'(x)=\\frac{1}{3}\\frac{\\cos x(1+\\cos x)-\\sin x(-\\sin x)}{(1+\\cos x)^2}-\\frac{1}{3}=-\\frac{\\cos x}{3(1+\\cos x)}$",
     "$x=\\frac{\\pi}{2}$ 에서 $h'(x)=0$ 이고, 열린구간 $\\left(0,\\frac{2 \\pi}{3}\\right)$ 에서 함수 $h(x)$ 의 증가와 감소를 표로 나타내면 다음과 같다.",
-    "$x$",
-    "$0$",
-    "$\\cdots$",
-    "$\\frac{\\pi}{2}$",
-    "$\\cdots$",
-    "$\\frac{2 \\pi}{3}$",
-    "$h'(x)$",
+    "$x$ $0$ $\\cdots$ $\\frac{\\pi}{2}$ $\\cdots$ $\\frac{2 \\pi}{3}$ $h'(x)$",
     "-",
-    "$0$",
-    "$+$",
-    "$h(t)$",
+    "$0$ $+$ $h(t)$",
     "↘",
     "$\\frac{2-\\pi}{6}$",
     "↗",

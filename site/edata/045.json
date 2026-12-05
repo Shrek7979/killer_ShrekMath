@@ -29,11 +29,11 @@
    "text": [],
    "answer": [
     "조건으로부터 $0,a,a^2$ 은 $f(x)-x^2=0$ 을 만족하는 서로 다른 세 개의 근이고, $f(x)$ 의 최고차항이 $1$ 이므로 $f(x)-x^2=x(x-a)(x-a^2)$ 이다. $f(x)$ 의 최고차항이 양수이고 $0<a<a^2$ 이므로 $y=f(x)$ 와 $y=x^2$ 로 둘러싸인 두 영역의 넓이는 각각 $\\int_0^a \\left\\{f(x)-x^2 \\right\\} dx$ 와 $\\int_{a}^{a^{2}}\\left\\{x^{2}-f(x)\\right\\} dx$ 이다.",
-    "$\\int_0^a \\left\\{f(x)-x^2 \\right\\} dx=\\int_a^a^2 \\left\\{x^2-f(x)\\right\\} dx$",
+    "$\\int_0^a \\left\\{f(x)-x^2 \\right\\} dx=\\int_a^{a^2} \\left\\{x^2-f(x)\\right\\} dx$",
     "이므로",
     "$\\int_{0}^{a}\\left\\{f(x)-x^{2}\\right\\} dx+\\int_{a}^{a^{2}}\\left\\{f(x)-x^{2}\\right\\} dx=\\int_{0}^{a^{2}}\\left\\{f(x)-x^{2}\\right\\} dx=\\int_{0}^{a^{2}}x(x-a)(x-a^2)dx=0$",
     "이를 계산하면",
-    "$\\int_{0}^{a^{2}}x(x-a)(x-a^2)dx=\\int_{0}^{a^{2}}\\left\\{x^3-(a+a^2)x^2+a^3 x \\right\\} dx=\\left[\\frac{1}{4}x^4-\\frac{(a+a^2)}{3}x^3+\\frac{a^3}{2}x^2 \\right]_0^a^2$",
+    "$\\int_{0}^{a^{2}}x(x-a)(x-a^2)dx=\\int_{0}^{a^{2}}\\left\\{x^3-(a+a^2)x^2+a^3 x \\right\\} dx=\\left[\\frac{1}{4}x^4-\\frac{(a+a^2)}{3}x^3+\\frac{a^3}{2}x^2 \\right]_0^{a^2}$",
     "$=\\left\\{\\frac{1}{4}a^8-\\frac{(a+a^2)}{3}a^6+\\frac{1}{2}a^7 \\right\\}=\\frac{1}{12}(3 a^8-4 a^7-4 a^8+6 a^7)=\\frac{a^7(-a+2)}{12}=0$",
     "따라서 $a=2$ 이고, $f(x)=x(x-2)(x-4)+x^2=x^3-5 x^2+8 x$ 이다."
    ],

@@ -54,7 +54,7 @@
     "$0<a<\\frac{\\pi}{2}$ 인 실수 $a$ 에 대하여, 제시문 (가)에 의하여 ( $t=\\pi-y$ )",
     "$\\int_{0}^{a}{\\frac{t \\sin t}{1+\\sin t}}dt=\\int_{\\pi-a}^{\\pi}{\\frac{\\left(\\pi-y \\right)\\sin y}{1+\\sin y}}dy=\\pi \\int_{\\pi-a}^{\\pi}{\\frac{\\sin y}{1+\\sin y}}dy-\\int_{\\pi-a}^{\\pi}{\\frac{y \\sin y}{1+\\sin y}}dy$",
     "이다. [문제 1-ⅰ]과 제시문 (가)에 의하여 ( $y=\\pi-t$ )",
-    "$\\int_{0}^{a}{\\frac{t \\tan t}{1+\\sin t}}dt+\\int_{\\pi-a}^{\\pi}{\\frac{t \\sin t}{{1+\\sin t}}dt=\\pi \\int_{\\pi-a}^{\\pi}{\\frac{\\sin y}{1+\\sin y}}dy=\\int_{0}^{a}{\\frac{\\sin t}{1+\\sin t}}dt}$",
+    "$\\int_{0}^{a}{\\frac{t \\sin t}{1+\\sin t}}dt+\\int_{\\pi-a}^{\\pi}{\\frac{t \\sin t}{{1+\\sin t}}dt=\\pi \\int_{\\pi-a}^{\\pi}{\\frac{\\sin y}{1+\\sin y}}dy=\\pi \\int_{0}^{a}{\\frac{\\sin t}{1+\\sin t}}dt}$",
     "$=\\pi \\int_{0}^{a}{\\left(1-\\frac{1}{1+\\sin t}\\right)}dt=\\pi a-\\pi \\int_{0}^{a}{\\frac{1}{1+\\sin t}}dt$",
     "$=\\pi \\left(a-\\tan a+\\sec a-1 \\right)$",
     "이다."

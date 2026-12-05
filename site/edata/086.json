@@ -22,7 +22,7 @@
   "∙ 미분가능한 함수 $g(x)$ 의 도함수 $g'(x)$ 가 닫힌구간 $\\left[a,b \\right]$ 를 포함하는 열린구간에서 연속이고, $g(a)=\\alpha,g(b)=\\beta$ 에 대하여 함수 $f(x)$ 가 $\\alpha$ 와 $\\beta$ 를 양끝으로 하는 닫힌구간에서 연속일 때 다음 식이 성립한다.",
   "$\\int_{a}^{b}f(g(x))g'(x)dx=\\int_{\\alpha}^{\\beta}f(t)dt$",
   "∙ 두 함수 $f(x),g(x)$ 가 미분가능할 때, 다음 식이 성립한다.",
-  "$\\intf(x)g'(x)dx=f(x)g(x)-\\intf'(x)g(x)dx$"
+  "$\\int f(x)g'(x)dx=f(x)g(x)-\\int f'(x)g(x)dx$"
  ],
  "subs": [
   {

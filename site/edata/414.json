@@ -49,8 +49,8 @@
     "$X \\le n-2$ 이면 일어나지 않는다.",
     "처음 $2 n-1$ 번의 시행과 마지막 두 번의 시행은 서로 독립이므로, $X=k$ 일 확률을 $\\mathrm{P}(X=k)$ 로 나타내면",
     "$P_{n}(p)-P_{n-1}(p)=p^{2}\\mathrm{P}(X=n-1)-q^{2}\\mathrm{P}(X=n)$",
-    "이다. $\\mathrm{P}(X=n-1)={{}_{2 n-1}\\mathrm{C}_{n-1}}p^{n-1}q^{n}$ , $\\mathrm{P}(X=n)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n q}^{n-1}$ 이고 ${{}_{2 n-1}\\mathrm{C}_{n-1}}={{}_{2 n-1}\\mathrm{C}_{n}}$ 이므로",
-    "$P_{n}(p)-P_{n-1}(p)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n q}^{n}(p-q)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n}(1-p)^{n}(2 p-1)$",
+    "이다. $\\mathrm{P}(X=n-1)={{}_{2 n-1}\\mathrm{C}_{n-1}}p^{n-1}q^{n}$ , $\\mathrm{P}(X=n)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n}q^{n-1}$ 이고 ${{}_{2 n-1}\\mathrm{C}_{n-1}}={{}_{2 n-1}\\mathrm{C}_{n}}$ 이므로",
+    "$P_{n}(p)-P_{n-1}(p)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n}q^{n}(p-q)={{}_{2 n-1}\\mathrm{C}_{n}}p^{n}(1-p)^{n}(2 p-1)$",
     "이다."
    ],
    "rubric": []

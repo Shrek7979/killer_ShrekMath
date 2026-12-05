@@ -43,7 +43,7 @@
     "이다. $\\mathrm{P}\\left(A S M A L L \\int E R B \\right)$ 는 주사위를 $4$ 번 던져서 주머니에 있는 공의 개수가 $6$ 일 확률이므로",
     "$\\mathrm{P}\\left(A S M A L L \\int E R B \\right)=\\frac{\\mathrm{_4H_2}}{6^{4}}=\\frac{10}{6^{4}}$",
     "이다. 따라서",
-    "$\\mathrm{P}\\left(A v e r t B \\right)=\\frac{\\mathrm{P}\\left(A s m a l l \\int e r B \\right)}{\\mathrm{P}\\left(B \\right)}=\\frac{2}{11}$",
+    "$\\mathrm{P}\\left(A \\vert B \\right)=\\frac{\\mathrm{P}\\left(A s m a l l \\int e r B \\right)}{\\mathrm{P}\\left(B \\right)}=\\frac{2}{11}$",
     "이다."
    ],
    "rubric": []

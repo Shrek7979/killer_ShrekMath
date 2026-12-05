@@ -15,7 +15,10 @@
   "time": "90분"
  },
  "pre": [],
- "passage": [],
+ "passage": [
+  "(Ⅰ) $f(x)>0$ 인 실수 $x$ 가 존재한다.",
+  "(Ⅱ) $1 \\le i \\le 6$ 인 모든 자연수 $i$ 와 $s<t$ 인 모든 실수 $s$ , $t$ 에 대하여 $\\int_s^t g_i(x)dx \\le \\int_s^t f(x)dx$ 가 성립한다."
+ ],
  "subs": [
   {
    "k": "1",
@@ -28,8 +31,8 @@
     "조건 (Ⅱ)에서, $s<t$ 인 모든 실수 $s$ , $t$ 에 대하여 $\\int_s^t \\left\\{f(x)-g_i(x)\\right\\} dx \\ge 0$ 이 성립하므로",
     "$\\int_0^3 \\left\\{f(x)-g_4(x)\\right\\} dx$ $=a \\int_0^3 x^2 dx$ $=9 a \\ge 0$",
     "에서 $a \\ge 0$ 이다.",
-    "(ⅰ) $a=0$ 인 경우 $\\int_0^2 \\left\\{f(x)-g_2(x)\\right\\} dx$ $=b \\int_0^2 x dx$ $=2 b \\ge 0$ , $\\int_-2^0 \\left\\{f(x)-g_2(x)\\right\\} dx$ $=b \\int_-2^0 x dx$ $=-2 b \\ge 0$ 이므로 $b=0$ 이다. $\\int_-1^1 \\left\\{f(x)-g_5(x)\\right\\} dx$ $=c \\int_-1^1(1-x)dx$ $=2 c \\ge 0$ , $\\int_1^3 \\left\\{f(x)-g_5(x)\\right\\} dx$ $=c \\int_1^3(1-x)dx$ $=-2 c \\ge 0$ 이므로 $a=b=c=0$ 이 되어 조건 (Ⅰ)을 만족시키지 못한다.",
-    "(ⅱ) $a>0$ 인 경우 $m=b-\\frac{a}{2 a}$ 라 하면 $f(x)-g_2(x)$ $=a x^2+(b-a)x$ $=a \\left(x^2+2 m x \\right)$ $=a \\left\\{(x+m)^2-m^2 \\right\\}$ 이다. $m \\ne 0$ 이면, $\\int_{-m-\\left|m \\right|}^{-m+\\left|m \\right|}\\left\\{f(x)-g_2(x)\\right\\} dx$ $=a \\int_{-m-\\left|m \\right|}^{-m+\\left|m \\right|}\\left\\{(x+m)^2-m^2 \\right\\} dx$ $=-\\frac{4}{3}a \\left|m \\right|^3 \\ge 0$ 이므로 $\\left|m \\right|<0$ 이 되어 모순이다. 따라서 $m=0$ 이다.",
+    "(ⅰ) $a=0$ 인 경우 $\\int_0^2 \\left\\{f(x)-g_2(x)\\right\\} dx$ $=b \\int_0^2 x dx$ $=2 b \\ge 0$ , $\\int_{-2}^0 \\left\\{f(x)-g_2(x)\\right\\} dx$ $=b \\int_{-2}^0 x dx$ $=-2 b \\ge 0$ 이므로 $b=0$ 이다. $\\int_{-1}^1 \\left\\{f(x)-g_5(x)\\right\\} dx$ $=c \\int_{-1}^1(1-x)dx$ $=2 c \\ge 0$ , $\\int_1^3 \\left\\{f(x)-g_5(x)\\right\\} dx$ $=c \\int_1^3(1-x)dx$ $=-2 c \\ge 0$ 이므로 $a=b=c=0$ 이 되어 조건 (Ⅰ)을 만족시키지 못한다.",
+    "(ⅱ) $a>0$ 인 경우 $m=\\frac{b-a}{2 a}$ 라 하면 $f(x)-g_2(x)$ $=a x^2+(b-a)x$ $=a \\left(x^2+2 m x \\right)$ $=a \\left\\{(x+m)^2-m^2 \\right\\}$ 이다. $m \\ne 0$ 이면, $\\int_{-m-\\left|m \\right|}^{-m+\\left|m \\right|}\\left\\{f(x)-g_2(x)\\right\\} dx$ $=a \\int_{-m-\\left|m \\right|}^{-m+\\left|m \\right|}\\left\\{(x+m)^2-m^2 \\right\\} dx$ $=-\\frac{4}{3}a \\left|m \\right|^3 \\ge 0$ 이므로 $\\left|m \\right|^3 \\le 0$ , 즉 $m=0$ 이 되어 $m \\ne 0$ 에 모순이다. 따라서 $m=0$ 이다.",
     "(ⅰ), (ⅱ)에서 $a>0$ , $a=b$ 이므로",
     "$f(x)=a x^2+a x+c$ , $f'(x)=2 a x+a$ , $f''(x)=2 a$",
     "$\\frac{2 f'(26)}{f''(26)}=\\frac{2 \\times(52 a+a)}{2 a}=53$"

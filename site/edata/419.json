@@ -81,8 +81,7 @@
    "label": "[2-4]",
    "points": null,
    "text": [
-    "자연수 $n$ 에 대하여 $P_{n}=\\left(1+\\frac{1}{n^{2}}\\right)\\left(1+\\frac{2}{n^{2}}\\right)\\left(1+\\frac{3}{n^{2}}\\right)\\cdots \\left(1+\\frac{n}{n^{2}}\\right)$ 이라고 하자. 모든 자연수 $n$ 에 대하여 $P_{n}>\\sqrt{e}$ 임을 보이시오. 또 수열 $\\left\\{n^{\\alpha}\\left(P_{n}-\\sqrt{e}\\right)\\right\\}$ 가 수렴하도록 하는 실수 $\\alpha$ 의 값의 범위를 구하고, 그때의 극한값을 구하시오.",
-    "※ 제시문을 읽고 문제에 답하시오."
+    "자연수 $n$ 에 대하여 $P_{n}=\\left(1+\\frac{1}{n^{2}}\\right)\\left(1+\\frac{2}{n^{2}}\\right)\\left(1+\\frac{3}{n^{2}}\\right)\\cdots \\left(1+\\frac{n}{n^{2}}\\right)$ 이라고 하자. 모든 자연수 $n$ 에 대하여 $P_{n}>\\sqrt{e}$ 임을 보이시오. 또 수열 $\\left\\{n^{\\alpha}\\left(P_{n}-\\sqrt{e}\\right)\\right\\}$ 가 수렴하도록 하는 실수 $\\alpha$ 의 값의 범위를 구하고, 그때의 극한값을 구하시오."
    ],
    "answer": [
     "$\\ln P_{n}=a_{n}$ 이므로 $P_{n}=e^{a_{n}}$ 이고, $P_{n}>\\sqrt{e}$ 는 $a_{n}>\\frac{1}{2}$ 과 같다.",

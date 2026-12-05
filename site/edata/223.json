@@ -39,7 +39,7 @@
     "또한,",
     "$\\mathrm{P}\\left(A S M A L L \\int E R B^{C}\\right)=\\mathrm{P}\\left(A \\right)-\\mathrm{P}\\left(A S M A L L \\int E R B \\right)=\\frac{1}{20}-\\frac{1}{60}=\\frac{1}{30}$",
     "이므로 구하는 확률은",
-    "$\\mathrm{P}\\left(B^{C}v e r t A \\right)=\\frac{\\mathrm{P}\\left(A S M A L L \\int E R B^{C}\\right)}{\\mathrm{P}\\left(A \\right)}=\\frac{2}{3}$",
+    "$\\mathrm{P}\\left(B^{C}\\vert A \\right)=\\frac{\\mathrm{P}\\left(A S M A L L \\int E R B^{C}\\right)}{\\mathrm{P}\\left(A \\right)}=\\frac{2}{3}$",
     "이다.",
     "참고 사항",
     "(b) $7$ 회의 시행에서 흰 공이 나오는 개수에 따라 “⇨” 방향으로, 빨간 공 또는 파란 공이 나오는 개수에 따라 “⇧” 방향으로 이동하는 규칙에 따라 문제의 조건에 맞는 붉은 색 도로망을 생각하자.",
