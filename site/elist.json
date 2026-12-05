@@ -10,6 +10,7 @@
   "nsubs": 1,
   "field": "함수의 극한과 연속",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -42,6 +43,7 @@
   "nsubs": 1,
   "field": "함수의 극한과 연속",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -74,6 +76,7 @@
   "nsubs": 1,
   "field": "함수의 극한과 연속",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -106,6 +109,7 @@
   "nsubs": 1,
   "field": "인수분해",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -138,6 +142,7 @@
   "nsubs": 1,
   "field": "인수분해",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -170,6 +175,7 @@
   "nsubs": 1,
   "field": "인수분해",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -202,6 +208,7 @@
   "nsubs": 1,
   "field": "등차수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -234,6 +241,7 @@
   "nsubs": 1,
   "field": "등차수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -266,6 +274,7 @@
   "nsubs": 1,
   "field": "등차수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -298,6 +307,7 @@
   "nsubs": 1,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -330,6 +340,7 @@
   "nsubs": 1,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -362,6 +373,7 @@
   "nsubs": 1,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -394,6 +406,7 @@
   "nsubs": 1,
   "field": "지수함수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -426,6 +439,7 @@
   "nsubs": 1,
   "field": "지수함수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -458,6 +472,7 @@
   "nsubs": 1,
   "field": "지수함수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -490,6 +505,7 @@
   "nsubs": 1,
   "field": "내분점",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -522,6 +538,7 @@
   "nsubs": 1,
   "field": "내분점",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -554,6 +571,7 @@
   "nsubs": 1,
   "field": "수열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -586,6 +604,7 @@
   "nsubs": 1,
   "field": "수열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -618,6 +637,7 @@
   "nsubs": 3,
   "field": "수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -646,6 +666,7 @@
   "nsubs": 3,
   "field": "수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -678,6 +699,7 @@
   "nsubs": 2,
   "field": "수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -698,6 +720,7 @@
   "nsubs": 2,
   "field": "수열",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -718,6 +741,7 @@
   "nsubs": 3,
   "field": "역함수",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -750,6 +774,7 @@
   "nsubs": 3,
   "field": "역함수",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -782,6 +807,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -810,6 +836,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -842,6 +869,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -874,6 +902,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": []
@@ -889,6 +918,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": []
@@ -904,6 +934,7 @@
   "nsubs": 2,
   "field": "접선의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -936,6 +967,7 @@
   "nsubs": 2,
   "field": "접선의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": []
@@ -951,6 +983,7 @@
   "nsubs": 2,
   "field": "접선의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": []
@@ -966,6 +999,7 @@
   "nsubs": 4,
   "field": "이차함수의 최대",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -998,6 +1032,7 @@
   "nsubs": 4,
   "field": "정적분",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1030,6 +1065,7 @@
   "nsubs": 4,
   "field": "점과 직선 사이의 거리",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1062,6 +1098,7 @@
   "nsubs": 4,
   "field": "점과 직선 사이의 거리",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1082,6 +1119,7 @@
   "nsubs": 4,
   "field": "삼차방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1114,6 +1152,7 @@
   "nsubs": 4,
   "field": "삼차방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1134,6 +1173,7 @@
   "nsubs": 3,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1162,6 +1202,7 @@
   "nsubs": 3,
   "field": "경우의 수",
   "year": 2026,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1182,6 +1223,7 @@
   "nsubs": 4,
   "field": "지수",
   "year": 2026,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1202,6 +1244,7 @@
   "nsubs": 3,
   "field": "지수",
   "year": 2026,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1230,6 +1273,7 @@
   "nsubs": 3,
   "field": "지수",
   "year": 2026,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -1258,6 +1302,7 @@
   "nsubs": 1,
   "field": "자연로그",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1290,6 +1335,7 @@
   "nsubs": 1,
   "field": "자연로그",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1310,6 +1356,7 @@
   "nsubs": 1,
   "field": "자연로그",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1338,6 +1385,7 @@
   "nsubs": 1,
   "field": "자연로그",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1358,6 +1406,7 @@
   "nsubs": 1,
   "field": "함수의 증가와 감소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1378,6 +1427,7 @@
   "nsubs": 1,
   "field": "함수의 증가와 감소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1398,6 +1448,7 @@
   "nsubs": 1,
   "field": "함수의 증가와 감소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1418,6 +1469,7 @@
   "nsubs": 1,
   "field": "함수의 증가와 감소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1446,6 +1498,7 @@
   "nsubs": 3,
   "field": "등차수열의 합",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1478,6 +1531,7 @@
   "nsubs": 3,
   "field": "등차수열의 합",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1502,6 +1556,7 @@
   "nsubs": 3,
   "field": "등차수열의 합",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1534,6 +1589,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1566,6 +1622,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1598,6 +1655,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1630,6 +1688,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1662,6 +1721,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1694,6 +1754,7 @@
   "nsubs": 3,
   "field": "직선의 방정식",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1726,6 +1787,7 @@
   "nsubs": 3,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1758,6 +1820,7 @@
   "nsubs": 3,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1786,6 +1849,7 @@
   "nsubs": 3,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1818,6 +1882,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -1838,6 +1903,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -1862,6 +1928,7 @@
   "nsubs": 2,
   "field": "집합",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -1882,6 +1949,7 @@
   "nsubs": 2,
   "field": "집합",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -1902,6 +1970,7 @@
   "nsubs": 2,
   "field": "집합",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -1922,6 +1991,7 @@
   "nsubs": 1,
   "field": "미분계수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1954,6 +2024,7 @@
   "nsubs": 1,
   "field": "미분계수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -1986,6 +2057,7 @@
   "nsubs": 1,
   "field": "미분계수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2018,6 +2090,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -2050,6 +2123,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -2082,6 +2156,7 @@
   "nsubs": 2,
   "field": "정적분",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2110,6 +2185,7 @@
   "nsubs": 3,
   "field": "정적분",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2138,6 +2214,7 @@
   "nsubs": 3,
   "field": "정적분",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2170,6 +2247,7 @@
   "nsubs": 2,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2202,6 +2280,7 @@
   "nsubs": 3,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2234,6 +2313,7 @@
   "nsubs": 3,
   "field": "함수의 극대와 극소",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2266,6 +2346,7 @@
   "nsubs": 3,
   "field": "정적분의 치환적분법",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -2298,6 +2379,7 @@
   "nsubs": 3,
   "field": "정적분의 치환적분법",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -2330,6 +2412,7 @@
   "nsubs": 2,
   "field": "정적분의 치환적분법",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -2354,6 +2437,7 @@
   "nsubs": 1,
   "field": "원순열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2386,6 +2470,7 @@
   "nsubs": 2,
   "field": "원순열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2418,6 +2503,7 @@
   "nsubs": 2,
   "field": "원순열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2450,6 +2536,7 @@
   "nsubs": 2,
   "field": "원순열",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2482,6 +2569,7 @@
   "nsubs": 1,
   "field": "배반사건",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2514,6 +2602,7 @@
   "nsubs": 2,
   "field": "배반사건",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2546,6 +2635,7 @@
   "nsubs": 2,
   "field": "배반사건",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2574,6 +2664,7 @@
   "nsubs": 2,
   "field": "배반사건",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2598,6 +2689,7 @@
   "nsubs": 1,
   "field": "함수의 극한",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2626,6 +2718,7 @@
   "nsubs": 1,
   "field": "함수의 극한",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2654,6 +2747,7 @@
   "nsubs": 1,
   "field": "사인법칙",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2686,6 +2780,7 @@
   "nsubs": 1,
   "field": "사인법칙",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2718,6 +2813,7 @@
   "nsubs": 1,
   "field": "지수함수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2750,6 +2846,7 @@
   "nsubs": 1,
   "field": "지수함수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2782,6 +2879,7 @@
   "nsubs": 1,
   "field": "내분점",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2814,6 +2912,7 @@
   "nsubs": 1,
   "field": "내분점",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2846,6 +2945,7 @@
   "nsubs": 1,
   "field": "사인법칙",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2878,6 +2978,7 @@
   "nsubs": 1,
   "field": "사인법칙",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2902,6 +3003,7 @@
   "nsubs": 1,
   "field": "사인법칙",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2934,6 +3036,7 @@
   "nsubs": 1,
   "field": "이차방정식의 판별식",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2966,6 +3069,7 @@
   "nsubs": 1,
   "field": "이차방정식의 판별식",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -2990,6 +3094,7 @@
   "nsubs": 1,
   "field": "이차방정식의 판별식",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3022,6 +3127,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3054,6 +3160,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3086,6 +3193,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3118,6 +3226,7 @@
   "nsubs": 1,
   "field": "[의예",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3150,6 +3259,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3182,6 +3292,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3214,6 +3325,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3246,6 +3358,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3278,6 +3391,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3310,6 +3424,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3342,6 +3457,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3374,6 +3490,7 @@
   "nsubs": 1,
   "field": "내분점",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3406,6 +3523,7 @@
   "nsubs": 1,
   "field": "일대일함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3438,6 +3556,7 @@
   "nsubs": 1,
   "field": "조건부확률",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3470,6 +3589,7 @@
   "nsubs": 1,
   "field": "조건부확률",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3494,6 +3614,7 @@
   "nsubs": 1,
   "field": "조건부확률",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3526,6 +3647,7 @@
   "nsubs": 1,
   "field": "쌍곡선",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3558,6 +3680,7 @@
   "nsubs": 1,
   "field": "쌍곡선",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3582,6 +3705,7 @@
   "nsubs": 1,
   "field": "쌍곡선",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3614,6 +3738,7 @@
   "nsubs": 2,
   "field": "벡터의 뜻",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3646,6 +3771,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3678,6 +3804,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3710,6 +3837,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3742,6 +3870,7 @@
   "nsubs": 1,
   "field": "미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3774,6 +3903,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3806,6 +3936,7 @@
   "nsubs": 3,
   "field": "역함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3838,6 +3969,7 @@
   "nsubs": 2,
   "field": "역함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3870,6 +4002,7 @@
   "nsubs": 2,
   "field": "미분의 부등식의 활용",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3898,6 +4031,7 @@
   "nsubs": 2,
   "field": "미분의 부등식의 활용",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -3930,6 +4064,7 @@
   "nsubs": 4,
   "field": "시험시간",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3962,6 +4097,7 @@
   "nsubs": 4,
   "field": "시험시간",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -3994,6 +4130,7 @@
   "nsubs": 4,
   "field": "시험시간",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4022,6 +4159,7 @@
   "nsubs": 5,
   "field": "시험시간",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4054,6 +4192,7 @@
   "nsubs": 3,
   "field": "이차방정식",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4074,6 +4213,7 @@
   "nsubs": 3,
   "field": "이차방정식",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4098,6 +4238,7 @@
   "nsubs": 3,
   "field": "이차방정식",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4130,6 +4271,7 @@
   "nsubs": 3,
   "field": "도형의 이동",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4150,6 +4292,7 @@
   "nsubs": 3,
   "field": "도형의 이동",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4178,6 +4321,7 @@
   "nsubs": 3,
   "field": "도형의 이동",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -4198,6 +4342,7 @@
   "nsubs": 1,
   "field": "삼각함수의 정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4226,6 +4371,7 @@
   "nsubs": 1,
   "field": "삼각함수의 정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4254,6 +4400,7 @@
   "nsubs": 1,
   "field": "삼각함수의 정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4274,6 +4421,7 @@
   "nsubs": 1,
   "field": "삼각함수의 정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4306,6 +4454,7 @@
   "nsubs": 1,
   "field": "연속함수의 성질의 활용",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4326,6 +4475,7 @@
   "nsubs": 1,
   "field": "연속함수의 성질의 활용",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4350,6 +4500,7 @@
   "nsubs": 1,
   "field": "연속함수의 성질의 활용",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4374,6 +4525,7 @@
   "nsubs": 1,
   "field": "연속함수의 성질의 활용",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4406,6 +4558,7 @@
   "nsubs": 3,
   "field": "함수 그래프의 평행이동",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4438,6 +4591,7 @@
   "nsubs": 3,
   "field": "함수 그래프의 평행이동",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4470,6 +4624,7 @@
   "nsubs": 3,
   "field": "함수 그래프의 평행이동",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4502,6 +4657,7 @@
   "nsubs": 3,
   "field": "함수의 그래프의 개형",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4534,6 +4690,7 @@
   "nsubs": 3,
   "field": "함수의 그래프의 개형",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4566,6 +4723,7 @@
   "nsubs": 3,
   "field": "함수의 그래프의 개형",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4598,6 +4756,7 @@
   "nsubs": 4,
   "field": "미분계수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4630,6 +4789,7 @@
   "nsubs": 3,
   "field": "미분계수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4662,6 +4822,7 @@
   "nsubs": 3,
   "field": "미분계수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4694,6 +4855,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -4714,6 +4876,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -4746,6 +4909,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -4766,6 +4930,7 @@
   "nsubs": 2,
   "field": "함수의 최댓값과 최솟값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -4798,6 +4963,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4830,6 +4996,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4862,6 +5029,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4894,6 +5062,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4926,6 +5095,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4954,6 +5124,7 @@
   "nsubs": 1,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -4986,6 +5157,7 @@
   "nsubs": 1,
   "field": "아래로 볼록",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5018,6 +5190,7 @@
   "nsubs": 1,
   "field": "아래로 볼록",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5050,6 +5223,7 @@
   "nsubs": 1,
   "field": "아래로 볼록",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5082,6 +5256,7 @@
   "nsubs": 1,
   "field": "정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5114,6 +5289,7 @@
   "nsubs": 1,
   "field": "정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5146,6 +5322,7 @@
   "nsubs": 1,
   "field": "정적분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5178,6 +5355,7 @@
   "nsubs": 1,
   "field": "매개변수로 나타낸 함수의 미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5210,6 +5388,7 @@
   "nsubs": 1,
   "field": "매개변수로 나타낸 함수의 미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5242,6 +5421,7 @@
   "nsubs": 1,
   "field": "매개변수로 나타낸 함수의 미분",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5274,6 +5454,7 @@
   "nsubs": 1,
   "field": "이산확률변수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5306,6 +5487,7 @@
   "nsubs": 2,
   "field": "이산확률변수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5334,6 +5516,7 @@
   "nsubs": 2,
   "field": "이산확률변수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5366,6 +5549,7 @@
   "nsubs": 2,
   "field": "이산확률변수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5394,6 +5578,7 @@
   "nsubs": 1,
   "field": "수학적 확룰",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5426,6 +5611,7 @@
   "nsubs": 2,
   "field": "수학적 확룰",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5458,6 +5644,7 @@
   "nsubs": 2,
   "field": "수학적 확룰",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5490,6 +5677,7 @@
   "nsubs": 2,
   "field": "수학적 확룰",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5522,6 +5710,7 @@
   "nsubs": 1,
   "field": "내분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5554,6 +5743,7 @@
   "nsubs": 2,
   "field": "내분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5586,6 +5776,7 @@
   "nsubs": 2,
   "field": "내분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5614,6 +5805,7 @@
   "nsubs": 2,
   "field": "내분",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5642,6 +5834,7 @@
   "nsubs": 1,
   "field": "부분집합의 개수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5674,6 +5867,7 @@
   "nsubs": 1,
   "field": "부분집합의 개수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5706,6 +5900,7 @@
   "nsubs": 1,
   "field": "삼각함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5738,6 +5933,7 @@
   "nsubs": 1,
   "field": "삼각함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5770,6 +5966,7 @@
   "nsubs": 1,
   "field": "같은 것이 있는 순열",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5802,6 +5999,7 @@
   "nsubs": 1,
   "field": "같은 것이 있는 순열",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5834,6 +6032,7 @@
   "nsubs": 1,
   "field": "같은 것이 있는 순열",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -5866,6 +6065,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5898,6 +6098,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5930,6 +6131,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5962,6 +6164,7 @@
   "nsubs": 1,
   "field": "집합",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -5994,6 +6197,7 @@
   "nsubs": 1,
   "field": "정적분의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6026,6 +6230,7 @@
   "nsubs": 1,
   "field": "정적분의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6050,6 +6255,7 @@
   "nsubs": 1,
   "field": "정적분의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6082,6 +6288,7 @@
   "nsubs": 2,
   "field": "직선과 평면 사이의 위치 관계",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -6114,6 +6321,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6146,6 +6354,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6178,6 +6387,7 @@
   "nsubs": 1,
   "field": "접선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6210,6 +6420,7 @@
   "nsubs": 1,
   "field": "타원의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6242,6 +6453,7 @@
   "nsubs": 1,
   "field": "타원의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6270,6 +6482,7 @@
   "nsubs": 1,
   "field": "타원의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6302,6 +6515,7 @@
   "nsubs": 1,
   "field": "함수의 미분과 적분",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -6334,6 +6548,7 @@
   "nsubs": 1,
   "field": "함수의 미분과 적분",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -6366,6 +6581,7 @@
   "nsubs": 2,
   "field": "함수의 극한",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -6398,6 +6614,7 @@
   "nsubs": 4,
   "field": "접선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6430,6 +6647,7 @@
   "nsubs": 4,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6462,6 +6680,7 @@
   "nsubs": 4,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": []
@@ -6477,6 +6696,7 @@
   "nsubs": 4,
   "field": "직선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6509,6 +6729,7 @@
   "nsubs": 4,
   "field": "직선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": []
@@ -6524,6 +6745,7 @@
   "nsubs": 1,
   "field": "쌍곡선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6544,6 +6766,7 @@
   "nsubs": 1,
   "field": "쌍곡선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6576,6 +6799,7 @@
   "nsubs": 1,
   "field": "쌍곡선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6604,6 +6828,7 @@
   "nsubs": 1,
   "field": "쌍곡선의 방정식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6636,6 +6861,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6668,6 +6894,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6700,6 +6927,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6724,6 +6952,7 @@
   "nsubs": 1,
   "field": "중복조합",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6756,6 +6985,7 @@
   "nsubs": 1,
   "field": "다항함수의 미분법",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6780,6 +7010,7 @@
   "nsubs": 1,
   "field": "다항함수의 미분법",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6800,6 +7031,7 @@
   "nsubs": 1,
   "field": "다항함수의 미분법",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6824,6 +7056,7 @@
   "nsubs": 1,
   "field": "다항함수의 미분법",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6856,6 +7089,7 @@
   "nsubs": 3,
   "field": "$SMALLSUM$ 의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6888,6 +7122,7 @@
   "nsubs": 3,
   "field": "$SMALLSUM$ 의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6920,6 +7155,7 @@
   "nsubs": 3,
   "field": "$SMALLSUM$ 의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6952,6 +7188,7 @@
   "nsubs": 3,
   "field": "이차방정식의 근과 계수의 관계",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -6984,6 +7221,7 @@
   "nsubs": 4,
   "field": "이차방정식의 근과 계수의 관계",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7016,6 +7254,7 @@
   "nsubs": 3,
   "field": "이차방정식의 근과 계수의 관계",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7048,6 +7287,7 @@
   "nsubs": 3,
   "field": "인수분해",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7080,6 +7320,7 @@
   "nsubs": 3,
   "field": "인수분해",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7112,6 +7353,7 @@
   "nsubs": 4,
   "field": "인수분해",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7144,6 +7386,7 @@
   "nsubs": 3,
   "field": "약수의 개수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7164,6 +7407,7 @@
   "nsubs": 4,
   "field": "약수의 개수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": []
@@ -7179,6 +7423,7 @@
   "nsubs": 2,
   "field": "약수의 개수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": []
@@ -7194,6 +7439,7 @@
   "nsubs": 1,
   "field": "[문항 1] 절대부등식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7226,6 +7472,7 @@
   "nsubs": 1,
   "field": "[문항 1] 절대부등식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7258,6 +7505,7 @@
   "nsubs": 1,
   "field": "[문항 1] 절대부등식",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7290,6 +7538,7 @@
   "nsubs": 1,
   "field": "[문항 1] 함수의 그래프",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7322,6 +7571,7 @@
   "nsubs": 1,
   "field": "[문항 1] 함수의 그래프",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7350,6 +7600,7 @@
   "nsubs": 1,
   "field": "[문항 1] 함수의 그래프",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7382,6 +7633,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7414,6 +7666,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7446,6 +7699,7 @@
   "nsubs": 1,
   "field": "평균값 정리",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7478,6 +7732,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7510,6 +7765,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7542,6 +7798,7 @@
   "nsubs": 1,
   "field": "연속함수",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -7574,6 +7831,7 @@
   "nsubs": 1,
   "field": "로그의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7602,6 +7860,7 @@
   "nsubs": 2,
   "field": "로그의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7634,6 +7893,7 @@
   "nsubs": 2,
   "field": "로그의 성질",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7666,6 +7926,7 @@
   "nsubs": 1,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7698,6 +7959,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7730,6 +7992,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7762,6 +8025,7 @@
   "nsubs": 1,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7782,6 +8046,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7814,6 +8079,7 @@
   "nsubs": 2,
   "field": "경우의 수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7846,6 +8112,7 @@
   "nsubs": 1,
   "field": "평면 벡터와 그 내적",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7878,6 +8145,7 @@
   "nsubs": 1,
   "field": "평면 벡터와 그 내적",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7910,6 +8178,7 @@
   "nsubs": 1,
   "field": "코사인법칙",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7942,6 +8211,7 @@
   "nsubs": 1,
   "field": "코사인법칙",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -7974,6 +8244,7 @@
   "nsubs": 1,
   "field": "정적분과 미분의 관계",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -8006,6 +8277,7 @@
   "nsubs": 1,
   "field": "이항계수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -8038,6 +8310,7 @@
   "nsubs": 1,
   "field": "이항계수",
   "year": 2023,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -8070,6 +8343,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -8102,6 +8376,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -8134,6 +8409,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -8166,6 +8442,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8186,6 +8463,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8206,6 +8484,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8226,6 +8505,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8246,6 +8526,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -8261,6 +8542,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -8276,6 +8558,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -8291,6 +8574,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8311,6 +8595,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8331,6 +8616,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8351,6 +8637,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8371,6 +8658,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8391,6 +8679,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8411,6 +8700,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8431,6 +8721,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8451,6 +8742,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8471,6 +8763,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8491,6 +8784,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8511,6 +8805,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8531,6 +8826,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8551,6 +8847,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8571,6 +8868,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -8591,6 +8889,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": []
@@ -8606,6 +8905,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8626,6 +8926,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8646,6 +8947,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8666,6 +8968,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8686,6 +8989,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8706,6 +9010,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8726,6 +9031,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8746,6 +9052,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8766,6 +9073,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8786,6 +9094,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8806,6 +9115,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8826,6 +9136,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8846,6 +9157,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8866,6 +9178,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8886,6 +9199,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8906,6 +9220,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8926,6 +9241,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8946,6 +9262,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8966,6 +9283,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -8986,6 +9304,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9006,6 +9325,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9026,6 +9346,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9046,6 +9367,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9066,6 +9388,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9086,6 +9409,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9101,6 +9425,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9116,6 +9441,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9131,6 +9457,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9146,6 +9473,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9161,6 +9489,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9176,6 +9505,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9191,6 +9521,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9206,6 +9537,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9221,6 +9553,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9236,6 +9569,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": []
@@ -9251,6 +9585,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9271,6 +9606,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9291,6 +9627,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9311,6 +9648,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9331,6 +9669,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -9351,6 +9690,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -9371,6 +9711,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9391,6 +9732,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9411,6 +9753,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9431,6 +9774,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9451,6 +9795,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9471,6 +9816,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9491,6 +9837,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9511,6 +9858,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9531,6 +9879,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9551,6 +9900,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9571,6 +9921,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9591,6 +9942,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9611,6 +9963,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9631,6 +9984,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9651,6 +10005,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9671,6 +10026,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9691,6 +10047,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9711,6 +10068,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9731,6 +10089,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9751,6 +10110,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -9771,6 +10131,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -9791,6 +10152,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -9811,6 +10173,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -9831,6 +10194,7 @@
   "nsubs": 4,
   "field": "경우의 수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -9863,6 +10227,7 @@
   "nsubs": 4,
   "field": "로그함수",
   "year": 2024,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -9895,6 +10260,7 @@
   "nsubs": 2,
   "field": "함수의 개수",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -9915,6 +10281,7 @@
   "nsubs": 3,
   "field": "함수의 개수",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -9939,6 +10306,7 @@
   "nsubs": 4,
   "field": "함수의 개수",
   "year": 2024,
+  "lvl": 1,
   "img": false,
   "art": "",
   "snip": [
@@ -9959,6 +10327,7 @@
   "nsubs": 1,
   "field": "극댓값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -9991,6 +10360,7 @@
   "nsubs": 1,
   "field": "극댓값",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10023,6 +10393,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10055,6 +10426,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10087,6 +10459,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10119,6 +10492,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10151,6 +10525,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10183,6 +10558,7 @@
   "nsubs": 1,
   "field": "연속확률변수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10215,6 +10591,7 @@
   "nsubs": 1,
   "field": "연속확률변수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10239,6 +10616,7 @@
   "nsubs": 1,
   "field": "연속확률변수",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10263,6 +10641,7 @@
   "nsubs": 1,
   "field": "사건의 독립",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10295,6 +10674,7 @@
   "nsubs": 1,
   "field": "매개변수 함수의 미분법",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10327,6 +10707,7 @@
   "nsubs": 1,
   "field": "매개변수 함수의 미분법",
   "year": 2026,
+  "lvl": 2,
   "img": false,
   "art": "",
   "snip": [
@@ -10351,6 +10732,7 @@
   "nsubs": 1,
   "field": "삼수선의 정리",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10383,6 +10765,7 @@
   "nsubs": 1,
   "field": "삼수선의 정리",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10411,6 +10794,7 @@
   "nsubs": 1,
   "field": "원의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10443,6 +10827,7 @@
   "nsubs": 1,
   "field": "원의 방정식",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10475,6 +10860,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10507,6 +10893,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10539,6 +10926,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10571,6 +10959,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10603,6 +10992,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10635,6 +11025,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10659,6 +11050,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10691,6 +11083,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10723,6 +11116,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10747,6 +11141,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10771,6 +11166,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10791,6 +11187,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10823,6 +11220,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10843,6 +11241,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10871,6 +11270,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10899,6 +11299,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10927,6 +11328,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10955,6 +11357,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -10983,6 +11386,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11015,6 +11419,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11035,6 +11440,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11063,6 +11469,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11095,6 +11502,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11115,6 +11523,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11139,6 +11548,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11171,6 +11581,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11199,6 +11610,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11231,6 +11643,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11259,6 +11672,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11279,6 +11693,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11311,6 +11726,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11331,6 +11747,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11351,6 +11768,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11379,6 +11797,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11403,6 +11822,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11435,6 +11855,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11467,6 +11888,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11495,6 +11917,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11527,6 +11950,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11547,6 +11971,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11579,6 +12004,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11607,6 +12033,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11631,6 +12058,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11659,6 +12087,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11683,6 +12112,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11715,6 +12145,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11739,6 +12170,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11759,6 +12191,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11787,6 +12220,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11819,6 +12253,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11851,6 +12286,7 @@
   "nsubs": 4,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11879,6 +12315,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11907,6 +12344,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11931,6 +12369,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11959,6 +12398,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -11987,6 +12427,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12019,6 +12460,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12039,6 +12481,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12067,6 +12510,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12095,6 +12539,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12127,6 +12572,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12155,6 +12601,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12183,6 +12630,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12207,6 +12655,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12235,6 +12684,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12255,6 +12705,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12279,6 +12730,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12307,6 +12759,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12335,6 +12788,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12355,6 +12809,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12383,6 +12838,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12403,6 +12859,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12435,6 +12892,7 @@
   "nsubs": 3,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": false,
   "art": "",
   "snip": [
@@ -12455,6 +12913,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12475,6 +12934,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12495,6 +12955,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12515,6 +12976,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12535,6 +12997,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12555,6 +13018,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12575,6 +13039,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12595,6 +13060,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12615,6 +13081,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12635,6 +13102,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12655,6 +13123,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12675,6 +13144,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12695,6 +13165,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12715,6 +13186,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12735,6 +13207,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12755,6 +13228,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12775,6 +13249,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12795,6 +13270,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12815,6 +13291,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12835,6 +13312,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12855,6 +13333,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12875,6 +13354,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12895,6 +13375,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12915,6 +13396,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12935,6 +13417,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -12955,6 +13438,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -12975,6 +13459,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -12995,6 +13480,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13015,6 +13501,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13035,6 +13522,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13055,6 +13543,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13075,6 +13564,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13095,6 +13585,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13115,6 +13606,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13135,6 +13627,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13155,6 +13648,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13175,6 +13669,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13195,6 +13690,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13215,6 +13711,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13235,6 +13732,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13255,6 +13753,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13275,6 +13774,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2027,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13295,6 +13795,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13315,6 +13816,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13335,6 +13837,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13355,6 +13858,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13375,6 +13879,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13395,6 +13900,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13415,6 +13921,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13435,6 +13942,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13455,6 +13963,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13475,6 +13984,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13495,6 +14005,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13515,6 +14026,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13535,6 +14047,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13555,6 +14068,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13575,6 +14089,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13595,6 +14110,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13615,6 +14131,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13635,6 +14152,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13655,6 +14173,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13675,6 +14194,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13695,6 +14215,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13715,6 +14236,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13735,6 +14257,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13755,6 +14278,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13775,6 +14299,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13795,6 +14320,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13815,6 +14341,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -13835,6 +14362,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13855,6 +14383,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13875,6 +14404,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -13895,6 +14425,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13915,6 +14446,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13935,6 +14467,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13955,6 +14488,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13975,6 +14509,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -13995,6 +14530,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14015,6 +14551,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14035,6 +14572,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14055,6 +14593,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14075,6 +14614,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14095,6 +14635,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14115,6 +14656,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14135,6 +14677,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14155,6 +14698,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14175,6 +14719,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14195,6 +14740,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14215,6 +14761,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14235,6 +14782,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14255,6 +14803,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14275,6 +14824,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14295,6 +14845,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14315,6 +14866,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14335,6 +14887,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14355,6 +14908,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14375,6 +14929,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14395,6 +14950,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14415,6 +14971,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14435,6 +14992,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14455,6 +15013,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14475,6 +15034,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14495,6 +15055,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14515,6 +15076,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14535,6 +15097,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14555,6 +15118,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14575,6 +15139,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14595,6 +15160,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14615,6 +15181,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14635,6 +15202,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14655,6 +15223,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14675,6 +15244,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14695,6 +15265,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14715,6 +15286,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14735,6 +15307,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14755,6 +15328,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14775,6 +15349,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14795,6 +15370,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14815,6 +15391,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14835,6 +15412,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14855,6 +15433,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14875,6 +15454,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14895,6 +15475,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14915,6 +15496,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14935,6 +15517,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -14955,6 +15538,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -14975,6 +15559,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -14995,6 +15580,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15015,6 +15601,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15035,6 +15622,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15055,6 +15643,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15075,6 +15664,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15095,6 +15685,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15115,6 +15706,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15135,6 +15727,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15155,6 +15748,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15175,6 +15769,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15195,6 +15790,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15215,6 +15811,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15235,6 +15832,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15255,6 +15853,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15275,6 +15874,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15295,6 +15895,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15315,6 +15916,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15335,6 +15937,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15355,6 +15958,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15375,6 +15979,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15395,6 +16000,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15415,6 +16021,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15435,6 +16042,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15455,6 +16063,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15475,6 +16084,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15495,6 +16105,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15515,6 +16126,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15535,6 +16147,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15555,6 +16168,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15575,6 +16189,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15595,6 +16210,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15615,6 +16231,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15635,6 +16252,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15655,6 +16273,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15675,6 +16294,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15695,6 +16315,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15715,6 +16336,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15735,6 +16357,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15755,6 +16378,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15775,6 +16399,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -15795,6 +16420,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15815,6 +16441,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15835,6 +16462,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15855,6 +16483,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15875,6 +16504,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15895,6 +16525,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15915,6 +16546,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15935,6 +16567,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15955,6 +16588,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -15975,6 +16609,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -15995,6 +16630,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16015,6 +16651,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16035,6 +16672,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16055,6 +16693,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16075,6 +16714,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16095,6 +16735,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16115,6 +16756,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16135,6 +16777,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16155,6 +16798,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16175,6 +16819,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16195,6 +16840,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16215,6 +16861,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16235,6 +16882,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16255,6 +16903,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16275,6 +16924,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16295,6 +16945,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16315,6 +16966,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16335,6 +16987,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16355,6 +17008,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16375,6 +17029,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16395,6 +17050,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16415,6 +17071,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16435,6 +17092,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16455,6 +17113,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16475,6 +17134,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16495,6 +17155,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16515,6 +17176,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16535,6 +17197,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16555,6 +17218,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16575,6 +17239,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16595,6 +17260,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16615,6 +17281,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16635,6 +17302,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16655,6 +17323,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16675,6 +17344,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16695,6 +17365,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16715,6 +17386,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16735,6 +17407,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16755,6 +17428,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16775,6 +17449,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16795,6 +17470,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16815,6 +17491,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -16835,6 +17512,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16855,6 +17533,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16875,6 +17554,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16895,6 +17575,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16915,6 +17596,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16935,6 +17617,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -16955,6 +17638,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16975,6 +17659,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -16995,6 +17680,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17015,6 +17701,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17035,6 +17722,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17055,6 +17743,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17075,6 +17764,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17095,6 +17785,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17115,6 +17806,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17135,6 +17827,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17155,6 +17848,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17175,6 +17869,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17195,6 +17890,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17215,6 +17911,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17235,6 +17932,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17255,6 +17953,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17275,6 +17974,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17295,6 +17995,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17315,6 +18016,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17335,6 +18037,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17355,6 +18058,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17375,6 +18079,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17395,6 +18100,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17415,6 +18121,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17435,6 +18142,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17455,6 +18163,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17475,6 +18184,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17495,6 +18205,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -17515,6 +18226,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -17535,6 +18247,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17555,6 +18268,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17575,6 +18289,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17595,6 +18310,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17615,6 +18331,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17635,6 +18352,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17655,6 +18373,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17675,6 +18394,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17695,6 +18415,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17715,6 +18436,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17735,6 +18457,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17755,6 +18478,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17775,6 +18499,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17795,6 +18520,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17815,6 +18541,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17835,6 +18562,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17855,6 +18583,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -17875,6 +18604,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17895,6 +18625,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17915,6 +18646,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -17935,6 +18667,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -17955,6 +18688,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17975,6 +18709,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -17995,6 +18730,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18015,6 +18751,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18035,6 +18772,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18055,6 +18793,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18075,6 +18814,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18095,6 +18835,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18115,6 +18856,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18135,6 +18877,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18155,6 +18898,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18175,6 +18919,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18195,6 +18940,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18215,6 +18961,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18235,6 +18982,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18255,6 +19003,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18275,6 +19024,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18295,6 +19045,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18315,6 +19066,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18335,6 +19087,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18355,6 +19108,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18375,6 +19129,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18395,6 +19150,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18415,6 +19171,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -18435,6 +19192,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18455,6 +19213,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18475,6 +19234,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18495,6 +19255,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18515,6 +19276,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18535,6 +19297,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18555,6 +19318,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18575,6 +19339,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18595,6 +19360,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18615,6 +19381,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18635,6 +19402,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -18655,6 +19423,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18675,6 +19444,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18695,6 +19465,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -18715,6 +19486,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18735,6 +19507,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18755,6 +19528,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18775,6 +19549,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18795,6 +19570,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18815,6 +19591,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18835,6 +19612,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18855,6 +19633,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -18875,6 +19654,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -18895,6 +19675,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18915,6 +19696,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18935,6 +19717,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18955,6 +19738,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18975,6 +19759,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -18995,6 +19780,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19015,6 +19801,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19035,6 +19822,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19055,6 +19843,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19075,6 +19864,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19095,6 +19885,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19115,6 +19906,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19135,6 +19927,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19155,6 +19948,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19175,6 +19969,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19195,6 +19990,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19215,6 +20011,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19235,6 +20032,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19255,6 +20053,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19275,6 +20074,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19295,6 +20095,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19315,6 +20116,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19335,6 +20137,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19355,6 +20158,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19375,6 +20179,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19395,6 +20200,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19415,6 +20221,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19435,6 +20242,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19455,6 +20263,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19475,6 +20284,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19495,6 +20305,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19515,6 +20326,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19535,6 +20347,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19555,6 +20368,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19575,6 +20389,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19595,6 +20410,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19615,6 +20431,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19635,6 +20452,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19655,6 +20473,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19675,6 +20494,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19695,6 +20515,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19715,6 +20536,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19735,6 +20557,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19755,6 +20578,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19775,6 +20599,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19795,6 +20620,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -19815,6 +20641,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19835,6 +20662,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19855,6 +20683,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19875,6 +20704,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19895,6 +20725,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -19915,6 +20746,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19935,6 +20767,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19955,6 +20788,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19975,6 +20809,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -19995,6 +20830,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20015,6 +20851,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20035,6 +20872,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20055,6 +20893,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20075,6 +20914,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20095,6 +20935,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20115,6 +20956,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20135,6 +20977,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20155,6 +20998,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20175,6 +21019,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20195,6 +21040,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2022,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20215,6 +21061,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20235,6 +21082,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20255,6 +21103,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20275,6 +21124,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20295,6 +21145,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20315,6 +21166,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20335,6 +21187,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20355,6 +21208,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20375,6 +21229,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20395,6 +21250,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20415,6 +21271,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20435,6 +21292,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20455,6 +21313,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20475,6 +21334,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20495,6 +21355,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20515,6 +21376,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20535,6 +21397,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20555,6 +21418,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20575,6 +21439,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20595,6 +21460,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20615,6 +21481,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20635,6 +21502,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20655,6 +21523,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20675,6 +21544,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20695,6 +21565,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20715,6 +21586,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20735,6 +21607,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20755,6 +21628,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20775,6 +21649,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20795,6 +21670,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20815,6 +21691,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20835,6 +21712,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20855,6 +21733,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -20875,6 +21754,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -20895,6 +21775,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20915,6 +21796,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20935,6 +21817,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20955,6 +21838,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20975,6 +21859,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -20995,6 +21880,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21015,6 +21901,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21035,6 +21922,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21055,6 +21943,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21075,6 +21964,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21095,6 +21985,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21115,6 +22006,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21135,6 +22027,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21155,6 +22048,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21175,6 +22069,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21195,6 +22090,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21215,6 +22111,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21235,6 +22132,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21255,6 +22153,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21275,6 +22174,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21295,6 +22195,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21315,6 +22216,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21335,6 +22237,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21355,6 +22258,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21375,6 +22279,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21395,6 +22300,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21415,6 +22321,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21435,6 +22342,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21455,6 +22363,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21475,6 +22384,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21495,6 +22405,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21515,6 +22426,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21535,6 +22447,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21555,6 +22468,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21575,6 +22489,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21595,6 +22510,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21615,6 +22531,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21635,6 +22552,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21655,6 +22573,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21675,6 +22594,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21695,6 +22615,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21715,6 +22636,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21735,6 +22657,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21755,6 +22678,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21775,6 +22699,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21795,6 +22720,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21815,6 +22741,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -21835,6 +22762,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21855,6 +22783,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21875,6 +22804,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21895,6 +22825,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21915,6 +22846,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -21935,6 +22867,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21955,6 +22888,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21975,6 +22909,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -21995,6 +22930,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22015,6 +22951,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22035,6 +22972,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22055,6 +22993,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22075,6 +23014,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22095,6 +23035,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22115,6 +23056,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22135,6 +23077,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22155,6 +23098,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22175,6 +23119,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22195,6 +23140,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2021,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22215,6 +23161,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22235,6 +23182,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22255,6 +23203,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22275,6 +23224,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22295,6 +23245,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22315,6 +23266,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22335,6 +23287,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22355,6 +23308,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22375,6 +23329,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22395,6 +23350,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22415,6 +23371,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22435,6 +23392,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22455,6 +23413,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22475,6 +23434,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22495,6 +23455,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22515,6 +23476,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22535,6 +23497,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22555,6 +23518,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22575,6 +23539,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22595,6 +23560,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22615,6 +23581,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22635,6 +23602,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22655,6 +23623,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22675,6 +23644,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22695,6 +23665,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22715,6 +23686,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22735,6 +23707,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22755,6 +23728,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22775,6 +23749,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22795,6 +23770,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22815,6 +23791,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22835,6 +23812,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22855,6 +23833,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22875,6 +23854,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -22895,6 +23875,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22915,6 +23896,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22935,6 +23917,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22955,6 +23938,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -22975,6 +23959,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -22995,6 +23980,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23015,6 +24001,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23035,6 +24022,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23055,6 +24043,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23075,6 +24064,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23095,6 +24085,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23115,6 +24106,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23135,6 +24127,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23155,6 +24148,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23175,6 +24169,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23195,6 +24190,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23215,6 +24211,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23235,6 +24232,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23255,6 +24253,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23275,6 +24274,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 1,
   "img": true,
   "art": "",
   "snip": [
@@ -23295,6 +24295,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2020,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23315,6 +24316,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2026,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23335,6 +24337,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2025,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23355,6 +24358,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23375,6 +24379,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23395,6 +24400,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2024,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23415,6 +24421,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [
@@ -23435,6 +24442,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 3,
   "img": true,
   "art": "",
   "snip": [
@@ -23455,6 +24463,7 @@
   "nsubs": 1,
   "field": "",
   "year": 2023,
+  "lvl": 2,
   "img": true,
   "art": "",
   "snip": [

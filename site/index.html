@@ -693,6 +693,11 @@ body:has(#auth:not([hidden]):not([data-closable="1"]))>:not(#auth){visibility:hi
       <button class="chip" data-k="round" data-v="수시">수시</button>
       <button class="chip" data-k="round" data-v="모의">모의</button>
     </div>
+    <div class="fgrp"><span class="fl">난도</span>
+      <button class="chip" data-k="lvl" data-v="3">최고난도</button>
+      <button class="chip" data-k="lvl" data-v="2">고난도</button>
+      <button class="chip" data-k="lvl" data-v="1">표준</button>
+    </div>
     <div class="fgrp"><span class="fl">보기</span><button class="chip" data-k="todo" data-v="1">안 푼 문제만</button></div>
     <div class="fgrp jump"><span class="fl">번호</span><input type="number" inputmode="numeric" min="1" placeholder="#번호" data-p="e" aria-label="문항 번호로 바로 가기"><button class="chip" data-jump>이동</button></div>
   </div>
@@ -891,7 +896,7 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 
 /* ───────── 데이터 ───────── */
 let LIST=[],ELIST=[],JLIST=[],D=null,E=null,J=null,pages=[],cur=0,unlocked=false,timer=null,t0=0,mode='killer';
-let filt={subj:'',type:'',hard:false,full:false,wrong:false,review:false,todo:false}, efilt={univ:'',round:'',todo:false}, jfilt={univ:'',year:'',subj:'',track:'',five:false,todo:false}, pfilt={year:'',mon:'',part:'',five:false,todo:false};
+let filt={subj:'',type:'',hard:false,full:false,wrong:false,review:false,todo:false}, efilt={univ:'',round:'',lvl:'',todo:false}, jfilt={univ:'',year:'',subj:'',track:'',five:false,todo:false}, pfilt={year:'',mon:'',part:'',five:false,todo:false};
 /* 일본관·기출관 목록과 화면 번호는 JLIST가 바뀔 때만 한 번 계산 (카드마다 전체를 다시 걸러 느렸음) */
 let _jc=null,_jcSrc=null;
 function _jsplit(){if(_jcSrc!==JLIST){const jp=[],pa=[],no=new Map();for(const x of JLIST){const a=x.kind==='past'?pa:jp;a.push(x);no.set(x,a.length)}_jc={jp,pa,no};_jcSrc=JLIST}return _jc}
@@ -1177,18 +1182,19 @@ function homeKiller(){
     c.onclick=()=>location.hash='q'+x.num;track.append(c);
   }}
 }
+const ELV={3:'최고난도',2:'고난도',1:'표준'};
 function homeEssay(){
   const grid=$('#grid');grid.innerHTML='';
   const sel=$('#univSel');if(sel.options.length<=1){[...new Set(ELIST.map(x=>x.univ.replace(/\(.*$/,'').trim()))].forEach(u=>{const o=el('option',null,esc(u));o.value=u;sel.append(o)})}
-  let L=ELIST.filter(x=>(!efilt.univ||x.univ.startsWith(efilt.univ))&&(!efilt.round||x.univ.endsWith(efilt.round))&&(!efilt.todo||!S.erec[x.num]));
+  let L=ELIST.filter(x=>(!efilt.univ||x.univ.startsWith(efilt.univ))&&(!efilt.round||x.univ.endsWith(efilt.round))&&(!efilt.lvl||String(x.lvl||1)===efilt.lvl)&&(!efilt.todo||!S.erec[x.num]));
   if(!L.length){grid.append(el('div','empty','조건에 맞는 문제가 없어요'));return}
   let last='',track=null;
   for(const x of L){
     const g=x.univ+(x.year?' · '+x.year+'학년도':'');if(g!==last){last=g;track=newRow(g,L.filter(y=>y.univ+(y.year?' · '+y.year+'학년도':'')===g).length)}
-    const c=el('button','card');const rec=S.erec[x.num];c.style.setProperty('--dc','var(--gold)');c.dataset.big=String(x.n);
+    const c=el('button','card');const rec=S.erec[x.num];const lv=x.lvl||1;c.style.setProperty('--dc',lv>=3?DC(5):lv===2?DC(4):'var(--gold)');c.dataset.big=String(x.n);
     c.innerHTML=`<div class="top"><span><span class="num">#E${String(x.num).padStart(3,'0')}</span> · 문제 ${x.n}</span><span class="subj" style="--sc:var(--s6)">${x.points?x.points+'점':'논술'}</span></div>
       <div class="topic">${esc(x.title)}</div>
-      <div class="meta"><span>${x.img?'원본 이미지':'소문항 '+x.nsubs} · 제한 ${x.minutes}분</span><span><span class="tag">${esc(x.field||'')}</span></span></div>`;
+      <div class="meta"><span><span class="dbadge">${ELV[lv]}</span> ${x.img?'원본 이미지':'소문항 '+x.nsubs} · 제한 ${x.minutes}분</span><span><span class="tag">${esc(x.field||'')}</span></span></div>`;
     c.insertBefore(artEl(x.field||'','논술',x.art,x.id,'var(--gold)',x.snip),c.querySelector('.topic'));tagPay(c,x);
     if(rec) c.append(el('span','st '+(rec.total?'ok':'skip'),rec.total?`${rec.score}/${rec.total}`:'열람'));
     c.onclick=()=>location.hash='e'+x.num;track.append(c);
@@ -1281,7 +1287,7 @@ $('#filters').onclick=e=>{const b=e.target.closest('.chip');if(!b||!b.dataset.k)
   else{filt[k]=!filt[k];b.classList.toggle('on',filt[k])}
   home()};
 $('#efilters').onclick=e=>{const b=e.target.closest('button.chip');if(!b||!b.dataset.k)return;const k=b.dataset.k;
-  if(k==='round'){efilt.round=efilt.round===b.dataset.v?'':b.dataset.v;document.querySelectorAll('#efilters .chip[data-k=round]').forEach(c=>c.classList.toggle('on',c.dataset.v===efilt.round))}
+  if(k==='round'||k==='lvl'){efilt[k]=efilt[k]===b.dataset.v?'':b.dataset.v;document.querySelectorAll(`#efilters .chip[data-k=${k}]`).forEach(c=>c.classList.toggle('on',c.dataset.v===efilt[k]))}
   else{efilt[k]=!efilt[k];b.classList.toggle('on',efilt[k])}
   home()};
 $('#univSel').onchange=e=>{efilt.univ=e.target.value;home()};
@@ -1474,7 +1480,7 @@ async function openEssay(n,c){
   $('#home').hidden=true;$('#op').hidden=false;window.scrollTo(0,0);
   const rec=S.erec[n];unlocked=!!rec;
   $('#opId').innerHTML=`#E${String(E.num).padStart(3,'0')} · 문제 ${E.n} <span class="subj" style="--sc:var(--s6)">${E.points?E.points+'점':'논술'}</span>`;
-  $('#opTitle').textContent=E.univ;$('#opStars').innerHTML=`<span class="diff" style="--dc:var(--gold)">제한 ${E.minutes}분</span>`;
+  $('#opTitle').textContent=E.univ;{const lv=((ELIST.find(x=>x.num===E.num)||{}).lvl)||1;$('#opStars').innerHTML=`<span class="diff" style="--dc:${lv>=3?DC(5):lv===2?DC(4):'var(--gold)'}">${ELV[lv]}</span> <span class="diff" style="--dc:var(--gold)">제한 ${E.minutes}분</span>`}
   $('#sheetLbl').textContent='제시문 · 문제';$('#numBtn').hidden=true;
   userUnfold=false;renderEssaySheet();buildPages();go(Math.min(c||0,pages.length-1),true);requestAnimationFrame(measureBar);
 }

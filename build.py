@@ -149,6 +149,29 @@ def joinlines(ls):
     return out
 
 
+# 논술 난도 배지 (최고난도 3 · 고난도 2 · 표준 1) — 대학·계열 기준
+#  최고난도: 의·치·약학 계열, 서울대·KAIST·연세대(신촌)·고려대(서울)
+#  고난도  : 서강·성균관·한양(서울)·중앙·경희·서울시립·이화·건국·동국·인하·아주·부산·경북·가톨릭·숙명·홍익(서울)·한국외대(서울)·울산, 자체 모의(ShrekMath)
+#  표준    : 그 밖의 대학(캠퍼스)
+ESSAY_TOP = ('서울대학교', 'KAIST', '연세대학교', '고려대학교')
+ESSAY_HIGH = ('서강대학교', '성균관대학교', '한양대학교', '중앙대학교', '경희대학교', '서울시립대학교', '이화여자대학교', '건국대학교',
+              '동국대학교', '인하대학교', '아주대학교', '부산대학교', '경북대학교', '가톨릭대학교', '숙명여자대학교', '홍익대학교',
+              '한국외국어대학교', '울산대학교', 'ShrekMath')
+ESSAY_BRANCH = ('미래', '세종', 'ERICA', '글로벌', '천안')
+
+
+def essay_level(univ):
+    if re.search(r'의예|의학|의대|의약|의[·․・]약|의치|치의|약학|의과', univ):
+        return 3
+    base = re.sub(r'\(.*', '', univ).strip()
+    branch = any(b in univ for b in ESSAY_BRANCH)
+    if not branch and any(base.startswith(u) for u in ESSAY_TOP):
+        return 3
+    if not branch and any(base.startswith(u) for u in ESSAY_HIGH):
+        return 2
+    return 1
+
+
 def essay_items():
     """src/essay/items_*.json (parse_essay.py 결과) → 사이트용 논술 문항"""
     out = []
@@ -472,7 +495,7 @@ def main():
     jx3 = japan_items(len(japan) + 1, extra='pick_c3.json')   # 일본관 3차 추가분(2026-11-19, ★2 100문항)
     japan += jx3
     elst = [{'num': e['num'], 'id': e['id'], 'univ': e['univ'], 'n': e['n'], 'title': e['title'], 'points': e['points'],
-             'minutes': e['minutes'], 'nsubs': len(e['subs']), 'field': e['field'], 'year': e['year'], 'img': bool(e.get('qimg')), 'art': art_path('essay-' + str(e['num'])), 'snip': essay_snip(e)} for e in essays]
+             'minutes': e['minutes'], 'nsubs': len(e['subs']), 'field': e['field'], 'year': e['year'], 'lvl': essay_level(e['univ']), 'img': bool(e.get('qimg')), 'art': art_path('essay-' + str(e['num'])), 'snip': essay_snip(e)} for e in essays]
     for j in japan:
         j['art'] = art_path(j['id'])
 
