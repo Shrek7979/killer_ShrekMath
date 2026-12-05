@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2023학년도 대학수학능력시험 30번 변형",
  "rate": "",
- "wrong": "예상 오답 — 높이를 구하려 좌표를 잡다 계산이 막히거나 MN을 $4$로 둔 경우",
+ "wrong": "예상 오답 **336** — $\\overline{\\mathrm{MN}}$을 $\\sqrt{25-4}$로 잘못 계산해 삼각형 $\\mathrm{ABN}$의 넓이를 $2\\sqrt{21}$로 둔 경우",
  "answer": 192,
  "full": true,
  "body": [
@@ -28,32 +28,38 @@
    ],
    "text": "$\\overline{{\\mathrm{AB}}}=4$ , $\\overline{{\\mathrm{CD}}}=6$ , $\\overline{{\\mathrm{AC}}}=\\overline{{\\mathrm{AD}}}=\\overline{{\\mathrm{BC}}}=\\overline{{\\mathrm{BD}}}=5$ 인 사면체 ${\\mathrm{ABCD}}$ 의 부피를 $V$ 라 할 때, $V^{2}$ 의 값을 구하시오. [4점]",
    "label": "사면체",
-   "why": "AB$=4$, CD$=6$, 나머지 $5$; $V^2$.",
+   "why": "네 변이 같은 사면체의 부피 $V$의 제곱을 구합니다.",
    "uses": [
     1,
     2,
     3,
-    4,
-    5
+    4
    ]
   }
  ],
  "intro": [
-  "AN ⊥ CD, BN ⊥ CD → CD ⊥ 평면 ABN.",
-  "$V=\\frac13\\times\\triangle\\mathrm{ABN}\\times\\overline{\\mathrm{CD}}$."
+  "$\\overline{\\mathrm{AC}}=\\overline{\\mathrm{AD}}$, $\\overline{\\mathrm{BC}}=\\overline{\\mathrm{BD}}$이므로 $\\mathrm{CD}$의 중점 $\\mathrm N$에 대해 $\\mathrm{AN}\\perp\\mathrm{CD}$, $\\mathrm{BN}\\perp\\mathrm{CD}$이고 $\\mathrm{CD}\\perp$ 평면 $\\mathrm{ABN}$입니다. $\\overline{\\mathrm{AN}}=\\overline{\\mathrm{BN}}=4$, $\\overline{\\mathrm{MN}}=2\\sqrt3$입니다.",
+  "삼각형 $\\mathrm{ABN}$의 넓이는 $4\\sqrt3$이고 사면체는 두 사면체 $\\mathrm C\\text{-}\\mathrm{ABN}$, $\\mathrm D\\text{-}\\mathrm{ABN}$(높이 $3$)으로 나뉩니다. $V=2\\cdot\\frac13\\cdot4\\sqrt3\\cdot3=8\\sqrt3$, $V^2=192$입니다."
  ],
  "topic": "공간도형과 공간좌표",
  "concepts": [
   {
-   "h": "직선과 평면의 수직",
+   "h": "수직 평면",
    "p": [
-    "평면 위 두 직선에 수직."
+    "이등변삼각형의 중선은 밑변에 수직입니다.",
+    "두 중선이 만드는 평면이 $\\mathrm{CD}$에 수직입니다."
    ]
   },
   {
-   "h": "이등변",
+   "h": "단면 삼각형",
    "p": [
-    "중점과 꼭짓점."
+    "$\\overline{\\mathrm{AN}}=\\sqrt{25-9}=4$이고 $\\overline{\\mathrm{MN}}=\\sqrt{16-4}$입니다."
+   ]
+  },
+  {
+   "h": "분할",
+   "p": [
+    "수직 평면으로 자르면 두 사면체의 높이가 $\\overline{\\mathrm{CN}}=\\overline{\\mathrm{DN}}=3$입니다."
    ]
   }
  ],
@@ -84,34 +90,37 @@
   },
   {
    "n": 4,
-   "text": "$$V=2 \\times \\frac{1}{3}\\times 4 \\sqrt{3}\\times 3=8 \\sqrt{3},\\,\\,\\,V^{2}=192$$",
+   "text": "$$V=2 \\times \\frac{1}{3}\\times 4 \\sqrt{3}\\times 3=8 \\sqrt{3},\\,\\,\\,V^{2}=192$$ 이다.",
    "uses": [
     "C1"
    ],
    "title": "분할"
-  },
-  {
-   "n": 5,
-   "text": "이다.",
-   "uses": [
-    "C1"
-   ],
-   "title": "답"
   }
  ],
  "traps": [
   {
-   "h": "$\\overline{\\mathrm{AN}}=4$",
+   "h": "$\\overline{\\mathrm{MN}}$",
    "cond": "C1",
    "text": [
-    "$\\sqrt{25-9}$."
+    "$\\overline{\\mathrm{AN}}=4$를 빗변으로 써야 합니다.",
+    "$\\overline{\\mathrm{AC}}=5$를 쓰면 틀립니다.",
+    "그 경우 $V^2=336$이 됩니다."
    ]
   },
   {
-   "h": "MN",
+   "h": "두 배",
    "cond": "C1",
    "text": [
-    "$\\sqrt{16-4}$."
+    "두 사면체의 부피를 더합니다.",
+    "$2\\times4\\sqrt3=8\\sqrt3$입니다."
+   ]
+  },
+  {
+   "h": "높이",
+   "cond": "C1",
+   "text": [
+    "$\\overline{\\mathrm{CN}}=\\frac62=3$입니다.",
+    "그래서 각 사면체의 부피는 $\\frac13\\cdot4\\sqrt3\\cdot3$입니다."
    ]
   }
  ],
@@ -123,8 +132,17 @@
    ],
    "answer": 252,
    "hint": "AN$=4$, MN$=\\sqrt7$, △ABN$=3\\sqrt7$ → $V=6\\sqrt7$."
+  },
+  {
+   "h": "변형 2 · 단면",
+   "lead": "단면 넓이를 묻습니다.",
+   "body": [
+    "같은 사면체에서 삼각형 $\\mathrm{ABN}$의 넓이의 제곱을 구하시오. (단, $\\mathrm N$은 $\\mathrm{CD}$의 중점)"
+   ],
+   "answer": 48,
+   "hint": "$(4\\sqrt3)^2$."
   }
  ],
- "line": "등거리 → 수직 단면 → 단면 × 모서리.",
+ "line": "대칭 사면체 = 수직 단면으로 둘로 자른다.",
  "note": ""
 }
