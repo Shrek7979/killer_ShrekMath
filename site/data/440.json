@@ -8,7 +8,7 @@
  "standards": [],
  "source": "ShrekMath 창작 · 2022학년도 6월 모의평가 30번 변형",
  "rate": "",
- "wrong": "예상 오답 — $S'$을 구할 때 $u=\\frac t2$ 치환의 $\\frac12$을 빠뜨린 경우",
+ "wrong": "예상 오답 **10** — $u=\\frac t2$로 치환한 뒤 $\\frac{du}{dt}=\\frac12$을 곱하지 않아 $S'\\left(\\frac{2\\pi}3\\right)=9$로 계산한 경우",
  "answer": 11,
  "full": true,
  "body": [
@@ -39,8 +39,8 @@
     0
    ],
    "text": "매개변수 $t$ $(0<t<\\pi)$ 로 나타낸 곡선",
-   "label": "",
-   "why": "",
+   "label": "범위",
+   "why": "매개변수 $t$의 범위를 정하는 연결 문장입니다.",
    "uses": []
   },
   {
@@ -51,7 +51,7 @@
    ],
    "text": "$x=t+\\sin t,\\,\\,\\,y=1-\\cos t$",
    "label": "곡선",
-   "why": "$x=t+\\sin t$, $y=1-\\cos t$.",
+   "why": "사이클로이드와 비슷한 곡선의 매개변수 표현입니다.",
    "uses": [
     1,
     2
@@ -65,10 +65,10 @@
    ],
    "text": "위의 $t$ 에 대응하는 점 ${\\mathrm{P}}$ 에서의 접선과 법선이 $x$ 축과 만나는 점을 각각 ${\\mathrm{Q}}$ , ${\\mathrm{R}}$ 라 하고, 삼각형 ${\\mathrm{PQR}}$ 의 넓이를 $S(t)$ 라 하자.",
    "label": "넓이",
-   "why": "접선·법선의 $x$절편 Q, R, △PQR의 넓이 $S(t)$.",
+   "why": "접선, 법선, $x$축이 만드는 삼각형의 넓이가 $S(t)$입니다.",
    "uses": [
-    3,
-    4
+    2,
+    3
    ]
   },
   {
@@ -79,10 +79,10 @@
    ],
    "text": "$S' \\left(\\frac{2 \\pi}{3}\\right)=\\frac{q}{p}$ 일 때, $p+q$ 의 값을 구하시오.",
    "label": "묻는 것",
-   "why": "$S'\\left(\\frac{2\\pi}3\\right)=\\frac qp$.",
+   "why": "$S'\\left(\\frac{2\\pi}3\\right)$을 기약분수로 나타낸 뒤 $p+q$를 묻습니다.",
    "uses": [
-    5,
-    6
+    3,
+    4
    ]
   },
   {
@@ -93,28 +93,34 @@
    ],
    "text": "(단, $p$ 와 $q$ 는 서로소인 자연수이다.) [4점]",
    "label": "단서",
-   "why": "서로소.",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
-    6
+    4
    ]
   }
  ],
  "intro": [
-  "접선 기울기 $\\tan\\frac t2$ → 접선의 $x$절편이 정확히 $t$.",
-  "$S=\\frac{2\\sin^3u}{\\cos u}$ $(u=\\frac t2)$ → 미분."
+  "$\\frac{dy}{dx}=\\frac{\\sin t}{1+\\cos t}=\\tan\\frac t2$이고 $y=2\\sin^2\\frac t2$입니다. 접선의 $x$절편은 놀랍게도 $t$, 법선의 $x$절편은 $t+\\sin t+2\\sin^2\\frac t2\\tan\\frac t2$로 정리됩니다.",
+  "그래서 $\\overline{\\mathrm{QR}}=2\\tan\\frac t2$, $S(t)=\\frac{2\\sin^3(t/2)}{\\cos(t/2)}$입니다. $u=\\frac t2$로 미분하면 $S'(t)=3\\sin^2u+\\sin^2u\\tan^2u$이고 $u=\\frac\\pi3$에서 $\\frac92$입니다."
  ],
  "topic": "여러 가지 미분법",
  "concepts": [
   {
    "h": "반각 공식",
    "p": [
-    "$\\frac{\\sin t}{1+\\cos t}=\\tan\\frac t2$."
+    "$\\frac{\\sin t}{1+\\cos t}=\\tan\\frac t2$, $1-\\cos t=2\\sin^2\\frac t2$입니다."
    ]
   },
   {
-   "h": "접선·법선 절편",
+   "h": "직각삼각형",
    "p": [
-    "$x_0\\mp y_0\\cdot m^{\\mp1}$."
+    "접선과 법선은 $\\mathrm P$에서 수직이므로 $\\mathrm{QR}$이 빗변인 직각삼각형입니다. 높이는 $y$입니다."
+   ]
+  },
+  {
+   "h": "연쇄법칙",
+   "p": [
+    "$S'(t)=\\frac{dS}{du}\\cdot\\frac{du}{dt}=\\frac12\\frac{dS}{du}$입니다."
    ]
   }
  ],
@@ -129,38 +135,24 @@
   },
   {
    "n": 2,
-   "text": "$$\\frac{\\sin t}{1+\\cos t}=\\frac{2 \\sin \\frac{t}{2}\\cos \\frac{t}{2}}{2 \\cos^{2}\\frac{t}{2}}=\\tan \\frac{t}{2}$$",
+   "text": "$$\\frac{\\sin t}{1+\\cos t}=\\frac{2 \\sin \\frac{t}{2}\\cos \\frac{t}{2}}{2 \\cos^{2}\\frac{t}{2}}=\\tan \\frac{t}{2}$$ 이다. $y=1-\\cos t=2 \\sin^{2}\\frac{t}{2}$ 이므로 점 ${\\mathrm{Q}}$ 의 $x$ 좌표는 $t+\\sin t-\\frac{2 \\sin^{2}\\frac{t}{2}}{\\tan \\frac{t}{2}}=t+\\sin t-\\sin t=t$ 이고, 점 ${\\mathrm{R}}$ 의 $x$ 좌표는 $t+\\sin t+2 \\sin^{2}\\frac{t}{2}\\tan \\frac{t}{2}$ 이다. 따라서",
    "uses": [
-    "C2"
+    "C2",
+    "C3"
    ],
    "title": "기울기"
   },
   {
    "n": 3,
-   "text": "이다. $y=1-\\cos t=2 \\sin^{2}\\frac{t}{2}$ 이므로 점 ${\\mathrm{Q}}$ 의 $x$ 좌표는 $t+\\sin t-\\frac{2 \\sin^{2}\\frac{t}{2}}{\\tan \\frac{t}{2}}=t+\\sin t-\\sin t=t$ 이고, 점 ${\\mathrm{R}}$ 의 $x$ 좌표는 $t+\\sin t+2 \\sin^{2}\\frac{t}{2}\\tan \\frac{t}{2}$ 이다. 따라서",
+   "text": "$$\\overline{{\\mathrm{QR}}}=2 \\sin \\frac{t}{2}\\cos \\frac{t}{2}+\\frac{2 \\sin^{3}\\frac{t}{2}}{\\cos \\frac{t}{2}}=2 \\tan \\frac{t}{2},\\,\\,\\,S(t)=\\frac{1}{2}\\times 2 \\tan \\frac{t}{2}\\times 2 \\sin^{2}\\frac{t}{2}=\\frac{2 \\sin^{3}\\frac{t}{2}}{\\cos \\frac{t}{2}}$$ 이다. $u=\\frac{t}{2}$ 라 하면 $S'(t)=\\frac{1}{2}\\times \\frac{d}{du}\\left(\\frac{2 \\sin^{3}u}{\\cos u}\\right)=\\frac{3 \\sin^{2}u \\cos^{2}u+\\sin^{4}u}{\\cos^{2}u}=3 \\sin^{2}u+\\sin^{2}u \\tan^{2}u$ 이다.",
    "uses": [
-    "C3"
-   ],
-   "title": "절편"
-  },
-  {
-   "n": 4,
-   "text": "$$\\overline{{\\mathrm{QR}}}=2 \\sin \\frac{t}{2}\\cos \\frac{t}{2}+\\frac{2 \\sin^{3}\\frac{t}{2}}{\\cos \\frac{t}{2}}=2 \\tan \\frac{t}{2},\\,\\,\\,S(t)=\\frac{1}{2}\\times 2 \\tan \\frac{t}{2}\\times 2 \\sin^{2}\\frac{t}{2}=\\frac{2 \\sin^{3}\\frac{t}{2}}{\\cos \\frac{t}{2}}$$",
-   "uses": [
-    "C3"
+    "C3",
+    "C4"
    ],
    "title": "$S$"
   },
   {
-   "n": 5,
-   "text": "이다. $u=\\frac{t}{2}$ 라 하면 $S'(t)=\\frac{1}{2}\\times \\frac{d}{du}\\left(\\frac{2 \\sin^{3}u}{\\cos u}\\right)=\\frac{3 \\sin^{2}u \\cos^{2}u+\\sin^{4}u}{\\cos^{2}u}=3 \\sin^{2}u+\\sin^{2}u \\tan^{2}u$ 이다.",
-   "uses": [
-    "C4"
-   ],
-   "title": "$S'$"
-  },
-  {
-   "n": 6,
+   "n": 4,
    "text": "$t=\\frac{2 \\pi}{3}$ 이면 $u=\\frac{\\pi}{3}$ 이므로 $S' \\left(\\frac{2 \\pi}{3}\\right)=\\frac{9}{4}+\\frac{3}{4}\\times 3=\\frac{9}{2}$ 이고 $p+q=2+9=11$ 이다.",
    "uses": [
     "C4",
@@ -171,17 +163,26 @@
  ],
  "traps": [
   {
-   "h": "Q의 $x$좌표 $=t$",
-   "cond": "C3",
+   "h": "$\\frac12$ 인수",
+   "cond": "C4",
    "text": [
-    "$\\sin t$가 상쇄."
+    "$u=\\frac t2$이면 $\\frac{du}{dt}=\\frac12$입니다. 빠뜨리면 두 배가 됩니다.",
+    "$\\frac{dS}{du}=9$이고 $S'(t)=\\frac92$입니다."
    ]
   },
   {
-   "h": "$\\frac12$",
+   "h": "$x$절편",
+   "cond": "C3",
+   "text": [
+    "접선의 $x$절편은 $x-\\frac y{y'}$, 법선은 $x+yy'$입니다. 부호를 구별합니다.",
+    "접선의 $x$절편이 $t$로 깔끔하게 나오는 것이 계산의 열쇠입니다."
+   ]
+  },
+  {
+   "h": "값 대입",
    "cond": "C4",
    "text": [
-    "$\\frac{du}{dt}$."
+    "$u=\\frac\\pi3$이면 $\\sin^2u=\\frac34$, $\\tan^2u=3$입니다."
    ]
   }
  ],
@@ -193,8 +194,17 @@
    ],
    "answer": 2,
    "hint": "$u=\\frac\\pi4$: $\\frac32+\\frac12$."
+  },
+  {
+   "h": "변형 2 · 넓이의 제곱",
+   "lead": "넓이를 묻습니다.",
+   "body": [
+    "같은 설정에서 $\\left\\{S\\left(\\frac{2\\pi}3\\right)\\right\\}^2=\\frac qp$일 때 $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수)"
+   ],
+   "answer": 31,
+   "hint": "$S=\\frac{2(\\sqrt3/2)^3}{1/2}=\\frac{3\\sqrt3}2$."
   }
  ],
- "line": "반각으로 기울기 정리 → 넓이 함수 → 미분.",
+ "line": "반각으로 정리하면 접선의 $x$절편이 $t$.",
  "note": ""
 }
