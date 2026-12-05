@@ -1,59 +1,64 @@
 {
- "wrong": "예상 오답 — $\\sqrt{1-u^2}=1-2x^2$로 두어 $h'\\left(\\frac{\\sqrt3}2\\right)$의 부호를 틀린 경우",
+ "wrong": "예상 오답 **19** — $u'$의 계수 $2$를 빠뜨려 $h'\\left(\\frac12\\right)=\\frac2{\\sqrt3}$, $h'\\left(\\frac{\\sqrt3}2\\right)=-2$로 계산한 경우",
  "intro": [
-  "$\\sqrt{1-u^2}=|1-2x^2|$ — 숨은 절댓값.",
-  "$x<\\frac1{\\sqrt2}$이면 $\\frac2{\\sqrt{1-x^2}}$, 크면 음."
+  "$h(x)=g(2x\\sqrt{1-x^2})$는 $x=\\sin\\theta$로 두면 $g(\\sin2\\theta)$입니다. $2\\theta\\le\\frac\\pi2$이면 $2\\theta$, 아니면 $\\pi-2\\theta$이므로 $x=\\frac1{\\sqrt2}$에서 꺾입니다.",
+  "미분으로 보면 $\\sqrt{1-u^2}=|1-2x^2|$이라는 절댓값이 숨어 있어 $x=\\frac1{\\sqrt2}$ 양쪽에서 $h'$의 부호가 바뀝니다. 두 점 $\\frac12$, $\\frac{\\sqrt3}2$가 서로 다른 쪽에 있습니다."
  ],
  "conds": {
   "C1": {
    "label": "역함수",
-   "why": "",
+   "why": "$\\sin$의 역함수 $g$입니다. 치역이 $\\left[-\\frac\\pi2,\\frac\\pi2\\right]$라 $\\cos g>0$.",
    "uses": [
     2
    ]
   },
   "C2": {
    "label": "$h(x)$",
-   "why": "",
+   "why": "배각 공식 꼴의 합성입니다. $u=2x\\sqrt{1-x^2}=\\sin2\\theta$.",
    "uses": [
     3,
-    4,
-    5
+    4
    ]
   },
   "C3": {
    "label": "연결",
-   "why": "",
+   "why": "$h$를 정의하는 연결 문장입니다.",
    "uses": [
     3
    ]
   },
   "C4": {
    "label": "묻는 것",
-   "why": "",
+   "why": "두 미분계수의 곱의 제곱을 묻습니다.",
    "uses": [
-    6
+    5
    ]
   },
   "C5": {
    "label": "단서",
-   "why": "",
+   "why": "$p$, $q$가 서로소인 자연수라는 단서입니다.",
    "uses": [
-    7
+    6
    ]
   }
  },
  "concepts": [
   {
-   "h": "역사인의 도함수",
+   "h": "역사인의 미분",
    "p": [
-    "$\\frac1{\\sqrt{1-x^2}}$."
+    "$g'(x)=\\frac1{\\sqrt{1-x^2}}$. $\\cos g(x)=\\sqrt{1-x^2}$이 양수이기 때문입니다."
    ]
   },
   {
-   "h": "배각",
+   "h": "숨은 절댓값",
    "p": [
-    "$2\\sin\\theta\\cos\\theta=\\sin2\\theta$."
+    "$1-u^2=(1-2x^2)^2$이라 $\\sqrt{1-u^2}=|1-2x^2|$. $x=\\frac1{\\sqrt2}$에서 부호가 바뀝니다."
+   ]
+  },
+  {
+   "h": "치환으로 확인",
+   "p": [
+    "$x=\\sin\\theta$이면 $h=2\\theta$ 또는 $\\pi-2\\theta$. 기울기는 $\\pm\\frac{2}{\\cos\\theta}=\\pm\\frac2{\\sqrt{1-x^2}}$."
    ]
   }
  ],
@@ -82,21 +87,14 @@
   },
   {
    "title": "절댓값",
-   "text": "핵심 관문: $\\sqrt{1-u^{2}}=\\left|1-2 x^{2}\\right|$ 이므로 절댓값이 숨어 있다. $x \\ne \\frac{1}{\\sqrt{2}}$ 일 때 $$h'(x)=\\frac{1}{\\left|1-2 x^{2}\\right|}\\times \\frac{2 \\left(1-2 x^{2}\\right)}{\\sqrt{1-x^{2}}}$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "경우",
-   "text": "이므로 $0<x<\\frac{1}{\\sqrt{2}}$ 이면 $h'(x)=\\frac{2}{\\sqrt{1-x^{2}}}$ , $\\frac{1}{\\sqrt{2}}<x<1$ 이면 $h'(x)=-\\frac{2}{\\sqrt{1-x^{2}}}$ 이다. ( $x=\\sin \\theta$ 로 놓으면 $h(x)$ 는 $2 \\theta$ 또는 $\\pi-2 \\theta$ 이다.)",
+   "text": "핵심 관문: $\\sqrt{1-u^{2}}=\\left|1-2 x^{2}\\right|$ 이므로 절댓값이 숨어 있다. $x \\ne \\frac{1}{\\sqrt{2}}$ 일 때 $$h'(x)=\\frac{1}{\\left|1-2 x^{2}\\right|}\\times \\frac{2 \\left(1-2 x^{2}\\right)}{\\sqrt{1-x^{2}}}$$ 이므로 $0<x<\\frac{1}{\\sqrt{2}}$ 이면 $h'(x)=\\frac{2}{\\sqrt{1-x^{2}}}$ , $\\frac{1}{\\sqrt{2}}<x<1$ 이면 $h'(x)=-\\frac{2}{\\sqrt{1-x^{2}}}$ 이다. ( $x=\\sin \\theta$ 로 놓으면 $h(x)$ 는 $2 \\theta$ 또는 $\\pi-2 \\theta$ 이다.)",
    "uses": [
     "C2"
    ]
   },
   {
    "title": "대입",
-   "text": "$h' \\left(\\frac{1}{2}\\right)=\\frac{2}{\\sqrt \\frac{3}{2}}=\\frac{4}{\\sqrt{3}}$ , $h' \\left(\\frac{\\sqrt{3}}{2}\\right)=-\\frac{2}{\\frac{1}{2}}=-4$ 이므로 그 곱은 $-\\frac{16}{\\sqrt{3}}$ 이고 제곱하면 $\\frac{256}{3}$ 이다.",
+   "text": "$h' \\left(\\frac{1}{2}\\right)=\\frac{2}{\\sqrt{\\frac{3}{4}}}=\\frac{4}{\\sqrt{3}}$ , $h' \\left(\\frac{\\sqrt{3}}{2}\\right)=-\\frac{2}{\\frac{1}{2}}=-4$ 이므로 그 곱은 $-\\frac{16}{\\sqrt{3}}$ 이고 제곱하면 $\\frac{256}{3}$ 이다.",
    "uses": [
     "C4"
    ]
@@ -111,17 +109,24 @@
  ],
  "traps": [
   {
-   "h": "$x=\\frac1{\\sqrt2}$",
+   "h": "절댓값",
    "cond": "C2",
    "text": [
-    "경계."
+    "$\\sqrt{(1-2x^2)^2}=1-2x^2$로 쓰면 $x>\\frac1{\\sqrt2}$에서 부호가 틀립니다. 다만 제곱을 묻기에 여기서는 값이 같아집니다."
    ]
   },
   {
-   "h": "제곱",
+   "h": "$u'$의 계수",
+   "cond": "C2",
+   "text": [
+    "$u'=\\frac{2(1-2x^2)}{\\sqrt{1-x^2}}$. 계수 $2$를 빠뜨리면 두 값 모두 절반이 됩니다."
+   ]
+  },
+  {
+   "h": "$\\sqrt{1-x^2}$",
    "cond": "C4",
    "text": [
-    "부호는 사라지지만 크기는 다르다."
+    "$x=\\frac12$이면 $\\sqrt{\\frac34}=\\frac{\\sqrt3}2$입니다. $h'\\left(\\frac12\\right)=\\frac2{\\sqrt3/2}=\\frac4{\\sqrt3}$."
    ]
   }
  ],
@@ -133,7 +138,16 @@
    ],
    "answer": 162,
    "hint": "$h'\\left(\\frac13\\right)=\\frac3{\\sqrt2}$, $h'\\left(\\frac{2\\sqrt2}3\\right)=-6$."
+  },
+  {
+   "h": "변형 2 · $\\frac1{\\sqrt5}$, $\\frac2{\\sqrt5}$",
+   "lead": "두 점을 바꿉니다.",
+   "body": [
+    "같은 $h$에 대하여 $\\left\\{h'\\left(\\frac1{\\sqrt5}\\right)\\times h'\\left(\\frac2{\\sqrt5}\\right)\\right\\}^2=\\frac qp$일 때, $p+q$의 값을 구하시오. (단, $p$, $q$는 서로소인 자연수)"
+   ],
+   "answer": 101,
+   "hint": "$h'\\left(\\frac1{\\sqrt5}\\right)=\\sqrt5$, $h'\\left(\\frac2{\\sqrt5}\\right)=-2\\sqrt5$: 곱 $-10$."
   }
  ],
- "line": "$\\sqrt{(1-2x^2)^2}$은 절댓값."
+ "line": "$\\sqrt{1-u^2}=|1-2x^2|$ — 숨은 절댓값."
 }
