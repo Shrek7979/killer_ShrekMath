@@ -1,50 +1,55 @@
 {
- "wrong": "예상 오답 — $n\\sin\\frac\\pi{2n}\\to\\frac\\pi2$를 빠뜨려 극한값을 $\\frac2\\pi-\\frac{16}{\\pi^3}$로 쓴 경우",
+ "wrong": "예상 오답 **-70** — 둘째 부분적분에서 부호를 잘못 처리해 $\\int_0^1x^2\\cos\\frac{\\pi x}2dx=\\frac2\\pi+\\frac{16}{\\pi^3}$으로 계산한 경우",
  "intro": [
-  "덧셈정리: $\\sin k\\theta-\\sin(k-1)\\theta=\\sin\\theta\\cos k\\theta+(1-\\cos\\theta)\\sin k\\theta$.",
-  "앞부분은 리만 합 × $n\\sin\\theta$, 뒷부분은 $O\\left(\\frac1n\\right)$."
+  "$\\theta=\\frac\\pi{2n}$이라 하면 $\\sin k\\theta-\\sin(k-1)\\theta=\\sin\\theta\\cos k\\theta+(1-\\cos\\theta)\\sin k\\theta$입니다. 뒷부분은 $n\\theta^2$ 정도라 $0$으로 가고, 앞부분은 $n\\sin\\frac\\pi{2n}\\to\\frac\\pi2$와 구분구적 합의 곱입니다.",
+  "극한은 $\\frac\\pi2\\int_0^1x^2\\cos\\frac{\\pi x}2dx=\\frac\\pi2(\\frac2\\pi-\\frac{16}{\\pi^3})=1-\\frac8{\\pi^2}$이므로 $10(p-q)=90$입니다."
  ],
  "conds": {
   "C1": {
    "label": "극한",
-   "why": "$\\lim\\sum\\left(\\frac kn\\right)^2\\left\\{\\sin\\frac{k\\pi}{2n}-\\sin\\frac{(k-1)\\pi}{2n}\\right\\}=p+\\frac q{\\pi^2}$.",
+   "why": "$\\sin$ 차분이 곱해진 합의 극한입니다.",
    "uses": [
     1,
     2,
     3,
     4,
     5,
-    6,
-    7,
-    8
+    6
    ]
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$10(p-q)$.",
+   "why": "$10(p-q)$를 구합니다.",
    "uses": [
-    9
+    7
    ]
   },
   "C3": {
    "label": "단서",
-   "why": "유리수.",
+   "why": "$p$, $q$가 유리수라는 단서입니다.",
    "uses": [
-    9
+    7
    ]
   }
  },
  "concepts": [
   {
-   "h": "정적분과 급수",
+   "h": "스틸체스 합",
    "p": [
-    "$\\lim\\frac1n\\sum_{k=1}^nf\\left(\\frac kn\\right)=\\int_0^1f(x)dx$."
+    "$\\sum g(\\frac kn)\\{h(\\frac kn)-h(\\frac{k-1}n)\\}\\to\\int g\\,dh$입니다."
    ]
   },
   {
-   "h": "스틸체스 합 직관",
+   "h": "덧셈정리",
    "p": [
-    "$\\sum g(x_k)\\Delta F\\to\\int g\\,dF=\\int gF'dx$."
+    "$\\sin(k-1)\\theta=\\sin k\\theta\\cos\\theta-\\cos k\\theta\\sin\\theta$입니다."
+   ]
+  },
+  {
+   "h": "부분적분 두 번",
+   "p": [
+    "$\\int_0^1x\\sin\\frac{\\pi x}2dx=\\frac4{\\pi^2}$입니다.",
+    "$\\int_0^1x^2\\cos\\frac{\\pi x}2=\\frac2\\pi-\\frac4\\pi\\cdot\\frac4{\\pi^2}$입니다."
    ]
   }
  ],
@@ -58,28 +63,14 @@
   },
   {
    "title": "덧셈정리",
-   "text": "$$\\sin k \\theta-\\sin(k-1)\\theta=\\sin \\theta \\cos k \\theta+(1-\\cos \\theta)\\sin k \\theta$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "분해",
-   "text": "이고 주어진 합은",
+   "text": "$$\\sin k \\theta-\\sin(k-1)\\theta=\\sin \\theta \\cos k \\theta+(1-\\cos \\theta)\\sin k \\theta$$ 이고 주어진 합은",
    "uses": [
     "C1"
    ]
   },
   {
    "title": "식",
-   "text": "$$n \\sin \\frac{\\pi}{2 n}\\times \\frac{1}{n}\\sum_{k=1}^{n}\\left(\\frac{k}{n}\\right)^{2}\\cos \\frac{k \\pi}{2 n}+(1-\\cos \\theta)\\sum_{k=1}^{n}\\left(\\frac{k}{n}\\right)^{2}\\sin \\frac{k \\pi}{2 n}$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "뒷부분",
-   "text": "이다. $0 \\le 1-\\cos \\theta=\\frac{\\sin^{2}\\theta}{1+\\cos \\theta}\\le \\sin^{2}\\theta \\le \\theta^{2}$ 이고 둘째 합의 각 항은 $0$ 이상 $1$ 이하이므로 둘째 부분은 $0$ 이상 $n \\theta^{2}=\\frac{\\pi^{2}}{4 n}$ 이하이고 $0$ 으로 수렴한다. 또 $\\lim_{n \\to \\infty}n \\sin \\frac{\\pi}{2 n}=\\frac{\\pi}{2}$ 이므로 극한값은",
+   "text": "$$n \\sin \\frac{\\pi}{2 n}\\times \\frac{1}{n}\\sum_{k=1}^{n}\\left(\\frac{k}{n}\\right)^{2}\\cos \\frac{k \\pi}{2 n}+(1-\\cos \\theta)\\sum_{k=1}^{n}\\left(\\frac{k}{n}\\right)^{2}\\sin \\frac{k \\pi}{2 n}$$ 이다. $0 \\le 1-\\cos \\theta=\\frac{\\sin^{2}\\theta}{1+\\cos \\theta}\\le \\sin^{2}\\theta \\le \\theta^{2}$ 이고 둘째 합의 각 항은 $0$ 이상 $1$ 이하이므로 둘째 부분은 $0$ 이상 $n \\theta^{2}=\\frac{\\pi^{2}}{4 n}$ 이하이고 $0$ 으로 수렴한다. 또 $\\lim_{n \\to \\infty}n \\sin \\frac{\\pi}{2 n}=\\frac{\\pi}{2}$ 이므로 극한값은",
    "uses": [
     "C1"
    ]
@@ -116,17 +107,28 @@
  ],
  "traps": [
   {
-   "h": "$1-\\cos\\theta\\le\\theta^2$",
+   "h": "부호",
    "cond": "C1",
    "text": [
-    "$n$항 합해도 $\\frac{\\pi^2}{4n}$."
+    "$\\int x^2\\cos=[\\frac2\\pi x^2\\sin]-\\frac4\\pi\\int x\\sin$입니다.",
+    "$10(1+8)=90$입니다."
    ]
   },
   {
-   "h": "직관 검산",
+   "h": "뒷부분",
    "cond": "C1",
    "text": [
-    "$\\int_0^1x^2\\,d\\left(\\sin\\frac{\\pi x}2\\right)$."
+    "$1-\\cos\\theta\\le\\theta^2$이고 항이 $n$개라 $n\\theta^2\\to0$입니다.",
+    "그래서 앞부분만 남습니다."
+   ]
+  },
+  {
+   "h": "$\\frac\\pi2$",
+   "cond": "C1",
+   "text": [
+    "$n\\sin\\frac\\pi{2n}\\to\\frac\\pi2$를 곱합니다.",
+    "$\\frac\\pi2\\cdot\\frac2\\pi=1$입니다.",
+    "$1-\\frac8{\\pi^2}$입니다."
    ]
   }
  ],
@@ -138,7 +140,16 @@
    ],
    "answer": 30,
    "hint": "$\\frac\\pi2\\int_0^1x\\cos\\frac{\\pi x}2dx=1-\\frac2\\pi$."
+  },
+  {
+   "h": "변형 2 · $10p$",
+   "lead": "하나만 묻습니다.",
+   "body": [
+    "같은 극한값 $p+\\frac q{\\pi^2}$에 대하여 $10p$의 값을 구하시오."
+   ],
+   "answer": 10,
+   "hint": "$p=1$."
   }
  ],
- "line": "함숫값의 차 × 가중치 → $\\int g\\,dF$."
+ "line": "차분 곱의 합 = $\\int g\\,dh$."
 }
