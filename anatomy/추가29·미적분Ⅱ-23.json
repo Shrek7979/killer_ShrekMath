@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — 원주각을 중심각으로 바꾸지 않고 ∠POB$=\\theta$로 계산한 경우",
+ "wrong": "예상 오답 **36** — 세 삼각형의 중심각을 모두 $2\\theta$로 잘못 두어 $T=\\frac32\\sin2\\theta$의 상한 $\\frac32$을 쓴 경우",
  "intro": [
-  "원주각 $\\theta$, $2\\theta$ → 중심각 $2\\theta$, $4\\theta$.",
-  "$T=\\sin2\\theta+\\frac12\\sin4\\theta$, $T'=2(2\\cos2\\theta-1)(\\cos2\\theta+1)$."
+  "AB의 중점 O에서 원주각과 중심각의 관계로 $\\angle\\mathrm{POB}=2\\theta$, $\\angle\\mathrm{QOB}=4\\theta$, $\\angle\\mathrm{QOA}=\\pi-4\\theta$입니다. 넓이는 $T=\\frac12\\sin2\\theta+\\frac12\\sin2\\theta+\\frac12\\sin4\\theta$입니다.",
+  "$T'=2(2\\cos2\\theta-1)(\\cos2\\theta+1)$이라 $\\theta=\\frac\\pi6$에서 최대, $S=\\frac{3\\sqrt3}4$, $16S^2=27$입니다."
  ],
  "conds": {
   "C1": {
    "label": "도형",
-   "why": "지름 AB$=2$ 반원 위 P, Q: ∠PAB$=\\theta$, ∠QAB$=2\\theta$.",
+   "why": "지름 $2$인 반원 위 두 점 P, Q의 원주각이 $\\theta$, $2\\theta$입니다.",
    "uses": [
     1,
     2
@@ -15,32 +15,46 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "ABPQ 넓이 최댓값 $S$, $16S^2$.",
+   "why": "사각형 ABPQ의 최대 넓이 $S$로 $16S^2$을 구합니다.",
    "uses": [
     3,
-    4,
-    5
+    4
    ]
   },
   "C3": {
    "label": "단서",
-   "why": "$0<\\theta<\\frac\\pi4$.",
+   "why": "$\\theta$의 범위입니다.",
    "uses": [
-    4
+    3
    ]
   }
  },
  "concepts": [
   {
-   "h": "원주각과 중심각",
+   "h": "중심각",
    "p": [
-    "중심각 = 원주각 × 2."
+    "원주각의 두 배가 중심각입니다.",
+    "$\\angle\\mathrm{POB}=2\\theta$입니다.",
+    "$\\angle\\mathrm{POQ}=2\\theta$입니다.",
+    "$\\angle\\mathrm{QOA}=\\pi-4\\theta$입니다."
    ]
   },
   {
-   "h": "배각",
+   "h": "삼각형 분할",
    "p": [
-    "$\\cos4\\theta=2\\cos^22\\theta-1$."
+    "O를 꼭짓점으로 세 삼각형입니다.",
+    "반지름 $1$이라 넓이는 $\\frac12\\sin$중심각입니다.",
+    "$\\sin(\\pi-4\\theta)=\\sin4\\theta$입니다.",
+    "합을 씁니다."
+   ]
+  },
+  {
+   "h": "최대",
+   "p": [
+    "$T'=2\\cos2\\theta+2\\cos4\\theta$입니다.",
+    "인수분해합니다.",
+    "$\\cos2\\theta=\\frac12$입니다.",
+    "$\\theta=\\frac\\pi6$입니다."
    ]
   }
  ],
@@ -61,14 +75,7 @@
   },
   {
    "title": "식",
-   "text": "$$T(\\theta)=\\frac{1}{2}\\sin 2 \\theta+\\frac{1}{2}\\sin 2 \\theta+\\frac{1}{2}\\sin 4 \\theta=\\sin 2 \\theta+\\frac{1}{2}\\sin 4 \\theta$$",
-   "uses": [
-    "C2"
-   ]
-  },
-  {
-   "title": "미분",
-   "text": "이다. $T'(\\theta)=2 \\cos 2 \\theta+2 \\cos 4 \\theta=2(2 \\cos 2 \\theta-1)(\\cos 2 \\theta+1)$ 이고, $0<\\theta<\\frac{\\pi}{4}$ 에서 $\\cos 2 \\theta+1>0$ 이므로 $T'(\\theta)$ 의 부호는 $\\cos 2 \\theta=\\frac{1}{2}$ , 즉 $\\theta=\\frac{\\pi}{6}$ 에서 양에서 음으로 바뀐다.",
+   "text": "$$T(\\theta)=\\frac{1}{2}\\sin 2 \\theta+\\frac{1}{2}\\sin 2 \\theta+\\frac{1}{2}\\sin 4 \\theta=\\sin 2 \\theta+\\frac{1}{2}\\sin 4 \\theta$$ 이다. $T'(\\theta)=2 \\cos 2 \\theta+2 \\cos 4 \\theta=2(2 \\cos 2 \\theta-1)(\\cos 2 \\theta+1)$ 이고, $0<\\theta<\\frac{\\pi}{4}$ 에서 $\\cos 2 \\theta+1>0$ 이므로 $T'(\\theta)$ 의 부호는 $\\cos 2 \\theta=\\frac{1}{2}$ , 즉 $\\theta=\\frac{\\pi}{6}$ 에서 양에서 음으로 바뀐다.",
    "uses": [
     "C2",
     "C3"
@@ -84,17 +91,36 @@
  ],
  "traps": [
   {
-   "h": "세 삼각형",
+   "h": "중심각",
    "cond": "C1",
    "text": [
-    "OBP, OPQ, OQA."
+    "Q의 중심각은 $4\\theta$입니다.",
+    "모두 $2\\theta$로 두면 $36$이 됩니다.",
+    "원주각을 정확히 바꿉니다.",
+    "그림으로 확인합니다.",
+    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
    ]
   },
   {
-   "h": "$\\theta=\\frac\\pi6$",
+   "h": "범위",
+   "cond": "C3",
+   "text": [
+    "$0<\\theta<\\frac\\pi4$입니다.",
+    "$\\frac\\pi6$이 범위 안입니다.",
+    "끝값은 최대가 아닙니다.",
+    "증감을 확인합니다.",
+    "구한 값을 원래 조건에 대입해 검산합니다."
+   ]
+  },
+  {
+   "h": "계산",
    "cond": "C2",
    "text": [
-    "$\\cos2\\theta=\\frac12$."
+    "$\\sin\\frac\\pi3+\\frac12\\sin\\frac{2\\pi}3$입니다.",
+    "$\\frac{3\\sqrt3}4$입니다.",
+    "제곱 $\\frac{27}{16}$입니다.",
+    "$16$배 $27$입니다.",
+    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
    ]
   }
  ],
@@ -106,7 +132,16 @@
    ],
    "answer": 432,
    "hint": "넓이 $4$배 → $S=3\\sqrt3$."
+  },
+  {
+   "h": "변형 2 · 길이",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "넓이가 최대일 때 $\\overline{\\mathrm{AP}}^2$의 값을 구하시오."
+   ],
+   "answer": 3,
+   "hint": "$\\overline{\\mathrm{AP}}=2\\cos\\frac\\pi6$."
   }
  ],
- "line": "원 위 도형 넓이 → 중심각 분할 → 미분."
+ "line": "원주각 → 중심각 분할 넓이."
 }
