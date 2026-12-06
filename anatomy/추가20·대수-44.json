@@ -1,18 +1,18 @@
 {
- "wrong": "예상 오답 — 원의 반지름을 삼각형 PBC의 외접원으로 계산하거나 PD를 할선 정리 없이 둔 경우",
+ "wrong": "예상 오답 **36** — 원의 반지름 대신 삼각형 PAD의 외접원으로 보고 $\\frac{\\overline{\\mathrm{AD}}^2}{4\\sin^2P}=\\frac{63}{7/4}$를 계산한 경우",
  "intro": [
-  "할선 정리(닮음): PB·PA $=$ PC·PD → PD$=12$.",
-  "$\\sin\\angle\\mathrm{ABC}=\\sin\\angle\\mathrm{PBC}$, AC는 삼각형 PAC에서 → $R=\\frac{\\mathrm{AC}}{2\\sin B}$."
+  "$\\overline{\\mathrm{PA}}=9$이고 내접사각형에서 $\\angle\\mathrm{PBC}=\\angle\\mathrm{ADC}$이므로 삼각형 PBC와 PDA는 닮음, $\\overline{\\mathrm{PD}}=12$입니다. 삼각형 PBC에서 $\\overline{\\mathrm{BC}}^2=7$, $\\cos\\angle\\mathrm{PBC}=\\frac{\\sqrt7}4$라 $\\sin\\angle\\mathrm{ABC}=\\frac34$입니다.",
+  "삼각형 PAC에서 $\\overline{\\mathrm{AC}}^2=81+9-2\\cdot9\\cdot3\\cdot\\frac34=\\frac{99}2$이고 사인법칙으로 $R^2=\\frac{99/2}{4\\cdot9/16}=22$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "원 위 A, B, C, D, 직선 AB와 CD가 원 밖 P에서 만남.",
+   "why": "원 위의 네 점과 두 할선의 교점 P가 원 밖에 있습니다.",
    "uses": []
   },
   "C3": {
    "label": "길이",
-   "why": "PB$=4$, AB$=5$, PC$=3$, $\\cos\\angle\\mathrm{APD}=\\frac34$.",
+   "why": "세 길이와 $\\angle\\mathrm{APD}$의 코사인이 주어집니다.",
    "uses": [
     1,
     2,
@@ -21,23 +21,45 @@
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$R^2$.",
+   "why": "외접원의 반지름의 제곱을 구합니다.",
    "uses": [
     4
    ]
+  },
+  "C2": {
+   "label": "점의 위치",
+   "why": "B는 선분 PA 위, C는 선분 PD 위에 있습니다.",
+   "uses": []
+  },
+  "C4": {
+   "label": "성립",
+   "why": "주어진 값들이 성립한다는 뜻입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
    "h": "할선 정리",
    "p": [
-    "$\\mathrm{PA}\\cdot\\mathrm{PB}=\\mathrm{PC}\\cdot\\mathrm{PD}$."
+    "$\\overline{\\mathrm{PB}}\\cdot\\overline{\\mathrm{PA}}=\\overline{\\mathrm{PC}}\\cdot\\overline{\\mathrm{PD}}$입니다.",
+    "$4\\cdot9=3\\cdot\\overline{\\mathrm{PD}}$에서 $12$입니다.",
+    "닮음으로도 같은 결과입니다."
    ]
   },
   {
-   "h": "내접 사각형의 외각",
+   "h": "내접사각형의 각",
    "p": [
-    "$\\angle\\mathrm{PBC}=\\angle\\mathrm{ADC}$."
+    "$\\angle\\mathrm{ABC}+\\angle\\mathrm{ADC}=\\pi$입니다.",
+    "그래서 $\\sin\\angle\\mathrm{ABC}=\\sin\\angle\\mathrm{PBC}$입니다.",
+    "$\\cos\\angle\\mathrm{PBC}=\\frac{16+7-9}{8\\sqrt7}=\\frac{\\sqrt7}4$입니다."
+   ]
+  },
+  {
+   "h": "사인법칙",
+   "p": [
+    "원은 삼각형 ABC의 외접원입니다.",
+    "$2R=\\frac{\\overline{\\mathrm{AC}}}{\\sin\\angle\\mathrm{ABC}}$입니다.",
+    "$\\overline{\\mathrm{AC}}$는 삼각형 PAC의 코사인법칙으로 구합니다."
    ]
   }
  ],
@@ -73,17 +95,33 @@
  ],
  "traps": [
   {
-   "h": "보각",
-   "cond": "C1",
+   "h": "어느 외접원",
+   "cond": "C5",
    "text": [
-    "$\\angle\\mathrm{ABC}=\\pi-\\angle\\mathrm{PBC}$ — 사인 같음."
+    "삼각형 PAD는 원에 내접하지 않습니다.",
+    "P가 원 밖이라 그 외접원은 다른 원입니다.",
+    "그렇게 하면 $36$이 됩니다.",
+    "A, B, C, D 중 세 점의 삼각형을 써야 합니다."
    ]
   },
   {
-   "h": "외접원",
-   "cond": "C5",
+   "h": "$\\overline{\\mathrm{PA}}$",
+   "cond": "C2",
    "text": [
-    "원은 삼각형 ABC의 외접원."
+    "B가 PA 위에 있으므로 $\\overline{\\mathrm{PA}}=4+5=9$입니다.",
+    "$5$로 쓰면 안 됩니다.",
+    "선분 위의 위치를 읽습니다.",
+    "$\\overline{\\mathrm{AC}}^2$ 계산에 $9$가 들어갑니다."
+   ]
+  },
+  {
+   "h": "보각",
+   "cond": "C3",
+   "text": [
+    "$\\angle\\mathrm{ABC}$와 $\\angle\\mathrm{PBC}$는 보각입니다.",
+    "사인은 같고 코사인은 부호만 다릅니다.",
+    "$\\sin^2=1-\\frac7{16}=\\frac9{16}$입니다.",
+    "외접원 공식에는 사인만 필요합니다."
    ]
   }
  ],
@@ -95,7 +133,16 @@
    ],
    "answer": 8,
    "hint": "BC$^2=7$, $\\angle\\mathrm{PBC}=\\frac\\pi2$, AC$^2=32$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{AD}}^2$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{AD}}^2$의 값을 구하시오."
+   ],
+   "answer": 63,
+   "hint": "$81+144-2\\cdot9\\cdot12\\cdot\\frac34$."
   }
  ],
- "line": "할선 정리 + 보각의 사인 + 사인법칙."
+ "line": "할선 + 내접사각형 보각 + 사인법칙."
 }
