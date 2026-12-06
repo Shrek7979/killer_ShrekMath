@@ -31,23 +31,22 @@
   {
    "h": "극선",
    "p": [
-    "$\\mathrm T(t,0)$의 극선은 $x=\\frac{a^2}t$입니다.",
-    "접점들이 이 직선 위에 있습니다.",
-    "그래서 $\\mathrm{PQ}$는 $x$축에 수직입니다."
+    "T$(t,0)$에서 그은 접선의 접점은 $\\frac{x_1t}{a^2}=1$을 만족하므로 두 접점의 $x$좌표는 $\\frac{a^2}t$입니다.",
+    "PQ가 F를 지나므로 $\\frac{a^2}t=c$, 곧 T$\\left(\\frac{a^2}c,0\\right)$입니다."
    ]
   },
   {
-   "h": "초점 현",
+   "h": "초점 현과 각 조건",
    "p": [
-    "$x=c$에서 $y=\\pm\\frac{b^2}a$입니다.",
-    "이것이 통경의 절반입니다."
+    "P$\\left(c,\\frac{b^2}a\\right)$이고 $\\overline{\\mathrm{TF}}=\\frac{a^2}c-c=\\frac{b^2}c$입니다.",
+    "$\\tan\\frac\\pi6=\\frac{b^2/a}{b^2/c}=\\frac ca$에서 $a=\\sqrt3c$, $b^2=2c^2$입니다."
    ]
   },
   {
-   "h": "각 조건",
+   "h": "넓이로 $c$ 결정",
    "p": [
-    "$\\overline{\\mathrm{TF}}=\\frac{a^2}c-c=\\frac{b^2}c$이라 $\\tan\\angle\\mathrm{PTF}=\\frac ca$입니다.",
-    "$\\frac ca=\\frac1{\\sqrt3}$에서 $a=\\sqrt3c$입니다."
+    "삼각형 PF'Q의 넓이는 $\\frac12\\cdot\\frac{2b^2}a\\cdot2c=\\frac{4c^2}{\\sqrt3}=12\\sqrt3$이므로 $c^2=9$입니다.",
+    "$\\overline{\\mathrm{TF}}=6$, $\\overline{\\mathrm{TF'}}=12$이므로 곱은 $72$입니다."
    ]
   }
  ],
@@ -86,23 +85,24 @@
    "h": "높이",
    "cond": "C3",
    "text": [
-    "$\\mathrm{PQ}$는 $x=c$, $\\mathrm F'$는 $x=-c$라 높이는 $2c$입니다.",
-    "넓이는 $\\frac12\\cdot\\frac{2b^2}a\\cdot2c$입니다."
+    "삼각형 PF'Q의 밑변은 PQ이고 높이는 F'에서 직선 $x=c$까지의 거리 $2c$입니다.",
+    "높이를 $c$로 두면 $c^2=18$이 되어 오답 $144$가 나옵니다."
    ]
   },
   {
-   "h": "각의 크기",
+   "h": "각의 절반",
    "cond": "C2",
    "text": [
-    "$\\angle\\mathrm{PTQ}=\\frac\\pi3$이면 $\\angle\\mathrm{PTF}=\\frac\\pi6$입니다."
+    "두 접선은 $x$축에 대칭이므로 TF와 TP가 이루는 각은 $\\frac\\pi6$입니다.",
+    "$\\frac\\pi3$을 그대로 쓰면 $a$와 $c$의 관계가 틀립니다."
    ]
   },
   {
-   "h": "$\\mathrm T$의 위치",
+   "h": "T의 위치",
    "cond": "C2",
    "text": [
-    "$t=\\frac{a^2}c=\\frac{27}3=9$입니다.",
-    "$\\overline{\\mathrm{TF}}=6$, $\\overline{\\mathrm{TF'}}=12$입니다."
+    "T는 타원 밖에 있으므로 $\\frac{a^2}c>a$입니다.",
+    "$c=3$, $a^2=27$이면 T$(9,0)$이므로 이 조건을 만족합니다."
    ]
   }
  ],
