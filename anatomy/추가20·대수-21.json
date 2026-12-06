@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — $\\angle\\mathrm{ADC}$를 $\\frac23\\pi$로 두거나 BD를 구할 때 코사인 값을 틀린 경우",
+ "wrong": "예상 오답 **49** — $\\overline{\\mathrm{BD}}$ 대신 대각선 $\\overline{\\mathrm{AC}}=7$을 구해 $7\\times7$로 답한 경우",
  "intro": [
-  "AC$=7$, 내접 → $\\angle\\mathrm{ADC}=\\frac\\pi3$ → AD$=8$.",
-  "BD는 두 삼각형의 코사인법칙(또는 톨레미)으로 $\\frac{55}7$."
+  "삼각형 ABC에서 $\\overline{\\mathrm{AC}}^2=9+25+15=49$이고, 원에 내접하므로 $\\angle\\mathrm{ADC}=\\frac\\pi3$입니다. 삼각형 ACD에서 $49=25+\\overline{\\mathrm{AD}}^2-5\\overline{\\mathrm{AD}}$, $\\overline{\\mathrm{AD}}=8$입니다.",
+  "$\\angle\\mathrm{BAD}=\\theta$이면 $\\angle\\mathrm{BCD}=\\pi-\\theta$라 $\\overline{\\mathrm{BD}}^2=73-48\\cos\\theta=50+50\\cos\\theta$에서 $\\cos\\theta=\\frac{23}{98}$, $\\overline{\\mathrm{BD}}=\\frac{55}7$이므로 답은 $55$입니다."
  ],
  "conds": {
   "C1": {
    "label": "사각형",
-   "why": "원에 내접, AB$=3$, BC$=5$, CD$=5$, $\\angle\\mathrm{ABC}=\\frac23\\pi$.",
+   "why": "원에 내접하는 사각형의 세 변과 한 각입니다.",
    "uses": [
     1,
     2,
@@ -16,7 +16,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$7\\times\\overline{\\mathrm{BD}}$.",
+   "why": "$7\\times\\overline{\\mathrm{BD}}$를 구합니다.",
    "uses": [
     4
    ]
@@ -24,15 +24,27 @@
  },
  "concepts": [
   {
-   "h": "원에 내접하는 사각형",
+   "h": "내접 사각형",
    "p": [
-    "대각의 합 $\\pi$."
+    "마주 보는 두 각의 합이 $\\pi$입니다.",
+    "$\\angle\\mathrm{ADC}=\\pi-\\frac{2\\pi}3=\\frac\\pi3$입니다.",
+    "$\\angle\\mathrm{BCD}=\\pi-\\angle\\mathrm{BAD}$입니다."
    ]
   },
   {
-   "h": "톨레미 정리",
+   "h": "코사인법칙 두 번",
    "p": [
-    "$\\mathrm{AC}\\cdot\\mathrm{BD}=\\mathrm{AB}\\cdot\\mathrm{CD}+\\mathrm{BC}\\cdot\\mathrm{AD}$."
+    "대각선 AC를 먼저 구해 AD를 얻습니다.",
+    "대각선 BD를 두 삼각형에서 각각 표현합니다.",
+    "같다고 놓아 $\\cos\\theta$를 구합니다."
+   ]
+  },
+  {
+   "h": "계산",
+   "p": [
+    "$73-48\\cos\\theta=50+50\\cos\\theta$에서 $98\\cos\\theta=23$입니다.",
+    "$\\overline{\\mathrm{BD}}^2=73-\\frac{1104}{98}=\\frac{3025}{49}$입니다.",
+    "$\\overline{\\mathrm{BD}}=\\frac{55}7$입니다."
    ]
   }
  ],
@@ -68,17 +80,30 @@
  ],
  "traps": [
   {
-   "h": "대각",
-   "cond": "C1",
+   "h": "대각선",
+   "cond": "C2",
    "text": [
-    "$\\pi-\\frac23\\pi$."
+    "묻는 것은 BD입니다.",
+    "AC를 쓰면 $49$가 됩니다.",
+    "두 대각선을 구별합니다."
    ]
   },
   {
-   "h": "검산",
-   "cond": "C2",
+   "h": "$\\cos(\\pi-\\theta)$",
+   "cond": "C1",
    "text": [
-    "$7\\cdot\\mathrm{BD}=15+40$."
+    "$\\cos(\\pi-\\theta)=-\\cos\\theta$입니다.",
+    "그래서 삼각형 BCD에서 $+50\\cos\\theta$입니다.",
+    "부호를 주의합니다."
+   ]
+  },
+  {
+   "h": "AD",
+   "cond": "C1",
+   "text": [
+    "$\\overline{\\mathrm{AD}}^2-5\\overline{\\mathrm{AD}}-24=0$에서 $8$입니다.",
+    "음수 근 $-3$은 버립니다.",
+    "$(x-8)(x+3)=0$입니다."
    ]
   }
  ],
@@ -90,7 +115,16 @@
    ],
    "answer": 49,
    "hint": "AD$=8$, BD$=\\frac{9+40}7=7$."
+  },
+  {
+   "h": "변형 2 · $98\\cos\\theta$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "$\\angle\\mathrm{BAD}=\\theta$일 때 $98\\cos\\theta$의 값을 구하시오."
+   ],
+   "answer": 23,
+   "hint": "$73-48c=50+50c$."
   }
  ],
- "line": "내접 사각형 → 대각 + 톨레미."
+ "line": "내접 사각형 = 대각 보각 + 코사인법칙."
 }
