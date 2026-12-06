@@ -3621,7 +3621,7 @@
   "rate": "",
   "full": true,
   "nconds": 2,
-  "nsteps": 5,
+  "nsteps": 4,
   "art": "",
   "snip": [
    {
@@ -3661,7 +3661,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -3681,7 +3681,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 6,
+  "nsteps": 5,
   "art": "",
   "snip": [
    {
@@ -3701,7 +3701,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 12,
+  "nsteps": 10,
   "art": "",
   "snip": [
    {
@@ -3721,7 +3721,7 @@
   "rate": "",
   "full": true,
   "nconds": 3,
-  "nsteps": 7,
+  "nsteps": 6,
   "art": "",
   "snip": [
    {
