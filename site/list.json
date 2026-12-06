@@ -4821,7 +4821,7 @@
   "rate": "",
   "full": true,
   "nconds": 7,
-  "nsteps": 5,
+  "nsteps": 4,
   "art": "",
   "snip": [
    {
@@ -4881,7 +4881,7 @@
   "rate": "",
   "full": true,
   "nconds": 5,
-  "nsteps": 4,
+  "nsteps": 3,
   "art": "",
   "snip": [
    {
@@ -4921,7 +4921,7 @@
   "rate": "",
   "full": true,
   "nconds": 6,
-  "nsteps": 5,
+  "nsteps": 4,
   "art": "",
   "snip": [
    {
