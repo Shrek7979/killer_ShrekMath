@@ -1,52 +1,69 @@
 {
- "wrong": "예상 오답 — 직각을 쓰지 않고 T를 직접 구하려다 접선 계산에서 틀린 경우",
+ "wrong": "예상 오답 **75** — 삼각형 TAB의 높이를 $\\overline{\\mathrm{TF}}=10$ 대신 T의 $y$좌표 $6$으로 둔 경우",
  "intro": [
-  "초점현: AF$=\\frac{2p}{1-\\cos\\theta}$, BF$=\\frac{2p}{1+\\cos\\theta}$ → $\\cos\\theta=\\frac35$.",
-  "두 접선은 준선 위에서 수직, TF ⊥ AB → 넓이 $\\frac12$AB·TF."
+  "F$(4,0)$, 준선 $x=-4$이고 AB 방향을 $(\\cos\\theta,\\sin\\theta)$라 하면 포물선의 정의로 $\\overline{\\mathrm{AF}}=\\frac8{1-\\cos\\theta}$, $\\overline{\\mathrm{BF}}=\\frac8{1+\\cos\\theta}$입니다. $\\overline{\\mathrm{AF}}=4\\overline{\\mathrm{BF}}$에서 $\\cos\\theta=\\frac35$, $\\overline{\\mathrm{AB}}=25$입니다.",
+  "A$(16,16)$, B$(1,-4)$의 두 접선은 수직이고 T$(-4,6)$은 준선 위입니다. TF$\\perp$AB, $\\overline{\\mathrm{TF}}=10$이라 넓이는 $\\frac12\\cdot25\\cdot10=125$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "$y^2=16x$의 초점현 AB (A 제1사분면).",
+   "why": "초점을 지나는 직선과 포물선의 두 교점 A, B입니다.",
    "uses": [
     1,
     2,
-    3,
-    4
+    3
    ]
   },
   "C2": {
    "label": "T",
-   "why": "A, B의 접선의 교점.",
+   "why": "A, B에서의 두 접선의 교점 T입니다.",
    "uses": [
-    7,
-    8,
-    9
+    5,
+    6,
+    7
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "AF$=4$BF일 때 TAB 넓이.",
+   "why": "$\\overline{\\mathrm{AF}}=4\\overline{\\mathrm{BF}}$일 때 삼각형 TAB의 넓이를 구합니다.",
    "uses": [
-    5,
-    6,
-    10,
-    11,
-    12
+    3,
+    4,
+    8,
+    9,
+    10
    ]
   }
  },
  "concepts": [
   {
-   "h": "포물선의 정의",
+   "h": "초점 거리 공식",
    "p": [
-    "초점까지 거리 = 준선까지 거리."
+    "F에서 각 $\\theta$ 방향의 거리는 $\\frac{2p}{1-\\cos\\theta}$입니다.",
+    "반대 방향은 $1+\\cos\\theta$입니다.",
+    "비로 $\\theta$를 구합니다.",
+    "$\\cos\\theta=\\frac35$입니다.",
+    "핵심 성질을 식으로 정확히 옮기는 것이 출발점입니다."
    ]
   },
   {
-   "h": "초점현 극선",
+   "h": "초점 현 접선",
    "p": [
-    "초점현 양 끝 접선은 준선 위에서 직교."
+    "초점 현 양 끝의 접선은 수직입니다.",
+    "교점은 준선 위입니다.",
+    "TF$\\perp$AB입니다.",
+    "유명한 성질입니다.",
+    "계산은 인수 형태를 유지하면 간단해집니다."
+   ]
+  },
+  {
+   "h": "넓이",
+   "p": [
+    "밑변 AB $=25$입니다.",
+    "높이 TF $=\\sqrt{64+36}=10$입니다.",
+    "$125$입니다.",
+    "직각삼각형으로도 확인됩니다.",
+    "같은 유형에서 반복되는 구조입니다."
    ]
   }
  ],
@@ -60,29 +77,16 @@
   },
   {
    "title": "좌표",
-   "text": "$${\\mathrm{A}}(4+\\overline{{\\mathrm{AF}}}\\cos \\theta,\\,\\overline{{\\mathrm{AF}}}\\sin \\theta),{\\mathrm{B}}(4-\\overline{{\\mathrm{BF}}}\\cos \\theta,\\,-\\overline{{\\mathrm{BF}}}\\sin \\theta)$$",
-   "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "정의",
-   "text": "이다. 포물선의 정의(초점까지의 거리 $=$ 준선까지의 거리)에 의하여",
+   "text": "$${\\mathrm{A}}(4+\\overline{{\\mathrm{AF}}}\\cos \\theta,\\,\\overline{{\\mathrm{AF}}}\\sin \\theta),{\\mathrm{B}}(4-\\overline{{\\mathrm{BF}}}\\cos \\theta,\\,-\\overline{{\\mathrm{BF}}}\\sin \\theta)$$ 이다. 포물선의 정의(초점까지의 거리 $=$ 준선까지의 거리)에 의하여",
    "uses": [
     "C1"
    ]
   },
   {
    "title": "식",
-   "text": "$$\\overline{{\\mathrm{AF}}}=(4+\\overline{{\\mathrm{AF}}}\\cos \\theta)+4,\\overline{{\\mathrm{BF}}}=(4-\\overline{{\\mathrm{BF}}}\\cos \\theta)+4$$",
+   "text": "$$\\overline{{\\mathrm{AF}}}=(4+\\overline{{\\mathrm{AF}}}\\cos \\theta)+4,\\overline{{\\mathrm{BF}}}=(4-\\overline{{\\mathrm{BF}}}\\cos \\theta)+4$$ 이므로 $\\overline{{\\mathrm{AF}}}=\\frac{8}{1-\\cos \\theta}$ , $\\overline{{\\mathrm{BF}}}=\\frac{8}{1+\\cos \\theta}$ 이다. $\\overline{{\\mathrm{AF}}}=4 \\overline{{\\mathrm{BF}}}$ 에서 $1+\\cos \\theta=4(1-\\cos \\theta)$ , $\\cos \\theta=\\frac{3}{5}$ , $\\sin \\theta=\\frac{4}{5}$ 이다.",
    "uses": [
-    "C1"
-   ]
-  },
-  {
-   "title": "$\\theta$",
-   "text": "이므로 $\\overline{{\\mathrm{AF}}}=\\frac{8}{1-\\cos \\theta}$ , $\\overline{{\\mathrm{BF}}}=\\frac{8}{1+\\cos \\theta}$ 이다. $\\overline{{\\mathrm{AF}}}=4 \\overline{{\\mathrm{BF}}}$ 에서 $1+\\cos \\theta=4(1-\\cos \\theta)$ , $\\cos \\theta=\\frac{3}{5}$ , $\\sin \\theta=\\frac{4}{5}$ 이다.",
-   "uses": [
+    "C1",
     "C3"
    ]
   },
@@ -138,17 +142,36 @@
  ],
  "traps": [
   {
-   "h": "준선 위",
-   "cond": "C2",
+   "h": "높이",
+   "cond": "C3",
    "text": [
-    "T$(-4,6)$."
+    "높이는 T에서 AB까지 거리 TF입니다.",
+    "T의 $y$좌표가 아닙니다.",
+    "$6$으로 두면 $75$가 됩니다.",
+    "수직 성질을 씁니다.",
+    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
    ]
   },
   {
-   "h": "두 방법",
+   "h": "$\\cos\\theta$",
    "cond": "C3",
    "text": [
-    "$\\frac12$TA·TB$=\\frac12$AB·TF."
+    "$1+\\cos=4(1-\\cos)$입니다.",
+    "$\\cos\\theta=\\frac35$입니다.",
+    "방향을 확인합니다.",
+    "A가 제1사분면입니다.",
+    "구한 값을 원래 조건에 대입해 검산합니다."
+   ]
+  },
+  {
+   "h": "T 좌표",
+   "cond": "C2",
+   "text": [
+    "두 접선을 연립하면 $(-4,6)$입니다.",
+    "준선 위입니다.",
+    "검산합니다.",
+    "$x=-4$입니다.",
+    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
    ]
   }
  ],
@@ -160,7 +183,16 @@
    ],
    "answer": 500,
    "hint": "넓이 $\\propto p^2$: $125\\times4$."
+  },
+  {
+   "h": "변형 2 · 수직 현",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "같은 설정에서 $\\overline{\\mathrm{AF}}=\\overline{\\mathrm{BF}}$일 때 삼각형 TAB의 넓이를 구하시오."
+   ],
+   "answer": 64,
+   "hint": "$\\overline{\\mathrm{AB}}=16$, $\\overline{\\mathrm{TF}}=8$."
   }
  ],
- "line": "초점현의 접선 → 준선 위 직각."
+ "line": "초점 현 = 수직 접선 + 준선 위 교점."
 }
