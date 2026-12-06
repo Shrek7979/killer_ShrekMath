@@ -1,27 +1,27 @@
 {
- "wrong": "예상 오답 — $\\angle\\mathrm{ADB}$의 사인을 $\\sin(\\pi-C)$가 아닌 $\\cos C$ 등으로 쓴 경우",
+ "wrong": "예상 오답 **98** — D를 C와 같은 점으로 두어 $\\overline{\\mathrm{BD}}=7$로 계산한 경우",
  "intro": [
-  "BC$=7$, $\\cos C=\\frac17$; AD$=$AC → 이등변, DC$=2\\cdot5\\cos C$.",
-  "$\\sin\\angle\\mathrm{ADB}=\\sin C$ → $R=\\frac{\\mathrm{AB}}{2\\sin C}$."
+  "$\\overline{\\mathrm{BC}}^2=64+25-40=49$, $\\overline{\\mathrm{BC}}=7$이고 $\\cos C=\\frac{25+49-64}{70}=\\frac17$입니다. $\\overline{\\mathrm{AD}}=\\overline{\\mathrm{AC}}$이므로 삼각형 ACD는 이등변이고 $\\overline{\\mathrm{DC}}=2\\cdot5\\cos C=\\frac{10}7$, $\\overline{\\mathrm{BD}}=\\frac{39}7$입니다.",
+  "$\\sin\\angle\\mathrm{ADB}=\\sin C=\\frac{4\\sqrt3}7$이므로 $R=\\frac8{2\\sin C}=\\frac7{\\sqrt3}$, $R^2=\\frac{49}3$이고 $39+49=88$입니다."
  ],
  "conds": {
   "C1": {
    "label": "삼각형",
-   "why": "AB$=8$, AC$=5$, $\\angle\\mathrm A=\\frac\\pi3$.",
+   "why": "두 변과 끼인각이 주어진 삼각형 ABC입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "점 D",
-   "why": "BC 위, AD$=5$, D$\\ne$C.",
+   "why": "BC 위의 점 D(C가 아님)에서 $\\overline{\\mathrm{AD}}=5$입니다.",
    "uses": [
     2
    ]
   },
   "C3": {
    "label": "묻는 것",
-   "why": "$7\\overline{\\mathrm{BD}}+3R^2$.",
+   "why": "$7\\overline{\\mathrm{BD}}+3R^2$를 구합니다.",
    "uses": [
     3,
     4
@@ -30,15 +30,27 @@
  },
  "concepts": [
   {
-   "h": "이등변삼각형",
+   "h": "이등변 삼각형",
    "p": [
-    "밑변 $=2\\times$빗변$\\times\\cos$밑각."
+    "$\\overline{\\mathrm{AD}}=\\overline{\\mathrm{AC}}=5$입니다.",
+    "밑변 DC는 $2\\cdot\\overline{\\mathrm{AC}}\\cos C$입니다.",
+    "$\\frac{10}7$입니다."
+   ]
+  },
+  {
+   "h": "보각의 사인",
+   "p": [
+    "$\\angle\\mathrm{ADB}=\\pi-\\angle\\mathrm{ADC}=\\pi-C$입니다.",
+    "$\\sin(\\pi-C)=\\sin C$입니다.",
+    "$\\sin C=\\sqrt{1-\\frac1{49}}=\\frac{4\\sqrt3}7$입니다."
    ]
   },
   {
    "h": "사인법칙",
    "p": [
-    "$\\sin(\\pi-x)=\\sin x$."
+    "삼각형 ABD에서 AB의 대각은 $\\angle\\mathrm{ADB}$입니다.",
+    "$2R=\\frac8{\\sin C}$입니다.",
+    "$R^2=\\frac{49}3$입니다."
    ]
   }
  ],
@@ -74,17 +86,30 @@
  ],
  "traps": [
   {
-   "h": "보각",
-   "cond": "C3",
+   "h": "D$\\ne$C",
+   "cond": "C2",
    "text": [
-    "$\\angle\\mathrm{ADB}=\\pi-\\angle\\mathrm{ADC}$."
+    "$\\overline{\\mathrm{AD}}=5$인 점은 C와 다른 한 점이 더 있습니다.",
+    "C로 두면 $98$이 됩니다.",
+    "이등변 삼각형의 다른 밑각 꼭짓점입니다."
    ]
   },
   {
-   "h": "$\\cos C>0$",
-   "cond": "C2",
+   "h": "대각",
+   "cond": "C3",
    "text": [
-    "D가 BC 안에 있음."
+    "AB의 대각은 $\\angle\\mathrm{ADB}$입니다.",
+    "$\\angle\\mathrm{BAD}$가 아닙니다.",
+    "보각의 사인을 씁니다."
+   ]
+  },
+  {
+   "h": "$\\cos C$",
+   "cond": "C1",
+   "text": [
+    "$\\frac{25+49-64}{2\\cdot5\\cdot7}=\\frac17$입니다.",
+    "BC를 먼저 구해야 합니다.",
+    "순서를 지킵니다."
    ]
   }
  ],
@@ -96,7 +121,16 @@
    ],
    "answer": 330,
    "hint": "BC$=13$, $\\cos C=\\frac1{26}$, BD$=\\frac{161}{13}$, $R^2=\\frac{169}3$."
+  },
+  {
+   "h": "변형 2 · $7\\overline{\\mathrm{DC}}+3R^2$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $7\\times\\overline{\\mathrm{DC}}+3R^2$의 값을 구하시오."
+   ],
+   "answer": 59,
+   "hint": "$10+49$."
   }
  ],
- "line": "이등변 + 보각의 사인."
+ "line": "같은 길이 = 이등변 + 보각 사인."
 }

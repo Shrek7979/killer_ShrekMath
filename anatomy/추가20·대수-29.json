@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — BD:DC를 $1:1$로 두거나 $\\angle\\mathrm{ADB}$를 이용하다 외접원 반지름을 틀린 경우",
+ "wrong": "예상 오답 **18** — $\\cos\\frac{2\\pi}3$의 부호를 놓쳐 $\\overline{\\mathrm{BC}}^2=27$로 계산한 경우",
  "intro": [
-  "BC$=3\\sqrt7$, 이등분선 → BD:DC$=$AB:AC$=2:1$.",
-  "두 삼각형 모두 A의 각이 $\\frac\\pi3$ → $R=\\frac{\\text{대변}}{2\\sin\\frac\\pi3}$."
+  "코사인법칙으로 $\\overline{\\mathrm{BC}}^2=36+9+18=63$, $\\overline{\\mathrm{BC}}=3\\sqrt7$이고, 각의 이등분선이라 $\\overline{\\mathrm{BD}}:\\overline{\\mathrm{DC}}=6:3$이므로 $\\overline{\\mathrm{BD}}=2\\sqrt7$, $\\overline{\\mathrm{DC}}=\\sqrt7$입니다.",
+  "두 삼각형 모두 A에서의 각이 $\\frac\\pi3$이므로 사인법칙으로 $R_1=\\frac{2\\sqrt7}{\\sqrt3}$, $R_2=\\frac{\\sqrt7}{\\sqrt3}$이고 $9R_1R_2=9\\cdot\\frac{14}3=42$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "AB$=6$, AC$=3$, $\\angle\\mathrm A=\\frac23\\pi$, 이등분선 AD.",
+   "why": "두 변과 끼인각이 주어진 삼각형에서 각 A의 이등분선이 BC와 만나는 점이 D입니다.",
    "uses": [
     1,
     2
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$9R_1R_2$.",
+   "why": "두 삼각형 ABD, ADC의 외접원 반지름의 곱의 $9$배를 구합니다.",
    "uses": [
     3
    ]
@@ -23,15 +23,27 @@
  },
  "concepts": [
   {
-   "h": "각의 이등분선",
+   "h": "이등분선 정리",
    "p": [
-    "BD:DC$=$AB:AC."
+    "$\\overline{\\mathrm{BD}}:\\overline{\\mathrm{DC}}=\\overline{\\mathrm{AB}}:\\overline{\\mathrm{AC}}=2:1$입니다.",
+    "$\\overline{\\mathrm{BC}}=3\\sqrt7$을 $2:1$로 나눕니다.",
+    "넓이 비로도 같은 결과입니다."
    ]
   },
   {
    "h": "사인법칙",
    "p": [
-    "$\\frac a{\\sin A}=2R$."
+    "삼각형 ABD에서 BD의 대각은 $\\angle\\mathrm{BAD}=\\frac\\pi3$입니다.",
+    "$2R_1=\\frac{2\\sqrt7}{\\sin\\frac\\pi3}$입니다.",
+    "삼각형 ADC도 같은 각을 씁니다."
+   ]
+  },
+  {
+   "h": "곱",
+   "p": [
+    "$R_1R_2=\\frac{2\\sqrt7\\cdot\\sqrt7}{3}=\\frac{14}3$입니다.",
+    "$9$를 곱하면 $42$입니다.",
+    "$\\sin^2\\frac\\pi3=\\frac34$을 씁니다."
    ]
   }
  ],
@@ -60,17 +72,30 @@
  ],
  "traps": [
   {
-   "h": "$\\frac\\pi3$",
+   "h": "코사인 부호",
    "cond": "C1",
    "text": [
-    "$\\frac23\\pi$의 절반."
+    "$\\cos\\frac{2\\pi}3=-\\frac12$이라 $-2\\cdot6\\cdot3\\cdot(-\\frac12)=+18$입니다.",
+    "부호를 놓치면 $27$이 되어 $18$이 나옵니다.",
+    "둔각이면 대변이 더 깁니다."
    ]
   },
   {
-   "h": "대변",
+   "h": "대각 선택",
+   "cond": "C2",
+   "text": [
+    "BD의 대각은 $\\angle\\mathrm{BAD}$입니다.",
+    "$\\angle\\mathrm{B}$나 $\\angle\\mathrm{ADB}$가 아닙니다.",
+    "이등분으로 두 대각이 같습니다."
+   ]
+  },
+  {
+   "h": "비의 방향",
    "cond": "C1",
    "text": [
-    "BD, DC가 각 A의 대변."
+    "AB에 가까운 쪽 BD가 더 깁니다.",
+    "$\\overline{\\mathrm{BD}}=2\\sqrt7$입니다.",
+    "바꿔도 곱은 같습니다."
    ]
   }
  ],
@@ -82,7 +107,16 @@
    ],
    "answer": 13,
    "hint": "BC$=2\\sqrt{13}$, BD$=\\frac{3\\sqrt{13}}2$, DC$=\\frac{\\sqrt{13}}2$."
+  },
+  {
+   "h": "변형 2 · $3(R_1^2+R_2^2)$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $3(R_1^2+R_2^2)$의 값을 구하시오."
+   ],
+   "answer": 35,
+   "hint": "$3\\left(\\frac{28}3+\\frac73\\right)$."
   }
  ],
- "line": "이등분선 비 + 같은 각의 사인법칙."
+ "line": "이등분선 + 사인법칙."
 }
