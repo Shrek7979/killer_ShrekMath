@@ -1,5 +1,5 @@
 {
- "wrong": "예상 오답 — 속력 $4|1-2\\cos3\\theta|$의 절댓값을 빼고 적분해 길이를 $8\\pi$로 구한 경우",
+ "wrong": "예상 오답 **80** — 길이 적분에서 $u=3\\theta$로 치환할 때 $d\\theta=\\frac{du}3$의 $\\frac13$을 빠뜨려 길이를 세 배로 구한 경우",
  "intro": [
   "속도 $=4(1-2\\cos3\\theta)(-\\sin\\theta,\\cos\\theta)$ — 방향이 $\\theta$로 고르게 돎.",
   "법선 $(\\cos\\theta,\\sin\\theta)$와의 내적 $4+\\cos3\\theta$ → 마주 보는 두 접선 사이 거리 $8$."
@@ -48,23 +48,42 @@
   },
   "C8": {
    "label": "유리수",
-   "why": "$a$, $b$ 유리수.",
+   "why": "$a$, $b$가 유리수라 길이 $\\frac83\\pi+16\\sqrt3$에서 $a$, $b$가 하나로 정해집니다.",
    "uses": [
     11
    ]
+  },
+  "C1": {
+   "label": "설정",
+   "why": "곡선이 매개변수 $\\theta$ 한 바퀴($0\\sim2\\pi$)로 주어지므로 길이와 접선을 모두 $\\theta$로 계산합니다.",
+   "uses": []
+  },
+  "C3": {
+   "label": "성립",
+   "why": "주어진 두 식이 곡선 $C$의 매개변수 표현이라는 뜻입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "곱→합",
+   "h": "덧셈정리로 속도 묶기",
    "p": [
-    "$\\sin4\\theta-\\sin2\\theta=2\\cos3\\theta\\sin\\theta$."
+    "$\\sin4\\theta-\\sin2\\theta=2\\cos3\\theta\\sin\\theta$, $\\cos2\\theta+\\cos4\\theta=2\\cos3\\theta\\cos\\theta$를 쓰면 속도가 $4(1-2\\cos3\\theta)(-\\sin\\theta,\\cos\\theta)$로 묶입니다.",
+    "따라서 속력은 $4|1-2\\cos3\\theta|$이고, 속도의 방향은 항상 $(-\\sin\\theta,\\cos\\theta)$ 또는 그 반대입니다."
    ]
   },
   {
-   "h": "지지함수",
+   "h": "절댓값이 있는 길이 적분",
    "p": [
-    "접선 $x\\cos\\theta+y\\sin\\theta=h(\\theta)$."
+    "$1-2\\cos3\\theta$는 $\\cos3\\theta=\\frac12$인 여섯 점에서 부호가 바뀌므로 길이는 $4\\int_0^{2\\pi}|1-2\\cos3\\theta|d\\theta$입니다.",
+    "$u=3\\theta$로 치환하고 주기성을 쓰면 $8\\int_0^\\pi|1-2\\cos u|du=8\\left(\\frac\\pi3+2\\sqrt3\\right)$입니다."
+   ]
+  },
+  {
+   "h": "접선과 원점 사이 거리",
+   "p": [
+    "접선의 법선 방향이 $(\\cos\\theta,\\sin\\theta)$이므로 접선은 $x\\cos\\theta+y\\sin\\theta=4+\\cos3\\theta$입니다.",
+    "$\\theta+\\pi$에서의 접선은 같은 방향의 평행선이고 두 상수의 합으로 거리 $d(\\theta)=8$이 일정하게 나옵니다."
    ]
   }
  ],
@@ -150,17 +169,27 @@
  ],
  "traps": [
   {
-   "h": "절댓값",
+   "h": "치환의 $\\frac13$",
    "cond": "C5",
    "text": [
-    "첨점 $6$개에서 부호가 바뀜."
+    "$u=3\\theta$로 바꾸면 $d\\theta=\\frac{du}3$이고 구간은 $[0,6\\pi]$가 됩니다.",
+    "$\\frac13$을 빠뜨리면 길이가 세 배가 되어 오답 $80$이 나옵니다."
    ]
   },
   {
-   "h": "$d$ 일정",
+   "h": "속력의 절댓값",
+   "cond": "C5",
+   "text": [
+    "$1-2\\cos3\\theta$가 음수인 구간에서도 속력은 양수이므로 절댓값을 씌워야 합니다.",
+    "절댓값 없이 적분하면 $\\sqrt3$ 항이 상쇄되어 길이가 $8\\pi$로 줄어듭니다."
+   ]
+  },
+  {
+   "h": "$\\cos3\\theta$의 처리",
    "cond": "C6",
    "text": [
-    "$(4+\\cos3\\theta)+(4-\\cos3\\theta)=8$."
+    "$x\\cos\\theta+y\\sin\\theta$를 덧셈정리로 정리하면 $2\\cos3\\theta-\\cos3\\theta=\\cos3\\theta$가 남습니다.",
+    "$\\theta+\\pi$에서는 $\\cos3(\\theta+\\pi)=-\\cos3\\theta$이므로 두 접선의 상수를 더할 때 $\\cos3\\theta$가 지워집니다."
    ]
   }
  ],
