@@ -37,25 +37,24 @@
  },
  "concepts": [
   {
-   "h": "역함수",
+   "h": "방정식의 근을 역함수로",
    "p": [
-    "$\\varphi'=1+\\cos x\\ge0$이라 증가합니다.",
-    "$\\varphi'=0$인 점은 고립되어 있습니다."
+    "$\\varphi(x)=x+\\sin x$는 증가하고 $\\varphi(0)=0$, $\\varphi(\\pi)=\\pi$이므로 $x_k=g\\left(\\frac{k\\pi}n\\right)$, $g=\\varphi^{-1}$입니다.",
+    "근을 직접 구할 수 없어도 역함수 값으로 쓰면 리만 합으로 다룰 수 있습니다."
    ]
   },
   {
-   "h": "구분구적",
+   "h": "구분구적법",
    "p": [
-    "$\\frac1n\\sum F(\\frac{k\\pi}n)\\to\\frac1\\pi\\int_0^\\pi F$입니다.",
-    "그래서 $x_k=g(\\frac{k\\pi}n)$입니다."
+    "$\\frac1n\\sum g\\left(\\frac{k\\pi}n\\right)\\sin g\\left(\\frac{k\\pi}n\\right)$은 구간 $[0,\\pi]$를 $n$등분한 합이므로 $\\frac1\\pi\\int_0^\\pi g(y)\\sin g(y)dy$로 수렴합니다.",
+    "간격이 $\\frac\\pi n$인데 앞에 $\\frac1n$이 있으므로 $\\frac1\\pi$이 붙습니다."
    ]
   },
   {
-   "h": "배각",
+   "h": "치환과 배각",
    "p": [
-    "$\\sin t\\cos t=\\frac12\\sin2t$입니다.",
-    "$\\int_0^\\pi t\\sin2t\\,dt=-\\frac\\pi2$입니다.",
-    "$\\frac12\\int_0^\\pi t\\sin2t=-\\frac\\pi4$입니다."
+    "$y=\\varphi(t)$로 바꾸면 $\\frac1\\pi\\int_0^\\pi t\\sin t(1+\\cos t)dt$이고 $\\sin t\\cos t=\\frac12\\sin2t$입니다.",
+    "$\\int_0^\\pi t\\sin t\\,dt=\\pi$, $\\int_0^\\pi t\\sin2t\\,dt=-\\frac\\pi2$이므로 $L=\\frac34$입니다."
    ]
   }
  ],
@@ -99,28 +98,27 @@
  ],
  "traps": [
   {
-   "h": "야코비안",
+   "h": "치환의 $dy$",
    "cond": "C4",
    "text": [
-    "$dy=\\varphi'(t)dt=(1+\\cos t)dt$를 곱합니다.",
-    "$1+\\cos t$를 빠뜨리면 $L=1$입니다."
+    "$y=\\varphi(t)$로 치환하면 $dy=(1+\\cos t)dt$가 피적분함수에 곱해집니다.",
+    "이를 빠뜨리면 $L=1$이 되어 오답 $100$이 나옵니다."
    ]
   },
   {
-   "h": "$\\frac1\\pi$",
+   "h": "$\\frac1\\pi$ 계수",
    "cond": "C4",
    "text": [
-    "구간 길이가 $\\pi$라 $\\frac1n=\\frac1\\pi\\cdot\\frac\\pi n$입니다.",
-    "$\\frac1\\pi\\cdot\\frac{3\\pi}4=\\frac34$입니다."
+    "리만 합을 적분으로 바꿀 때 $\\frac1n=\\frac1\\pi\\cdot\\frac\\pi n$으로 나누어 씁니다.",
+    "$\\frac1\\pi$을 빠뜨리면 $L$이 $\\pi$배가 되어 정수 답이 나오지 않습니다."
    ]
   },
   {
-   "h": "부분적분",
+   "h": "$t\\sin2t$의 부분적분",
    "cond": "C4",
    "text": [
-    "$\\int_0^\\pi t\\sin t=\\pi$입니다.",
-    "$\\pi+\\frac12(-\\frac\\pi2)=\\frac{3\\pi}4$입니다.",
-    "$[-t\\cos t]_0^\\pi=\\pi$입니다."
+    "$\\int_0^\\pi t\\sin2t\\,dt=\\left[-\\frac{t\\cos2t}2\\right]_0^\\pi+\\int_0^\\pi\\frac{\\cos2t}2dt=-\\frac\\pi2$입니다.",
+    "부호를 놓치면 $L=\\frac54$로 틀립니다."
    ]
   }
  ],
