@@ -26,21 +26,24 @@
  },
  "concepts": [
   {
-   "h": "두 정의 결합",
+   "h": "두 정의의 결합",
    "p": [
-    "합 $2a$, 차 $2m$에서 두 초점 거리를 $a\\pm m$으로 씁니다."
+    "P는 제1사분면에 있어 쌍곡선의 오른쪽 가지 위이므로 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$, $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2m$입니다.",
+    "따라서 $\\overline{\\mathrm{PF}}=a-m$, $\\overline{\\mathrm{PF'}}=a+m$이고 곱은 $a^2-m^2$입니다."
    ]
   },
   {
    "h": "내적과 넓이",
    "p": [
-    "$|\\mathbf u||\\mathbf v|\\cos\\theta$와 $\\frac12|\\mathbf u||\\mathbf v|\\sin\\theta$를 제곱해 더합니다."
+    "$\\angle\\mathrm{F'PF}=\\theta$라 하면 $(a^2-m^2)\\cos\\theta=7$, $\\frac12(a^2-m^2)\\sin\\theta=12$입니다.",
+    "두 식을 제곱해 더하면 $(a^2-m^2)^2=49+576$이므로 $a^2-m^2=25$입니다."
    ]
   },
   {
-   "h": "중선 정리",
+   "h": "중점으로 거리",
    "p": [
-    "$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2\\overline{\\mathrm{PO}}^2+2\\overline{\\mathrm{OF}}^2$입니다."
+    "O가 FF'의 중점이므로 $\\vec{\\mathrm{PF}}\\cdot\\vec{\\mathrm{PF'}}=\\overline{\\mathrm{PO}}^2-25=7$에서 $\\overline{\\mathrm{PO}}^2=32$입니다.",
+    "중선정리로 $a^2+m^2=57$을 얻으면 $a^2=41$, $m^2=16$이고 곱은 $656$입니다."
    ]
   }
  ],
@@ -87,24 +90,25 @@
    "h": "묻는 것",
    "cond": "C2",
    "text": [
-    "곱 $a^2m^2$을 묻습니다.",
-    "그래서 $a^2m^2=41\\times16=656$입니다."
+    "문제가 요구하는 값은 두 제곱의 합이 아니라 곱 $a^2\\times m^2$입니다.",
+    "합 $41+16=57$을 답하면 오답이 나옵니다.",
+    "마지막에 문제의 요구 형태를 다시 읽는 습관이 필요합니다."
    ]
   },
   {
    "h": "오른쪽 가지",
    "cond": "C1",
    "text": [
-    "제$1$사분면이라 $\\overline{\\mathrm{PF'}}>\\overline{\\mathrm{PF}}$입니다.",
-    "그래서 $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2m$입니다."
+    "제1사분면의 점은 F에 더 가까우므로 $\\overline{\\mathrm{PF'}}>\\overline{\\mathrm{PF}}$입니다.",
+    "가지를 반대로 보면 $\\overline{\\mathrm{PF}}=a+m$이 되어 식이 바뀝니다."
    ]
   },
   {
    "h": "존재 확인",
    "cond": "C1",
    "text": [
-    "$b^2=16$, $n^2=9$로 실제 교점이 있습니다.",
-    "P$\\left(\\frac{4\\sqrt{41}}5,\\frac{12}5\\right)$입니다."
+    "$a^2=41$, $m^2=16$일 때 두 곡선이 실제로 제1사분면에서 만나는지 확인합니다.",
+    "교점 $\\left(\\frac{4\\sqrt{41}}5,\\frac{12}5\\right)$이 있으므로 조건을 만족합니다."
    ]
   }
  ],
