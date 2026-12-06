@@ -1,5 +1,5 @@
 {
- "wrong": "예상 오답 — 반지름의 비가 $\\mathrm P$에 따라 변한다고 보거나, $\\overline{\\mathrm{AP}}$가 같은 점이 두 개인 경우를 하나로 센 경우",
+ "wrong": "예상 오답 **252** — 삼각형의 넓이를 $\\overline{\\mathrm{BC}}\\times\\overline{\\mathrm{AH}}=21\\times12$로 계산해 $\\frac12$을 빠뜨린 경우",
  "intro": [
   "보각의 사인이 같아 $R_1:R_2=\\overline{\\mathrm{AB}}:\\overline{\\mathrm{AC}}=13:20$.",
   "$\\overline{\\mathrm O_1\\mathrm O_2}\\sin\\angle\\mathrm{APB}=\\frac12\\overline{\\mathrm{BC}}$ → $\\overline{\\mathrm O_1\\mathrm O_2}\\propto\\overline{\\mathrm{AP}}$."
@@ -43,23 +43,37 @@
   },
   "C7": {
    "label": "묻는 것",
-   "why": "넓이.",
+   "why": "결정된 삼각형의 밑변 BC와 높이 AH로 넓이를 구합니다.",
    "uses": [
     8
    ]
+  },
+  "C3": {
+   "label": "연결",
+   "why": "아래 세 조건으로 삼각형 ABC의 모양과 크기를 결정한다는 연결입니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "사인법칙",
+   "h": "사인법칙과 반지름의 비",
    "p": [
-    "$\\overline{\\mathrm{AB}}=2R_1\\sin\\angle\\mathrm{APB}$."
+    "$\\angle\\mathrm{APB}$와 $\\angle\\mathrm{APC}$는 보각이라 사인값이 같으므로 $R_1:R_2=\\overline{\\mathrm{AB}}:\\overline{\\mathrm{AC}}$입니다.",
+    "따라서 (가)는 $\\overline{\\mathrm{AB}}:\\overline{\\mathrm{AC}}=13:20$을 뜻합니다."
    ]
   },
   {
-   "h": "수직이등분선",
+   "h": "두 중심 사이 거리",
    "p": [
-    "중심의 정사영은 현의 중점."
+    "$\\mathrm O_1$, $\\mathrm O_2$를 BC 위로 내리면 BP, PC의 중점이 되어 $\\overline{\\mathrm O_1\\mathrm O_2}\\sin\\angle\\mathrm{APB}=\\frac12\\overline{\\mathrm{BC}}$입니다.",
+    "$\\sin\\angle\\mathrm{APB}=\\frac{\\overline{\\mathrm{AH}}}{\\overline{\\mathrm{AP}}}$이므로 $\\overline{\\mathrm O_1\\mathrm O_2}$는 $\\overline{\\mathrm{AP}}$에 비례합니다."
+   ]
+  },
+  {
+   "h": "최솟값과 한 점 조건",
+   "p": [
+    "최솟값은 P$=$H일 때 $\\frac12\\overline{\\mathrm{BC}}=\\frac{21}2$이므로 $\\overline{\\mathrm{BC}}=21$입니다.",
+    "$\\overline{\\mathrm{AP}}$가 한 점에서만 정해지는 값은 짧은 변 $13t$에서 나오므로 높이는 $12t$이고 $21t=21$에서 넓이는 $\\frac12\\cdot21\\cdot12=126$입니다."
    ]
   }
  ],
@@ -123,17 +137,28 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm H$의 위치",
-   "cond": "C5",
+   "h": "넓이 공식",
+   "cond": "C7",
    "text": [
-    "수선의 발이 변 위에 있어야 최솟값 존재."
+    "삼각형의 넓이는 밑변과 높이의 곱의 절반입니다.",
+    "$\\frac12$을 빠뜨리면 오답 $252$가 나옵니다.",
+    "마지막 단계에서 공식을 다시 적어 보는 습관이 실수를 줄입니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{AP}}=13$",
+   "h": "H의 위치",
+   "cond": "C5",
+   "text": [
+    "최솟값 $\\frac{21}2$이 존재하려면 수선의 발 H가 선분 BC 위에 있어야 합니다.",
+    "그래서 $\\overline{\\mathrm{BH}}+\\overline{\\mathrm{CH}}=\\overline{\\mathrm{BC}}$로 계산합니다."
+   ]
+  },
+  {
+   "h": "한 점뿐인 $k$",
    "cond": "C6",
    "text": [
-    "$\\mathrm P=\\mathrm B$는 제외되어 한 점뿐."
+    "$\\overline{\\mathrm{AP}}$가 같은 점은 H 양쪽에 두 개 있을 수 있어 한쪽 범위를 벗어날 때만 한 점입니다.",
+    "$\\overline{\\mathrm{AP}}=\\overline{\\mathrm{AB}}=13t$를 지나면서 한 점이 되므로 $k=\\frac{91}8$에서 $t$가 정해집니다."
    ]
   }
  ],
