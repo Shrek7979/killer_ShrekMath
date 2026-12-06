@@ -47,30 +47,24 @@
  },
  "concepts": [
   {
-   "h": "현의 길이",
+   "h": "원주각과 현의 길이",
    "p": [
-    "중심각 $\\phi$인 현은 $2\\sin\\frac\\phi2$입니다.",
-    "BP, BQ를 구합니다.",
-    "끼인각은 원주각 $\\theta$입니다.",
-    "넓이 공식입니다."
+    "호 PQ에 대한 중심각이 $2\\theta$이므로 원주각 $\\angle\\mathrm{PBQ}=\\theta$입니다.",
+    "반지름 $1$인 원에서 중심각이 $\\alpha$인 현의 길이는 $2\\sin\\frac\\alpha2$이므로 $\\overline{\\mathrm{BP}}=2\\sin\\frac\\theta2$, $\\overline{\\mathrm{BQ}}=2\\sin\\frac{3\\theta}2$입니다."
    ]
   },
   {
-   "h": "직각삼각형 내접원",
+   "h": "$f(\\theta)$의 차수",
    "p": [
-    "$r=\\frac{a+b-c}2$입니다.",
-    "$\\overline{\\mathrm{PT}}=\\tan\\theta$입니다.",
-    "$\\overline{\\mathrm{HT}}=\\frac{\\sin^2\\theta}{\\cos\\theta}$입니다.",
-    "정리합니다."
+    "$f(\\theta)=\\frac12\\overline{\\mathrm{BP}}\\cdot\\overline{\\mathrm{BQ}}\\sin\\theta$의 세 인수는 각각 $\\theta$, $3\\theta$, $\\theta$ 정도의 크기입니다.",
+    "따라서 $f(\\theta)\\sim2\\cdot\\frac12\\cdot\\frac32\\theta^3=\\frac32\\theta^3$으로 $\\theta^3$에 비례합니다."
    ]
   },
   {
-   "h": "차수",
+   "h": "직각삼각형의 내접원",
    "p": [
-    "$f\\sim\\frac32\\theta^3$입니다.",
-    "$r\\sim\\frac12\\theta^2$입니다.",
-    "$\\frac{\\theta\\cdot\\frac32\\theta^3}{\\frac14\\theta^4}=6$입니다.",
-    "차수가 맞습니다."
+    "직각삼각형에서 내접원의 반지름은 $r=\\frac{(\\text{두 직각변의 합})-(\\text{빗변})}2$입니다.",
+    "PHT에서 직각변 $\\sin\\theta$, $\\frac{\\sin^2\\theta}{\\cos\\theta}$, 빗변 $\\tan\\theta$를 넣으면 $r\\sim\\frac{\\theta^2}2$이므로 $r^2$은 $\\theta^4$ 차수이고, 분자 $\\theta f$와 차수가 맞습니다."
    ]
   }
  ],
@@ -113,33 +107,27 @@
  ],
  "traps": [
   {
-   "h": "$\\frac32$",
+   "h": "$\\sin\\frac{3\\theta}2$의 계수",
    "cond": "C3",
    "text": [
-    "$\\sin\\frac{3\\theta}2\\sim\\frac{3\\theta}2$입니다.",
-    "빠뜨리면 $4$가 됩니다.",
-    "계수를 유지합니다.",
-    "$2\\cdot\\frac12\\cdot\\frac32$입니다."
+    "$\\sin\\frac{3\\theta}2\\sim\\frac{3\\theta}2$의 $\\frac32$를 빠뜨리면 $\\frac f{\\theta^3}\\to1$이 되어 오답 $4$가 나옵니다.",
+    "각 인수를 $\\theta$에 대한 일차 근사로 바꿀 때 계수까지 함께 적습니다."
    ]
   },
   {
    "h": "원주각",
    "cond": "C1",
    "text": [
-    "$\\angle\\mathrm{PBQ}=\\frac12\\angle\\mathrm{POQ}=\\theta$입니다.",
-    "$2\\theta$의 절반입니다.",
-    "확인합니다.",
-    "넓이의 끼인각입니다."
+    "$\\angle\\mathrm{PBQ}$를 중심각 $2\\theta$로 두면 넓이가 두 배가 되어 답이 $12$가 됩니다.",
+    "B가 원 위의 점이므로 B에서 본 각은 중심각의 절반임을 그림에서 확인합니다."
    ]
   },
   {
    "h": "$r$의 극한",
    "cond": "C3",
    "text": [
-    "$\\sin\\theta+\\cos\\theta-1\\sim\\theta$입니다.",
-    "$r\\sim\\frac{\\theta\\cdot\\theta}2$입니다.",
-    "$\\frac12$입니다.",
-    "제곱 $\\frac14$입니다."
+    "$\\sin\\theta+\\cos\\theta-1$에서 $\\cos\\theta-1$은 $\\theta^2$ 차수라 무시할 수 있어 전체가 $\\theta$처럼 행동합니다.",
+    "이를 $\\theta^2$ 차수로 잘못 보면 $r$의 차수가 바뀌어 극한이 발산하는 것처럼 보이므로 주의합니다."
    ]
   }
  ],
