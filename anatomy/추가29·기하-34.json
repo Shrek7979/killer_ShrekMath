@@ -45,28 +45,22 @@
   {
    "h": "초점 거리",
    "p": [
-    "$\\overline{\\mathrm{PF}}=ex_1-a$, $\\overline{\\mathrm{PF'}}=ex_1+a$입니다.",
-    "$e=\\frac ca$입니다.",
-    "합은 $2ex_1$입니다.",
-    "$\\overline{\\mathrm{F'Q}}$가 이 합입니다."
+    "$\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2a$, $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=4cx_1$에서 $\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}}=\\frac{2cx_1}a$입니다.",
+    "두 식으로 각 거리를 $x_1$로 나타낼 수 있습니다."
    ]
   },
   {
-   "h": "각의 이등분",
+   "h": "접선은 각의 이등분선",
    "p": [
-    "쌍곡선의 접선은 $\\angle\\mathrm{F'PF}$를 이등분합니다.",
-    "이등변삼각형 PQF의 밑각은 그 절반입니다.",
-    "동위각으로 접선$\\parallel$QF입니다.",
-    "기울기 $5$입니다."
+    "쌍곡선의 접선은 $\\angle\\mathrm{F'PF}$를 이등분하고, $\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}$인 이등변삼각형의 밑각이 그 절반입니다.",
+    "그래서 접선은 직선 QF와 평행하고 기울기가 $5$입니다."
    ]
   },
   {
-   "h": "계수 비교",
+   "h": "계수 비교와 $a$",
    "p": [
-    "접선 $\\frac{x_1x}{a^2}-\\frac{y_1y}{b^2}=1$과 $5x-y=1$을 비교합니다.",
-    "$b^2=y_1$, $x_1=5a^2$입니다.",
-    "쌍곡선 위 조건을 씁니다.",
-    "$26a^4-a^2-25=0$입니다."
+    "접선이 $(0,-1)$을 지나고 기울기가 $5$이므로 $b^2=y_1$, $x_1=5a^2$입니다.",
+    "$\\overline{\\mathrm{F'Q}}=\\frac{2cx_1}a=10ac=50$에서 $a=1$, $c=5$이고 $\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=24\\cdot26=624$입니다."
    ]
   }
  ],
@@ -116,33 +110,27 @@
  ],
  "traps": [
   {
-   "h": "곱",
+   "h": "곱을 묻는 것",
    "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{PF}}\\cdot\\overline{\\mathrm{PF'}}=24\\cdot26$입니다.",
-    "$26^2$으로 하면 $676$이 됩니다.",
-    "두 거리를 구분합니다.",
-    "$624$입니다."
+    "답은 두 거리의 곱 $24\\times26$입니다.",
+    "$\\overline{\\mathrm{PF'}}^2=676$을 계산하면 오답이 나옵니다."
    ]
   },
   {
    "h": "Q의 위치",
    "cond": "C1",
    "text": [
-    "Q는 선분 F'P 밖, P 너머에 있습니다.",
-    "$\\overline{\\mathrm{F'Q}}=\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PQ}}$입니다.",
-    "합이 됩니다.",
-    "차로 두지 않습니다."
+    "Q는 반직선 F'P 위에서 P 너머에 있으므로 $\\overline{\\mathrm{F'Q}}=\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PQ}}$입니다.",
+    "Q를 선분 PF' 위로 잡으면 $\\overline{\\mathrm{F'Q}}$가 차가 되어 조건과 맞지 않습니다."
    ]
   },
   {
-   "h": "$a^2$",
+   "h": "$a^2$ 방정식",
    "cond": "C4",
    "text": [
-    "$26a^4-a^2-25=(a^2-1)(26a^2+25)$입니다.",
-    "$a^2=1$입니다.",
-    "음수 근은 버립니다.",
-    "$c=5$입니다."
+    "$26a^4-a^2-25=0$은 $(a^2-1)(26a^2+25)=0$이므로 $a^2=1$입니다.",
+    "음수 근은 버리고 양수 $a=1$만 남깁니다."
    ]
   }
  ],
