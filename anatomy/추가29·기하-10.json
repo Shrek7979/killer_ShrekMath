@@ -50,28 +50,22 @@
   {
    "h": "중점 연결",
    "p": [
-    "O가 $\\mathrm{FF'}$의 중점이고 $y\\parallel\\mathrm{PF}$입니다.",
-    "Q는 $\\mathrm{PF'}$의 중점입니다.",
-    "직각삼각형의 빗변 중점은 외심입니다.",
-    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$입니다."
+    "O는 FF'의 중점이고 $y$축이 PF와 평행하므로 Q는 PF'의 중점입니다.",
+    "직각삼각형 PFF'에서 빗변의 중점 Q는 세 꼭짓점에서 같은 거리에 있어 $\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$입니다."
    ]
   },
   {
-   "h": "타원 정의",
+   "h": "둘레로 $a$",
    "p": [
-    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$입니다.",
-    "둘레가 $2a$로 바뀝니다.",
-    "$a=2$입니다.",
-    "피타고라스로 $c$를 구합니다."
+    "삼각형 PQF의 둘레는 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF'}}+\\overline{\\mathrm{PF}}=\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}}=2a=4$이므로 $a=2$입니다.",
+    "$\\overline{\\mathrm{PF}}=\\frac{b^2}a=\\frac32$에서 $b^2=3$, $c=1$이고 P$\\left(1,\\frac32\\right)$입니다."
    ]
   },
   {
-   "h": "접선",
+   "h": "접선과 넓이",
    "p": [
-    "$\\frac{x_1x}{a^2}+\\frac{y_1y}{b^2}=1$입니다.",
-    "$\\frac x4+\\frac y2=1$입니다.",
-    "$x$절편 $4$입니다.",
-    "$\\overline{\\mathrm{F'T}}=4-(-1)=5$입니다."
+    "P에서의 접선 $\\frac x4+\\frac y2=1$의 $x$절편은 $4$이므로 T$(4,0)$입니다.",
+    "$\\overline{\\mathrm{F'T}}=5$, 높이 $\\frac32$이므로 넓이는 $\\frac{15}4$이고 $p+q=19$입니다."
    ]
   }
  ],
@@ -108,33 +102,27 @@
  ],
  "traps": [
   {
-   "h": "밑변",
+   "h": "밑변 F'T",
    "cond": "C4",
    "text": [
-    "밑변은 $\\overline{\\mathrm{F'T}}=5$입니다.",
-    "$\\overline{\\mathrm{FT}}=3$으로 두면 $13$이 됩니다.",
-    "꼭짓점을 확인합니다.",
-    "높이는 P의 $y$좌표입니다."
+    "삼각형 PF'T의 밑변은 F'$(-1,0)$에서 T$(4,0)$까지 $5$입니다.",
+    "FT$=3$을 쓰면 넓이가 $\\frac94$이 되어 오답 $13$이 나옵니다."
    ]
   },
   {
    "h": "둘레 변환",
    "cond": "C3",
    "text": [
-    "$\\overline{\\mathrm{QF}}$를 $\\overline{\\mathrm{QF'}}$로 바꿉니다.",
-    "$\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF'}}=\\overline{\\mathrm{PF'}}$입니다.",
-    "그래서 $2a$입니다.",
-    "핵심 아이디어입니다."
+    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$로 바꾸어야 둘레가 타원의 정의 $2a$와 연결됩니다.",
+    "이 치환을 하지 않으면 Q의 좌표를 따로 구해야 해 계산이 길어집니다."
    ]
   },
   {
-   "h": "$c$",
+   "h": "$c$ 구하기",
    "cond": "C3",
    "text": [
-    "$\\overline{\\mathrm{FF'}}^2=\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2$입니다.",
-    "$4c^2=4$입니다.",
-    "$c=1$입니다.",
-    "$b^2=a^2-c^2=3$입니다."
+    "$b^2=a\\cdot\\frac32=3$이므로 $c^2=a^2-b^2=1$입니다.",
+    "$\\overline{\\mathrm{PF}}$가 반통경 $\\frac{b^2}a$임을 쓰면 $b^2$이 바로 나옵니다."
    ]
   }
  ],
