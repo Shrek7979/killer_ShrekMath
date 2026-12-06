@@ -24,27 +24,24 @@
  },
  "concepts": [
   {
-   "h": "내접 사각형",
+   "h": "내접 사각형의 대각",
    "p": [
-    "마주 보는 두 각의 합이 $\\pi$입니다.",
-    "$\\angle\\mathrm{ADC}=\\pi-\\frac{2\\pi}3=\\frac\\pi3$입니다.",
-    "$\\angle\\mathrm{BCD}=\\pi-\\angle\\mathrm{BAD}$입니다."
+    "원에 내접하는 사각형은 마주 보는 두 각의 합이 $\\pi$이므로 $\\angle\\mathrm{ADC}=\\frac\\pi3$입니다.",
+    "삼각형 ABC에서 $\\overline{\\mathrm{AC}}=7$이고 삼각형 ACD에서 $\\overline{\\mathrm{AD}}=8$입니다."
    ]
   },
   {
    "h": "코사인법칙 두 번",
    "p": [
-    "대각선 AC를 먼저 구해 AD를 얻습니다.",
-    "대각선 BD를 두 삼각형에서 각각 표현합니다.",
-    "같다고 놓아 $\\cos\\theta$를 구합니다."
+    "$\\angle\\mathrm{BAD}=\\theta$이면 $\\angle\\mathrm{BCD}=\\pi-\\theta$이므로 BD를 두 삼각형에서 각각 나타냅니다.",
+    "$9+64-48\\cos\\theta=25+25+50\\cos\\theta$에서 $\\cos\\theta=\\frac{23}{98}$입니다."
    ]
   },
   {
-   "h": "계산",
+   "h": "BD 계산",
    "p": [
-    "$73-48\\cos\\theta=50+50\\cos\\theta$에서 $98\\cos\\theta=23$입니다.",
-    "$\\overline{\\mathrm{BD}}^2=73-\\frac{1104}{98}=\\frac{3025}{49}$입니다.",
-    "$\\overline{\\mathrm{BD}}=\\frac{55}7$입니다."
+    "$\\overline{\\mathrm{BD}}^2=73-\\frac{48\\cdot23}{98}=\\frac{3025}{49}$이므로 $\\overline{\\mathrm{BD}}=\\frac{55}7$입니다.",
+    "양변에 $7$을 곱하면 구하는 값은 $7\\overline{\\mathrm{BD}}=55$입니다."
    ]
   }
  ],
@@ -80,30 +77,27 @@
  ],
  "traps": [
   {
-   "h": "대각선",
+   "h": "구하는 대각선",
    "cond": "C2",
    "text": [
-    "묻는 것은 BD입니다.",
-    "AC를 쓰면 $49$가 됩니다.",
-    "두 대각선을 구별합니다."
+    "묻는 것은 BD이고 AC는 중간에 구한 값입니다.",
+    "$\\overline{\\mathrm{AC}}=7$로 $7\\times7=49$를 답하면 오답이 나옵니다."
    ]
   },
   {
    "h": "$\\cos(\\pi-\\theta)$",
    "cond": "C1",
    "text": [
-    "$\\cos(\\pi-\\theta)=-\\cos\\theta$입니다.",
-    "그래서 삼각형 BCD에서 $+50\\cos\\theta$입니다.",
-    "부호를 주의합니다."
+    "$\\cos(\\pi-\\theta)=-\\cos\\theta$이므로 둘째 코사인법칙에서 부호가 바뀝니다.",
+    "부호를 그대로 두면 $\\cos\\theta$를 구하는 식이 틀립니다."
    ]
   },
   {
-   "h": "AD",
+   "h": "AD 구하기",
    "cond": "C1",
    "text": [
-    "$\\overline{\\mathrm{AD}}^2-5\\overline{\\mathrm{AD}}-24=0$에서 $8$입니다.",
-    "음수 근 $-3$은 버립니다.",
-    "$(x-8)(x+3)=0$입니다."
+    "$49=25+\\overline{\\mathrm{AD}}^2-5\\overline{\\mathrm{AD}}$에서 $\\overline{\\mathrm{AD}}=8$입니다.",
+    "음수 근 $-3$은 버리고 양수 근만 남깁니다."
    ]
   }
  ],
