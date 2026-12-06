@@ -32,30 +32,24 @@
  },
  "concepts": [
   {
-   "h": "쌍곡선 정의",
+   "h": "쌍곡선 정의와 둘레",
    "p": [
-    "$\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$입니다.",
-    "$\\overline{\\mathrm{F'Q}}=6$입니다.",
-    "둘레 조건과 합칩니다.",
-    "$\\overline{\\mathrm{PF}}=9$입니다."
+    "$\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}$이고 Q가 선분 PF' 위에 있으므로 $\\overline{\\mathrm{F'Q}}=\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=6$이고, 조건에서 $\\overline{\\mathrm{QF}}=6$입니다.",
+    "둘레 $2\\overline{\\mathrm{PF}}+6=24$에서 $\\overline{\\mathrm{PF}}=9$, $\\overline{\\mathrm{PF'}}=15$입니다."
    ]
   },
   {
-   "h": "Q의 위치",
+   "h": "Q는 $y$축 위",
    "p": [
-    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$이면 Q는 $y$축 위입니다.",
-    "$\\cos\\angle\\mathrm{PF'F}=\\frac c6$입니다.",
-    "코사인법칙에 넣습니다.",
-    "$c^2=24$입니다."
+    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$이면 Q는 FF'의 수직이등분선, 곧 $y$축 위에 있습니다.",
+    "그래서 $\\cos(\\angle\\mathrm{PF'F})=\\frac c6$이고 코사인법칙 $81=225+4c^2-60c\\cdot\\frac c6$에서 $c^2=24$입니다."
    ]
   },
   {
    "h": "중선정리",
    "p": [
-    "O는 FF'의 중점입니다.",
-    "$\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2(\\overline{\\mathrm{OP}}^2+c^2)$입니다.",
-    "$306=2\\overline{\\mathrm{OP}}^2+48$입니다.",
-    "$129$입니다."
+    "O는 FF'의 중점이므로 $\\overline{\\mathrm{PF}}^2+\\overline{\\mathrm{PF'}}^2=2(\\overline{\\mathrm{OP}}^2+c^2)$입니다.",
+    "$306=2(\\overline{\\mathrm{OP}}^2+24)$이므로 $\\overline{\\mathrm{OP}}^2=129$입니다."
    ]
   }
  ],
@@ -93,33 +87,27 @@
  ],
  "traps": [
   {
-   "h": "$c^2$",
+   "h": "중선정리의 $c^2$",
    "cond": "C2",
    "text": [
-    "중선정리의 우변은 $2(\\overline{\\mathrm{OP}}^2+c^2)$입니다.",
-    "$c^2$을 빼지 않으면 $153$이 됩니다.",
-    "공식을 정확히 씁니다.",
-    "$153-24=129$입니다."
+    "중선정리는 $2(\\text{중선}^2+\\text{밑변 절반}^2)$이므로 $c^2$을 빼야 합니다.",
+    "$\\frac{81+225}2=153$을 그대로 쓰면 오답 $153$이 나옵니다."
    ]
   },
   {
-   "h": "코사인",
+   "h": "코사인의 값",
    "cond": "C2",
    "text": [
-    "$\\cos\\angle\\mathrm{PF'F}=\\frac{\\overline{\\mathrm{OF'}}}{\\overline{\\mathrm{QF'}}}$입니다.",
-    "$\\frac c6$입니다.",
-    "직각삼각형 OQF'입니다.",
-    "대입합니다."
+    "F'Q$=6$이고 Q가 $y$축 위라 F'에서 Q로 가는 방향의 $x$성분이 $c$이므로 $\\cos=\\frac c6$입니다.",
+    "이 값을 쓰지 않으면 코사인법칙에 미지수가 두 개 남습니다."
    ]
   },
   {
-   "h": "둘레",
+   "h": "둘레 조건",
    "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF}}+\\overline{\\mathrm{PF}}=2\\overline{\\mathrm{PF}}+6$입니다.",
-    "$\\overline{\\mathrm{PF}}=9$입니다.",
-    "$\\overline{\\mathrm{PF'}}=15$입니다.",
-    "확인합니다."
+    "삼각형 PQF의 둘레는 $\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF}}+\\overline{\\mathrm{FP}}=2\\overline{\\mathrm{PF}}+6$입니다.",
+    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}=6$을 쓰지 않으면 변이 하나 미지수로 남아 둘레 조건을 쓸 수 없습니다."
    ]
   }
  ],

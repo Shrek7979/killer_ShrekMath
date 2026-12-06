@@ -30,30 +30,24 @@
  },
  "concepts": [
   {
-   "h": "포물선",
+   "h": "포물선의 정의",
    "p": [
-    "준선이 $y$축이라 $\\overline{\\mathrm{PH}}=x$입니다.",
-    "$\\overline{\\mathrm{PF}}=x$입니다.",
-    "$y^2=2cx-c^2$입니다.",
-    "H$(0,y)$입니다."
+    "준선이 $y$축이므로 $\\overline{\\mathrm{PF}}=\\overline{\\mathrm{PH}}=x$이고 제곱하면 $y^2=2cx-c^2$입니다.",
+    "P의 좌표가 $x$와 $c$로 표현되어 비 조건에 넣을 수 있습니다."
    ]
   },
   {
-   "h": "비",
+   "h": "비 조건으로 $x$",
    "p": [
-    "$\\overline{\\mathrm{HF}}^2=2cx$입니다.",
-    "$\\frac{x^2}{2cx}=\\frac98$입니다.",
-    "$x=\\frac94c$입니다.",
-    "$c$로 표현합니다."
+    "$\\overline{\\mathrm{HF}}^2=c^2+y^2=2cx$이므로 $\\overline{\\mathrm{PH}}:\\overline{\\mathrm{HF}}=3:2\\sqrt2$에서 $8x^2=18cx$입니다.",
+    "따라서 $x=\\frac94c$이고 $\\overline{\\mathrm{PF'}}^2=x^2+4cx=\\frac{225}{16}c^2$, $\\overline{\\mathrm{PF'}}=\\frac{15}4c$입니다."
    ]
   },
   {
-   "h": "타원",
+   "h": "타원으로 $c$",
    "p": [
-    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=6c=2a$입니다.",
-    "$a=3c$입니다.",
-    "$b^2=8c^2$입니다.",
-    "둘레 $2a+2c=8c$입니다."
+    "$2a=\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=6c$이므로 $a=3c$이고 $b^2=8c^2$입니다.",
+    "단축 $16\\sqrt2$에서 $b=8\\sqrt2$, $c=4$이고 둘레는 $2a+2c=32$입니다."
    ]
   }
  ],
@@ -89,33 +83,27 @@
  ],
  "traps": [
   {
-   "h": "단축",
+   "h": "단축의 길이",
    "cond": "C3",
    "text": [
-    "단축의 길이는 $2b=16\\sqrt2$입니다.",
-    "$b=16\\sqrt2$로 두면 $64$가 됩니다.",
-    "$b^2=128$입니다.",
-    "$c=4$입니다."
+    "단축의 길이는 $2b$이므로 $b=8\\sqrt2$입니다.",
+    "$b=16\\sqrt2$로 두면 $c=8$이 되어 오답 $64$가 나옵니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{HF}}$",
+   "h": "$\\overline{\\mathrm{HF}}$ 계산",
    "cond": "C2",
    "text": [
-    "H$(0,y)$, F$(c,0)$입니다.",
-    "$\\overline{\\mathrm{HF}}^2=c^2+y^2$입니다.",
-    "$2cx$로 정리됩니다.",
-    "대입해 확인합니다."
+    "H$(0,y)$와 F$(c,0)$ 사이 거리는 $\\sqrt{c^2+y^2}$입니다.",
+    "$y^2=2cx-c^2$을 넣으면 $c^2$이 지워져 $2cx$만 남는 것을 이용합니다."
    ]
   },
   {
-   "h": "둘레",
+   "h": "둘레의 구성",
    "cond": "C3",
    "text": [
-    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{FF'}}$입니다.",
-    "$2a+2c$입니다.",
-    "$8c=32$입니다.",
-    "각각 계산하지 않아도 됩니다."
+    "삼각형 PF'F의 둘레는 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{FF'}}=2a+2c$입니다.",
+    "$\\overline{\\mathrm{FF'}}$을 빠뜨리면 $24$가 되어 틀립니다."
    ]
   }
  ],
