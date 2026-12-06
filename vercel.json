@@ -34,11 +34,28 @@
   {
    "source": "/p/:path*",
    "destination": "/api/c?f=:path*"
+  },
+  {
+   "source": "/x/:f(jb-202[0-3]-[^/]+)",
+   "destination": "/api/ea?f=:f"
+  },
+  {
+   "source": "/x/:f([^/]+)",
+   "destination": "/api/eb?f=:f"
   }
  ],
  "functions": {
   "api/c.js": {
-   "includeFiles": "paid/**"
+   "includeFiles": "paid/**",
+   "excludeFiles": "{essx,site,src,android,tools,anatomy}/**"
+  },
+  "api/ea.js": {
+   "includeFiles": "essx/a/**",
+   "excludeFiles": "{paid,essx/b,site,src,android,tools,anatomy}/**"
+  },
+  "api/eb.js": {
+   "includeFiles": "essx/b/**",
+   "excludeFiles": "{paid,essx/a,site,src,android,tools,anatomy}/**"
   }
  }
 }

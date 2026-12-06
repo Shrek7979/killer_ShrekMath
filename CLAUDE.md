@@ -9,7 +9,7 @@ Claude Code는 이 저장소에서 작업을 시작할 때 이 파일을 먼저 
 수능형 창작문항 은행(hwpx)을 파싱해 정적 사이트(`site/`)로 빌드하고 Vercel에 배포한다. 안드로이드 앱(TWA, `android/`)으로도 낸다.
 
 - 사이트: https://killershrekmath.vercel.app/ (GitHub `main`에 푸시하면 자동 배포)
-- 저장소: https://github.com/Shrek7979/killer_ShrekMath (공개)
+- 저장소: https://github.com/Shrek7979/killer_ShrekMath (**비공개**, 2026-12-06부터)
 - PC 작업 폴더: `D:\SEOK\개발·앱\킬러ShrekMath`
 - 앱 출시 자료(AAB, 서명키, 스토어 자료): `D:\SEOK\개발·앱\킬러수학몰 앱` (서명키는 저장소에 절대 넣지 않는다)
 - 자매 앱: 루키들의 수학몰 (`D:\SEOK\개발·앱\루키수학몰`, 일반고 중하위권용)
@@ -57,7 +57,7 @@ Claude Code는 이 저장소에서 작업을 시작할 때 이 파일을 먼저 
 6. `killer-math.html`(66MB 단일 파일 빌드 산출물)은 git에 넣지 않는다.
 7. 서비스 워커(`site/sw.js`) 캐시 버전은 문항을 반영할 때 함께 올린다.
 8. 8단계 분석 작성 도구·스펙은 저장소의 `tools/anatomy500/` (mk.py, dump.py, b0NN·c0NN.json). 완전 분석 파일은 `anatomy/<문항id>.json`.
-9. 논술관 '문제은행'(대학별 수리논술 문제지·해설 이미지, `src/essay/items_zz_bank.json`, id `JB-…`)의 이미지는 용량(약 230MB) 때문에 이 저장소의 **`essay-img` 브랜치**에만 있다(PC 사본 `D:\SEOK\개발·앱\킬러ShrekMath-essay`). 사이트는 `raw.githubusercontent.com/…/essay-img/img/` 에서 불러온다(build.py `ESSX_BASE`). 이 이미지를 `main`에 넣지 않는다. 만드는 스크립트: `src/essay/render_bank.py`. 추가분은 `src/essay/items_zzz_bank2.json`(번호 1002~)처럼 새 파일로 뒤에 붙인다(render_bank.py는 items_zz_bank.json을 통째로 다시 쓴다). 국어·수학을 함께 보는 약술형 논술 문제지는 싣지 않는다.
+9. 논술관 '문제은행'(대학별 수리논술 문제지·해설 이미지, `src/essay/items_zz_bank.json`, id `JB-…`)의 이미지(약 230MB)는 **`essx/a`(2020~2023학년도)·`essx/b`(2024학년도~)** 에 둔다(2026-12-06 저장소 비공개 전환 때 `essay-img` 브랜치에서 옮김). 사이트는 `x/<파일>`로 부르고, vercel.json이 연도에 따라 `api/ea.js`·`api/eb.js`로 넘겨 **회원만** 받는다(함수 하나 250MB 제한 때문에 둘로 나눔 — 한쪽이 230MB를 넘기 전에 폴더를 더 나눌 것). 새 이미지는 파일 이름의 연도에 맞는 폴더에 넣는다. 만드는 스크립트: `src/essay/render_bank.py`. 추가분은 `src/essay/items_zzz_bank2.json`(번호 1002~)처럼 새 파일로 뒤에 붙인다(render_bank.py는 items_zz_bank.json을 통째로 다시 쓴다). 국어·수학을 함께 보는 약술형 논술 문제지는 싣지 않는다.
 
 ## 현재 상태 (2026-11-30 기준)
 

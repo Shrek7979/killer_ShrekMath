@@ -34,7 +34,7 @@ BANK = bank_files()
 ANAT = os.path.join(ROOT, 'anatomy')
 SITE = os.path.join(ROOT, 'site')
 
-ESSX_BASE = 'https://raw.githubusercontent.com/Shrek7979/killer_ShrekMath/essay-img/img/'   # 논술 문제은행 이미지(essx/…) — 용량 때문에 이 저장소의 essay-img 브랜치에 따로 둔다 (src/essay/render_bank.py)
+ESSX_BASE = 'x/'   # 논술 문제은행 이미지(essx/…) — 저장소의 essx/a(2020~23)·essx/b(2024~) 에 두고, 회원만 api/ea·eb 로 받는다 (src/essay/render_bank.py)
 MIN_STARS = 3   # 이 난도 이상만 사이트에 올린다 (완전 분석 파일이 있는 문항은 항상 포함)
 TYPE_OF = {'20': '20번형', '21': '21번형', '29': '29번형', '30': '30번형'}
 TYPE_DESC = {
