@@ -34,22 +34,24 @@
  },
  "concepts": [
   {
-   "h": "스틸체스 합",
+   "h": "차의 꼴을 미분처럼",
    "p": [
-    "$\\sum g(\\frac kn)\\{h(\\frac kn)-h(\\frac{k-1}n)\\}\\to\\int g\\,dh$입니다."
+    "$\\sin k\\theta-\\sin(k-1)\\theta$는 덧셈정리로 $\\sin\\theta\\cos k\\theta+(1-\\cos\\theta)\\sin k\\theta$입니다.",
+    "첫째 항은 $\\theta\\cos k\\theta$ 정도이고 둘째 항은 $\\theta^2$ 정도라 극한에서 사라집니다."
    ]
   },
   {
-   "h": "덧셈정리",
+   "h": "리만 합",
    "p": [
-    "$\\sin(k-1)\\theta=\\sin k\\theta\\cos\\theta-\\cos k\\theta\\sin\\theta$입니다."
+    "$n\\sin\\frac\\pi{2n}\\to\\frac\\pi2$이고 $\\frac1n\\sum\\left(\\frac kn\\right)^2\\cos\\frac{k\\pi}{2n}\\to\\int_0^1x^2\\cos\\frac{\\pi x}2dx$입니다.",
+    "따라서 극한은 $\\frac\\pi2\\int_0^1x^2\\cos\\frac{\\pi x}2dx$입니다."
    ]
   },
   {
    "h": "부분적분 두 번",
    "p": [
-    "$\\int_0^1x\\sin\\frac{\\pi x}2dx=\\frac4{\\pi^2}$입니다.",
-    "$\\int_0^1x^2\\cos\\frac{\\pi x}2=\\frac2\\pi-\\frac4\\pi\\cdot\\frac4{\\pi^2}$입니다."
+    "$\\int_0^1x\\sin\\frac{\\pi x}2dx=\\frac4{\\pi^2}$이고 $\\int_0^1x^2\\cos\\frac{\\pi x}2dx=\\frac2\\pi-\\frac{16}{\\pi^3}$입니다.",
+    "$\\frac\\pi2$을 곱하면 $1-\\frac8{\\pi^2}$이므로 $p=1$, $q=-8$, $10(p-q)=90$입니다."
    ]
   }
  ],
@@ -107,28 +109,27 @@
  ],
  "traps": [
   {
-   "h": "부호",
+   "h": "부분적분 부호",
    "cond": "C1",
    "text": [
-    "$\\int x^2\\cos=[\\frac2\\pi x^2\\sin]-\\frac4\\pi\\int x\\sin$입니다.",
-    "$10(1+8)=90$입니다."
+    "둘째 부분적분에서 $-\\frac4\\pi\\int x\\sin$을 빼야 합니다.",
+    "더하면 $1+\\frac8{\\pi^2}$이 되어 $10(p-q)=-70$으로 오답이 나옵니다."
    ]
   },
   {
-   "h": "뒷부분",
+   "h": "뒷부분이 사라지는 이유",
    "cond": "C1",
    "text": [
-    "$1-\\cos\\theta\\le\\theta^2$이고 항이 $n$개라 $n\\theta^2\\to0$입니다.",
-    "그래서 앞부분만 남습니다."
+    "$0\\le1-\\cos\\theta\\le\\frac{\\theta^2}2$이고 합의 항은 $n$개이므로 뒷부분은 $n\\theta^2\\to0$입니다.",
+    "이를 확인하지 않고 버리면 근거가 빠진 풀이가 됩니다."
    ]
   },
   {
-   "h": "$\\frac\\pi2$",
+   "h": "$\\frac\\pi2$ 계수",
    "cond": "C1",
    "text": [
-    "$n\\sin\\frac\\pi{2n}\\to\\frac\\pi2$를 곱합니다.",
-    "$\\frac\\pi2\\cdot\\frac2\\pi=1$입니다.",
-    "$1-\\frac8{\\pi^2}$입니다."
+    "$n\\sin\\frac\\pi{2n}$의 극한은 $\\frac\\pi2$입니다.",
+    "이 계수를 빠뜨리면 극한값이 $\\frac2\\pi-\\frac{16}{\\pi^3}$으로 남아 문제의 꼴과 맞지 않습니다."
    ]
   }
  ],
