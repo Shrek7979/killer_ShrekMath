@@ -38,22 +38,24 @@
  },
  "concepts": [
   {
-   "h": "내적 차",
+   "h": "(가)는 수직 조건",
    "p": [
-    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}-\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PC}}=\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{CB}}$입니다."
+    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}-\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PC}}=\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{CB}}=0$이므로 PA는 BC에 수직입니다.",
+    "BC가 $x$축이므로 P는 A를 지나는 수직선 $x=0$ 위에 있습니다."
    ]
   },
   {
-   "h": "중점 벡터",
+   "h": "(나)는 중점 거리",
    "p": [
-    "$\\vec{\\mathrm{PB}}+\\vec{\\mathrm{PC}}=2\\vec{\\mathrm{PM}}$입니다."
+    "BC의 중점 M$(4,0)$에 대해 $\\vec{\\mathrm{PB}}+\\vec{\\mathrm{PC}}=2\\vec{\\mathrm{PM}}$이므로 $2|\\vec{\\mathrm{PM}}|=|\\vec{\\mathrm{PA}}|$입니다.",
+    "P$(0,y)$를 넣으면 $4(16+y^2)=(13-y)^2$이고 내부 조건에서 $y=3$입니다."
    ]
   },
   {
-   "h": "중선정리",
+   "h": "거리 제곱의 합",
    "p": [
-    "$|\\mathrm{PB}|^2+|\\mathrm{PC}|^2=2|\\mathrm{PM}|^2+2|\\mathrm{MB}|^2$입니다.",
-    "$\\overline{\\mathrm{MB}}=9$입니다."
+    "P$(0,3)$이므로 $|\\vec{\\mathrm{PB}}|^2+|\\vec{\\mathrm{PC}}|^2=34+178=212$입니다.",
+    "중선정리 $2\\overline{\\mathrm{PM}}^2+2\\overline{\\mathrm{MB}}^2=2\\cdot25+2\\cdot81$로 검산할 수 있습니다."
    ]
   }
  ],
@@ -103,27 +105,27 @@
  ],
  "traps": [
   {
-   "h": "$\\overline{\\mathrm{MB}}$",
+   "h": "$\\overline{\\mathrm{MB}}$의 길이",
    "cond": "C4",
    "text": [
-    "$\\mathrm B(-5,0)$, $\\mathrm M(4,0)$이라 거리는 $9$입니다.",
-    "$2\\cdot25+2\\cdot81=212$로 확인합니다."
+    "M$(4,0)$과 B$(-5,0)$ 사이 거리는 $9$입니다.",
+    "M의 $x$좌표 $4$를 길이로 쓰면 $2\\cdot25+2\\cdot16=82$로 오답이 나옵니다."
    ]
   },
   {
    "h": "내부 조건",
    "cond": "C1",
    "text": [
-    "$y=-\\frac{35}3$은 삼각형 밖입니다.",
-    "그래서 $0<y<13$인 $y=3$만 남습니다."
+    "$(y-3)(3y+35)=0$의 근 $-\\frac{35}3$은 삼각형 밖입니다.",
+    "P가 내부에 있다는 조건으로 $0<y<13$인 $y=3$만 남깁니다."
    ]
   },
   {
    "h": "$|\\vec{\\mathrm{PM}}|$",
    "cond": "C3",
    "text": [
-    "$\\mathrm P(0,3)$, $\\mathrm M(4,0)$이라 $5$입니다.",
-    "$4\\cdot25=100=(13-3)^2$입니다."
+    "P$(0,y)$와 M$(4,0)$ 사이 거리의 제곱은 $16+y^2$입니다.",
+    "$4+y^2$로 쓰면 방정식이 달라져 $y$가 틀립니다."
    ]
   }
  ],
