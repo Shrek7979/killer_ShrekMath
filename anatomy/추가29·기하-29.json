@@ -1,43 +1,57 @@
 {
- "wrong": "예상 오답 — PQ를 PF′$+$QF′로 잡아 둘레를 $2a+4$로 계산한 경우",
+ "wrong": "예상 오답 **40** — 쌍곡선에서 $\\beta^2=c^2+4$로 잘못 두어 $27+13$으로 계산한 경우",
  "intro": [
-  "Q는 선분 PF′ 위, 오른쪽 가지 → PQ$=$PF′$-$QF′, QF′$-$QF$=4$.",
-  "[PQF] 둘레 $=2a-4=8$ → $a=6$; $2a+2c=18$ → $c=3$."
+  "Q는 쌍곡선의 오른쪽 가지 위라 $\\overline{\\mathrm{QF'}}-\\overline{\\mathrm{QF}}=4$이고 선분 $\\mathrm{PF'}$ 위라 $\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{QF'}}$입니다. 삼각형 PQF의 둘레는 $(\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}})-(\\overline{\\mathrm{QF'}}-\\overline{\\mathrm{QF}})=2a-4=8$, $a=6$입니다.",
+  "$2a+2c=18$에서 $c=3$이고 $b^2=36-9=27$, $\\beta^2=9-4=5$라 합은 $32$입니다."
  ],
  "conds": {
   "C1": {
    "label": "곡선",
-   "why": "타원과 $\\frac{x^2}4-\\frac{y^2}{\\beta^2}=1$이 초점 공유.",
+   "why": "초점을 공유하는 타원과 쌍곡선입니다.",
    "uses": []
   },
   "C2": {
    "label": "Q",
-   "why": "제1사분면 P, PF′ 위의 쌍곡선 점($x>0$).",
+   "why": "선분 $\\mathrm{PF'}$와 쌍곡선의 교점 중 $x>0$인 Q입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "PQF 둘레 $8$, PF′F 둘레 $18$; $b^2+\\beta^2$.",
+   "why": "두 삼각형의 둘레로 $b^2+\\beta^2$을 구합니다.",
    "uses": [
     2,
-    3,
-    4
+    3
    ]
   }
  },
  "concepts": [
   {
-   "h": "타원의 정의",
+   "h": "둘레 변환",
    "p": [
-    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$, $c^2=a^2-b^2$."
+    "$\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{QF'}}$입니다.",
+    "둘레에 대입합니다.",
+    "타원 합과 쌍곡선 차가 나옵니다.",
+    "$2a-4$입니다."
    ]
   },
   {
-   "h": "쌍곡선의 정의",
+   "h": "두 정의",
    "p": [
-    "$\\mathrm{QF'}-\\mathrm{QF}=2\\alpha$."
+    "타원: $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$입니다.",
+    "쌍곡선: $\\overline{\\mathrm{QF'}}-\\overline{\\mathrm{QF}}=4$입니다.",
+    "주축이 $4$입니다.",
+    "정의를 동시에 씁니다."
+   ]
+  },
+  {
+   "h": "$c$와 계수",
+   "p": [
+    "$2a+2c=18$에서 $c=3$입니다.",
+    "타원 $b^2=a^2-c^2$입니다.",
+    "쌍곡선 $\\beta^2=c^2-4$입니다.",
+    "$27+5$입니다."
    ]
   }
  ],
@@ -51,14 +65,7 @@
   },
   {
    "title": "둘레",
-   "text": "$$\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF}}}+\\overline{{\\mathrm{PF}}}=(\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}})-(\\overline{{\\mathrm{QF'}}}-\\overline{{\\mathrm{QF}}})=2 a-4=8$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$a,c$",
-   "text": "이고 $a=6$ 이다. 삼각형 ${\\mathrm{PF'F}}$ 의 둘레 $2 a+2 c=18$ 에서 $c=3$ 이다.",
+   "text": "$$\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF}}}+\\overline{{\\mathrm{PF}}}=(\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}})-(\\overline{{\\mathrm{QF'}}}-\\overline{{\\mathrm{QF}}})=2 a-4=8$$ 이고 $a=6$ 이다. 삼각형 ${\\mathrm{PF'F}}$ 의 둘레 $2 a+2 c=18$ 에서 $c=3$ 이다.",
    "uses": [
     "C3"
    ]
@@ -73,17 +80,36 @@
  ],
  "traps": [
   {
-   "h": "선분 위",
-   "cond": "C2",
+   "h": "쌍곡선 관계",
+   "cond": "C3",
    "text": [
-    "연장선이 아님."
+    "쌍곡선은 $c^2=4+\\beta^2$입니다.",
+    "$\\beta^2=c^2+4$로 두면 $40$이 됩니다.",
+    "타원과 반대입니다.",
+    "$\\beta^2=5$입니다.",
+    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
    ]
   },
   {
-   "h": "공초점",
-   "cond": "C1",
+   "h": "Q 위치",
+   "cond": "C2",
    "text": [
-    "$c^2=a^2-b^2=4+\\beta^2$."
+    "Q가 오른쪽 가지에 있어 QF'이 큽니다.",
+    "부호를 정확히 씁니다.",
+    "$x$좌표 양수 조건입니다.",
+    "차가 $+4$입니다.",
+    "구한 값을 원래 조건에 대입해 검산합니다."
+   ]
+  },
+  {
+   "h": "둘레",
+   "cond": "C3",
+   "text": [
+    "삼각형 $\\mathrm{PF'F}$의 둘레는 $2a+2c$입니다.",
+    "FF'를 더합니다.",
+    "$12+2c=18$입니다.",
+    "$c=3$입니다.",
+    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
    ]
   }
  ],
@@ -95,7 +121,16 @@
    ],
    "answer": 24,
    "hint": "$2a-2=8$ → $a=5$, $c=4$: $9+15$."
+  },
+  {
+   "h": "변형 2 · 둘레",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "같은 설정에서 삼각형 PQF의 둘레가 $10$, 삼각형 $\\mathrm{PF'F}$의 둘레가 $20$일 때 $b^2+\\beta^2$의 값을 구하시오."
+   ],
+   "answer": 45,
+   "hint": "$a=7$, $c=3$."
   }
  ],
- "line": "선분 위 분할 → 두 정의의 차."
+ "line": "둘레 = 타원 합 − 쌍곡선 차."
 }
