@@ -72,8 +72,8 @@
 [
 "극한",
 [
-"사인법칙으로 $f(\\theta)$는 $\\theta$ 차수이고 $\\sin^23\\theta$는 $9\\theta^2$ 차수입니다.",
-"$f\\sim2\\theta\\cdot\\frac{\\sin\\theta\\sin2\\theta}{\\sin3\\theta}$ 꼴을 넣어 계산하면 $\\frac{f-g}{\\theta^3}$은 $12$로 수렴합니다."
+"사인법칙으로 $\\overline{\\mathrm{AR}}=\\frac{2\\sin2\\theta}{\\sin3\\theta}$이므로 $f=\\frac{2\\sin\\theta\\sin2\\theta}{\\sin3\\theta}$이고 $\\theta$ 차수입니다.",
+"따라서 $\\frac{f\\sin^23\\theta}{\\theta^3}=\\frac{2\\sin\\theta\\sin2\\theta\\sin3\\theta}{\\theta^3}\\to2\\cdot1\\cdot2\\cdot3=12$입니다."
 ]
 ]
 ],
