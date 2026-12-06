@@ -20,19 +20,33 @@
     3,
     4
    ]
+  },
+  "C3": {
+   "label": "묻는 것",
+   "why": "첫째 극한과 둘째 극한을 각각 구해 더한 값을 답합니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "$\\frac{\\tan x}{x}\\to1$",
+   "h": "교점의 위치",
    "p": [
-    "$\\varepsilon_n\\to0$이면 $\\varepsilon_n\\sim\\tan\\varepsilon_n=\\frac{12}{a_n}$."
+    "$\\tan x\\le0$인 구간에는 교점이 없고, 각 구간 $\\left((n-1)\\pi,(n-1)\\pi+\\frac\\pi2\\right)$에 교점이 하나씩 있습니다.",
+    "$a_n=(n-1)\\pi+\\varepsilon_n$으로 두면 $\\tan\\varepsilon_n=\\frac{12}{a_n}\\to0$입니다."
+   ]
+  },
+  {
+   "h": "$\\frac{\\tan x}x\\to1$",
+   "p": [
+    "$\\frac{a_n}n\\to\\pi$이고 $\\varepsilon_n\\to0$이므로 $n\\varepsilon_n=\\frac{12n}{a_n}\\cdot\\frac{\\varepsilon_n}{\\tan\\varepsilon_n}\\to\\frac{12}\\pi$입니다.",
+    "따라서 첫째 항은 $\\pi\\cdot\\frac{12}\\pi=12$입니다."
    ]
   },
   {
    "h": "탄젠트의 주기와 덧셈정리",
    "p": [
-    "$\\tan(x-\\pi)=\\tan x$, $\\tan(\\alpha-\\beta)=\\frac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}$."
+    "$\\tan(a_n-a_{n+1})=\\tan(\\varepsilon_n-\\varepsilon_{n+1})=\\frac{12(a_{n+1}-a_n)}{a_na_{n+1}+144}$입니다.",
+    "$a_{n+1}-a_n\\to\\pi$이므로 $a_n^2\\tan(a_n-a_{n+1})\\to12\\pi$이고 둘째 항도 $12$라 답은 $24$입니다."
    ]
   }
  ],
@@ -71,14 +85,24 @@
    "h": "둘째 항이 $0$?",
    "cond": "C2",
    "text": [
-    "$\\tan(\\varepsilon_n-\\varepsilon_{n+1})\\to0$이지만 $a_n^2\\to\\infty$와 곱해져 $\\infty\\times0$ 꼴. 차수를 맞춰야 합니다."
+    "$a_n-a_{n+1}$은 $-\\pi$에 가깝지만 정확히 $-\\pi$가 아니고, $a_n^2$이 한없이 커집니다.",
+    "$\\tan(-\\pi)=0$으로 두면 둘째 항이 $0$이 되어 오답 $0$이 나옵니다."
    ]
   },
   {
    "h": "$\\frac{a_n}n\\to\\pi$",
    "cond": "C2",
    "text": [
-    "$n\\varepsilon_n=\\frac{12n}{a_n}\\cdot\\frac{\\varepsilon_n}{\\tan\\varepsilon_n}\\to\\frac{12}\\pi$. 앞에 $\\pi$가 곱해져 $12$."
+    "$a_n$은 $(n-1)\\pi$와 $(n-1)\\pi+\\frac\\pi2$ 사이에 있으므로 $\\frac{a_n}n\\to\\pi$입니다.",
+    "이 극한 없이 $\\frac{12n}{a_n}$을 처리하면 첫째 항을 구할 수 없습니다."
+   ]
+  },
+  {
+   "h": "교점이 없는 구간",
+   "cond": "C1",
+   "text": [
+    "$\\frac{12}x>0$이므로 $\\tan x\\le0$인 구간에서는 만나지 않습니다.",
+    "이 사실이 있어야 $n$번째 교점이 $n$번째 양의 구간에 있다고 말할 수 있습니다."
    ]
   }
  ],
