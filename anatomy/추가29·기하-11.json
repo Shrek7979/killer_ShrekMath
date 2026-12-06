@@ -36,30 +36,24 @@
  },
  "concepts": [
   {
-   "h": "쌍곡선 정의",
+   "h": "쌍곡선 정의로 F'Q",
    "p": [
-    "$\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2a=4$입니다.",
-    "$\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}$라 $\\overline{\\mathrm{F'Q}}=4$입니다.",
-    "정의가 길이를 고정합니다.",
-    "$c=3$입니다."
+    "$\\overline{\\mathrm{PQ}}=\\overline{\\mathrm{PF}}$인 Q를 PF' 위에 잡으면 $\\overline{\\mathrm{F'Q}}=\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=2a=4$입니다.",
+    "쌍곡선 정의가 길이 하나를 상수로 만들어 줍니다."
    ]
   },
   {
-   "h": "닮음",
+   "h": "닮음 비로 PF'",
    "p": [
-    "$\\triangle\\mathrm{QF'F}\\sim\\triangle\\mathrm{FF'P}$입니다.",
-    "$\\frac{\\mathrm{QF'}}{\\mathrm{FF'}}=\\frac{\\mathrm{F'F}}{\\mathrm{F'P}}$입니다.",
-    "$\\overline{\\mathrm{PF'}}=9$입니다.",
-    "$\\overline{\\mathrm{PF}}=5$입니다."
+    "삼각형 QF'F와 FF'P가 이 순서로 닮음이므로 $\\frac{\\overline{\\mathrm{QF'}}}{\\overline{\\mathrm{FF'}}}=\\frac{\\overline{\\mathrm{FF'}}}{\\overline{\\mathrm{PF'}}}$입니다.",
+    "$\\frac46=\\frac6{\\overline{\\mathrm{PF'}}}$에서 $\\overline{\\mathrm{PF'}}=9$, $\\overline{\\mathrm{PF}}=5$입니다."
    ]
   },
   {
    "h": "넓이 비",
    "p": [
-    "P에서 본 높이가 같습니다.",
-    "밑변 비 $\\overline{\\mathrm{PQ}}:\\overline{\\mathrm{PF'}}=5:9$입니다.",
-    "PQF 넓이는 $\\frac59\\cdot10\\sqrt2$입니다.",
-    "$\\frac{50}9\\sqrt2$입니다."
+    "삼각형 PF'F의 넓이는 $\\frac12\\cdot9\\cdot6\\cdot\\frac{10\\sqrt2}{27}=10\\sqrt2$입니다.",
+    "삼각형 PQF는 같은 높이에 밑변 비 $5:9$이므로 넓이는 $\\frac{50}9\\sqrt2$이고 $p+q=59$입니다."
    ]
   }
  ],
@@ -96,36 +90,27 @@
  ],
  "traps": [
   {
-   "h": "비",
+   "h": "밑변의 비",
    "cond": "C2",
    "text": [
-    "PQF의 밑변은 PQ입니다.",
-    "QF'를 쓰면 $49$가 됩니다.",
-    "공통 꼭짓점 F에서의 높이입니다.",
-    "밑변을 정확히 고릅니다.",
-    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
+    "삼각형 PQF와 PF'F는 꼭짓점 F에서의 높이가 같고 밑변은 PQ와 PF'입니다.",
+    "QF'의 비 $4:9$를 쓰면 $\\frac{40}9\\sqrt2$, 오답 $49$가 나옵니다."
    ]
   },
   {
-   "h": "대응",
+   "h": "닮음의 대응",
    "cond": "C2",
    "text": [
-    "닮음 대응 순서를 지킵니다.",
-    "Q↔F, F'↔F', F↔P입니다.",
-    "비례식을 정확히 씁니다.",
-    "순서가 바뀌면 길이가 틀립니다.",
-    "구한 값을 원래 조건에 대입해 검산합니다."
+    "'이 순서대로 대응'이므로 Q↔F, F'↔F', F↔P입니다.",
+    "대응을 바꾸면 비례식이 달라져 $\\overline{\\mathrm{PF'}}$이 틀립니다."
    ]
   },
   {
-   "h": "코사인",
+   "h": "코사인과 사인",
    "cond": "C2",
    "text": [
-    "$\\frac{81+36-25}{108}=\\frac{23}{27}$입니다.",
-    "$\\sin^2=1-\\frac{529}{729}=\\frac{200}{729}$입니다.",
-    "$\\frac{10\\sqrt2}{27}$입니다.",
-    "계산을 확인합니다.",
-    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
+    "$\\cos(\\angle\\mathrm{PF'F})=\\frac{81+36-25}{108}=\\frac{23}{27}$이므로 $\\sin=\\frac{10\\sqrt2}{27}$입니다.",
+    "$\\sin^2=1-\\frac{529}{729}=\\frac{200}{729}$을 정확히 계산합니다."
    ]
   }
  ],
