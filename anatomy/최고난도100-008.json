@@ -41,25 +41,24 @@
  },
  "concepts": [
   {
-   "h": "원주각",
+   "h": "원주각으로 각 구하기",
    "p": [
-    "같은 호에 대한 원주각은 같습니다.",
-    "$\\angle\\mathrm{APQ}=\\angle\\mathrm{ABQ}=2\\theta$입니다."
+    "AB가 지름이므로 $\\angle\\mathrm{APB}=\\angle\\mathrm{AQB}=\\frac\\pi2$이고 R은 AP와 BQ의 교점입니다.",
+    "원주각의 성질로 $\\angle\\mathrm{RPQ}=2\\theta$, $\\angle\\mathrm{RQP}=\\theta$이므로 삼각형 PQR과 BAR은 닮음입니다."
    ]
   },
   {
-   "h": "닮음 넓이",
+   "h": "닮음 넓이 비",
    "p": [
-    "닮음비가 $k$이면 넓이비는 $k^2$입니다.",
-    "그래서 $f-g=f(1-\\cos^23\\theta)$입니다."
+    "닮음비가 $\\cos3\\theta$이므로 넓이 비는 $\\cos^23\\theta$이고 $g=f\\cos^23\\theta$입니다.",
+    "원래 넓이에서 빼면 $f-g=f(1-\\cos^23\\theta)=f\\sin^23\\theta$로 정리됩니다."
    ]
   },
   {
-   "h": "사인법칙",
+   "h": "극한",
    "p": [
-    "삼각형 ABR에서 $\\overline{\\mathrm{AR}}=\\frac{2\\sin2\\theta}{\\sin3\\theta}$입니다.",
-    "$f=\\frac12\\cdot2\\cdot\\overline{\\mathrm{AR}}\\sin\\theta$입니다.",
-    "$\\angle\\mathrm{ARB}=\\pi-3\\theta$입니다."
+    "사인법칙으로 $f(\\theta)$는 $\\theta$ 차수이고 $\\sin^23\\theta$는 $9\\theta^2$ 차수입니다.",
+    "$f\\sim2\\theta\\cdot\\frac{\\sin\\theta\\sin2\\theta}{\\sin3\\theta}$ 꼴을 넣어 계산하면 $\\frac{f-g}{\\theta^3}$은 $12$로 수렴합니다."
    ]
   }
  ],
@@ -96,28 +95,27 @@
  ],
  "traps": [
   {
-   "h": "제곱",
+   "h": "닮음비의 제곱",
    "cond": "C2",
    "text": [
-    "$g=f\\cos^23\\theta$입니다.",
-    "제곱을 빼면 $\\frac92\\theta^2$이 됩니다."
+    "넓이 비는 길이 비의 제곱이므로 $\\cos^23\\theta$입니다.",
+    "$\\cos3\\theta$를 그대로 쓰면 $1-\\cos3\\theta\\sim\\frac92\\theta^2$이 되어 오답 $6$이 나옵니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{PQ}}$",
+   "h": "닮음비 확인",
    "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{PQ}}=2\\sin\\angle\\mathrm{PAQ}=2\\cos3\\theta$입니다.",
-    "$\\angle\\mathrm{PAQ}=\\frac\\pi2-3\\theta$입니다."
+    "PQ와 AB의 비가 닮음비이고, 삼각형 PQR에서 사인법칙으로 $\\cos3\\theta$가 나옵니다.",
+    "대응 꼭짓점을 잘못 짝지으면 비가 $\\cos\\theta$처럼 엉뚱하게 나옵니다."
    ]
   },
   {
-   "h": "차수",
+   "h": "차수 맞추기",
    "cond": "C3",
    "text": [
-    "$f\\sim\\frac43\\theta$, $\\sin^23\\theta\\sim9\\theta^2$입니다.",
-    "곱하면 $12\\theta^3$입니다.",
-    "$2\\times2\\times1\\times3=12$입니다."
+    "$f$는 $\\theta$ 차수, $\\sin^23\\theta$는 $\\theta^2$ 차수라 분모 $\\theta^3$과 맞습니다.",
+    "차수를 먼저 확인하면 극한이 유한한지 미리 알 수 있습니다."
    ]
   }
  ],
