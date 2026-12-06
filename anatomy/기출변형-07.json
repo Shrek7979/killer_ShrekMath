@@ -32,24 +32,24 @@
  },
  "concepts": [
   {
-   "h": "두 정의",
+   "h": "포물선과 타원의 정의를 함께",
    "p": [
-    "포물선: $\\overline{\\mathrm{AF}}=\\overline{\\mathrm{AH}}$입니다.",
-    "타원: $\\overline{\\mathrm{AF}}+\\overline{\\mathrm{AH}}=2a$입니다."
+    "포물선의 정의로 $\\overline{\\mathrm{AF}}=\\overline{\\mathrm{AH}}$이고, A가 F, H를 초점으로 하는 타원 위에 있으므로 $\\overline{\\mathrm{AF}}+\\overline{\\mathrm{AH}}=2a$입니다.",
+    "두 정의를 합치면 $\\overline{\\mathrm{AF}}=\\overline{\\mathrm{AH}}=a$이고, $\\overline{\\mathrm{FH}}=2c$입니다."
    ]
   },
   {
-   "h": "$a^2-c^2=b^2$",
+   "h": "둘레와 단축으로 $a$, $c$",
    "p": [
-    "$(a-c)(a+c)=400$입니다.",
-    "$a+c=40$이라 $a-c=10$입니다."
+    "삼각형 AFH의 둘레는 $2a+2c=80$이고 단축의 길이에서 $b=20$이므로 $a^2-c^2=400$입니다.",
+    "$(a-c)(a+c)=400$에 $a+c=40$을 넣으면 $a-c=10$이라 $a=25$, $c=15$입니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{FH}}$",
+   "h": "좌표로 $p$, $\\alpha$",
    "p": [
-    "$\\mathrm H(-p,\\beta)$이므로 $\\overline{\\mathrm{FH}}^2=4p^2+\\beta^2$입니다.",
-    "$\\beta^2=4p\\alpha$를 넣습니다."
+    "$\\overline{\\mathrm{AH}}=\\alpha+p=25$이고 $\\overline{\\mathrm{FH}}^2=4p^2+\\beta^2=4p(\\alpha+p)=100p$입니다.",
+    "$\\overline{\\mathrm{FH}}=30$이므로 $p=9$, $\\alpha=16$이고 $\\overline{\\mathrm{AF}}=\\sqrt{7^2+24^2}=25$로 검산됩니다."
    ]
   }
  ],
@@ -93,27 +93,27 @@
  ],
  "traps": [
   {
-   "h": "$\\alpha$",
+   "h": "$\\alpha$와 $\\overline{\\mathrm{AH}}$ 구별",
    "cond": "C3",
    "text": [
-    "$\\overline{\\mathrm{AH}}=\\alpha+p$입니다.",
-    "$\\alpha=25$로 두면 $225$가 됩니다."
+    "$\\overline{\\mathrm{AH}}$는 준선 $x=-p$까지의 거리라 $\\alpha+p$입니다.",
+    "$\\alpha=25$로 두면 $9\\times25$가 되어 오답 $225$가 나옵니다."
    ]
   },
   {
-   "h": "둘레",
+   "h": "둘레의 구성",
    "cond": "C2",
    "text": [
-    "둘레 $=\\overline{\\mathrm{AF}}+\\overline{\\mathrm{AH}}+\\overline{\\mathrm{FH}}=2a+2c$입니다.",
-    "$\\overline{\\mathrm{FH}}=2c=30$입니다."
+    "삼각형 AFH의 둘레는 $\\overline{\\mathrm{AF}}+\\overline{\\mathrm{AH}}+\\overline{\\mathrm{FH}}=2a+2c$입니다.",
+    "둘레를 $2a$만으로 보면 $a=40$이 되어 $a^2-c^2=400$과 맞지 않습니다."
    ]
   },
   {
-   "h": "확인",
+   "h": "검산",
    "cond": "C3",
    "text": [
-    "$\\overline{\\mathrm{AF}}=\\sqrt{7^2+24^2}=25$입니다.",
-    "$\\beta=24$입니다."
+    "구한 $p$, $\\alpha$, $\\beta$로 $\\overline{\\mathrm{AF}}$를 직접 계산해 $25$가 나오는지 확인합니다.",
+    "$\\beta^2=4p\\alpha$를 쓰지 않고 따로 구하면 모순을 놓칠 수 있으니 포물선 식과 함께 점검합니다."
    ]
   }
  ],
