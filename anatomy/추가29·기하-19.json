@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — CD를 AB와 같다고 보아 $256$으로 답한 경우",
+ "wrong": "예상 오답 **256** — 사다리꼴의 높이 CD를 빗변 AB와 같다고 보아 $16^2$으로 둔 경우",
  "intro": [
-  "AC$=$AF, BD$=$BF → AF$=12$, BF$=4$.",
-  "직각사다리꼴: CD$^2=$AB$^2-$(AC$-$BD)$^2$."
+  "포물선의 정의로 $\\overline{\\mathrm{AC}}=\\overline{\\mathrm{AF}}$, $\\overline{\\mathrm{BD}}=\\overline{\\mathrm{BF}}$입니다. $\\overline{\\mathrm{BF}}=t$라 하면 $4t=16$, $t=4$이고 $\\overline{\\mathrm{AC}}=12$, $\\overline{\\mathrm{BD}}=4$입니다.",
+  "ACDB는 AC$\\parallel$BD인 직각 사다리꼴이라 $\\overline{\\mathrm{CD}}^2=\\overline{\\mathrm{AB}}^2-(\\overline{\\mathrm{AC}}-\\overline{\\mathrm{BD}})^2=256-64=192$입니다."
  ],
  "conds": {
   "C1": {
    "label": "설정",
-   "why": "초점 지나는 직선과 포물선의 교점 A(제1), B(제4), 준선의 수선 발 C, D.",
+   "why": "초점을 지나는 직선과 포물선의 교점 A, B와 준선 위 수선의 발 C, D입니다.",
    "uses": [
     1,
     2
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "조건",
-   "why": "AF$=3$BF, AB$=16$; CD$^2$.",
+   "why": "$\\overline{\\mathrm{AF}}=3\\overline{\\mathrm{BF}}$, $\\overline{\\mathrm{AB}}=16$일 때 $\\overline{\\mathrm{CD}}^2$을 구합니다.",
    "uses": [
     1,
     3
@@ -24,15 +24,30 @@
  },
  "concepts": [
   {
-   "h": "포물선의 정의",
+   "h": "포물선 정의",
    "p": [
-    "초점까지 거리 = 준선까지 거리."
+    "초점까지 거리 = 준선까지 거리입니다.",
+    "$\\overline{\\mathrm{AC}}=\\overline{\\mathrm{AF}}$입니다.",
+    "$\\overline{\\mathrm{BD}}=\\overline{\\mathrm{BF}}$입니다.",
+    "AB는 초점을 지나 $\\overline{\\mathrm{AF}}+\\overline{\\mathrm{BF}}$입니다."
    ]
   },
   {
-   "h": "직각사다리꼴",
+   "h": "사다리꼴",
    "p": [
-    "높이 = 빗변의 수평 성분."
+    "AC, BD는 준선에 수직이라 평행합니다.",
+    "CD는 준선 위의 선분입니다.",
+    "B에서 AC에 수선을 내립니다.",
+    "직각삼각형이 생깁니다."
+   ]
+  },
+  {
+   "h": "피타고라스",
+   "p": [
+    "빗변 AB $=16$입니다.",
+    "밑변 $12-4=8$입니다.",
+    "높이 CD입니다.",
+    "$256-64$입니다."
    ]
   }
  ],
@@ -62,17 +77,36 @@
  ],
  "traps": [
   {
-   "h": "평행",
-   "cond": "C1",
+   "h": "높이와 빗변",
+   "cond": "C2",
    "text": [
-    "AC, BD 모두 준선에 수직."
+    "CD는 AB가 아니라 높이입니다.",
+    "같다고 보면 $256$이 됩니다.",
+    "직각삼각형을 그립니다.",
+    "AB가 가장 깁니다.",
+    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
    ]
   },
   {
-   "h": "$p$ 불필요",
+   "h": "비",
    "cond": "C2",
    "text": [
-    "좌표 없이 해결."
+    "$\\overline{\\mathrm{AF}}=3t$, $\\overline{\\mathrm{BF}}=t$입니다.",
+    "AB는 합 $4t$입니다.",
+    "$t=4$입니다.",
+    "F가 AB 사이에 있습니다.",
+    "구한 값을 원래 조건에 대입해 검산합니다."
+   ]
+  },
+  {
+   "h": "차",
+   "cond": "C2",
+   "text": [
+    "밑변은 $\\overline{\\mathrm{AC}}-\\overline{\\mathrm{BD}}$입니다.",
+    "합이 아닙니다.",
+    "$8$입니다.",
+    "그림으로 확인합니다.",
+    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
    ]
   }
  ],
@@ -84,7 +118,16 @@
    ],
    "answer": 200,
    "hint": "$225-25$."
+  },
+  {
+   "h": "변형 2 · 비",
+   "lead": "조건을 바꿉니다.",
+   "body": [
+    "$\\overline{\\mathrm{AF}}=2\\overline{\\mathrm{BF}}$, $\\overline{\\mathrm{AB}}=12$일 때 $\\overline{\\mathrm{CD}}^2$의 값을 구하시오."
+   ],
+   "answer": 128,
+   "hint": "$144-16$."
   }
  ],
- "line": "초점현 → 정의로 길이 → 직각사다리꼴."
+ "line": "초점 현 + 준선 = 직각 사다리꼴."
 }
