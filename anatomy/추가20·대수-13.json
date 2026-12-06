@@ -1,13 +1,13 @@
 {
- "wrong": "예상 오답 — $R_1$을 구할 때 $\\angle\\mathrm{BCD}$ 대신 $\\angle\\mathrm{BAD}$를 쓰거나 $\\overline{\\mathrm{BD}}^2$의 부호를 틀린 경우",
+ "wrong": "예상 오답 **95** — $\\cos\\frac{2\\pi}3$의 부호를 놓쳐 $\\overline{\\mathrm{BD}}^2=34-15=19$로 계산한 경우",
  "intro": [
-  "삼각형 ABD에서 코사인법칙: $\\overline{\\mathrm{BD}}=7$.",
-  "공통변 BD로 두 외접원에 사인법칙: $R=\\frac{\\overline{\\mathrm{BD}}}{2\\sin\\theta}$."
+  "삼각형 ABD에서 코사인법칙으로 $\\overline{\\mathrm{BD}}^2=9+25-30\\cos\\frac{2\\pi}3=49$, $\\overline{\\mathrm{BD}}=7$입니다.",
+  "사인법칙으로 $R_1=\\frac7{2\\sin\\frac\\pi4}=\\frac7{\\sqrt2}$, $R_2=\\frac7{2\\sin\\frac{2\\pi}3}=\\frac7{\\sqrt3}$이므로 $6\\left(\\frac{49}2+\\frac{49}3\\right)=245$입니다."
  ],
  "conds": {
   "C1": {
    "label": "사각형",
-   "why": "AB$=3$, AD$=5$, $\\angle\\mathrm{BAD}=\\frac23\\pi$, $\\angle\\mathrm{BCD}=\\frac\\pi4$.",
+   "why": "두 변과 두 각이 주어진 사각형 ABCD입니다.",
    "uses": [
     1,
     2
@@ -15,7 +15,7 @@
   },
   "C2": {
    "label": "묻는 것",
-   "why": "$6(R_1^2+R_2^2)$.",
+   "why": "두 삼각형 BCD, ABD의 외접원 반지름으로 $6(R_1^2+R_2^2)$를 구합니다.",
    "uses": [
     3
    ]
@@ -23,15 +23,27 @@
  },
  "concepts": [
   {
+   "h": "공통변",
+   "p": [
+    "두 삼각형은 대각선 BD를 공유합니다.",
+    "BD를 먼저 구하면 두 외접원이 모두 정해집니다.",
+    "각 삼각형에서 BD의 대각을 씁니다."
+   ]
+  },
+  {
    "h": "코사인법칙",
    "p": [
-    "$\\cos\\frac23\\pi=-\\frac12$."
+    "$\\overline{\\mathrm{BD}}^2=3^2+5^2-2\\cdot3\\cdot5\\cos\\frac{2\\pi}3$입니다.",
+    "$\\cos\\frac{2\\pi}3=-\\frac12$이라 $+15$입니다.",
+    "$\\overline{\\mathrm{BD}}=7$입니다."
    ]
   },
   {
    "h": "사인법칙",
    "p": [
-    "$\\frac a{\\sin A}=2R$."
+    "$\\frac{\\overline{\\mathrm{BD}}}{\\sin C}=2R_1$, $\\frac{\\overline{\\mathrm{BD}}}{\\sin A}=2R_2$입니다.",
+    "$\\sin\\frac\\pi4=\\frac{\\sqrt2}2$, $\\sin\\frac{2\\pi}3=\\frac{\\sqrt3}2$입니다.",
+    "$R_1^2=\\frac{49}2$, $R_2^2=\\frac{49}3$입니다."
    ]
   }
  ],
@@ -60,17 +72,30 @@
  ],
  "traps": [
   {
-   "h": "공통변",
+   "h": "코사인 부호",
    "cond": "C1",
    "text": [
-    "BD가 두 삼각형의 공통."
+    "둔각의 코사인은 음수입니다.",
+    "$-30\\times(-\\frac12)=+15$입니다.",
+    "부호를 놓치면 $95$가 됩니다."
    ]
   },
   {
-   "h": "$-\\frac12$",
-   "cond": "C1",
+   "h": "대각",
+   "cond": "C2",
    "text": [
-    "$9+25+15$."
+    "$R_1$은 각 C, $R_2$는 각 A를 씁니다.",
+    "BD의 맞은편 각입니다.",
+    "다른 각을 쓰면 틀립니다."
+   ]
+  },
+  {
+   "h": "계산",
+   "cond": "C2",
+   "text": [
+    "$6\\cdot\\frac{49}2=147$, $6\\cdot\\frac{49}3=98$입니다.",
+    "합 $245$입니다.",
+    "분모가 사라지도록 $6$을 곱한 것입니다."
    ]
   }
  ],
@@ -82,7 +107,16 @@
    ],
    "answer": 392,
    "hint": "$R_1=7$, $R_2^2=\\frac{49}3$."
+  },
+  {
+   "h": "변형 2 · $\\angle\\mathrm{BCD}=\\frac\\pi3$",
+   "lead": "각을 바꿉니다.",
+   "body": [
+    "$\\angle\\mathrm{BCD}=\\frac\\pi3$일 때 $6(R_1^2+R_2^2)$의 값을 구하시오."
+   ],
+   "answer": 196,
+   "hint": "$R_1^2=R_2^2=\\frac{49}3$."
   }
  ],
- "line": "공통 대각선 → 코사인법칙 + 사인법칙."
+ "line": "공통 대각선 → 두 외접원."
 }
