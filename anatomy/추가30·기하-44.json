@@ -1,5 +1,5 @@
 {
- "wrong": "예상 오답 **108** — $|\\vec{\\mathrm{XK}}|^2$에서 높이 $6$을 빼먹은 경우",
+ "wrong": "예상 오답 **1944** — 거리 제곱의 합 공식 $\\sum|\\vec{\\mathrm{XA}}|^2=4|\\vec{\\mathrm{XO}}|^2+\\sum|\\vec{\\mathrm{OA}}|^2$에서 계수 $4$를 빠뜨려 원의 반지름을 $\\frac9{\\sqrt2}$로 둔 경우",
  "intro": [
   "네 거리 제곱의 합은 **무게중심 O**로 모읍니다: $\\sum|\\vec{\\mathrm{XA}}|^2=4|\\vec{\\mathrm{XO}}|^2+\\sum|\\vec{\\mathrm{OA}}|^2$. 그러면 X는 O에서 일정 거리 → 평면 BCD와 만나 **원**.",
   "남은 내적은 중점 K로 모으고, 높이와 정사영 거리로 나눠 원 위 점과 $\\mathrm K'$의 거리 범위를 씁니다."
@@ -29,25 +29,38 @@
     7,
     8
    ]
+  },
+  "C2": {
+   "label": "점 X의 위치",
+   "why": "X는 평면 BCD 위에만 있으므로, 공간의 구 조건이 이 평면과 만나는 원으로 바뀝니다.",
+   "uses": []
+  },
+  "C5": {
+   "label": "묻는 것",
+   "why": "$M-m$을 제곱하면 $\\sqrt3$이 사라져 자연수 답이 됩니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
    "h": "무게중심과 거리 제곱의 합",
    "p": [
-    "$\\sum|\\vec{\\mathrm{XA_i}}|^2=n|\\vec{\\mathrm{XO}}|^2+\\sum|\\vec{\\mathrm{OA_i}}|^2$ (O: 무게중심)."
+    "네 꼭짓점의 무게중심 O에 대해 $\\vec{\\mathrm{OA}}+\\vec{\\mathrm{OB}}+\\vec{\\mathrm{OC}}+\\vec{\\mathrm{OD}}=\\vec0$이므로 교차항이 사라져 $\\sum|\\vec{\\mathrm{XA}}|^2=4|\\vec{\\mathrm{XO}}|^2+\\sum|\\vec{\\mathrm{OA}}|^2$입니다.",
+    "$|\\vec{\\mathrm{OA}}|^2=\\frac{27}2$이므로 조건은 $|\\vec{\\mathrm{XO}}|^2=\\frac{21}2$, 즉 X가 O 중심의 구 위에 있다는 뜻입니다."
    ]
   },
   {
-   "h": "중점으로 내적 모으기",
+   "h": "구와 평면이 만나는 원",
    "p": [
-    "$\\vec{\\mathrm{PA}}\\cdot\\vec{\\mathrm{PB}}=|\\vec{\\mathrm{PK}}|^2-|\\vec{\\mathrm{KA}}|^2$ (K: AB의 중점)."
+    "O에서 평면 BCD까지의 거리는 높이 $2\\sqrt6$의 $\\frac14$인 $\\frac{\\sqrt6}2$이고, 수선의 발은 삼각형 BCD의 무게중심 G입니다.",
+    "따라서 X는 G를 중심으로 하고 반지름이 $\\sqrt{\\frac{21}2-\\frac32}=3$인 원 위를 움직입니다."
    ]
   },
   {
-   "h": "공간 거리 분해",
+   "h": "중점으로 내적 모으기와 거리 분해",
    "p": [
-    "$|\\vec{\\mathrm{XK}}|^2=\\overline{\\mathrm{KK'}}^2+|\\vec{\\mathrm{XK'}}|^2$."
+    "AB의 중점 K에 대해 $\\vec{\\mathrm{XA}}\\cdot\\vec{\\mathrm{XB}}=|\\vec{\\mathrm{XK}}|^2-9$이고, K의 평면 위 정사영 K'은 GB의 중점이라 $\\overline{\\mathrm{GK'}}=\\sqrt3$입니다.",
+    "K의 높이가 $\\sqrt6$이므로 $|\\vec{\\mathrm{XK}}|^2=6+|\\vec{\\mathrm{XK'}}|^2$이고, K'이 원 안에 있어 $3-\\sqrt3\\le|\\vec{\\mathrm{XK'}}|\\le3+\\sqrt3$입니다."
    ]
   }
  ],
@@ -111,10 +124,27 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm K'$이 원 안에 있음",
+   "h": "공식의 계수 $4$",
+   "cond": "C3",
+   "text": [
+    "$\\sum|\\vec{\\mathrm{XA}}|^2$을 전개하면 $|\\vec{\\mathrm{XO}}|^2$이 네 번 나오므로 계수가 $4$입니다.",
+    "$4$를 빠뜨리면 $|\\vec{\\mathrm{XO}}|^2=42$가 되어 원의 반지름이 커지고 오답 $1944$가 나옵니다."
+   ]
+  },
+  {
+   "h": "K'이 원 안에 있음",
    "cond": "C4",
    "text": [
-    "$\\overline{\\mathrm{GK'}}=\\sqrt3<3$이라 거리 범위는 $3\\pm\\sqrt3$."
+    "$\\overline{\\mathrm{GK'}}=\\sqrt3<3$이므로 K'은 원의 내부에 있고, 원 위 점까지의 거리는 $3\\mp\\sqrt3$ 사이입니다.",
+    "K'이 원 밖이라고 착각해 최소 거리를 $\\sqrt3-3$처럼 쓰면 음수가 되니 위치를 먼저 비교합니다."
+   ]
+  },
+  {
+   "h": "높이 성분",
+   "cond": "C4",
+   "text": [
+    "$|\\vec{\\mathrm{XK}}|^2$에는 평면 위 거리뿐 아니라 높이 $\\sqrt6$의 제곱 $6$이 더해집니다.",
+    "이 문제에서는 $M-m$을 구할 때 상수 $6$이 지워지지만, $M$과 $m$을 따로 물으면 결과가 달라지므로 빠뜨리지 않습니다."
    ]
   }
  ],
