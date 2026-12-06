@@ -115,7 +115,7 @@
   },
   {
    "title": "부등식",
-   "text": "$$\\mathrm{OH}\\le 8-\\frac{4}{5}\\times \\frac{3}{4}(8-x)=\\frac{16+3 x}{5}\\,\\,<\\to \\,\\,\\frac{(x-3)^{2}}{25}+\\frac{y^{2}}{16}\\le 1$$",
+   "text": "$$\\mathrm{OH}\\le 8-\\frac{4}{5}\\times \\frac{3}{4}(8-x)=\\frac{16+3 x}{5}\\,\\,\\iff \\,\\,\\frac{(x-3)^{2}}{25}+\\frac{y^{2}}{16}\\le 1$$",
    "uses": [
     "C6"
    ]
