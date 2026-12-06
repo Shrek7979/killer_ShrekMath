@@ -1,63 +1,77 @@
 {
- "wrong": "예상 오답 — 삼각형 PQF의 둘레를 $\\overline{\\mathrm{PF'}}$로 착각해 $a$를 틀린 경우",
+ "wrong": "예상 오답 **13** — 삼각형 $\\mathrm{PF'T}$의 밑변을 $\\overline{\\mathrm{F'T}}$ 대신 $\\overline{\\mathrm{FT}}=3$으로 둔 경우",
  "intro": [
-  "Q는 PF′의 중점(중점 연결), 직각삼각형 빗변 중점 → QF$=$QF′.",
-  "둘레 $=\\mathrm{PF'}+\\mathrm{PF}=2a$."
+  "O는 $\\mathrm{FF'}$의 중점이고 $y$축이 PF와 평행해 Q는 $\\mathrm{PF'}$의 중점입니다. 직각삼각형에서 $\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$이라 둘레는 $\\overline{\\mathrm{PF'}}+\\overline{\\mathrm{PF}}=2a=4$, $a=2$입니다.",
+  "$\\overline{\\mathrm{PF'}}=\\frac52$, $(2c)^2=\\frac{25}4-\\frac94$에서 $c=1$, $b^2=3$입니다. P$(1,\\frac32)$의 접선 $x$절편은 $4$라 넓이는 $\\frac12\\cdot5\\cdot\\frac32=\\frac{15}4$, $p+q=19$입니다."
  ],
  "conds": {
   "C1": {
    "label": "타원",
-   "why": "초점 F, F′.",
+   "why": "초점이 $(\\pm c,0)$인 타원입니다.",
    "uses": []
   },
   "C2": {
    "label": "점",
-   "why": "F 지나 $x$축 수직선과 타원의 교점 P, PF′와 $y$축의 교점 Q.",
+   "why": "F를 지나는 수직선과 타원의 교점 P, 선분 $\\mathrm{PF'}$와 $y$축의 교점 Q입니다.",
    "uses": [
     1
    ]
   },
   "C3": {
    "label": "조건",
-   "why": "PQF 둘레 $4$, $\\overline{\\mathrm{PF}}=\\frac32$.",
+   "why": "삼각형 PQF의 둘레 $4$, $\\overline{\\mathrm{PF}}=\\frac32$입니다.",
    "uses": [
-    2,
-    3
+    2
    ]
   },
   "C4": {
    "label": "T",
-   "why": "P의 접선과 $x$축 교점, PF′T 넓이 $\\frac qp$.",
+   "why": "P의 접선과 $x$축의 교점 T로 삼각형의 넓이를 구합니다.",
    "uses": [
-    4
+    3
    ]
   },
   "C5": {
    "label": "묻는 것",
-   "why": "$p+q$.",
+   "why": "넓이를 기약분수로 쓴 뒤 $p+q$를 구합니다.",
    "uses": [
-    5
+    4
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "서로소.",
+   "why": "$p$, $q$는 서로소인 자연수입니다.",
    "uses": [
-    5
+    4
    ]
   }
  },
  "concepts": [
   {
-   "h": "타원의 정의",
+   "h": "중점 연결",
    "p": [
-    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$, $c^2=a^2-b^2$."
+    "O가 $\\mathrm{FF'}$의 중점이고 $y\\parallel\\mathrm{PF}$입니다.",
+    "Q는 $\\mathrm{PF'}$의 중점입니다.",
+    "직각삼각형의 빗변 중점은 외심입니다.",
+    "$\\overline{\\mathrm{QF}}=\\overline{\\mathrm{QF'}}$입니다."
    ]
   },
   {
-   "h": "빗변의 중점",
+   "h": "타원 정의",
    "p": [
-    "직각삼각형 외심은 빗변 중점."
+    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$입니다.",
+    "둘레가 $2a$로 바뀝니다.",
+    "$a=2$입니다.",
+    "피타고라스로 $c$를 구합니다."
+   ]
+  },
+  {
+   "h": "접선",
+   "p": [
+    "$\\frac{x_1x}{a^2}+\\frac{y_1y}{b^2}=1$입니다.",
+    "$\\frac x4+\\frac y2=1$입니다.",
+    "$x$절편 $4$입니다.",
+    "$\\overline{\\mathrm{F'T}}=4-(-1)=5$입니다."
    ]
   }
  ],
@@ -71,14 +85,7 @@
   },
   {
    "title": "둘레",
-   "text": "$$\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF}}}+\\overline{{\\mathrm{PF}}}=\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF'}}}+\\overline{{\\mathrm{PF}}}=\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}}=2 a=4$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$a,c$",
-   "text": "이다. 따라서 $a=2$ , $\\overline{{\\mathrm{PF'}}}=\\frac{5}{2}$ 이고 $(2 c)^{2}=\\left(\\frac{5}{2}\\right)^{2}-\\left(\\frac{3}{2}\\right)^{2}=4$ 에서 $c=1$ , $b^{2}=3$ 이다.",
+   "text": "$$\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF}}}+\\overline{{\\mathrm{PF}}}=\\overline{{\\mathrm{PQ}}}+\\overline{{\\mathrm{QF'}}}+\\overline{{\\mathrm{PF}}}=\\overline{{\\mathrm{PF'}}}+\\overline{{\\mathrm{PF}}}=2 a=4$$ 이다. 따라서 $a=2$ , $\\overline{{\\mathrm{PF'}}}=\\frac{5}{2}$ 이고 $(2 c)^{2}=\\left(\\frac{5}{2}\\right)^{2}-\\left(\\frac{3}{2}\\right)^{2}=4$ 에서 $c=1$ , $b^{2}=3$ 이다.",
    "uses": [
     "C3"
    ]
@@ -101,17 +108,33 @@
  ],
  "traps": [
   {
-   "h": "$\\mathrm{QF}=\\mathrm{QF'}$",
-   "cond": "C2",
+   "h": "밑변",
+   "cond": "C4",
    "text": [
-    "∠PFF′$=90°$."
+    "밑변은 $\\overline{\\mathrm{F'T}}=5$입니다.",
+    "$\\overline{\\mathrm{FT}}=3$으로 두면 $13$이 됩니다.",
+    "꼭짓점을 확인합니다.",
+    "높이는 P의 $y$좌표입니다."
    ]
   },
   {
-   "h": "$x$절편",
-   "cond": "C4",
+   "h": "둘레 변환",
+   "cond": "C3",
    "text": [
-    "$\\frac{a^2}c$."
+    "$\\overline{\\mathrm{QF}}$를 $\\overline{\\mathrm{QF'}}$로 바꿉니다.",
+    "$\\overline{\\mathrm{PQ}}+\\overline{\\mathrm{QF'}}=\\overline{\\mathrm{PF'}}$입니다.",
+    "그래서 $2a$입니다.",
+    "핵심 아이디어입니다."
+   ]
+  },
+  {
+   "h": "$c$",
+   "cond": "C3",
+   "text": [
+    "$\\overline{\\mathrm{FF'}}^2=\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2$입니다.",
+    "$4c^2=4$입니다.",
+    "$c=1$입니다.",
+    "$b^2=a^2-c^2=3$입니다."
    ]
   }
  ],
@@ -123,7 +146,16 @@
    ],
    "answer": 77,
    "hint": "$a=3$, $c=2$, T$\\left(\\frac92,0\\right)$: $\\frac12\\cdot\\frac{13}2\\cdot\\frac53$."
+  },
+  {
+   "h": "변형 2 · $\\overline{\\mathrm{PT}}^2$",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "같은 조건에서 $\\overline{\\mathrm{PT}}^2=\\frac qp$일 때 $p+q$의 값을 구하시오."
+   ],
+   "answer": 49,
+   "hint": "$9+\\frac94=\\frac{45}4$."
   }
  ],
- "line": "중점 → 둘레가 장축."
+ "line": "빗변 중점 + 타원 정의 = 둘레 $2a$."
 }
