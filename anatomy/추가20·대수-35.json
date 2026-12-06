@@ -30,27 +30,24 @@
  },
  "concepts": [
   {
-   "h": "이등변 삼각형",
+   "h": "코사인법칙",
    "p": [
-    "$\\overline{\\mathrm{AD}}=\\overline{\\mathrm{AC}}=5$입니다.",
-    "밑변 DC는 $2\\cdot\\overline{\\mathrm{AC}}\\cos C$입니다.",
-    "$\\frac{10}7$입니다."
+    "$\\overline{\\mathrm{BC}}^2=64+25-2\\cdot8\\cdot5\\cdot\\frac12=49$이므로 $\\overline{\\mathrm{BC}}=7$입니다.",
+    "같은 방법으로 $\\cos C=\\frac{25+49-64}{70}=\\frac17$입니다."
    ]
   },
   {
-   "h": "보각의 사인",
+   "h": "이등변삼각형 ADC",
    "p": [
-    "$\\angle\\mathrm{ADB}=\\pi-\\angle\\mathrm{ADC}=\\pi-C$입니다.",
-    "$\\sin(\\pi-C)=\\sin C$입니다.",
-    "$\\sin C=\\sqrt{1-\\frac1{49}}=\\frac{4\\sqrt3}7$입니다."
+    "$\\overline{\\mathrm{AD}}=\\overline{\\mathrm{AC}}=5$이므로 A에서 BC에 내린 수선의 발이 DC의 중점입니다.",
+    "$\\overline{\\mathrm{DC}}=2\\cdot5\\cos C=\\frac{10}7$이고 $\\overline{\\mathrm{BD}}=\\frac{39}7$입니다."
    ]
   },
   {
-   "h": "사인법칙",
+   "h": "보각의 사인과 사인법칙",
    "p": [
-    "삼각형 ABD에서 AB의 대각은 $\\angle\\mathrm{ADB}$입니다.",
-    "$2R=\\frac8{\\sin C}$입니다.",
-    "$R^2=\\frac{49}3$입니다."
+    "$\\angle\\mathrm{ADB}=\\pi-C$이므로 $\\sin\\angle\\mathrm{ADB}=\\sin C=\\frac{4\\sqrt3}7$입니다.",
+    "삼각형 ABD에서 $2R=\\frac{8}{\\sin\\angle\\mathrm{ADB}}$이라 $R^2=\\frac{49}3$이고 답은 $39+49=88$입니다."
    ]
   }
  ],
@@ -86,30 +83,27 @@
  ],
  "traps": [
   {
-   "h": "D$\\ne$C",
+   "h": "D와 C는 다름",
    "cond": "C2",
    "text": [
-    "$\\overline{\\mathrm{AD}}=5$인 점은 C와 다른 한 점이 더 있습니다.",
-    "C로 두면 $98$이 됩니다.",
-    "이등변 삼각형의 다른 밑각 꼭짓점입니다."
+    "AD$=$AC인 점은 C 자신과 D 두 개인데 D$\\ne$C입니다.",
+    "D를 C로 두면 $\\overline{\\mathrm{BD}}=7$이 되어 오답 $98$이 나옵니다."
    ]
   },
   {
-   "h": "대각",
+   "h": "사인법칙의 대각",
    "cond": "C3",
    "text": [
-    "AB의 대각은 $\\angle\\mathrm{ADB}$입니다.",
-    "$\\angle\\mathrm{BAD}$가 아닙니다.",
-    "보각의 사인을 씁니다."
+    "외접원의 반지름은 변 AB와 그 대각 $\\angle\\mathrm{ADB}$로 구합니다.",
+    "다른 각을 쓰면 $R$이 달라지므로 대변과 대각을 짝지어 확인합니다."
    ]
   },
   {
    "h": "$\\cos C$",
    "cond": "C1",
    "text": [
-    "$\\frac{25+49-64}{2\\cdot5\\cdot7}=\\frac17$입니다.",
-    "BC를 먼저 구해야 합니다.",
-    "순서를 지킵니다."
+    "$\\cos C$는 C를 끼는 두 변 CA, CB와 대변 AB로 계산합니다.",
+    "대변을 잘못 넣으면 $\\overline{\\mathrm{DC}}$가 틀어집니다."
    ]
   }
  ],
