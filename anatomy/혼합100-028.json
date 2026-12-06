@@ -41,20 +41,22 @@
   {
    "h": "사인법칙",
    "p": [
-    "$\\frac{\\overline{\\mathrm{BC}}}{\\sin2\\theta}=\\frac{\\overline{\\mathrm{CA}}}{\\sin\\theta}=\\frac1{\\sin3\\theta}$입니다."
+    "$\\angle\\mathrm{ACB}=\\pi-3\\theta$이므로 사인법칙으로 $\\overline{\\mathrm{BC}}=\\frac{\\sin2\\theta}{\\sin3\\theta}$, $\\overline{\\mathrm{CA}}=\\frac{\\sin\\theta}{\\sin3\\theta}$입니다.",
+    "세 변이 모두 $\\theta$로 표현되어 둘레와 넓이를 구할 수 있습니다."
    ]
   },
   {
-   "h": "작은 각 극한",
+   "h": "$\\theta\\to0$에서 $\\alpha$",
    "p": [
-    "$\\frac{\\sin k\\theta}{\\sin3\\theta}\\to\\frac k3$입니다."
+    "$\\overline{\\mathrm{BC}}\\to\\frac23$, $\\overline{\\mathrm{CA}}\\to\\frac13$이라 둘레는 $2$로, 넓이는 $\\theta$ 차수로 갑니다.",
+    "$r=\\frac{2\\times\\text{넓이}}{\\text{둘레}}$이므로 $\\alpha=\\frac13$입니다."
    ]
   },
   {
-   "h": "$\\sin3\\theta$ 변환",
+   "h": "$\\theta\\to\\frac\\pi3$에서 $\\beta$",
    "p": [
-    "$\\sin3\\theta=\\sin(\\pi-3\\theta)$로 바꾸면 $0$으로 가는 각이 드러납니다.",
-    "그래서 $(\\pi-3\\theta)$를 곱하면 극한이 존재합니다."
+    "$\\sin3\\theta=\\sin(\\pi-3\\theta)$이므로 $\\frac{\\pi-3\\theta}{\\sin3\\theta}\\to1$입니다.",
+    "$(\\pi-3\\theta)l(\\theta)\\to\\sin\\frac{2\\pi}3+\\sin\\frac\\pi3=\\sqrt3$이라 $\\beta^2=3$이고 답은 $30\\left(\\frac13+3\\right)=100$입니다."
    ]
   }
  ],
@@ -102,24 +104,24 @@
    "h": "내접원 공식",
    "cond": "C2",
    "text": [
-    "$\\text{넓이}=\\frac12rl$이므로 $r=\\frac{2\\times\\text{넓이}}l$입니다.",
-    "$l\\to2$이므로 $\\alpha=\\frac{2\\cdot\\frac13}2=\\frac13$입니다."
+    "반지름은 넓이를 반둘레로 나눈 값, 곧 $\\frac{2\\times\\text{넓이}}{\\text{둘레}}$입니다.",
+    "둘레로 나누면 $\\alpha=\\frac16$이 되어 오답 $95$가 나옵니다."
    ]
   },
   {
-   "h": "$\\beta$의 $\\pi-3\\theta$ 항",
+   "h": "$\\beta$의 첫 항",
    "cond": "C3",
    "text": [
-    "$(\\pi-3\\theta)\\cdot\\overline{\\mathrm{AB}}=\\pi-3\\theta\\to0$입니다.",
-    "남는 것은 $\\sin2\\theta+\\sin\\theta$의 극한입니다."
+    "$(\\pi-3\\theta)\\cdot\\overline{\\mathrm{AB}}=\\pi-3\\theta$는 $0$으로 갑니다.",
+    "사라지는 항과 남는 항을 구별해 극한을 계산합니다."
    ]
   },
   {
    "h": "$\\beta^2$",
    "cond": "C4",
    "text": [
-    "$\\beta=\\sqrt3$이므로 $\\beta^2=3$입니다.",
-    "$30(\\frac13+3)=10+90$입니다."
+    "묻는 값에는 $\\beta$가 아니라 $\\beta^2=3$이 들어갑니다.",
+    "$\\beta=\\sqrt3$을 그대로 쓰면 무리수가 남아 답이 자연수가 되지 않습니다."
    ]
   }
  ],

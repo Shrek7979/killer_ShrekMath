@@ -36,25 +36,38 @@
    "uses": [
     5
    ]
+  },
+  "C4": {
+   "label": "성립",
+   "why": "두 극한의 합이 기약분수 $\\frac qp$라는 뜻입니다.",
+   "uses": []
+  },
+  "C5": {
+   "label": "묻는 것",
+   "why": "$\\frac{13}6$의 분모와 분자를 더해 답합니다.",
+   "uses": []
   }
  },
  "concepts": [
   {
-   "h": "사인법칙",
+   "h": "사인법칙과 길이",
    "p": [
-    "$\\frac{\\overline{\\mathrm{AQ}}}{\\sin2\\theta}=\\frac{\\overline{\\mathrm{AB}}}{\\sin(\\pi-3\\theta)}$."
+    "$\\angle\\mathrm{APB}=\\frac\\pi2$이라 $\\overline{\\mathrm{AP}}=2\\cos\\theta$, $\\overline{\\mathrm{PB}}=2\\sin\\theta$이고 삼각형 QAB에서 사인법칙으로 $\\overline{\\mathrm{AQ}}=\\frac{2\\sin2\\theta}{\\sin3\\theta}$입니다.",
+    "삼배각 공식 $\\sin3\\theta=\\sin\\theta(3-4\\sin^2\\theta)$로 정리하면 $S(\\theta)=\\sin2\\theta\\cdot\\frac{1-4\\sin^2\\theta}{3-4\\sin^2\\theta}$입니다."
    ]
   },
   {
-   "h": "삼배각 공식",
+   "h": "$\\theta\\to0$의 극한",
    "p": [
-    "$\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$."
+    "$\\frac{\\sin2\\theta}\\theta\\to2$이고 나머지 인수는 $\\frac13$로 가므로 첫 극한은 $\\frac23$입니다.",
+    "작은 각에서는 사인을 각으로 바꾸는 기본 극한을 씁니다."
    ]
   },
   {
-   "h": "미분계수의 정의",
+   "h": "$\\theta\\to\\frac\\pi6$의 극한",
    "p": [
-    "$\\lim_{\\theta\\to c}\\frac{F(\\theta)-F(c)}{\\theta-c}=F'(c)$, 여기서는 $F=1-2\\sin\\theta$."
+    "$1-4\\sin^2\\theta=(1-2\\sin\\theta)(1+2\\sin\\theta)$이고 $\\frac{1-2\\sin\\theta}{\\frac\\pi6-\\theta}\\to2\\cos\\frac\\pi6=\\sqrt3$입니다.",
+    "나머지 인수의 극한을 곱하면 $\\frac32$이므로 합은 $\\frac{13}6$, $p+q=19$입니다."
    ]
   }
  ],
@@ -115,14 +128,24 @@
    "h": "$\\frac00$ 꼴",
    "cond": "C3",
    "text": [
-    "$\\theta\\to\\frac\\pi6$에서 분자·분모 모두 $0$. $0$으로 놓으면 안 됩니다."
+    "$\\theta\\to\\frac\\pi6$에서 $S\\to0$이지만 분모도 $0$으로 가므로 극한은 $0$이 아닙니다.",
+    "둘째 극한을 $0$으로 두면 $\\frac23$만 남아 오답 $5$가 나옵니다."
    ]
   },
   {
-   "h": "부호",
+   "h": "미분계수의 정의",
    "cond": "C3",
    "text": [
-    "$\\frac\\pi6-\\theta>0$, $1-2\\sin\\theta>0$ — 극한값은 양수."
+    "$\\frac{1-2\\sin\\theta}{\\frac\\pi6-\\theta}$는 $2\\sin\\theta$의 $\\theta=\\frac\\pi6$에서의 미분계수와 같습니다.",
+    "분모의 순서가 $\\frac\\pi6-\\theta$이므로 부호가 양수 $\\sqrt3$이 됩니다."
+   ]
+  },
+  {
+   "h": "삼배각 공식",
+   "cond": "C1",
+   "text": [
+    "삼배각 공식은 $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$이고 이것으로 $\\sin\\theta$를 묶어 냅니다.",
+    "공식을 틀리면 $S$의 식이 달라져 두 극한이 모두 바뀝니다."
    ]
   }
  ],
