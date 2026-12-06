@@ -45,30 +45,24 @@
  },
  "concepts": [
   {
-   "h": "접선",
+   "h": "접선과 길이",
    "p": [
-    "원의 접선은 반지름에 수직입니다.",
-    "$\\angle\\mathrm{OPT}=\\frac\\pi2$입니다.",
-    "$\\overline{\\mathrm{OT}}=\\frac4{\\cos\\theta}$입니다.",
-    "직각삼각형입니다."
+    "P에서 그은 접선은 OP에 수직이므로 직각삼각형 OPT에서 $\\overline{\\mathrm{OT}}=\\frac4{\\cos\\theta}$입니다.",
+    "$\\overline{\\mathrm{QT}}=\\frac4{\\cos\\theta}-4\\cos\\theta=\\frac{4\\sin^2\\theta}{\\cos\\theta}$로 $\\theta^2$ 차수입니다."
    ]
   },
   {
-   "h": "넓이",
+   "h": "두 넓이의 차수",
    "p": [
-    "$f=\\frac12\\cdot\\overline{\\mathrm{PQ}}\\cdot\\overline{\\mathrm{QT}}$입니다.",
-    "$g=\\frac12\\cdot\\overline{\\mathrm{PQ}}\\cdot\\overline{\\mathrm{AQ}}$입니다.",
-    "둘 다 $\\theta^3$ 차수입니다.",
-    "더합니다."
+    "$f(\\theta)=\\frac12\\cdot4\\sin\\theta\\cdot\\frac{4\\sin^2\\theta}{\\cos\\theta}=\\frac{8\\sin^3\\theta}{\\cos\\theta}$로 $\\theta^3$ 차수입니다.",
+    "$g(\\theta)=8\\sin\\theta(1-\\cos\\theta)$도 $\\theta\\cdot\\frac{\\theta^2}2$라 $\\theta^3$ 차수입니다."
    ]
   },
   {
    "h": "극한",
    "p": [
-    "$\\frac{\\sin\\theta}\\theta\\to1$입니다.",
-    "$\\frac{1-\\cos\\theta}{\\theta^2}\\to\\frac12$입니다.",
-    "$8+4$입니다.",
-    "$12$입니다."
+    "$\\frac{\\sin\\theta}\\theta\\to1$, $\\cos\\theta\\to1$을 쓰면 $\\frac f{\\theta^3}\\to8$, $\\frac g{\\theta^3}\\to8\\cdot\\frac12=4$입니다.",
+    "두 극한을 더하면 구하는 값은 $12$입니다."
    ]
   }
  ],
@@ -104,36 +98,27 @@
  ],
  "traps": [
   {
-   "h": "$\\frac12$",
+   "h": "$1-\\cos\\theta$의 근사",
    "cond": "C4",
    "text": [
-    "$1-\\cos\\theta\\sim\\frac{\\theta^2}2$입니다.",
-    "빠뜨리면 $16$이 됩니다.",
-    "표준 극한입니다.",
-    "확인합니다.",
-    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
+    "$1-\\cos\\theta=2\\sin^2\\frac\\theta2\\sim\\frac{\\theta^2}2$이므로 $\\frac12$이 붙습니다.",
+    "$\\frac12$을 빠뜨리면 $\\frac g{\\theta^3}\\to8$이 되어 오답 $16$이 나옵니다."
    ]
   },
   {
-   "h": "$\\overline{\\mathrm{QT}}$",
+   "h": "$\\overline{\\mathrm{QT}}$ 계산",
    "cond": "C2",
    "text": [
-    "$\\frac4{\\cos\\theta}-4\\cos\\theta$입니다.",
-    "$\\frac{4\\sin^2\\theta}{\\cos\\theta}$입니다.",
-    "통분합니다.",
-    "$\\theta^2$ 차수입니다.",
-    "구한 값을 원래 조건에 대입해 검산합니다."
+    "T는 접선과 직선 OA의 교점이므로 $\\overline{\\mathrm{QT}}=\\overline{\\mathrm{OT}}-\\overline{\\mathrm{OQ}}$입니다.",
+    "$\\overline{\\mathrm{OT}}=4\\cos\\theta$로 잘못 두면 $\\overline{\\mathrm{QT}}=0$이 되어 모순입니다."
    ]
   },
   {
    "h": "$\\overline{\\mathrm{AQ}}$",
    "cond": "C3",
    "text": [
-    "$4-4\\cos\\theta$입니다.",
-    "A는 반지름 끝입니다.",
-    "$\\theta^2$ 차수입니다.",
-    "$g$도 $\\theta^3$입니다.",
-    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
+    "$\\overline{\\mathrm{AQ}}=\\overline{\\mathrm{OA}}-\\overline{\\mathrm{OQ}}=4-4\\cos\\theta$입니다.",
+    "이 길이가 $\\theta^2$ 차수임을 놓치면 $g$의 차수를 잘못 판단합니다."
    ]
   }
  ],

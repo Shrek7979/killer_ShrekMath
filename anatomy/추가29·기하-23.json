@@ -1,5 +1,5 @@
 {
- "wrong": "예상 오답 **256** — 단축의 길이 $6$을 $b=6$으로 두어 $a=8$로 계산한 경우",
+ "wrong": "예상 오답 **256** — $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=4ck$를 $2ck$로 잘못 써서 $k$를 두 배로 구한 경우",
  "intro": [
   "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$, $\\overline{\\mathrm{PF'}}=3\\overline{\\mathrm{PF}}$라 $\\overline{\\mathrm{PF}}=\\frac a2$, $\\overline{\\mathrm{PF'}}=\\frac{3a}2$입니다. $\\angle\\mathrm{F'PF}=\\frac\\pi3$로 코사인법칙을 쓰면 $4c^2=\\frac{7a^2}4$이고 $b^2=\\frac{9a^2}{16}=9$, $a=4$, $c=\\sqrt7$입니다.",
   "$\\overline{\\mathrm{PF}}=2$, $\\overline{\\mathrm{PF'}}=6$이고 $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=4ck$에서 $32=4\\sqrt7k$, $7k^2=64$입니다."
@@ -23,30 +23,24 @@
  },
  "concepts": [
   {
-   "h": "타원 정의",
+   "h": "타원의 정의와 비",
    "p": [
-    "두 거리의 합은 $2a$입니다.",
-    "비 $1:3$으로 나눕니다.",
-    "$\\frac a2$, $\\frac{3a}2$입니다.",
-    "$a$로 나타냅니다."
+    "$\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2a$와 $\\overline{\\mathrm{PF'}}=3\\overline{\\mathrm{PF}}$에서 $\\overline{\\mathrm{PF}}=\\frac a2$, $\\overline{\\mathrm{PF'}}=\\frac{3a}2$입니다.",
+    "두 거리를 $a$로 나타내 두면 코사인법칙에 바로 넣을 수 있습니다."
    ]
   },
   {
-   "h": "코사인법칙",
+   "h": "코사인법칙으로 $a$, $c$",
    "p": [
-    "P에서의 각이 $\\frac\\pi3$입니다.",
-    "대변은 $\\mathrm{FF'}=2c$입니다.",
-    "$4c^2=\\frac{a^2}4+\\frac{9a^2}4-\\frac{3a^2}4$입니다.",
-    "$\\frac{7a^2}4$입니다."
+    "$4c^2=\\frac{a^2}4+\\frac{9a^2}4-2\\cdot\\frac a2\\cdot\\frac{3a}2\\cdot\\frac12=\\frac{7a^2}4$이므로 $c^2=\\frac{7a^2}{16}$입니다.",
+    "$b^2=a^2-c^2=\\frac{9a^2}{16}=9$에서 $a=4$, $c=\\sqrt7$입니다."
    ]
   },
   {
-   "h": "$x$좌표",
+   "h": "$x$좌표 공식",
    "p": [
-    "$\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=4ck$입니다.",
-    "$36-4=32$입니다.",
-    "$k=\\frac8{\\sqrt7}$입니다.",
-    "$7k^2=64$입니다."
+    "$\\overline{\\mathrm{PF}}=2$, $\\overline{\\mathrm{PF'}}=6$이고 $\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=4ck$입니다.",
+    "$32=4\\sqrt7k$에서 $k=\\frac8{\\sqrt7}$, $7k^2=64$입니다."
    ]
   }
  ],
@@ -75,36 +69,27 @@
  ],
  "traps": [
   {
-   "h": "단축",
-   "cond": "C1",
-   "text": [
-    "단축의 길이 $6$은 $2b=6$입니다.",
-    "$b=6$으로 두면 $256$이 됩니다.",
-    "정의를 확인합니다.",
-    "$b^2=9$입니다.",
-    "문제의 조건을 다시 읽고 빠진 경우가 없는지 확인합니다."
-   ]
-  },
-  {
-   "h": "각의 위치",
-   "cond": "C1",
-   "text": [
-    "각은 P에서 $\\angle\\mathrm{F'PF}$입니다.",
-    "대변은 FF'입니다.",
-    "다른 각과 혼동하지 않습니다.",
-    "코사인 $\\frac12$입니다.",
-    "구한 값을 원래 조건에 대입해 검산합니다."
-   ]
-  },
-  {
-   "h": "$4ck$",
+   "h": "$4ck$의 계수",
    "cond": "C2",
    "text": [
-    "$(k+c)^2-(k-c)^2=4ck$입니다.",
-    "$2ck$로 쓰지 않습니다.",
-    "전개로 확인합니다.",
-    "$y^2$이 소거됩니다.",
-    "그림이나 표로 정리하면 실수를 줄일 수 있습니다."
+    "$(k+c)^2-(k-c)^2=4ck$이므로 계수는 $4$입니다.",
+    "$2ck$로 쓰면 $k$가 두 배가 되어 오답 $256$이 나옵니다."
+   ]
+  },
+  {
+   "h": "단축의 길이",
+   "cond": "C1",
+   "text": [
+    "단축의 길이가 $6$이므로 $b=3$입니다.",
+    "$b=6$으로 두면 $a=8$, $c=4\\sqrt7$로 바뀌는데, 이 문제는 비율 구조라 $k$가 우연히 같게 나오므로 중간값으로 검산해야 실수를 발견할 수 있습니다."
+   ]
+  },
+  {
+   "h": "코사인법칙의 부호",
+   "cond": "C1",
+   "text": [
+    "끼인각이 $\\frac\\pi3$이므로 $-2\\cdot\\frac a2\\cdot\\frac{3a}2\\cdot\\cos\\frac\\pi3$을 빼야 합니다.",
+    "더하면 $c^2>a^2$에 가까워져 $b^2$이 작아지고 값이 맞지 않습니다."
    ]
   }
  ],
