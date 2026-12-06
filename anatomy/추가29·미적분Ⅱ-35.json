@@ -1,58 +1,76 @@
 {
- "wrong": "예상 오답 — ∠PBQ를 중심각 $2\\theta$로 잡아 $f$를 두 배로 계산한 경우",
+ "wrong": "예상 오답 **4** — $\\sin\\frac{3\\theta}2\\sim\\frac{3\\theta}2$의 $\\frac32$을 빠뜨려 $\\frac f{\\theta^3}\\to1$로 계산한 경우",
  "intro": [
-  "∠PBQ$=\\frac12$∠POQ$=\\theta$, BP$=2\\sin\\frac\\theta2$, BQ$=2\\sin\\frac{3\\theta}2$ → $f\\sim\\frac32\\theta^3$.",
-  "직각삼각형 내접원 $r=\\frac{a+b-c}2\\sim\\frac{\\theta^2}2$."
+  "원주각으로 $\\angle\\mathrm{PBQ}=\\theta$, $\\overline{\\mathrm{BP}}=2\\sin\\frac\\theta2$, $\\overline{\\mathrm{BQ}}=2\\sin\\frac{3\\theta}2$라 $f=2\\sin\\frac\\theta2\\sin\\frac{3\\theta}2\\sin\\theta$, $\\frac f{\\theta^3}\\to\\frac32$입니다.",
+  "직각삼각형 PHT의 내접원 반지름은 $\\frac12(\\overline{\\mathrm{PH}}+\\overline{\\mathrm{HT}}-\\overline{\\mathrm{PT}})=\\frac{\\sin\\theta(\\sin\\theta+\\cos\\theta-1)}{2\\cos\\theta}$라 $\\frac r{\\theta^2}\\to\\frac12$이고 답은 $\\frac{3/2}{1/4}=6$입니다."
  ],
  "conds": {
   "C1": {
    "label": "부채꼴",
-   "why": "반지름 $1$, P(∠POB$=\\theta$), Q(∠QOB$=3\\theta$).",
+   "why": "부채꼴 위 두 점 P, Q의 중심각이 $\\theta$, $3\\theta$입니다.",
    "uses": [
     1
    ]
   },
   "C2": {
    "label": "점",
-   "why": "수선 발 H, 접선과 OB 교점 T.",
+   "why": "수선의 발 H와 접선과 OB의 교점 T입니다.",
    "uses": [
-    4
+    3
    ]
   },
   "C3": {
    "label": "$f$, $r$",
-   "why": "[BPQ], PHT 내접원 반지름.",
+   "why": "삼각형 BPQ의 넓이와 PHT의 내접원 반지름입니다.",
    "uses": [
     2,
-    3,
-    5,
-    6
+    4
    ]
   },
   "C4": {
    "label": "극한",
-   "why": "$\\lim\\frac{\\theta f}{r^2}$.",
+   "why": "$\\frac{\\theta f}{r^2}$의 극한입니다.",
    "uses": [
-    7
+    5
    ]
   },
   "C6": {
    "label": "단서",
-   "why": "$0<\\theta<\\frac\\pi6$.",
+   "why": "$\\theta$의 범위입니다.",
+   "uses": []
+  },
+  "C5": {
+   "label": "묻는 것",
+   "why": "그 값을 구하라는 뜻입니다.",
    "uses": []
   }
  },
  "concepts": [
   {
-   "h": "원주각",
+   "h": "현의 길이",
    "p": [
-    "원주각 = 중심각의 절반."
+    "중심각 $\\phi$인 현은 $2\\sin\\frac\\phi2$입니다.",
+    "BP, BQ를 구합니다.",
+    "끼인각은 원주각 $\\theta$입니다.",
+    "넓이 공식입니다."
    ]
   },
   {
    "h": "직각삼각형 내접원",
    "p": [
-    "$r=\\frac{a+b-c}2$."
+    "$r=\\frac{a+b-c}2$입니다.",
+    "$\\overline{\\mathrm{PT}}=\\tan\\theta$입니다.",
+    "$\\overline{\\mathrm{HT}}=\\frac{\\sin^2\\theta}{\\cos\\theta}$입니다.",
+    "정리합니다."
+   ]
+  },
+  {
+   "h": "차수",
+   "p": [
+    "$f\\sim\\frac32\\theta^3$입니다.",
+    "$r\\sim\\frac12\\theta^2$입니다.",
+    "$\\frac{\\theta\\cdot\\frac32\\theta^3}{\\frac14\\theta^4}=6$입니다.",
+    "차수가 맞습니다."
    ]
   }
  ],
@@ -66,14 +84,7 @@
   },
   {
    "title": "$f$",
-   "text": "$$f(\\theta)=\\frac{1}{2}\\times 2 \\sin \\frac{\\theta}{2}\\times 2 \\sin \\frac{3 \\theta}{2}\\times \\sin \\theta$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$f$ 극한",
-   "text": "이고 $\\lim_{\\theta \\to 0+}\\frac{f(\\theta)}{\\theta^{3}}=2 \\times \\frac{1}{2}\\times \\frac{3}{2}\\times 1=\\frac{3}{2}$ 이다.",
+   "text": "$$f(\\theta)=\\frac{1}{2}\\times 2 \\sin \\frac{\\theta}{2}\\times 2 \\sin \\frac{3 \\theta}{2}\\times \\sin \\theta$$ 이고 $\\lim_{\\theta \\to 0+}\\frac{f(\\theta)}{\\theta^{3}}=2 \\times \\frac{1}{2}\\times \\frac{3}{2}\\times 1=\\frac{3}{2}$ 이다.",
    "uses": [
     "C3"
    ]
@@ -87,14 +98,7 @@
   },
   {
    "title": "$r$",
-   "text": "$$r(\\theta)=\\frac{1}{2}\\left(\\sin \\theta+\\frac{\\sin^{2}\\theta}{\\cos \\theta}-\\frac{\\sin \\theta}{\\cos \\theta}\\right)=\\frac{\\sin \\theta(\\sin \\theta+\\cos \\theta-1)}{2 \\cos \\theta}$$",
-   "uses": [
-    "C3"
-   ]
-  },
-  {
-   "title": "$r$ 극한",
-   "text": "이고 $\\frac{\\sin \\theta+\\cos \\theta-1}{\\theta}\\to 1$ 이므로 $\\lim_{\\theta \\to 0+}\\frac{r(\\theta)}{\\theta^{2}}=\\frac{1}{2}$ 이다.",
+   "text": "$$r(\\theta)=\\frac{1}{2}\\left(\\sin \\theta+\\frac{\\sin^{2}\\theta}{\\cos \\theta}-\\frac{\\sin \\theta}{\\cos \\theta}\\right)=\\frac{\\sin \\theta(\\sin \\theta+\\cos \\theta-1)}{2 \\cos \\theta}$$ 이고 $\\frac{\\sin \\theta+\\cos \\theta-1}{\\theta}\\to 1$ 이므로 $\\lim_{\\theta \\to 0+}\\frac{r(\\theta)}{\\theta^{2}}=\\frac{1}{2}$ 이다.",
    "uses": [
     "C3"
    ]
@@ -109,17 +113,33 @@
  ],
  "traps": [
   {
-   "h": "현의 길이",
-   "cond": "C1",
+   "h": "$\\frac32$",
+   "cond": "C3",
    "text": [
-    "$2\\sin\\frac{\\text{중심각}}2$."
+    "$\\sin\\frac{3\\theta}2\\sim\\frac{3\\theta}2$입니다.",
+    "빠뜨리면 $4$가 됩니다.",
+    "계수를 유지합니다.",
+    "$2\\cdot\\frac12\\cdot\\frac32$입니다."
    ]
   },
   {
-   "h": "$\\sin+\\cos-1\\sim\\theta$",
+   "h": "원주각",
+   "cond": "C1",
+   "text": [
+    "$\\angle\\mathrm{PBQ}=\\frac12\\angle\\mathrm{POQ}=\\theta$입니다.",
+    "$2\\theta$의 절반입니다.",
+    "확인합니다.",
+    "넓이의 끼인각입니다."
+   ]
+  },
+  {
+   "h": "$r$의 극한",
    "cond": "C3",
    "text": [
-    "$r$의 차수 $2$."
+    "$\\sin\\theta+\\cos\\theta-1\\sim\\theta$입니다.",
+    "$r\\sim\\frac{\\theta\\cdot\\theta}2$입니다.",
+    "$\\frac12$입니다.",
+    "제곱 $\\frac14$입니다."
    ]
   }
  ],
@@ -131,7 +151,16 @@
    ],
    "answer": 2,
    "hint": "$f\\sim\\frac12\\theta\\cdot2\\theta\\cdot\\frac\\theta2=\\frac{\\theta^3}2$."
+  },
+  {
+   "h": "변형 2 · 넓이 극한",
+   "lead": "묻는 것을 바꿉니다.",
+   "body": [
+    "$\\lim_{\\theta\\to0+}\\frac{f(\\theta)}{\\theta^3}=\\frac qp$일 때 $p+q$의 값을 구하시오."
+   ],
+   "answer": 5,
+   "hint": "$\\frac32$."
   }
  ],
- "line": "원주각·내접원 → 무한소 차수."
+ "line": "현·내접원 극한 = 차수 맞추기."
 }
